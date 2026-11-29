@@ -18,6 +18,10 @@ DIRECT = f"https://datadryad.org/downloads/file_stream/{DRYAD_FILE}"
 METADATA = f"https://datadryad.org/api/v2/files/{DRYAD_FILE}"
 TITLE_TEXT = "migration speed, timing, and long-term shifts in age structure in north american passerines"
 MB = 1024 * 1024
+PUBLISHED_SIZE = 532610302
+PUBLISHED_SHA256 = "1f2bb4d19074a2e67253d7d81225aab1f25eca442f3b2a3dd85b74355adb4669"
+UNIVERSITY_URL = ("https://digitalcommons.nmsu.edu/cgi/viewcontent.cgi"
+                  "?article=1000&context=biology-data&filename=1&type=additional")
 
 
 def response(url):
@@ -44,6 +48,11 @@ def dryad_source():
     if file.get("path") != FILENAME or not file.get("digest") or not file.get("size"):
         raise ValueError("Dryad file metadata mismatch")
     return DIRECT, int(file["size"]), file["digestType"], file["digest"]
+
+
+def university_source():
+    # Raw Bird Banding Lab Data on the authors' institutional landing page.
+    return UNIVERSITY_URL, PUBLISHED_SIZE, "sha256", PUBLISHED_SHA256
 
 
 def zenodo_source():
@@ -85,7 +94,7 @@ def retrieve(source, target, report):
             writer.write(part)
             checksum.update(part)
             sha256.update(part)
-    if count != size or checksum.hexdigest().lower() != expected.lower():
+    if count != PUBLISHED_SIZE or sha256.hexdigest() != PUBLISHED_SHA256 or count != size or checksum.hexdigest().lower() != expected.lower():
         raise ValueError("archive size or digest mismatch")
     if not zipfile.is_zipfile(target):
         raise ValueError("file is not ZIP")
@@ -117,7 +126,8 @@ def main():
     for path in (args.archive, args.receipt):
         path.parent.mkdir(parents=True, exist_ok=True)
     report = {"doi": DRYAD_DOI, "source_file": FILENAME, "dryad_file_id": DRYAD_FILE, "attempts": []}
-    for name, source_fn in (("Dryad public file", dryad_source), ("Zenodo preservation copy", zenodo_source)):
+    for name, source_fn in (("Dryad public file", dryad_source), ("NMSU institutional deposit", university_source),
+                            ("Zenodo preservation copy", zenodo_source)):
         step = {"route": name}
         report["attempts"].append(step)
         try:

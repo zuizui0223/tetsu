@@ -1,24 +1,71 @@
-name: "railstatus: verify historical raw banding archive"
+name: "railstatus: historical banding event support"
 on:
   push:
     branches: [research/tetsu-global-functional-context-20261127]
     paths:
       - scripts/fetch_bbl_2023_subset.py
+      - scripts/bbl_species_crosswalk.py
+      - scripts/audit_bbl_event_pairs.py
+      - tests/test_bbl_*py
       - .github/workflows/tetsu-bbl-event-archive.yml
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   source:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
-      - name: Verify deposited raw bird-banding event archive
-        run: python -u scripts/fetch_bbl_2023_subset.py --archive "$RUNNER_TEMP/bbl.zip" --receipt results/bbl_2023_source.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install "pyproj>=3.6,<4"
+      - name: Test identity, date, grid, and taxonomic joins
+        run: python -m unittest discover -s tests -p 'test_bbl_*.py'
+      - id: taxonomy
+        name: Count BBL species codes with exact AVONET trait matches
+        run: |
+          mkdir -p results/bbl_2023
+          curl --fail --silent --show-error --location 'https://www.pwrc.usgs.gov/BBL/Bander_Portal/login/speclist.php' --output "$RUNNER_TEMP/bbl_species.html"
+          curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/BrentPease1/alan/34baf9b9241d3c2d55b92287412294cc128b0f72/data/traits/avonet.csv' --output "$RUNNER_TEMP/avonet.csv"
+          PYTHONPATH=scripts python - <<'PY'
+          import collections, json, os
+          from pathlib import Path
+          from audit_bbl_event_pairs import load_traits
+          root = Path(os.environ["RUNNER_TEMP"])
+          mapping, result = load_traits(root / "avonet.csv", root / "bbl_species.html")
+          result["unique_scientific_names_by_HWI"] = dict(collections.Counter(group for _, group in set(mapping.values())))
+          Path("results/bbl_2023/taxonomy.json").write_text(json.dumps(result, indent=2) + "\n")
+          print(json.dumps(result))
+          PY
+      - id: archive
+        if: ${{ !cancelled() }}
+        name: Verify deposited raw bird-banding event archive
+        run: python -u scripts/fetch_bbl_2023_subset.py --archive "$RUNNER_TEMP/bbl.zip" --receipt results/bbl_2023/source.json
+      - id: edges
+        if: ${{ !cancelled() && steps.archive.outcome == 'success' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-direct-boundary-crossings
+          run-id: 45568209801
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/edges
+      - name: Count one eligible adjacent displacement per bird
+        if: ${{ !cancelled() && steps.archive.outcome == 'success' && steps.edges.outcome == 'success' }}
+        shell: bash
+        env:
+          TAXONOMY_STATUS: ${{ steps.taxonomy.outcome }}
+        run: |
+          args=()
+          if [[ "$TAXONOMY_STATUS" == success ]]; then
+            args+=(--avonet "$RUNNER_TEMP/avonet.csv" --species-table "$RUNNER_TEMP/bbl_species.html")
+          fi
+          python -u scripts/audit_bbl_event_pairs.py --archive "$RUNNER_TEMP/bbl.zip" --edges source/rs/edges/direct_boundary_crossings.json --out results/bbl_2023/support.json "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: bbl-historical-source-receipt
-          path: results/bbl_2023_source.json
+          name: bbl-historical-support-and-source
+          path: results/bbl_2023/*.json
           if-no-files-found: error
