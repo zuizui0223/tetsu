@@ -139,10 +139,10 @@ def evaluate_road_height(ready,maps,gate,old,old_annual,prior_road):
     q["observer_halves"]=z
     return q
 
-def main():
+def main(argv=None, on_verified_primary=None):
     p=argparse.ArgumentParser()
     for k in ("traits","previous_cells","previous","annual_size","annual","size_model","annual_model","prior_road_model","road_vectors","taxa","split","agb","plant","rail","status","built","tree","road","population","ne","climate","out"):p.add_argument("--"+k,type=Path,required=True)
-    a=p.parse_args();src,oc,prev,az,ann,pm,prior,split,agb,plant,rail,status,tree,road,pop=map(b.read,(a.traits,a.previous_cells,a.previous,a.annual_size,a.annual,a.size_model,a.taxa,a.split,a.agb,a.plant,a.rail,a.status,a.tree,a.road,a.population))
+    a=p.parse_args(argv);src,oc,prev,az,ann,pm,prior,split,agb,plant,rail,status,tree,road,pop=map(b.read,(a.traits,a.previous_cells,a.previous,a.annual_size,a.annual,a.size_model,a.taxa,a.split,a.agb,a.plant,a.rail,a.status,a.tree,a.road,a.population))
     checks=b.verify_original_sources(plant,rail);b.verify_replay(prior,plant)
     am=b.read(a.annual_model)
     if am["version"]!="railstatus-annual-height-status-validation-v1" or am["annual_size_sha256"]!=hashlib.sha256(a.annual_size.read_bytes()).hexdigest() or am["prior_size_model_sha256"]!=hashlib.sha256(a.size_model.read_bytes()).hexdigest():raise ValueError("Prior annual height artifact differs")
@@ -197,6 +197,12 @@ def main():
                     for gate in (.5,):
                         old=height_panels[landgate,gate]["traits"][HEIGHT]
                         z={"width":w,"land":landgate,"coverage":gate,**evaluate_road_height(ready,annual_maps,gate,old,prior_annual[landgate,gate],prior_road[landgate,gate])}
+                        if on_verified_primary is not None and landgate == .8 and gate == .5:
+                            common_rows = common({
+                                y: attach(ready_year(ready, annual_maps[y]), annual_maps[y], HEIGHT, gate)
+                                for y in YEARS
+                            })
+                            return on_verified_primary(common_rows, z["primary_actual_vector_km"])
                         panels.append(z)
                         print(json.dumps({"annual_height_actual_road_panel":z},allow_nan=False),flush=True)
     finally:ras.close();mem.close()
