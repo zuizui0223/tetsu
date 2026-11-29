@@ -4,6 +4,8 @@ on:
     branches: [research/tetsu-global-functional-context-20261127]
     paths:
       - scripts/audit_BBL_rail_movement_support.py
+      - scripts/bbl_release_catalogue.py
+      - scripts/bbl_species_crosswalk.py
       - .github/workflows/tetsu-bbl-rail-movement.yml
   workflow_dispatch:
 permissions:
@@ -27,6 +29,7 @@ jobs:
           path: source/rs/edges
       - run: python -u scripts/audit_BBL_rail_movement_support.py --edges source/rs/edges/direct_boundary_crossings.json --out results/railstatus/bbl_rail_movement_support.json
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: tetsu-bbl-rail-movement-support
           path: results/railstatus/bbl_rail_movement_support.json

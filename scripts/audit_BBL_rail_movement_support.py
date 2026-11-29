@@ -10,6 +10,8 @@ import pathlib, re, tempfile, zipfile
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
+from bbl_release_catalogue import inspect_distribution
+from bbl_species_crosswalk import load_bbl_species, species_number
 from pyproj import Transformer
 from scan_fullworld_2025_iNat_plant_macro_grid_v369 import source_coarse_cell
 
@@ -24,7 +26,7 @@ MAX_TOTAL=3_000_000_000
 W=200000
 CATS=("active_normal","inactive_normal")
 # Only official paired encounter field names. Do not guess unlabelled fields.
-REQ={"B_BAND_NUM","B_SPECIES_NAME","BANDING_DATE","ENCOUNTER_DATE",
+REQ={"B_BAND_NUM","B_SPECIES_ID","BANDING_DATE","ENCOUNTER_DATE",
      "B_LAT_DECIMAL_DEGREES","B_LON_DECIMAL_DEGREES",
      "E_LAT_DECIMAL_DEGREES","E_LON_DECIMAL_DEGREES",
      "B_COORD_PRECISION","E_COORD_PRECISION","E_HOW_OBTAINED_CODE"}
@@ -110,10 +112,11 @@ def traits():
     if rc["sha256"]!=AVSHA:raise ValueError("AVONET source changed")
     rows=list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
     if len(rows)!=11009:raise ValueError("AVONET source census changed")
+    codebook, receipt = load_bbl_species()
     cols=set(rows[0])
-    # A named scientific binomial or English name is matched exactly,
-    # not inferred via substring or a presumed numerical species ID.
-    namefields=[k for k in ("Species1","English.name","English.Name","Common.Name","Common.name") if k in cols]
+    namefields = ["Species1"]
+    if "Species1" not in cols:
+        raise ValueError("AVONET scientific name field missing")
     z=collections.defaultdict(list)
     for r in rows:
         try:v=float(r["Hand-Wing.Index"]);h=float(r["Habitat.Density"]);m=float(r["Migration"])
@@ -121,11 +124,12 @@ def traits():
         if not math.isfinite(v) or not 0<=v<=100 or h not in (1,2,3) or m not in (1,2,3):continue
         for n in {norm(r[k]) for k in namefields}:
             if n:z[n].append((r["Species1"],"low" if v<21 else "high",int(h),int(m)))
-    return {k:v[0] for k,v in z.items() if len(v)==1},namefields
+    return {code: z[norm(name)][0] for code, name in codebook.items()
+            if len(z.get(norm(name), [])) == 1}, {"name_fields": namefields, "codebook": receipt}
 
 def download(f,path):
     u=urlsplit(str(f["download"]))
-    if u.scheme!="https" or not (u.hostname and (u.hostname=="usgs.gov" or u.hostname.endswith(".usgs.gov"))):
+    if u.scheme!="https" or not (u.hostname and (u.hostname in ("usgs.gov", "sciencebase.gov", "www.sciencebase.gov") or u.hostname.endswith(".usgs.gov"))):
         raise ValueError("not an authenticated official public USGS file URL")
     n=f["size"]
     if not 0<n<=MAX_FILE:raise ValueError("file outside frozen cap")
@@ -197,7 +201,7 @@ def parse_member(fh,label,tf,mapping,earliest,qa):
         qa["adjacent_displacements"]+=1
         key=str(r["B_BAND_NUM"]).strip()
         if not key:continue
-        tr=mapping.get(norm(r["B_SPECIES_NAME"]))
+        tr=mapping.get(species_number(r["B_SPECIES_ID"]))
         # Earliest eligible adjacent recapture per individual, irrespective
         # of status/trait outcome. Ties with conflicting destinations excluded.
         value=(e,b,src,dst,tr)
@@ -220,7 +224,9 @@ def run(edge):
     summary={"version":"BBL-independent-movement-source-v1","doi":DOI,
              "metadata_receipts":receipts,"errors":errors,"release_verified":root is not None,
              "file_inventory":[{k:v for k,v in f.items() if k!="download"} for f in files]}
-    if root is None:return dict(summary,status="release metadata blocked")
+    if root is None:
+        return dict(summary, status="release metadata blocked",
+                    alternative_distributions=inspect_distribution())
     # No selective file choice by species or rail outcomes. If full selected
     # encounter/recapture file set exceeds cap, do not fit a partial cohort.
     candidates=[f for f in files if f["candidate"]]
@@ -284,4 +290,6 @@ def main():
     except Exception as e:r={"version":"BBL-independent-movement-source-v1","doi":DOI,"status":"blocked or incomplete","error_type":type(e).__name__,"reason":str(e)[:250]}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(r,indent=2,allow_nan=False))
     print(json.dumps(r,allow_nan=False),flush=True)
+    if r.get("status") != "paired movement support counted":
+        raise SystemExit(1)
 if __name__=="__main__":main()
