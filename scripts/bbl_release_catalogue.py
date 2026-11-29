@@ -1,5 +1,6 @@
 """Read the two official alternative distribution records for the pinned NABBP release."""
 import hashlib
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
@@ -11,7 +12,7 @@ FGDC = f"https://data.usgs.gov/datacatalog/metadata/USGS.{ITEM}.xml"
 ATTACHMENTS = f"https://www.sciencebase.gov/catalog/file/get/{ITEM}"
 
 
-def inspect_distribution():
+def inspect_distribution(metadata_path=None):
     results = {}
     for name, url in (("published_fgdc", FGDC), ("all_attached_files", ATTACHMENTS)):
         req = Request(url, headers={"User-Agent": "tetsu-ecology-research/1.0"})
@@ -24,6 +25,8 @@ def inspect_distribution():
                     root = ElementTree.fromstring(raw)
                     if DOI.lower() not in raw.decode("utf-8", "replace").lower():
                         raise ValueError("release DOI missing from metadata")
+                    if metadata_path is not None:
+                        Path(metadata_path).write_bytes(raw)
                     refs = {e.text.strip() for e in root.iter() if e.tag.rsplit("}", 1)[-1]
                             in ("onlink", "networkr") and e.text and e.text.strip().startswith("https://")}
                     results[name] = {"sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw),

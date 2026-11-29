@@ -32,5 +32,7 @@ jobs:
         if: always()
         with:
           name: tetsu-bbl-rail-movement-support
-          path: results/railstatus/bbl_rail_movement_support.json
+          path: |
+            results/railstatus/bbl_rail_movement_support.json
+            results/railstatus/bbl_2026_published_metadata.xml
           if-no-files-found: error

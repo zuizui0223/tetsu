@@ -219,14 +219,14 @@ def selftest():
     assert "B_BAND_NUM" in REQ
     assert coord({"B_LAT_DECIMAL_DEGREES":"40","B_LON_DECIMAL_DEGREES":"-75","B_COORD_PRECISION":"7"},"B",Transformer.from_crs(4326,6933,always_xy=True)) is None
 
-def run(edge):
+def run(edge, metadata_path=None):
     root,files,receipts,errors=release()
     summary={"version":"BBL-independent-movement-source-v1","doi":DOI,
              "metadata_receipts":receipts,"errors":errors,"release_verified":root is not None,
              "file_inventory":[{k:v for k,v in f.items() if k!="download"} for f in files]}
     if root is None:
         return dict(summary, status="release metadata blocked",
-                    alternative_distributions=inspect_distribution())
+                    alternative_distributions=inspect_distribution(metadata_path))
     # No selective file choice by species or rail outcomes. If full selected
     # encounter/recapture file set exceeds cap, do not fit a partial cohort.
     candidates=[f for f in files if f["candidate"]]
@@ -286,7 +286,8 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--edges",type=pathlib.Path);p.add_argument("--out",type=pathlib.Path);p.add_argument("--self-test",action="store_true");a=p.parse_args()
     selftest()
     if a.self_test:return
-    try:r=run(json.loads(a.edges.read_text()))
+    a.out.parent.mkdir(parents=True,exist_ok=True)
+    try:r=run(json.loads(a.edges.read_text()), a.out.with_name("bbl_2026_published_metadata.xml"))
     except Exception as e:r={"version":"BBL-independent-movement-source-v1","doi":DOI,"status":"blocked or incomplete","error_type":type(e).__name__,"reason":str(e)[:250]}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(r,indent=2,allow_nan=False))
     print(json.dumps(r,allow_nan=False),flush=True)
