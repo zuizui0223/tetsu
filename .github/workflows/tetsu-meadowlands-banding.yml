@@ -21,13 +21,23 @@ jobs:
       - run: python -m pip install "pyproj>=3.6,<4"
       - name: Recompute from both pinned source sheets and compare all aggregate values
         run: |
-          python scripts/audit_meadowlands_banding_support.py > "$RUNNER_TEMP/recomputed.json"
+          curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/BrentPease1/alan/34baf9b9241d3c2d55b92287412294cc128b0f72/data/traits/avonet.csv' --output "$RUNNER_TEMP/avonet.csv"
+          python scripts/audit_meadowlands_banding_support.py --avonet "$RUNNER_TEMP/avonet.csv" > "$RUNNER_TEMP/recomputed.json"
           python - <<'PY'
           import json, os
           from pathlib import Path
           expected = json.loads(Path("results/railstatus/bbl_meadowlands_support.json").read_text())
           observed = json.loads((Path(os.environ["RUNNER_TEMP"]) / "recomputed.json").read_text())
+          groups = {name: observed[name].pop("HWI") for name in ("primary", "normal_wild_status_and_no_warnings")}
+          groups["trait_sources"] = observed.pop("trait_sources")
           if observed != expected:
               raise SystemExit("Recomputed counts or source receipts differ")
-          print(json.dumps(observed))
+          store = Path(os.environ["RUNNER_TEMP"]) / "meadowlands_hwi.json"
+          store.write_text(json.dumps(groups, indent=2) + "\n")
+          print(json.dumps(groups))
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meadowlands-hwi-counts
+          path: ${{ runner.temp }}/meadowlands_hwi.json
+          if-no-files-found: error

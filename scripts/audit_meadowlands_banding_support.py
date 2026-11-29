@@ -124,7 +124,7 @@ def station_check(origins, recaptures, project):
     }
 
 
-def run(origins, recaptures, project, strict=False):
+def run(origins, recaptures, project, strict=False, trait_map=None):
     counts = Counter(
         raw_banding_sheet_rows=len(origins), raw_recap_rows=len(recaptures)
     )
@@ -174,6 +174,8 @@ def run(origins, recaptures, project, strict=False):
         [],
     )
     footprint_cells = set()
+    hwi_counts = {group: {"individuals": 0, "first_other_station": 0}
+                  for group in ("low", "high", "unmatched")}
     for band, events in recaps.items():
         if len(by_band.get(band, ())) != 1:
             continue
@@ -204,6 +206,10 @@ def run(origins, recaptures, project, strict=False):
         counts["matched_individuals"] += 1
         retained.append((initial_day, when))
         unique_species.add(species)
+        if trait_map is not None:
+            group = trait_map.get(species.zfill(4), (None, "unmatched"))[1]
+            hwi_counts[group]["individuals"] += 1
+            hwi_counts[group]["first_other_station"] += int(end != start)
         station_codes.update((start, end))
         counts[
             "first_same_recorded_station"
@@ -225,7 +231,11 @@ def run(origins, recaptures, project, strict=False):
             for cell in destinations
         ):
             adjacent_pairs += 1
+    if trait_map is not None:
+        if sum(x["individuals"] for x in hwi_counts.values()) != counts["matched_individuals"]:
+            raise ValueError("HWI groups do not reconstruct the individual census")
     return {
+        **({"HWI": hwi_counts} if trait_map is not None else {}),
         "source_commit": COMMIT,
         "sources_sha256": SOURCES,
         "counts": dict(sorted(counts.items())),
@@ -246,18 +256,28 @@ def run(origins, recaptures, project, strict=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--source-root", type=Path)
-    source_root = parser.parse_args().source_root
+    parser.add_argument("--avonet", type=Path)
+    parser.add_argument("--species-table", type=Path)
+    args = parser.parse_args()
+    source_root = args.source_root
+    if args.species_table and not args.avonet:
+        parser.error("--species-table requires --avonet")
+    trait_map, receipt = None, None
+    if args.avonet:
+        from audit_bbl_event_pairs import load_traits
+        trait_map, receipt = load_traits(args.avonet, args.species_table)
     origins, recaptures = [load(path, source_root) for path in SOURCES]
     project = Transformer.from_crs(4326, 6933, always_xy=True)
     print(
         json.dumps(
             {
+                **({"trait_sources": receipt} if receipt else {}),
                 "source_station_coordinate_check": station_check(
                     origins, recaptures, project
                 ),
-                "primary": run(origins, recaptures, project),
+                "primary": run(origins, recaptures, project, trait_map=trait_map),
                 "normal_wild_status_and_no_warnings": run(
-                    origins, recaptures, project, strict=True
+                    origins, recaptures, project, strict=True, trait_map=trait_map
                 ),
             },
             indent=2,
