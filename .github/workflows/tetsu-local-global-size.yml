@@ -1,0 +1,40 @@
+name: Local plot validation of global height and SSD
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/tetsu-joint-species-20261129
+    paths:
+      - .github/workflows/tetsu-local-global-size.yml
+      - scripts/validate_local_global_size_axes.py
+permissions:
+  contents: read
+  actions: read
+jobs:
+  local:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4'
+      - run: python scripts/validate_local_global_size_axes.py --selftest
+      - uses: actions/download-artifact@v4
+        with:
+          name: genuine-Slovenia-2026-railway-92site-vegetation-supplement-v102
+          run-id: 43538799032
+          github-token: ${{ github.token }}
+          path: source/slo
+      - name: Retrieve original MIREN road plot CSV and verify MD5
+        run: |
+          mkdir -p source/miren
+          curl -LfsS --retry 3 --retry-all-errors --connect-timeout 20 --max-time 350 'https://zenodo.org/records/15749536/files/MIREN_road_survey_%282007-2023%29_zen_v3_002507.csv?download=1' -o source/miren/plots.csv
+          echo 'b640195cc44f252ccb6ddb28eb6fff13  source/miren/plots.csv' | md5sum --check
+      - run: python -u scripts/validate_local_global_size_axes.py --slo source/slo/source_original/SLO_2026_rail_vegetation_microhabitats_original.xlsx --miren source/miren/plots.csv --out results/local_global_size_axes.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-local-global-size-axes
+          path: results/local_global_size_axes.json
+          if-no-files-found: error
