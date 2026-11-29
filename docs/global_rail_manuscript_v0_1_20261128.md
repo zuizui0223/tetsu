@@ -1,5 +1,7 @@
 # Contrasting functional associations of active railways, inactive railways and roads across global landscapes
 
+[Revised manuscript with the independent vegetation survey and preregistered bird habitat test (29 November 2026)](rail_plant_stature_manuscript_v0_2_20261129.md)
+
 Working manuscript — 2026-11-28; not submission-ready. Road-vector measurement test 46105819255 completed; its estimates are now the main stature results. The accompanying 153-row evidence ledger records selected exact estimates, approximate intervals, support and source job IDs, including non-estimable outcomes. It is not an exhaustive archive or meta-analysis.
 
 ## Abstract
