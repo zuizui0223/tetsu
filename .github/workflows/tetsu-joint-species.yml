@@ -7,27 +7,36 @@ on:
     paths:
       - .github/workflows/tetsu-joint-species.yml
       - scripts/scan_joint_species.py
+      - scripts/scan_joint_species_recovered.py
+      - scripts/recover_joint_species_archive.py
 permissions:
   contents: read
   actions: read
 jobs:
   joint_species:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4'
-      - run: python scripts/scan_joint_species.py --selftest
+      - run: python scripts/scan_joint_species_recovered.py --selftest
+      - name: Prepare ephemeral runner disk
+        run: |
+          df -h .
+          if [ $(df --output=avail -B1 . | tail -1) -lt 25000000000 ]; then
+            sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          fi
+          df -h .
       - uses: actions/download-artifact@v4
         with:
           name: tetsu-railstatus-annual-plant-size-cells
           run-id: 45919124522
           github-token: ${{ github.token }}
           path: source/annual_size
-      - run: python -u scripts/scan_joint_species.py --annual-size source/annual_size/annual_plant_size_cells.json --out results/joint_species_cells.json
+      - run: python -u scripts/scan_joint_species_recovered.py --annual-size source/annual_size/annual_plant_size_cells.json --out results/joint_species_cells.json
       - uses: actions/upload-artifact@v4
         with:
           name: tetsu-joint-species-cells
