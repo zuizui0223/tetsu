@@ -1,0 +1,24 @@
+name: "railstatus: verify historical raw banding archive"
+on:
+  push:
+    branches: [research/tetsu-global-functional-context-20261127]
+    paths:
+      - scripts/fetch_bbl_2023_subset.py
+      - .github/workflows/tetsu-bbl-event-archive.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify deposited raw bird-banding event archive
+        run: python -u scripts/fetch_bbl_2023_subset.py --archive "$RUNNER_TEMP/bbl.zip" --receipt results/bbl_2023_source.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bbl-historical-source-receipt
+          path: results/bbl_2023_source.json
+          if-no-files-found: error
