@@ -42,11 +42,11 @@ def read_slo(path):
     if any(len(plots[r['location_id'],r['zone_id']])!=r['richness'] for r in z):raise ValueError('SLO richness mismatch')
     by=defaultdict(dict);lm={r['location_id']:r for r in loc}
     for r in z:
-        if r['area'] in ('BS','BT','SZ'):
+        if r['area'] in ('BS','BT','SZ') and r['area_side'] in ('L','R'):
             key=(r['location_id'],r['area_side']);zone=r['area']
             if zone in by[key]:raise ValueError('SLO duplicate zone')
             by[key][zone]=plots[r['location_id'],r['zone_id']]
-    return {'by':by,'meta':lm,'names':code_names,'tax':tax,'qa':{'n_locations':len(loc),'n_zones':len(z),'n_species_codes':len(tax),'unambiguous_binomials':len(code_names),'bs_bt_pairs':sum('BS' in v and 'BT' in v for v in by.values())}}
+    return {'by':by,'meta':lm,'names':code_names,'tax':tax,'qa':{'n_locations':len(loc),'n_zones':len(z),'n_species_codes':len(tax),'unambiguous_binomials':len(code_names),'bs_bt_pairs':sum('BS' in v and 'BT' in v for v in by.values()),'sz_bt_pairs_with_explicit_side':sum('SZ' in v and 'BT' in v for v in by.values()),'excluded_sz_no_side':sum(r['area']=='SZ' and r['area_side'] not in ('L','R') for r in z)}}
 def read_miren(path):
     if hashlib.md5(path.read_bytes()).hexdigest()!=MIREN_MD5:raise ValueError('MIREN original bytes changed')
     obs=defaultdict(set);ids=defaultdict(set);qa=Counter()
@@ -143,6 +143,6 @@ def main():
     slo=read_slo(a.slo);miren=read_miren(a.miren)
     names=set(slo['names'].values())|{name(n) for z in miren['by'].values() for v in z.values() for n in v}
     tr,audit=trait_table(names)
-    out={'version':'local-same-global-axes-v1','source':{'rail':SLO_SHA,'road':MIREN_MD5,'LifeForm':LIFE_SHA,'size_archive':SIZE_SHA},'trait_audit':audit,'rail_qa':slo['qa'],'road_qa':miren['qa'],'rail':slo_panels(slo,tr),'road':miren_panels(miren,tr),'limits':['Original source log-scaled traits, not measured local stature or mechanics','Slovenia within-rail microhabitats; MIREN mountain roadside vs interior, not same target habitat or geography; do not compare effect magnitudes causally','Equal route or region weights; all panels exploratory; primary strict perennial minimum 5 and 50% known-eligible coverage','No exact taxonomy match is imputed; known-life denominator and complete-case restriction limit generalization']}
+    out={'version':'local-same-global-axes-v1','source':{'rail':SLO_SHA,'road':MIREN_MD5,'LifeForm':LIFE_SHA,'size_archive':SIZE_SHA},'trait_audit':audit,'rail_qa':slo['qa'],'road_qa':miren['qa'],'rail':slo_panels(slo,tr),'road':miren_panels(miren,tr),'limits':['Original source log-scaled traits, not measured local stature or mechanics','Single-track unsided sleeper plots excluded rather than paired to arbitrary sides. Slovenia within-rail microhabitats; MIREN mountain roadside vs interior, not same target habitat or geography; do not compare effect magnitudes causally','Equal route or region weights; all panels exploratory; primary strict perennial minimum 5 and 50% known-eligible coverage','No exact taxonomy match is imputed; known-life denominator and complete-case restriction limit generalization']}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(out,indent=2,allow_nan=False));print(json.dumps(out,allow_nan=False))
 if __name__=='__main__':main()
