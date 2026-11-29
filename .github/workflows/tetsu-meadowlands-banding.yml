@@ -1,0 +1,33 @@
+name: "railstatus: reproduce Meadowlands banding support"
+on:
+  push:
+    branches: [research/tetsu-global-functional-context-20261127]
+    paths:
+      - scripts/audit_meadowlands_banding_support.py
+      - results/railstatus/bbl_meadowlands_support.json
+      - .github/workflows/tetsu-meadowlands-banding.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  repeat-local-study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install "pyproj>=3.6,<4"
+      - name: Recompute from both pinned source sheets and compare all aggregate values
+        run: |
+          python scripts/audit_meadowlands_banding_support.py > "$RUNNER_TEMP/recomputed.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          expected = json.loads(Path("results/railstatus/bbl_meadowlands_support.json").read_text())
+          observed = json.loads((Path(os.environ["RUNNER_TEMP"]) / "recomputed.json").read_text())
+          if observed != expected:
+              raise SystemExit("Recomputed counts or source receipts differ")
+          print(json.dumps(observed))
+          PY

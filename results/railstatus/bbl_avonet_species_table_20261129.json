@@ -1,0 +1,25 @@
+{
+  "population": "All codes in the public BBL master species table accessible on 2026-11-29; this table is independent of which species appear in a banding sample.",
+  "group_definition": "Hand-Wing.Index < 21 is low; all other eligible values are high. Habitat.Density and Migration must each be 1, 2 or 3.",
+  "run": "https://github.com/zuizui0223/tetsu/actions/runs/46232712001",
+  "artifact_id": 15297994864,
+  "artifact_zip_sha256": "950d370d4dee6b8346e49f23bd0f34671b799c9cb2cd4dc41fc73f3da4cf74a2",
+  "result": {
+    "USGS_species_table": {
+      "source": "https://www.pwrc.usgs.gov/BBL/Bander_Portal/login/speclist.php",
+      "input": "local HTML snapshot",
+      "bytes": 549415,
+      "sha256": "585668d0e12b2da3e15c20a1c9540d85f4255538ebd05edb3ca0f1ba1b0644ab",
+      "distinct_species_numbers": 1226,
+      "mapped_species_numbers": 1087,
+      "conflicting_codes": 0,
+      "excluded_unresolved_codes": 139
+    },
+    "AVONET_sha256": "a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe",
+    "BBL_codes_matching_unique_AVONET_binomials": 1005,
+    "unique_scientific_names_by_HWI": {
+      "low": 226,
+      "high": 775
+    }
+  }
+}

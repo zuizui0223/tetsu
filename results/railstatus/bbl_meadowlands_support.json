@@ -1,0 +1,76 @@
+{
+  "source_station_coordinate_check": {
+    "station_codes_in_banding_sheet": 3,
+    "station_codes_in_recapture_sheet": 3,
+    "shared_station_codes": 3,
+    "shared_codes_with_one_position_per_sheet_agreeing_within_one_metre": 3,
+    "all_ten_minute_footprints_wholly_within_single_cells": true,
+    "distinct_project_grid_cells_across_both_sheets_10minute_footprints": 1
+  },
+  "primary": {
+    "source_commit": "44fa5db52137180d82c7b51fb118ab2ebd00f0ea",
+    "sources_sha256": {
+      "Older/MAPS 2022 Bands Excel.csv": "b1c494600a7a0f626b33a8974cd8a96fa1b79cc141d42f057b50011b16b53818",
+      "Recaps/MAPS 2022 Recaps Excel.csv": "7ab688ee428f6656609fe794a706bd24c6cb79a85c5318e8bdc3e72baa8844e3"
+    },
+    "counts": {
+      "code66_condition07_recap_rows": 345,
+      "eligible_events_excluded_origin_date_conflict": 1,
+      "filtered_distinct_banding_events": 3173,
+      "filtered_distinct_recapture_events": 342,
+      "filtered_unique_recaptured_bands": 273,
+      "first_different_recorded_station": 9,
+      "first_same_recorded_station": 143,
+      "individuals_with_both_blocks_contained": 152,
+      "matched_bands_before_tie_check": 152,
+      "matched_individuals": 152,
+      "qualifying_recap_events": 189,
+      "raw_banding_sheet_rows": 4114,
+      "raw_recap_rows": 345
+    },
+    "distinct_species_codes": 28,
+    "distinct_station_codes_among_pairs": 3,
+    "any_different_station_in_window": 9,
+    "distinct_cells_with_full_footprint_among_pairs": 1,
+    "individuals_with_any_adjacent_200km_displacement_assuming_ten_minute_footprints": 0,
+    "dates_covered_by_matched_pairs": [
+      "2020-04-23",
+      "2022-08-03"
+    ],
+    "conflicting_earliest_date_bands": 0,
+    "precision": "Coordinates in the two sheets lie at 10-minute block centers. No explicit precision code in sheets; cell counts use the full block as a sensitivity check."
+  },
+  "normal_wild_status_and_no_warnings": {
+    "source_commit": "44fa5db52137180d82c7b51fb118ab2ebd00f0ea",
+    "sources_sha256": {
+      "Older/MAPS 2022 Bands Excel.csv": "b1c494600a7a0f626b33a8974cd8a96fa1b79cc141d42f057b50011b16b53818",
+      "Recaps/MAPS 2022 Recaps Excel.csv": "7ab688ee428f6656609fe794a706bd24c6cb79a85c5318e8bdc3e72baa8844e3"
+    },
+    "counts": {
+      "code66_condition07_recap_rows": 345,
+      "eligible_events_excluded_origin_date_conflict": 1,
+      "filtered_distinct_banding_events": 3130,
+      "filtered_distinct_recapture_events": 333,
+      "filtered_unique_recaptured_bands": 266,
+      "first_different_recorded_station": 9,
+      "first_same_recorded_station": 139,
+      "individuals_with_both_blocks_contained": 148,
+      "matched_bands_before_tie_check": 148,
+      "matched_individuals": 148,
+      "qualifying_recap_events": 181,
+      "raw_banding_sheet_rows": 4114,
+      "raw_recap_rows": 345
+    },
+    "distinct_species_codes": 28,
+    "distinct_station_codes_among_pairs": 3,
+    "any_different_station_in_window": 9,
+    "distinct_cells_with_full_footprint_among_pairs": 1,
+    "individuals_with_any_adjacent_200km_displacement_assuming_ten_minute_footprints": 0,
+    "dates_covered_by_matched_pairs": [
+      "2020-04-23",
+      "2022-08-03"
+    ],
+    "conflicting_earliest_date_bands": 0,
+    "precision": "Coordinates in the two sheets lie at 10-minute block centers. No explicit precision code in sheets; cell counts use the full block as a sensitivity check."
+  }
+}
