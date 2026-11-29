@@ -1,0 +1,49 @@
+{
+  "run_id": 46233486665,
+  "artifact_id": 15298802425,
+  "zip_sha256": "27d4db829d71f96d4a3396326e88ac483bedce131a41510f7f8d49e7bb63016f",
+  "result": {
+    "primary": {
+      "low": {
+        "individuals": 81,
+        "first_other_station": 5
+      },
+      "high": {
+        "individuals": 58,
+        "first_other_station": 3
+      },
+      "unmatched": {
+        "individuals": 13,
+        "first_other_station": 1
+      }
+    },
+    "normal_wild_status_and_no_warnings": {
+      "low": {
+        "individuals": 78,
+        "first_other_station": 5
+      },
+      "high": {
+        "individuals": 57,
+        "first_other_station": 3
+      },
+      "unmatched": {
+        "individuals": 13,
+        "first_other_station": 1
+      }
+    },
+    "trait_sources": {
+      "USGS_species_table": {
+        "source": "https://www.pwrc.usgs.gov/BBL/Bander_Portal/login/speclist.php",
+        "input": "official web page",
+        "bytes": 549415,
+        "sha256": "4d4dc8b7798fcbb849c74ae7dc75c8af528f7691483acfb1807db646526368cf",
+        "distinct_species_numbers": 1226,
+        "mapped_species_numbers": 1087,
+        "conflicting_codes": 0,
+        "excluded_unresolved_codes": 139
+      },
+      "AVONET_sha256": "a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe",
+      "BBL_codes_matching_unique_AVONET_binomials": 1005
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": 46233384771,
+  "artifact_id": 15298858327,
+  "zip_sha256": "f5e8abe455620df9ec2216ab83785fc0d0ead38b1d21709ea6a345fffec39909",
+  "result": {
+    "blocked_stage": "obtain all 57 published event files",
+    "catalogue_error": {
+      "http_status": 403,
+      "type": "HTTPError"
+    },
+    "catalogued_resource_errors": [],
+    "doi": "10.5066/P1CCONUX",
+    "error": {
+      "http_status": 403,
+      "type": "HTTPError"
+    },
+    "expected_group_files": 57,
+    "inference": "no movement-rate or rail-effect estimate",
+    "named_attachment_attempts": [
+      "NABBP_2026_grp_01.csv"
+    ],
+    "national_census_complete": false,
+    "published_metadata": {
+      "attributes": [
+        "RECORD_ID",
+        "EVENT_TYPE",
+        "BAND",
+        "ORIGINAL_BAND",
+        "OTHER_BANDS",
+        "EVENT_DATE",
+        "EVENT_DAY",
+        "EVENT_MONTH",
+        "EVENT_YEAR",
+        "SPECIES_ID",
+        "SPECIES_NAME",
+        "ISO_COUNTRY",
+        "ISO_SUBDIVISION",
+        "LAT_DD",
+        "LON_DD",
+        "COORD_PREC",
+        "AGE_CODE",
+        "SEX_CODE",
+        "BIRD_STATUS",
+        "EXTRA_INFO",
+        "HOW_OBTAINED",
+        "WHO_OBTAINED",
+        "REPORTING_METHOD",
+        "PRESENT_CONDITION",
+        "MIN_AGE_AT_ENC",
+        "PERMIT",
+        "BAND_STATUS",
+        "BAND_TYPE",
+        "RECORD_SOURCE"
+      ],
+      "bytes": 40188,
+      "expected_groups": 57,
+      "live_verification": "byte-identical",
+      "sha256": "1ced58910217497ad9808234fbfef371f3777dfce7c824e00b613dffb684b3b8",
+      "source": "verified USGS metadata snapshot",
+      "url": "https://data.usgs.gov/datacatalog/metadata/USGS.6aa98c981ba49b8cd545a29f.xml"
+    },
+    "resource_receipts": [],
+    "status": "incomplete",
+    "verified_group_files": {},
+    "version": "BBL-independent-movement-source-v3"
+  }
+}
