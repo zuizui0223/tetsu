@@ -1,296 +1,298 @@
 #!/usr/bin/env python3
-"""Independent BBL release intake: paired banding/encounter support.
-
-Bounded public release acquisition. Count actual same-individual adjacent
-grid displacements if the documented paired schema is available.
-No ecological slope or raw individual data is published.
-"""
-import argparse, collections, csv, datetime as dt, hashlib, io, json, math
-import pathlib, re, tempfile, zipfile
-from urllib.parse import urlencode, urlsplit
+"""Acquire the DOI-pinned, national NABBP event census and audit observed endpoints."""
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+import pathlib
+import sys
+import tempfile
+import unittest
+import zipfile
+from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError, URLError
-from bbl_release_catalogue import inspect_distribution
-from bbl_species_crosswalk import load_bbl_species, species_number
-from pyproj import Transformer
-from scan_fullworld_2025_iNat_plant_macro_grid_v369 import source_coarse_cell
+from xml.etree import ElementTree
 
-DOI="10.5066/P1CCONUX"
-TITLE="North American Bird Banding Program Dataset 1960-2026 retrieved 2026-07-15"
-SB="https://www.sciencebase.gov/catalog/"
-ITEM="6aa98c981ba49b8cd545a29f"
-AV="https://raw.githubusercontent.com/BrentPease1/alan/34baf9b9241d3c2d55b92287412294cc128b0f72/data/traits/avonet.csv"
-AVSHA="a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe"
-MAX_FILE=1_500_000_000
-MAX_TOTAL=3_000_000_000
-W=200000
-CATS=("active_normal","inactive_normal")
-# Only official paired encounter field names. Do not guess unlabelled fields.
-REQ={"B_BAND_NUM","B_SPECIES_ID","BANDING_DATE","ENCOUNTER_DATE",
-     "B_LAT_DECIMAL_DEGREES","B_LON_DECIMAL_DEGREES",
-     "E_LAT_DECIMAL_DEGREES","E_LON_DECIMAL_DEGREES",
-     "B_COORD_PRECISION","E_COORD_PRECISION","E_HOW_OBTAINED_CODE"}
-DATE_MIN=dt.date(2018,1,1)
-DATE_MAX=dt.date(2025,12,31)
+from audit_bbl_event_pairs import REQUIRED, WIDTH, audit, load_traits
+from bbl_release_catalogue import ATTACHMENTS, DOI, FGDC, ITEM
 
-def get(url,cap):
-    req=Request(url,headers={"User-Agent":"tetsu-ecology-source-intake/1.0","Accept":"application/json, text/plain, */*"})
-    with urlopen(req,timeout=60) as r:
-        b=r.read(cap+1)
-        if len(b)>cap:raise ValueError("response exceeded bounded size")
-        return b,{"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest(),
-                  "etag":r.headers.get("ETag"),"last_modified":r.headers.get("Last-Modified")}
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+PINNED_XML = ROOT / "data/railstatus/bbl_2026_published_metadata.xml"
+FGDC_SHA = "1ced58910217497ad9808234fbfef371f3777dfce7c824e00b613dffb684b3b8"
+TITLE = "North American Bird Banding Program Dataset 1960-2026 retrieved 2026-07-15"
+SB = "https://www.sciencebase.gov/catalog/"
+AV = ("https://raw.githubusercontent.com/BrentPease1/alan/"
+      "34baf9b9241d3c2d55b92287412294cc128b0f72/data/traits/avonet.csv")
+EXPECTED = {f"NABBP_2026_grp_{i:02d}.csv" for i in range(1, 58)}
+CHUNK = 1024 * 1024
 
-def public_item(i):
-    if not re.fullmatch("[0-9a-f]{24}",i):raise ValueError("invalid ScienceBase item ID")
-    b,rc=get(SB+"item/"+i+"?format=json",15_000_000)
-    q=json.loads(b)
-    if q.get("id")!=i:raise ValueError("ScienceBase item ID mismatch")
-    return q,rc
 
-def release():
-    receipts=[];errors=[];candidate=[]
-    # Prefer official DOI resolver metadata; catalog identifier is independently
-    # published in the USGS Science Data Catalog.
+def opened(url):
+    return urlopen(Request(url, headers={"User-Agent":"tetsu-ecology-research/1.0"}), timeout=120)
+
+
+def problem(error):
+    # HTTP error strings can contain temporary signed URLs. Never persist them.
+    if isinstance(error, (ValueError, zipfile.BadZipFile, ElementTree.ParseError)):
+        return {"type":type(error).__name__, "reason":str(error)[:300]}
+    return {"type":type(error).__name__, "http_status":getattr(error, "code", None)}
+
+
+def small(url, cap=20_000_000):
+    with opened(url) as response:
+        raw = response.read(cap + 1)
+    if len(raw) > cap:
+        raise ValueError("oversized metadata or ancillary source")
+    return raw
+
+
+def release_fields(raw):
+    if hashlib.sha256(raw).hexdigest() != FGDC_SHA:
+        raise ValueError("release metadata differs from verified FGDC snapshot")
+    root = ElementTree.fromstring(raw)
+    fields = [e.text for e in root.findall(".//eainfo/detailed/attr/attrlabl")]
+    overview = root.findtext(".//eainfo/overview/eaover", "")
+    if (root.findtext(".//idinfo/citation/citeinfo/title") != TITLE or
+            DOI.encode() not in raw or len(set(fields)) != 29 or
+            not set(REQUIRED) <= set(fields) or not all(
+                text in overview for text in ("57 .csv files", "NABBP_2026_grp_01.csv", "NABBP_2026_grp_57.csv"))):
+        raise ValueError("pinned release or schema identification failed")
+    return fields
+
+
+def save_metadata(target, report):
+    # Keep the independently acquired, byte-identical distribution record
+    # available even if either of the live USGS services is temporarily down.
+    raw = PINNED_XML.read_bytes()
+    fields = release_fields(raw)
+    target.write_bytes(raw)
+    receipt = dict(url=FGDC, sha256=FGDC_SHA, bytes=len(raw), attributes=fields,
+                   expected_groups=57, source="verified USGS metadata snapshot")
     try:
-        b,rc=get("https://api.datacite.org/dois/"+DOI,3_000_000)
-        a=json.loads(b)["data"]["attributes"]
-        if a["doi"].lower()!=DOI.lower():raise ValueError("DOI mismatch")
-        u=urlsplit(a["url"])
-        if u.hostname not in ("sciencebase.gov","www.sciencebase.gov"):
-            raise ValueError("DOI did not resolve to ScienceBase")
-        i=re.search(r"/catalog/item/([0-9a-f]{24})(?:/|$)",u.path)
-        if not i:raise ValueError("DOI landing path has no ScienceBase ID")
-        candidate.append(i.group(1));receipts.append({"source":"DataCite DOI",**rc})
-    except (HTTPError,URLError,ValueError,KeyError) as e:
-        errors.append({"route":"DataCite DOI","type":type(e).__name__,"reason":str(e)[:140]})
-    candidate.append(ITEM)
-    root=None
-    for i in dict.fromkeys(candidate):
-        try:
-            q,rc=public_item(i)
-            title=" ".join(str(q.get("title","")).split())
-            if title.casefold()!=TITLE.casefold():raise ValueError("release title mismatch")
-            # Ensure the official release is the intended version, not a
-            # different item or a superseded banding release.
-            if DOI.lower() not in json.dumps(q).lower() and i not in candidate[:-1]:
-                raise ValueError("release DOI absent in item metadata")
-            root=q;receipts.append({"item":i,**rc});break
-        except (HTTPError,URLError,ValueError,KeyError) as e:
-            errors.append({"route":"ScienceBase item","item":i,"type":type(e).__name__,"reason":str(e)[:140]})
-    if root is None:
-        return None,[],receipts,errors
-    # Entire direct child inventory, fixed cap; do not follow arbitrary links.
-    items=[root]
+        live = small(FGDC)
+        release_fields(live)
+        receipt["live_verification"] = "byte-identical"
+    except (OSError, ValueError, ElementTree.ParseError) as err:
+        receipt["live_verification"] = problem(err)
+    report["published_metadata"] = receipt
+    return fields
+
+
+def catalog_resources():
+    url = SB + "item/" + ITEM + "?format=json"
+    root = json.loads(small(url))
+    if root.get("id") != ITEM or root.get("title","").strip() != TITLE:
+        raise ValueError("ScienceBase item differs from pinned item")
+    items = [root]
     if root.get("hasChildren"):
-        b,rc=get(SB+"items?"+urlencode({"parentId":root["id"],"format":"json","max":1000}),20_000_000)
-        j=json.loads(b);ls=j["items"]
-        if len(ls)!=int(j.get("total",len(ls))) or len(ls)>=1000:
-            raise ValueError("incomplete child census")
-        receipts.append({"source":"direct children",**rc})
-        for x in ls:
-            q,rr=public_item(x["id"])
-            items.append(q);receipts.append({"item":q["id"],**rr})
-    files=[]
-    for item in items:
-        for f in item.get("files",[]):
-            name=str(f.get("name",""))
-            try:n=int(f.get("size",-1))
-            except (ValueError,TypeError):n=-1
-            u=f.get("downloadUri") or f.get("url")
-            files.append({"item":item["id"],"item_title":item.get("title"),"name":name,
-                          "size":n,"download":u,"checksum":f.get("checksum"),
-                          "candidate":bool(re.search(r"encounter|recaptur",name+" "+str(item.get("title","")),re.I)
-                              and re.search(r"\.(zip|csv|txt|tab|tsv)$",name,re.I))})
-    return root,files,receipts,errors
+        children = json.loads(small(SB + "items?" + urlencode({"parentId":ITEM, "format":"json","max":1000})))
+        batch = children["items"]
+        if len(batch) != int(children.get("total", len(batch))) or len(batch) >= 1000:
+            raise ValueError("incomplete catalog listing")
+        for child in batch:
+            child_id = child["id"]
+            if len(child_id) != 24 or any(ch not in "0123456789abcdef" for ch in child_id):
+                raise ValueError("malformed ScienceBase child ID")
+            obj = json.loads(small(SB + "item/" + child_id + "?format=json"))
+            if obj.get("id") != child_id:
+                raise ValueError("ScienceBase child mismatch")
+            items.append(obj)
+    out = []
+    for obj in items:
+        for f in obj.get("files", []):
+            name = pathlib.PurePosixPath(f["name"]).name
+            lower = name.lower()
+            if name not in EXPECTED and not (lower.endswith(".csv.gz") and name[:-3] in EXPECTED):
+                if not lower.endswith(".zip") or any(s in lower for s in ("lookup","readme","metadata")):
+                    continue
+            default = SB + "file/get/" + obj["id"] + "?" + urlencode({"name":name})
+            url = urljoin(SB, f.get("downloadUri") or f.get("url") or default)
+            parts = urlsplit(url)
+            host = parts.hostname or ""
+            if parts.scheme != "https" or not any(host == domain or host.endswith("." + domain)
+                    for domain in ("usgs.gov","sciencebase.gov","amazonaws.com")):
+                url = default
+            out.append({"name":name, "url":url, "size":f.get("size"), "checksum":f.get("checksum")})
+    return out
 
-def norm(x):
-    return " ".join(str(x or "").lower().replace("_"," ").split())
 
-def traits():
-    raw,rc=get(AV,10_000_000)
-    if rc["sha256"]!=AVSHA:raise ValueError("AVONET source changed")
-    rows=list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
-    if len(rows)!=11009:raise ValueError("AVONET source census changed")
-    codebook, receipt = load_bbl_species()
-    cols=set(rows[0])
-    namefields = ["Species1"]
-    if "Species1" not in cols:
-        raise ValueError("AVONET scientific name field missing")
-    z=collections.defaultdict(list)
-    for r in rows:
-        try:v=float(r["Hand-Wing.Index"]);h=float(r["Habitat.Density"]);m=float(r["Migration"])
-        except (TypeError,ValueError):continue
-        if not math.isfinite(v) or not 0<=v<=100 or h not in (1,2,3) or m not in (1,2,3):continue
-        for n in {norm(r[k]) for k in namefields}:
-            if n:z[n].append((r["Species1"],"low" if v<21 else "high",int(h),int(m)))
-    return {code: z[norm(name)][0] for code, name in codebook.items()
-            if len(z.get(norm(name), [])) == 1}, {"name_fields": namefields, "codebook": receipt}
-
-def download(f,path):
-    u=urlsplit(str(f["download"]))
-    if u.scheme!="https" or not (u.hostname and (u.hostname in ("usgs.gov", "sciencebase.gov", "www.sciencebase.gov") or u.hostname.endswith(".usgs.gov"))):
-        raise ValueError("not an authenticated official public USGS file URL")
-    n=f["size"]
-    if not 0<n<=MAX_FILE:raise ValueError("file outside frozen cap")
-    h=hashlib.sha256();md5=hashlib.md5();sha1=hashlib.sha1();total=0
-    req=Request(f["download"],headers={"User-Agent":"tetsu-ecology-source-intake/1.0"})
-    with urlopen(req,timeout=120) as r,path.open("wb") as out:
-        for b in iter(lambda:r.read(2**20),b""):
-            total+=len(b)
-            if total>n:raise ValueError("download exceeds published size")
-            h.update(b);md5.update(b);sha1.update(b);out.write(b)
-        receipt={"bytes":total,"sha256":h.hexdigest(),"etag":r.headers.get("ETag"),"last_modified":r.headers.get("Last-Modified")}
-    if total!=n:raise ValueError("download size mismatch")
-    checksum=f.get("checksum")
-    if isinstance(checksum,dict):
-        alg=str(checksum.get("type","")).lower().replace("-","")
-        want=str(checksum.get("value","")).lower()
-        if alg in ("sha256","sha1","md5") and want:
-            if {"sha256":h,"sha1":sha1,"md5":md5}[alg].hexdigest()!=want:
-                raise ValueError("published checksum mismatch")
-            receipt["published_checksum_verified"]=True
-    return receipt
-
-def date(s):
-    for fmt in ("%m/%d/%Y","%Y-%m-%d"):
-        try:return dt.datetime.strptime(str(s).strip(),fmt).date()
-        except ValueError:pass
-    return None
-
-def coord(row,side,tf):
+def write_csv(stream, dest, fields, seen, name, where):
+    if name not in EXPECTED or name in seen:
+        raise ValueError("unexpected or duplicate group in " + where + ": " + name)
+    first = stream.readline(65_536)
     try:
-        lat=float(row[side+"_LAT_DECIMAL_DEGREES"])
-        lon=float(row[side+"_LON_DECIMAL_DEGREES"])
-        code=int(float(row[side+"_COORD_PRECISION"]))
-    except (ValueError,TypeError):return None
-    if not all(math.isfinite(x) for x in (lat,lon)) or code not in (0,1,10) or not -90<=lat<=90 or not -180<=lon<=180:
-        return None
-    # Require the entire documented coordinate precision block to fall in
-    # one coarse grid. Exact code is a point, not known zero GPS error.
-    half=code/120
-    keys={source_coarse_cell(lon+dx,lat+dy,tf,W) for dx in (-half,0,half) for dy in (-half,0,half)}
-    return next(iter(keys)) if len(keys)==1 and None not in keys else None
+        header = next(csv.reader([first.decode("utf-8-sig").strip()]))
+    except (ValueError, StopIteration, csv.Error):
+        header = []
+    if len(header) != len(fields) or set(header) != set(fields):
+        raise ValueError("CSV header differs from published 29 columns in " + name)
+    digest = hashlib.sha256(first)
+    size = len(first)
+    with dest.open(name, "w", force_zip64=True) as f:
+        f.write(first)
+        for chunk in iter(lambda:stream.read(CHUNK), b""):
+            size += len(chunk)
+            digest.update(chunk)
+            f.write(chunk)
+    seen[name] = {"bytes":size, "sha256":digest.hexdigest(), "source":where}
 
-def parse_member(fh,label,tf,mapping,earliest,qa):
-    # A UTF-8/ASCII delimited release table; schema not guessed from values.
-    txt=io.TextIOWrapper(fh,encoding="utf-8-sig",errors="strict",newline="")
-    header=txt.readline(65536)
-    if not header:return {"member":label,"status":"empty"}
-    sep=max(("\t",",","|"),key=header.count)
-    names=[x.strip().upper() for x in next(csv.reader([header],delimiter=sep))]
-    if len(names)!=len(set(names)):raise ValueError("duplicate source columns")
-    result={"member":label,"columns":names,"paired_schema":REQ<=set(names)}
-    if not result["paired_schema"]:
-        result["status"]="no documented paired schema";return result
-    rr=csv.DictReader(txt,fieldnames=names,delimiter=sep)
-    n=0
-    for r in rr:
-        n+=1;qa["paired_rows"]+=1
-        if None in r or any(v is None for v in r.values()):raise ValueError("malformed paired encounter row")
-        b,e=date(r["BANDING_DATE"]),date(r["ENCOUNTER_DATE"])
-        if b is None or e is None or not DATE_MIN<=b<e<=DATE_MAX or not 1<=(e-b).days<=365:continue
-        try:how=int(float(r["E_HOW_OBTAINED_CODE"]))
-        except (ValueError,TypeError):continue
-        if how!=66:continue # documented trapped and released in banding operations
-        qa["live_recapture_in_window"]+=1
-        src,dst=coord(r,"B",tf),coord(r,"E",tf)
-        if src is None or dst is None:continue
-        qa["precision_supported"]+=1
-        if sum(abs(a-b) for a,b in zip(src,dst))!=1:continue
-        qa["adjacent_displacements"]+=1
-        key=str(r["B_BAND_NUM"]).strip()
-        if not key:continue
-        tr=mapping.get(species_number(r["B_SPECIES_ID"]))
-        # Earliest eligible adjacent recapture per individual, irrespective
-        # of status/trait outcome. Ties with conflicting destinations excluded.
-        value=(e,b,src,dst,tr)
-        old=earliest.get(key)
-        if old is None or (e,b)<old[0][:2]:
-            earliest[key]=(value,False)
-        elif (e,b)==old[0][:2] and value!=old[0]:
-            earliest[key]=(old[0],True)
-    result.update(status="complete",rows=n)
-    return result
 
-def selftest():
-    assert date("02/29/2020")==dt.date(2020,2,29)
-    assert date("02/30/2020") is None
-    assert "B_BAND_NUM" in REQ
-    assert coord({"B_LAT_DECIMAL_DEGREES":"40","B_LON_DECIMAL_DEGREES":"-75","B_COORD_PRECISION":"7"},"B",Transformer.from_crs(4326,6933,always_xy=True)) is None
+def unpack(path, dest, fields, seen, where):
+    with zipfile.ZipFile(path) as incoming:
+        for entry in incoming.infolist():
+            p = pathlib.PurePosixPath(entry.filename)
+            if entry.is_dir() or "__MACOSX" in p.parts or p.name not in EXPECTED:
+                continue
+            with incoming.open(entry) as f:
+                write_csv(f, dest, fields, seen, p.name, where)
 
-def run(edge, metadata_path=None):
-    root,files,receipts,errors=release()
-    summary={"version":"BBL-independent-movement-source-v1","doi":DOI,
-             "metadata_receipts":receipts,"errors":errors,"release_verified":root is not None,
-             "file_inventory":[{k:v for k,v in f.items() if k!="download"} for f in files]}
-    if root is None:
-        return dict(summary, status="release metadata blocked",
-                    alternative_distributions=inspect_distribution(metadata_path))
-    # No selective file choice by species or rail outcomes. If full selected
-    # encounter/recapture file set exceeds cap, do not fit a partial cohort.
-    candidates=[f for f in files if f["candidate"]]
-    if not candidates or any(not 0<f["size"]<=MAX_FILE for f in candidates) or sum(f["size"] for f in candidates)>MAX_TOTAL:
-        return dict(summary,status="encounter file census requires schema/size review",candidate_n=len(candidates))
-    if edge["version"]!="railstatus-direct-grid-boundary-v1" or not edge["source_verified"]:
-        raise ValueError("wrong frozen rail source")
-    flags={c:{(tuple(x["a"]),tuple(x["b"])) for x in edge["edges"][str(W)][c]} for c in CATS}
-    mapping,fields=traits()
-    tf=Transformer.from_crs(4326,6933,always_xy=True)
-    earliest={};qa=collections.Counter();file_results=[]
-    with tempfile.TemporaryDirectory() as tmp:
-        for i,f in enumerate(candidates):
-            path=pathlib.Path(tmp,str(i))
+
+def check_census(seen):
+    missing = EXPECTED.difference(seen)
+    if missing or len(seen) != 57:
+        raise ValueError(f"national census incomplete: missing {len(missing)} of 57 groups")
+
+
+def download_resource(resource, local):
+    digest = hashlib.sha256()
+    spec = resource.get("checksum")
+    checksum, digest_type = None, ""
+    if isinstance(spec, dict):
+        digest_type = str(spec.get("type", "")).lower().replace("-", "")
+        if digest_type in {"md5","sha1","sha256"} and spec.get("value"):
+            checksum = hashlib.new(digest_type)
+    with opened(resource["url"]) as response, local.open("wb") as dest:
+        if response.headers.get_content_type() == "text/html":
+            raise ValueError("file service returned HTML for " + resource["name"])
+        for chunk in iter(lambda:response.read(CHUNK), b""):
+            dest.write(chunk)
+            digest.update(chunk)
+            if checksum:
+                checksum.update(chunk)
+    size = local.stat().st_size
+    if resource.get("size") is not None and int(resource["size"]) >= 0 and size != int(resource["size"]):
+        raise ValueError("file size differs from ScienceBase listing")
+    if checksum and checksum.hexdigest().lower() != spec["value"].lower():
+        raise ValueError("file checksum differs from ScienceBase listing")
+    return dict(name=resource["name"], bytes=size, sha256=digest.hexdigest(),
+                publisher_checksum_verified=bool(checksum))
+
+
+def collect(folder, fields, report):
+    try:
+        resources = catalog_resources()
+        report["catalogued_files"] = [r["name"] for r in resources]
+    except (OSError, ValueError, KeyError) as err:
+        report["catalogue_error"] = problem(err)
+        resources = []
+    seen = report["verified_group_files"]
+    archive = folder / "national.zip"
+    local = folder / "one_attachment"
+    with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=1) as dest:
+        for resource in resources:
+            name = resource["name"]
+            if name in seen or name.removesuffix(".gz") in seen:
+                continue
+            # Download only one raw attachment at a time. Repack verified CSVs
+            # and discard each original file before opening the next.
             try:
-                rc=download(f,path)
-                members=[]
-                if zipfile.is_zipfile(path):
-                    with zipfile.ZipFile(path) as z:
-                        for member in z.infolist():
-                            if member.is_dir() or not re.search(r"\.(csv|txt|tab|tsv)$",member.filename,re.I):continue
-                            if member.file_size>8_000_000_000:raise ValueError("uncompressed member exceeds cap")
-                            with z.open(member) as fh:
-                                members.append(parse_member(fh,member.filename,tf,mapping,earliest,qa))
+                receipt = download_resource(resource, local)
+            except (OSError, ValueError) as err:
+                report["catalogued_resource_errors"].append({"name":name, **problem(err)})
+                break
+            try:
+                if name.lower().endswith(".zip"):
+                    unpack(local, dest, fields, seen, name)
+                elif name.lower().endswith(".gz"):
+                    with gzip.open(local,"rb") as f:
+                        write_csv(f, dest, fields, seen, name[:-3], name)
                 else:
-                    with path.open("rb") as fh:
-                        members.append(parse_member(fh,f["name"],tf,mapping,earliest,qa))
-                file_results.append({"file":f["name"],"receipt":rc,"members":members})
+                    with local.open("rb") as f:
+                        write_csv(f, dest, fields, seen, name, name)
+                report["resource_receipts"].append(receipt)
             finally:
-                path.unlink(missing_ok=True)
-    if not any(m["status"]=="complete" for f in file_results for m in f["members"]):
-        return dict(summary,status="downloaded but paired schema unavailable",files=file_results,AVONET_name_fields=fields)
-    # The count is a feasibility diagnostic, not a relative movement rate:
-    # there is no common risk set or recapture station effort adjustment yet.
-    strata=collections.defaultdict(lambda:{"n":0,"species":set(),"blocks":set()})
-    for value,tie in earliest.values():
-        if tie:qa["ambiguous_earliest_ties"]+=1;continue
-        e,b,src,dst,tr=value
-        if src[0]//5!=dst[0]//5 or src[1]//5!=dst[1]//5:continue
-        key=tuple(sorted((src,dst)))
-        label=("both" if key in flags[CATS[0]] and key in flags[CATS[1]] else
-            "active_only" if key in flags[CATS[0]] else "inactive_only" if key in flags[CATS[1]] else "neither")
-        group=tr[1] if tr else "unmatched"
-        a=strata[group,label];a["n"]+=1
-        a["blocks"].add((src[0]//5,src[1]//5))
-        if tr:a["species"].add(tr[0])
-    return dict(summary,status="paired movement support counted",files=file_results,qa=dict(qa),
-        AVONET_name_fields=fields,aggregate_support=[{"HWI":g,"crossing":c,"individuals":v["n"],"species":len(v["species"]),"blocks":len(v["blocks"])} for (g,c),v in sorted(strata.items())],
-        limits=["2018–25 paired banding and live recapture within 365 days, earliest eligible adjacent displacement; not travel trajectory",
-                "10/1-minute coordinate blocks fully inside a 200km cell; same 1000km block",
-                "exact name matches only; HWI cutoff 21; raw records and individual IDs not exported",
-                "no comparison of unadjusted counts as probabilities, no model until capture availability/effort can be estimated",
-                "fixed 2026 rail map, not verified historical operation; North American independent source not global coverage",
-                "USGS publication policy and bander attribution/permission requirements must be assessed before publication"])
+                local.unlink(missing_ok=True)
+            if set(seen) == EXPECTED:
+                break
+        # If no working manifest is available, first test group 01 via the
+        # publisher's named-attachment endpoint. Stop at the first error.
+        for name in sorted(EXPECTED.difference(seen)):
+            url = ATTACHMENTS + "?" + urlencode({"name":name})
+            report["named_attachment_attempts"].append(name)
+            with opened(url) as f:
+                write_csv(f, dest, fields, seen, name, "ScienceBase named attachment")
+    check_census(seen)
+    return archive
+
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--edges",type=pathlib.Path);p.add_argument("--out",type=pathlib.Path);p.add_argument("--self-test",action="store_true");a=p.parse_args()
-    selftest()
-    if a.self_test:return
-    a.out.parent.mkdir(parents=True,exist_ok=True)
-    try:r=run(json.loads(a.edges.read_text()), a.out.with_name("bbl_2026_published_metadata.xml"))
-    except Exception as e:r={"version":"BBL-independent-movement-source-v1","doi":DOI,"status":"blocked or incomplete","error_type":type(e).__name__,"reason":str(e)[:250]}
-    a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(r,indent=2,allow_nan=False))
-    print(json.dumps(r,allow_nan=False),flush=True)
-    if r.get("status") != "paired movement support counted":
-        raise SystemExit(1)
-if __name__=="__main__":main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--self-test", action="store_true")
+    parser.add_argument("--edges", type=pathlib.Path)
+    parser.add_argument("--out", type=pathlib.Path)
+    args = parser.parse_args()
+    if args.self_test:
+        suite = unittest.defaultTestLoader.discover(str(ROOT / "tests"), pattern="test_bbl_*.py")
+        return 0 if unittest.TextTestRunner().run(suite).wasSuccessful() else 1
+    if not args.out or not args.edges:
+        parser.error("--edges and --out are required")
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    report = dict(version="BBL-independent-movement-source-v3", doi=DOI, expected_group_files=57,
+                  verified_group_files={}, catalogued_resource_errors=[], resource_receipts=[],
+                  named_attachment_attempts=[], national_census_complete=False,
+                  inference="no movement-rate or rail-effect estimate")
+    stage = "verify FGDC distribution metadata"
+    code = 1
+    try:
+        fields = save_metadata(args.out.with_name("bbl_2026_published_metadata.xml"), report)
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = pathlib.Path(tmp)
+            stage = "obtain all 57 published event files"
+            archive = collect(folder, fields, report)
+            report["national_census_complete"] = True
+            stage = "verify frozen boundary artifact"
+            edge_bytes = args.edges.read_bytes()
+            edges = json.loads(edge_bytes)
+            if edges["version"] != "railstatus-direct-grid-boundary-v1" or edges["source_verified"] is not True:
+                raise ValueError("unverified frozen rail boundary artifact")
+            report["boundary_sha256"] = hashlib.sha256(edge_bytes).hexdigest()
+            flags = {c:{tuple(sorted((tuple(e["a"]),tuple(e["b"])))) for e in edges["edges"][str(WIDTH)][c]}
+                     for c in ("active_normal","inactive_normal")}
+            stage = "match traits using frozen AVONET and official BBL species table"
+            try:
+                avonet = folder / "avonet.csv"
+                avonet.write_bytes(small(AV, 10_000_000))
+                mapping, traits = load_traits(avonet, None)
+                if not mapping:
+                    raise ValueError("no BBL species codes matched frozen AVONET")
+                report["traits"] = traits
+            except (OSError, ValueError, KeyError) as err:
+                mapping = {}
+                report["trait_error"] = problem(err)
+            stage = "audit banding and live recapture endpoints"
+            result = audit([archive], flags, mapping, source="usgs-group-files")
+            if result["release_year"] != 2026 or result["found_groups"] != list(range(1,58)):
+                raise ValueError("analysis scanned a different group census")
+            if any(result["by_group"][g].get("rows", 0) == 0 for g in result["found_groups"]):
+                raise ValueError("at least one species group has no event records")
+            result["partial_release"] = False
+            report["event_audit"] = result
+            report["status"] = "national endpoint support counted" if mapping else "national endpoint support counted; traits unavailable"
+            report["limits"] = ["Record sources include encounters and routine recaptures; code 66 is required.",
+                "Encounter species assignments originate with finders. Dates and species codes must agree across records.",
+                "Capture-station operation, effort and reporting coverage are not measured by these counts."]
+            code = 0
+    except Exception as err:
+        report.update(status="incomplete", blocked_stage=stage, error=problem(err))
+    finally:
+        args.out.write_text(json.dumps(report, indent=2, sort_keys=True, allow_nan=False) + "\n")
+        print(json.dumps({k:report.get(k) for k in ("status","national_census_complete","blocked_stage","error",
+                           "named_attachment_attempts")}), flush=True)
+        if "event_audit" in report:
+            print(json.dumps(report["event_audit"]["qa"]),flush=True)
+    return code
+
+
+if __name__ == "__main__":
+    sys.exit(main())

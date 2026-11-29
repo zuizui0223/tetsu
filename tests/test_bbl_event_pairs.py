@@ -68,6 +68,20 @@ class PairsTest(unittest.TestCase):
         self.assertIsNone(bbl.grid_cell("nan","40","0"))
         self.assertIsNone(bbl.grid_cell("-75","40","1.5"))
 
+    def test_earliest_adjacent_tie_excludes_both_destinations(self):
+        r = self.run_rows({24:[row(A,"B","01/01/2020",-75),
+                              row(A,"E","01/02/2020",-73),
+                              row(A,"E","01/02/2020",-77),
+                              row(A,"E","01/03/2020",-73)]})
+        self.assertEqual(r["qa"]["conflicting_first_adjacent_destinations"],1)
+        self.assertEqual(r["qa"]["adjacent_individuals"],0)
+
+    def test_only_original_banding_may_supply_origin(self):
+        r = self.run_rows({24:[row(A,"B","01/01/2020",-75,band=B),
+                              row(A,"E","01/02/2020",-73,band=B)]})
+        self.assertEqual(r["qa"]["missing_original_banding"],1)
+        self.assertEqual(r["qa"]["adjacent_individuals"],0)
+
     def test_unknown_event_schema_fails_closed(self):
         with self.assertRaisesRegex(ValueError, "event type"):
             self.run_rows({24:[row(A,"R","01/01/2020",-75)]})

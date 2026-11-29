@@ -4,6 +4,9 @@ on:
     branches: [research/tetsu-global-functional-context-20261127]
     paths:
       - scripts/audit_BBL_rail_movement_support.py
+      - scripts/audit_bbl_event_pairs.py
+      - data/railstatus/bbl_2026_published_metadata.xml
+      - tests/test_bbl_*.py
       - scripts/bbl_release_catalogue.py
       - scripts/bbl_species_crosswalk.py
       - .github/workflows/tetsu-bbl-rail-movement.yml
@@ -14,7 +17,7 @@ permissions:
 jobs:
   bbl-movement-support:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
