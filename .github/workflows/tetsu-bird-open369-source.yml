@@ -1,0 +1,43 @@
+name: "bird habitat 369: verify frozen source availability"
+on:
+  push:
+    branches: [research/tetsu-bird-open369-20261129]
+    paths: [.github/workflows/tetsu-bird-open369-source.yml]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: python -m pip install -q boto3
+      - name: Check publisher source metadata and first bundle member
+        run: |
+          python - <<'PY'
+          import boto3, gzip, tarfile, json
+          from botocore import UNSIGNED
+          from botocore.config import Config
+          s=boto3.client('s3',config=Config(signature_version=UNSIGNED,region_name='us-east-1'))
+          b='inaturalist-open-data'
+          for k in ['observations.csv.gz','taxa.csv.gz']:
+              d=s.head_object(Bucket=b,Key=k)
+              print('ROOT',k,d['ETag'],d.get('VersionId'),d['ContentLength'],flush=True)
+              try:
+                  v=s.list_object_versions(Bucket=b,Prefix=k,MaxKeys=10)
+                  print('VERSIONS',k,[(r['Key'],r['VersionId'],r['ETag']) for r in v.get('Versions',[])],flush=True)
+              except Exception as e: print('VERSIONS',type(e).__name__,str(e),flush=True)
+          try:
+              objs=s.list_objects_v2(Bucket=b,Prefix='metadata/inaturalist-open-data-202610').get('Contents',[])
+              keys=[x['Key'] for x in objs]
+              print('BUNDLES',[(x['Key'],x['Size'],x['ETag']) for x in objs],flush=True)
+          except Exception as e:
+              print(str(e),flush=True);keys=['metadata/inaturalist-open-data-20261027.tar.gz']
+          for k in keys:
+              h=s.head_object(Bucket=b,Key=k)
+              resp=s.get_object(Bucket=b,Key=k,Range='bytes=0-4194303')
+              import io
+              a=tarfile.open(fileobj=io.BytesIO(resp['Body'].read()),mode='r|gz')
+              for t in a:
+                  print('MEMBER',k,t.name,t.size,t.mtime,flush=True)
+                  if t.size>4194304:break
+          PY
