@@ -98,9 +98,23 @@ jobs:
           run-id: 45789605316
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: source/rs/trait_model
-      - name: Joint same-species summaries and exact 2025 edge replay
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-butterfly-edge-annual-cells
+          run-id: 45868290081
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/old_annual_edge
+      - name: Prepare ephemeral runner disk for dated source
+        run: |
+          df -h .
+          if [ $(df --output=avail -B1 . | tail -1) -lt 25000000000 ]; then
+            sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          fi
+          df -h .
+      - name: Joint same-species summaries and exact 2023–25 edge replay
         run: |
           python -u scripts/railstatus_butterfly_host_wing_joint.py scan \
+            --historical-edge source/rs/old_annual_edge/butterfly_edge_annual_cells.json \
             --traits source/rs/trait_cells/disturbance_trait_cells.json \
             --split source/rs/split/observer_split_beta.json \
             --out results/railstatus/butterfly_host_wing_joint_cells.json
@@ -109,6 +123,8 @@ jobs:
           name: tetsu-railstatus-butterfly-host-wing-joint-cells
           path: results/railstatus/butterfly_host_wing_joint_cells.json
           if-no-files-found: error
+      - name: Remove only recovered temporary raw files
+        run: rm -rf source/recovered_inat
       - name: Frozen land units and climate
         run: |
           set -euo pipefail
