@@ -65,22 +65,34 @@ def scan(client,canonical,allowed,candidates):
 def main():
     p=argparse.ArgumentParser()
     for k in ("traits","split","out"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--historical-edge",type=Path)
+    p.add_argument("--work",type=Path,default=Path("source/recovered_inat"))
     a=p.parse_args();old=json.loads(a.traits.read_text());src=json.loads(a.split.read_text())
+    historical=json.loads(a.historical_edge.read_text()) if a.historical_edge else None
+    if historical is not None:
+        if historical["version"]!="railstatus-butterfly-edge-annual-cells-v1" or not historical["exact_2025_full_half_trait_replay"] or any(historical[k]!=src[k] for k in ("obs_sha256","taxa_sha256","split_seed")) or historical["LepTraits_SHA256"]!=LEP_SHA or historical["years"]!=list(YEARS):raise ValueError("Invalid original annual edge artifact")
+        if any(historical["source_sha256"][k]!=hashlib.sha256(getattr(a,k).read_bytes()).hexdigest() for k in ("traits","split")):raise ValueError("Historical annual input digest mismatch")
     if old["version"]!="railstatus-disturbance-trait-cells-v1" or not old["exact_full_and_split_replay"] or old["source"]["source_SHA256"]["LepTraits"]!=LEP_SHA or any(old[k]!=src[k] for k in ("obs_sha256","taxa_sha256","split_seed")):raise ValueError("Wrong prior trait data")
     if src["version"]!="railstatus-four-taxon-observer-split-beta-v1" or not src["exact_grid_replay"] or src["split_seed"]!=SALT.decode() or src["full_gate_observations_observers_species"]!=list(MIN_FULL) or src["split_gate_observations_observers_species"]!=list(MIN_SPLIT):raise ValueError("Wrong prior split data")
     cand={w:extract(src["pairs"][str(w)][G]) for w in WIDTHS}
     oldmap={w:{tuple(r["key"]):r for r in old["grids"][str(w)][G]} for w in WIDTHS}
     for w in WIDTHS:
         if {k:(tuple(r["full"]),tuple(tuple(z) for z in r["halves"])) for k,r in oldmap[w].items()}!=cand[w]:raise ValueError("Prior cell counts changed")
-    client=source_client();canonical,_,sha=taxonomy(client)
-    if sha!=src["taxa_sha256"]:raise ValueError("Frozen taxonomy changed")
+    client=source_client()
+    provenance=None
+    if historical is not None:
+        from recover_butterfly_joint_archive import install
+        provenance=install(client,a.work)
+    canonical,_,sha=taxonomy(client)
+    if sha!=src["taxa_sha256"] and (provenance is None or provenance["mode"]!="dated_archive"):raise ValueError("Frozen taxonomy changed")
     names,allowed,fam,roots=taxonomy_metadata(client,canonical,sha)
     traits=load_lep(names[G],allowed[G]);refs=family_refs(traits,fam,G)
     pool=old["source"]["pool_counts"][G]
     if len(allowed[G])!=pool["eligible_taxa"] or len(traits)!=pool["matched_taxa"] or sum(r.get(TRAIT) is not None for r in traits.values())!=pool["known"][TRAIT] or roots!=old["source"]["target_roots"]:raise ValueError("Frozen butterfly matching changed")
     del names
     data,target,qa,osha=scan(client,canonical,allowed[G],cand)
-    if osha!=src["obs_sha256"] or qa["2025_global_insects"]!=old["qa"][G]:raise ValueError("Original 2025 replay failed")
+    if (osha!=src["obs_sha256"] and (provenance is None or provenance["mode"]!="dated_archive")) or qa["2025_global_insects"]!=old["qa"][G]:raise ValueError("Original 2025 replay failed")
+    if historical is not None:validate_close(qa,historical["qa"])
     result={}
     for w in WIDTHS:
         result[str(w)]={}
@@ -100,5 +112,18 @@ def main():
             result[str(w)][y]=cells
             print(json.dumps({"edge_annual_source":{"width":w,"year":y,"candidate_cells":len(cand[w]),"observed_cells":len(data[w][y]),"split_eligible_cells":len(cells)}}),flush=True)
     out={"version":"railstatus-butterfly-edge-annual-cells-v1","source_sha256":{"traits":hashlib.sha256(a.traits.read_bytes()).hexdigest(),"split":hashlib.sha256(a.split.read_bytes()).hexdigest()},"obs_sha256":osha,"taxa_sha256":sha,"LepTraits_SHA256":LEP_SHA,"split_seed":SALT.decode(),"exact_2025_full_half_trait_replay":True,"years":list(YEARS),"qa":qa,"grids":result}
+    if historical is not None:
+        # Entire previously frozen annual geography, counts and edge moments, not merely 2025.
+        for w in WIDTHS:
+            for y in YEARS:
+                before=historical["grids"][str(w)][y];after=result[str(w)][y]
+                if len(before)!=len(after):raise ValueError("Historical annual cell count changed")
+                for x,z in zip(before,after):
+                    for k in ("key","full","halves"):validate_close(x[k],z[k])
+                    for old_q,new_q in zip([x["target_full"],*x["target_halves"]],[z["target_full"],*z["target_halves"]]):
+                        validate_close(old_q["counts"],new_q["counts"])
+                        validate_close(old_q["traits"][TRAIT],new_q["traits"][TRAIT])
+        out.update(exact_all_year_edge_replay=True,historical_edge_sha256=hashlib.sha256(a.historical_edge.read_bytes()).hexdigest(),historical_source=provenance,original_obs_sha256=src["obs_sha256"],original_taxa_sha256=src["taxa_sha256"],exact_original_compressed_hashes=(osha==src["obs_sha256"] and sha==src["taxa_sha256"]))
+        print(json.dumps({"historical_edge_replay":"all years all cells and observer halves matched","exact_original_compressed_hashes":out["exact_original_compressed_hashes"]}),flush=True)
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(out,allow_nan=False))
 if __name__=="__main__":main()
