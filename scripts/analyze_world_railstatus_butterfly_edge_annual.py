@@ -70,7 +70,11 @@ def main():
     a=p.parse_args();annual,src,prev,prior,split,agb,plant,rail,status,tree,road,pop=map(b.read,(a.annual_edge,a.traits,a.prior_model,a.taxa,a.split,a.agb,a.plant,a.rail,a.status,a.tree,a.road,a.population))
     checks=b.verify_original_sources(plant,rail);b.verify_replay(prior,plant)
     if annual["version"]!="railstatus-butterfly-edge-annual-cells-v1" or not annual["exact_2025_full_half_trait_replay"] or annual["LepTraits_SHA256"]!=LEP_SHA or annual["years"]!=list(YEARS) or any(annual["source_sha256"][k]!=hashlib.sha256(getattr(a,k).read_bytes()).hexdigest() for k in ("traits","split")):raise ValueError("Annual edge source invalid")
-    if any(len({annual[k],src[k],split[k]})!=1 for k in ("obs_sha256","taxa_sha256","split_seed")) or any(prior[k]!=src[k] for k in ("obs_sha256","taxa_sha256")) or src["split_seed"]!=SALT.decode():raise ValueError("Original source mismatch")
+    if any(prior[k]!=src[k] or src[k]!=split[k] for k in ("obs_sha256","taxa_sha256")) or len({annual["split_seed"],src["split_seed"],split["split_seed"],SALT.decode()})!=1:raise ValueError("Original source mismatch")
+    if any(annual[k]!=src[k] for k in ("obs_sha256","taxa_sha256")):
+        if not annual.get("exact_all_year_edge_replay") or annual.get("historical_source",{}).get("mode")!="dated_archive" or any(annual.get("original_"+k)!=src[k] for k in ("obs_sha256","taxa_sha256")):raise ValueError("Historical archive provenance / complete replay missing")
+        expected={"observations.csv.gz":"155a0dc6646661020f2bd4770b77545adbef1a84df6846e2f38a4fe2bfcbcd4e","taxa.csv.gz":"6391efe2ef91c18dbe16e48ace75954c55dde6c8ce3f807f60c57578e86a58b2"}
+        if any(annual["historical_source"]["members"][k]["archive_member_sha256"]!=v for k,v in expected.items()):raise ValueError("Historical member digest changed")
     if prev["version"]!="railstatus-disturbance-trait-association-v1" or prev["trait_cells_sha256"]!=hashlib.sha256(a.traits.read_bytes()).hexdigest() or prev["source"]!=src["source"]:raise ValueError("Wrong previous model")
     prior_panels={(v["width"],v["land"],v["coverage"]):v["traits"][TRAIT] for v in prev["panels"] if v["taxon"]==G}
     if not status["version"].startswith("railstatus-v1") or agb["version"]!="railstatus-ESA-CCI-v7-10km-woody-agb-2020-2024-v1":raise ValueError("Wrong map or AGB source")
