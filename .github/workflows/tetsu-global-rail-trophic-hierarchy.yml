@@ -16,7 +16,7 @@ concurrency:
 jobs:
   bird_diet_insect_temporal:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -133,7 +133,7 @@ jobs:
           set -euo pipefail
           mkdir -p source/rs/land
           curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_map_units.geojson' -o source/rs/land/ne.geojson
-          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 780 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip' -o source/rs/land/wc2.1_10m_bio.zip
+          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 1800 --retry-max-time 2400 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip' -o source/rs/land/wc2.1_10m_bio.zip
       - name: Fixed common-landscape trophic hierarchy contrast
         run: |
           cd scripts
