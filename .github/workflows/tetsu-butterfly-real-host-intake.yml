@@ -1,0 +1,30 @@
+name: Butterfly documented host link intake audit
+on:
+  push:
+    branches: [research/tetsu-butterfly-real-host-intake-20261130]
+    paths:
+      - scripts/audit_railstatus_butterfly_real_host_intake.py
+      - .github/workflows/tetsu-butterfly-real-host-intake.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          mkdir -p source/host_intake
+          curl -fsSL --retry 3 --max-time 180 'https://raw.githubusercontent.com/RiesLabGU/LepTraits/f73317d28b38f80923ad8e02cc06d35f5c16ed1f/consensus/consensus.csv' -o source/host_intake/lep.csv
+          curl -fsSL --retry 3 --max-time 300 'https://raw.githubusercontent.com/globalbioticinteractions/HOSTS/808e0b869f9ec1adf8efff87cf6a395adda103e0/resource.csv' -o source/host_intake/hosts.csv
+          python scripts/audit_railstatus_butterfly_real_host_intake.py --lep source/host_intake/lep.csv --hosts source/host_intake/hosts.csv --out results/butterfly_real_host_intake.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: butterfly-real-host-intake-audit
+          path: results/butterfly_real_host_intake.json
+          if-no-files-found: error
