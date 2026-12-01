@@ -15,11 +15,11 @@ def cv(rows,road,contrast,prior,label):
     blocks=sorted(data[years[0]])
     n=sum(len(v[1]) for v in data[years[0]].values())
     if (n,len(blocks))!=SIZE[label]:raise ValueError("Frozen native support drift "+label)
-    a,i,r=(fields.index(k) for k in (old.R.b.ACTIVE,old.R.b.INACTIVE,road))
-    excluded={a,i,r}
+    active_ix,inactive_ix,road_ix=(fields.index(k) for k in (old.R.b.ACTIVE,old.R.b.INACTIVE,road))
+    excluded={active_ix,inactive_ix,road_ix}
     if len(excluded)!=3:raise ValueError("Focal predictors not distinct")
     e=set(range(len(fields)))-excluded
-    modelsets={"E":e,"R":e|{r},"T":e|{a,i},"F":set(range(len(fields)))}
+    modelsets={"E":e,"R":e|{road_ix},"T":e|{active_ix,inactive_ix},"F":set(range(len(fields)))}
     indices={k:np.array(sorted(v),dtype=int) for k,v in modelsets.items()}
     losses={};lam=.1
     for y in years:
@@ -54,7 +54,7 @@ def cv(rows,road,contrast,prior,label):
         k=a+"_to_"+b
         q=comparisons["spatial"][k]
         decision[k]=bool(q["relative_gain"]>0 and q["fixed_fold_loss_resampling_range95"][0]>0 and comparisons["spatiotemporal"][k]["relative_gain"]>0 and all(comparisons[y+"_to_"+y][k]["relative_gain"]>0 for y in years))
-    return {"n_cells":n,"n_blocks":len(blocks),"road_term":road,"focal_terms":[fields[j] for j in (a,i,r)],"prior_additive_mse_replayed":True,
+    return {"n_cells":n,"n_blocks":len(blocks),"road_term":road,"focal_terms":[fields[j] for j in (active_ix,inactive_ix,road_ix)],"prior_additive_mse_replayed":True,
             "model_fields":{k:[fields[j] for j in idx] for k,idx in indices.items()},
             "mse":mse,"comparisons":comparisons,"decision":decision}
 def main():
