@@ -1,0 +1,75 @@
+name: Global railway-km local biological support
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - 'scripts/audit_global_railkm_local_biological_support.py'
+      - '.github/workflows/tetsu-global-railkm-local-bio-support.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: tetsu-global-railkm-local-bio-support
+  cancel-in-progress: false
+jobs:
+  local_support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: be89fd8e817d980b9f296f5662409e18f676b53b
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2' 'fiona>=1.10,<2' 'requests>=2.31,<3'
+      - name: Download exact original sample and local controls
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source/rs
+          gh api repos/${{ github.repository }}/actions/artifacts/15472293168/zip > source/rs/sample.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15484409995/zip > source/rs/background.zip
+          echo '8499d32d2e29482c2b233d8f609af103034ee82b1e71198089e16f46d8b88e1e  source/rs/sample.zip' | sha256sum -c -
+          echo 'be956af3c98be9b527c1af3001fbd17d99896c1595b081ad18c3986f775673e6  source/rs/background.zip' | sha256sum -c -
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-world-rail-km-by-status
+          run-id: 45556359068
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/status
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-disturbance-trait-cells
+          run-id: 45789605316
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/trait_cells
+      - run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_global_railkm_local_biological_support.py \
+            --rail-dir source/rs/rail \
+            --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json \
+            --status source/rs/status/world_rail_km_by_status_100km_200km.json \
+            --sample source/rs/sample.zip \
+            --background source/rs/background.zip \
+            --reference source/rs/trait_cells/disturbance_trait_cells.json \
+            --out results/railstatus/global_railkm_local_biological_support.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-global-railkm-local-biological-support
+          path: results/railstatus/global_railkm_local_biological_support.json
+          if-no-files-found: error
