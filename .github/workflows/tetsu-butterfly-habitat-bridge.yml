@@ -1,0 +1,241 @@
+name: Butterfly and measured railway habitat spatial bridge
+on:
+  push:
+    branches: [research/tetsu-common-functional-panel-20261201]
+    paths:
+      - '.github/workflows/tetsu-butterfly-habitat-bridge.yml'
+      - 'scripts/audit_butterfly_habitat_bridge.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  butterfly_frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'fiona>=1.10,<2'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-world-rail-km-by-status
+          run-id: 45556359068
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/status
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v369-original-world-plant-2025-coarse-100km-200km-gridded-richness-and-effort
+          run-id: 45375453375
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/plants
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v370-original-fullworld-normal-rail-100km-200km-grid-exposure
+          run-id: 45373985228
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v376b-JRC-GHSL-2020-global-builtup-100km-200km-real-source
+          run-id: 45382671629
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/built
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v380a-EarthEnv-original-global-tree-consensus-macro-grid
+          run-id: 45394188340
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/tree
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v381a-original-GRIP4-global-road-density-grid
+          run-id: 45394776556
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/road
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v391-original-JRC-GHS-POP2020-global-coarse-counts
+          run-id: 45425219960
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/pop
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-four-taxa-2025-grid-counts
+          run-id: 45560367041
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/taxa
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-ESA-CCI-woody-AGB-coarse
+          run-id: 45600821930
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/agb
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-observer-split-beta
+          run-id: 45568727573
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/split
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-disturbance-trait-cells
+          run-id: 45789605316
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/trait_cells
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-disturbance-traits
+          run-id: 45789605316
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/trait_model
+      - name: Download pinned butterfly aggregate and reference
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          get() {
+            local id="$1" digest="$2" name="$3"
+            curl -fsSL --retry 3 --max-time 180 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "source/rs/$name.zip"
+            echo "$digest  source/rs/$name.zip" | sha256sum --check
+            unzip -q "source/rs/$name.zip" -d "source/rs/$name"
+          }
+          get 15393361377 eadea20a6e9ae944313f3e44afa426995ec0aa438cf7893dce30f4f14de63067 butterfly_cells
+          get 15394290249 78cd3e2a3ff08ad2a1f9435a347c70bb302802c9a2af40d574743cb141ffee3e butterfly_model
+      - name: Frozen land units and climate
+        run: |
+          set -euo pipefail
+          mkdir -p source/rs/land
+          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_map_units.geojson' -o source/rs/land/ne.geojson
+          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 1800 --retry-max-time 2400 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip' -o source/rs/land/wc2.1_10m_bio.zip
+      - name: Common-species and common-geography joint trait contrasts
+        run: |
+          cd scripts
+          python -u audit_butterfly_habitat_bridge.py frames \
+            --reference ../source/rs/butterfly_model/railstatus_butterfly_host_wing_joint.json \
+            --frames-out ../results/butterfly_habitat_frames.json \
+            --context-out ../results/bridge_native_replay.json \
+            --annual_edge ../source/rs/butterfly_cells/butterfly_host_wing_joint_cells.json \
+            --prior_model ../source/rs/trait_model/railstatus_disturbance_traits.json \
+            --traits ../source/rs/trait_cells/disturbance_trait_cells.json \
+            --taxa ../source/rs/taxa/four_taxa_counts.json \
+            --split ../source/rs/split/observer_split_beta.json \
+            --agb ../source/rs/agb/ESA_CCI_woody_AGB_2020_2024.json \
+            --plant ../source/rs/plants/v369_original_fullworld_2025_plant_100km_200km_grid_counts.json \
+            --rail ../source/rs/rail/v370_original_fullworld_railkm_100km_200km_grid_counts.json \
+            --status ../source/rs/status/world_rail_km_by_status_100km_200km.json \
+            --built ../source/rs/built/v376b_JRC_GHSL2020_real_world_builtup_m2_100km_200km.json \
+            --tree ../source/rs/tree/v380a_original_global_EarthEnv_tree_consensus_100km_200km.json \
+            --road ../source/rs/road/v381a_original_GRIP4_global_road_density_100km_200km.json \
+            --population ../source/rs/pop/v391_original_global_GHS_POP2020_100km_200km.json \
+            --ne ../source/rs/land/ne.geojson \
+            --climate ../source/rs/land/wc2.1_10m_bio.zip \
+            --out ../results/butterfly_native_replay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-butterfly-habitat-frames
+          path: results/butterfly_habitat_frames.json
+          if-no-files-found: error
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: b26d1fe834d0e8a92129385e565f38ae2d4b7101
+          path: edge-source
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2' 'fiona>=1.10,<2'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/rail
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-world-rail-km-by-status
+          run-id: 45556359068
+          github-token: ${{ github.token }}
+          path: source/rs/status
+      - name: Download exact habitat source ZIPs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/rs
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15472293168/zip > source/rs/habitat.zip
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15484409995/zip > source/rs/controls.zip
+      - name: Replay sample geometry and aggregate onto biological grid
+        run: |
+          python -u scripts/audit_butterfly_habitat_bridge.py geometry \
+            --edge-scripts edge-source/scripts --helper-scripts frozen-helpers/scripts \
+            --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json \
+            --status source/rs/status/world_rail_km_by_status_100km_200km.json \
+            --previous-zip source/rs/habitat.zip --controls-zip source/rs/controls.zip \
+            --out results/habitat_cell_crosswalk.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-habitat-cell-crosswalk
+          path: results/habitat_cell_crosswalk.json
+          if-no-files-found: error
+  join:
+    needs: [butterfly_frames, geometry]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-butterfly-habitat-frames
+          path: source/frames
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-habitat-cell-crosswalk
+          path: source/geometry
+      - name: Verify original paired habitat archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/pairs
+          get() {
+            local id="$1" digest="$2" name="$3"
+            gh api repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip > "source/pairs/$name.zip"
+            echo "$digest  source/pairs/$name.zip" | sha256sum --check
+            unzip -q "source/pairs/$name.zip" -d "source/pairs/$name"
+          }
+          get 15169096700 6b2369db014fab2a2dcab48172282f19b0fb48dfd53990e30cb66f04934e211c cover
+          get 15464564542 dc48493c8e5c4b521e1b5ad8c376d0520364005e5acab5f67da7d2d820a7cfdc edge
+      - name: Spatial support and independent physical habitat comparison
+        run: |
+          python -u scripts/audit_butterfly_habitat_bridge.py combine \
+            --frames source/frames/butterfly_habitat_frames.json \
+            --geometry source/geometry/habitat_cell_crosswalk.json \
+            --pair-cover "$(find source/pairs/cover -name '*.json')" \
+            --pair-edge "$(find source/pairs/edge -name '*.json')" \
+            --out results/butterfly_habitat_bridge.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-butterfly-habitat-bridge
+          path: results/butterfly_habitat_bridge.json
+          if-no-files-found: error
