@@ -27,7 +27,7 @@ def block_summary(rows,fn):
         ans["positive_negative_zero_blocks"]=[sum(v>1e-10 for v in x),sum(v< -1e-10 for v in x),sum(abs(v)<=1e-10 for v in x)]
     return ans
 def check(got,expected):
-    if got["n"]!=expected["pairs"] or got["blocks"]!=expected["blocks"] or abs(got["estimate"]-expected["estimate"])>1e-10 or any(abs(a-b)>1e-10 for a,b in zip(got["interval95_approx"],expected["interval95_approx"])):raise ValueError("Original estimate failed replay")
+    if got["n"]!=expected.get("pairs",expected.get("n_pairs")) or got["blocks"]!=expected.get("blocks",expected.get("n_blocks")) or abs(got["estimate"]-expected["estimate"])>1e-10 or any(abs(a-b)>1e-10 for a,b in zip(got["interval95_approx"],expected["interval95_approx"])):raise ValueError("Original estimate failed replay")
 def main():
     p=argparse.ArgumentParser()
     for k in ("edge-zip","cover-zip","out"):p.add_argument("--"+k,type=Path,required=True)
