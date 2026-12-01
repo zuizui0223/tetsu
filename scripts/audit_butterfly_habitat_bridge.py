@@ -126,7 +126,7 @@ def combine():
                 z=t.setdefault(c,{"n":0,"n_controls":0,"sum":{m:0. for m in METRICS},"excess_sum":{m:0. for m in METRICS}})
                 for n in ("n","n_controls"):z[n]+=v[n]
                 for n in ("sum","excess_sum"):
-                    for m in METRICS:z[n][m]+=v[n][m]
+                    for metric in METRICS:z[n][metric]+=v[n][metric]
         return m
     results={}
     for label,rs in f["frames"].items():

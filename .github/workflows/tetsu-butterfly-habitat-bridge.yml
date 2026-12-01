@@ -4,7 +4,6 @@ on:
     branches: [research/tetsu-common-functional-panel-20261201]
     paths:
       - '.github/workflows/tetsu-butterfly-habitat-bridge.yml'
-      - 'scripts/audit_butterfly_habitat_bridge.py'
 permissions:
   contents: read
   actions: read
