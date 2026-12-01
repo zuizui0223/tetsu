@@ -1,0 +1,66 @@
+name: HWI crossing habitat held-out prediction
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - 'scripts/analyze_hwi_crossing_habitat_prediction.py'
+      - '.github/workflows/tetsu-hwi-crossing-habitat-prediction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: tetsu-hwi-crossing-habitat-prediction
+  cancel-in-progress: false
+jobs:
+  prediction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3'
+      - run: python scripts/analyze_hwi_crossing_habitat_prediction.py --self-test
+      - name: Verify exact upstream run and download authenticated inputs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p source
+          repo="${{ github.repository }}"
+          # Fixed predecessor, no latest-run substitution; bounded dependency wait.
+          for attempt in $(seq 1 60); do
+            run=$(gh api "repos/$repo/actions/runs/46634401327")
+            test "$(jq -r .head_sha <<<"$run")" = "844b873bd963a16fa33289da7137c724075d1475"
+            if [ "$(jq -r .status <<<"$run")" = completed ]; then break; fi
+            if [ "$attempt" -eq 60 ]; then echo "Upstream measurement not complete within dependency window"; exit 1; fi
+            sleep 30
+          done
+          test "$(jq -r .conclusion <<<"$run")" = success
+          artifacts=$(gh api "repos/$repo/actions/runs/46634401327/artifacts")
+          selected=$(jq -c '[.artifacts[] | select(.name=="tetsu-hwi-point-scoped-crossing-edge" and .expired==false)]' <<<"$artifacts")
+          test "$(jq length <<<"$selected")" -eq 1
+          id=$(jq -r '.[0].id' <<<"$selected")
+          digest=$(jq -r '.[0].digest' <<<"$selected")
+          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+          sha="${digest#sha256:}"
+          gh api "repos/$repo/actions/artifacts/$id/zip" > source/measurement.zip
+          printf '%s  source/measurement.zip\n' "$sha" | sha256sum -c -
+          printf '%s\n' "$sha" > source/measurement.sha
+          gh api "repos/$repo/actions/artifacts/15469412617/zip" > source/frame.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/frame.zip' | sha256sum -c -
+      - run: |
+          python -u scripts/analyze_hwi_crossing_habitat_prediction.py \
+            --frame source/frame.zip \
+            --measurement source/measurement.zip \
+            --measurement-sha "$(cat source/measurement.sha)" \
+            --out results/railstatus/hwi_crossing_habitat_prediction.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-hwi-crossing-habitat-prediction
+          path: results/railstatus/hwi_crossing_habitat_prediction.json
+          if-no-files-found: error
