@@ -1,0 +1,58 @@
+name: Global railway-km three mapped-label contrast
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/analyze_global_railkm_three_map_labels.py
+      - .github/workflows/tetsu-global-three-map-labels.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mapped-labels:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/checkout@v4
+        with:
+          ref: be89fd8e817d980b9f296f5662409e18f676b53b
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2' 'fiona>=1.10,<2' 'requests>=2.31,<3'
+      - run: PYTHONPATH=frozen-helpers/scripts python scripts/analyze_global_railkm_three_map_labels.py --self-test
+      - name: Exact original sample and local controls
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source/rs
+          gh api repos/${{ github.repository }}/actions/artifacts/15472293168/zip > source/rs/sample.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15484409995/zip > source/rs/background.zip
+          echo '8499d32d2e29482c2b233d8f609af103034ee82b1e71198089e16f46d8b88e1e  source/rs/sample.zip' | sha256sum -c -
+          echo 'be956af3c98be9b527c1af3001fbd17d99896c1595b081ad18c3986f775673e6  source/rs/background.zip' | sha256sum -c -
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+          merge-multiple: true
+      - run: PYTHONPATH=frozen-helpers/scripts python -u scripts/analyze_global_railkm_three_map_labels.py --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --sample source/rs/sample.zip --background source/rs/background.zip --out results/railstatus/global_railkm_three_map_labels.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-global-three-map-labels
+          path: results/railstatus/global_railkm_three_map_labels.json
+          if-no-files-found: error
