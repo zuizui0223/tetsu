@@ -1,0 +1,54 @@
+name: Common-cell selection and bird reversal audit
+on:
+  push:
+    branches: [research/tetsu-common-functional-panel-20261201]
+    paths:
+      - '.github/workflows/tetsu-common-selection-audit.yml'
+      - 'scripts/analyze_common_selection_audit.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  selection_audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'fiona>=1.10,<2'
+      - name: Download and verify exact prior artifact archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/common
+          get() {
+            local id="$1" digest="$2" name="$3"
+            curl -fsSL --retry 3 --max-time 180 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "source/common/$name.zip"
+            echo "$digest  source/common/$name.zip" | sha256sum --check
+            unzip -q "source/common/$name.zip" -d "source/common/$name"
+          }
+          get 15164063687 7fed9d0074371a75d892f2d263586512a293b56871c96531473b836661e70568 plants
+          get 15300049577 ca5f25007663577f2386b676daf6c8d3bce031ac65319323446e822e2421cb35 birds
+          get 15393361377 eadea20a6e9ae944313f3e44afa426995ec0aa438cf7893dce30f4f14de63067 butterflies
+          get 15435914614 a09f67ef7128d9ae3677f14ef0769a74b206e22f7b72ff9eeeabbb20de0702c5 previous
+      - name: Exact replay and selection audit
+        run: |
+          set -euo pipefail
+          python -u scripts/analyze_common_selection_audit.py \
+            --design "$(find source/common/birds -name design.json)" \
+            --birds "$(find source/common/birds -name birds.json)" \
+            --bird-result "$(find source/common/birds -name result.json)" \
+            --plants "$(find source/common/plants -name annual_plant_size_cells.json)" \
+            --butterflies "$(find source/common/butterflies -name butterfly_host_wing_joint_cells.json)" \
+            --previous "$(find source/common/previous -name common_functional_panel.json)" \
+            --out results/common_selection_audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-common-selection-audit
+          path: results/common_selection_audit.json
+          if-no-files-found: error
