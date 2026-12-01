@@ -1,0 +1,38 @@
+name: Paired Slovenian seed mass sorting
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/tetsu-joint-species-20261129
+    paths:
+      - .github/workflows/tetsu-slo-paired-seed.yml
+      - scripts/validate_slo_paired_seed_sorting.py
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4'
+      - run: python scripts/validate_slo_paired_seed_sorting.py --selftest
+      - uses: actions/download-artifact@v4
+        with:
+          name: genuine-Slovenia-2026-railway-92site-vegetation-supplement-v102
+          run-id: 43538799032
+          github-token: ${{ github.token }}
+          path: source/slo
+      - run: python -u scripts/validate_slo_paired_seed_sorting.py --slo source/slo/source_original/SLO_2026_rail_vegetation_microhabitats_original.xlsx --out results/slo_paired_seed_sorting.json
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-slo-paired-seed-sorting
+          path: results/slo_paired_seed_sorting.json
+          if-no-files-found: error
