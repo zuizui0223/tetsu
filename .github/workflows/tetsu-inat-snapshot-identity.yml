@@ -1,0 +1,25 @@
+name: Public iNaturalist snapshot identity audit
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - 'scripts/audit_inat_snapshot_identity.py'
+      - '.github/workflows/tetsu-inat-snapshot-identity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'boto3>=1.35,<2'
+      - run: python scripts/audit_inat_snapshot_identity.py --out results/inat_snapshot_identity.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-inat-snapshot-identity
+          path: results/inat_snapshot_identity.json
+          if-no-files-found: error
