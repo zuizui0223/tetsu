@@ -1,0 +1,32 @@
+name: Direct edge class and geometry selection diagnostic
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - 'scripts/audit_direct_edge_class_selection.py'
+      - '.github/workflows/tetsu-direct-edge-diagnostic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Download exact source artifact ZIPs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15462291990/zip > source/edge.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15169096700/zip > source/cover.zip
+      - run: python scripts/audit_direct_edge_class_selection.py --edge-zip source/edge.zip --cover-zip source/cover.zip --out results/railstatus/direct_edge_diagnostic.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-direct-edge-diagnostic
+          path: results/railstatus/direct_edge_diagnostic.json
+          if-no-files-found: error
