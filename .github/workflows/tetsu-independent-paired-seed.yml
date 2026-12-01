@@ -1,0 +1,58 @@
+name: Independent paired seed sorting in road and rail vegetation
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/tetsu-joint-species-20261129
+    paths:
+      - .github/workflows/tetsu-independent-paired-seed.yml
+      - scripts/validate_independent_paired_seed_sorting.py
+permissions:
+  contents: read
+jobs:
+  source:
+    strategy:
+      fail-fast: false
+      matrix:
+        dataset: [miren, kashmir]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4'
+      - run: python scripts/validate_independent_paired_seed_sorting.py --selftest
+      - name: Fetch original MIREN
+        if: matrix.dataset == 'miren'
+        run: |
+          set -euo pipefail
+          mkdir -p source/miren
+          curl -LfsS --retry 3 --retry-all-errors --connect-timeout 20 --max-time 350 'https://zenodo.org/records/15749536/files/MIREN_road_survey_%282007-2023%29_zen_v3_002507.csv?download=1' -o source/miren/plots.csv
+          echo 'b640195cc44f252ccb6ddb28eb6fff13  source/miren/plots.csv' | md5sum --check
+          python -u scripts/validate_independent_paired_seed_sorting.py --miren source/miren/plots.csv --out results/miren_seed_sorting.json
+      - name: Fetch original Kashmir Dryad version
+        if: matrix.dataset == 'kashmir'
+        run: |
+          set -euo pipefail
+          mkdir -p source/kashmir
+          curl -LfsS --retry 3 --retry-all-errors --connect-timeout 20 --max-time 300 'https://datadryad.org/api/v2/versions/99735/download' -o source/kashmir/original.zip
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile,shutil
+          with zipfile.ZipFile('source/kashmir/original.zip') as z:
+              f=[x for x in z.infolist() if not x.is_dir() and Path(x.filename).name=='Matrix_plot.xlsx']
+              if len(f)!=1:raise ValueError('Ambiguous source workbook')
+              with z.open(f[0]) as a,open('source/kashmir/Matrix_plot.xlsx','wb') as b:shutil.copyfileobj(a,b)
+          PY
+          echo '529f3b97521933018e12623b61f531f012c67241cae2602a6675dbd534192474  source/kashmir/Matrix_plot.xlsx' | sha256sum --check
+          python -u scripts/validate_independent_paired_seed_sorting.py --kashmir source/kashmir/Matrix_plot.xlsx --out results/kashmir_seed_sorting.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-independent-${{ matrix.dataset }}-seed-sorting
+          path: results/${{ matrix.dataset }}_seed_sorting.json
+          if-no-files-found: error
