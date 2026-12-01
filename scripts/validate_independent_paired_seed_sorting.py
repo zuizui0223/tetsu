@@ -9,6 +9,7 @@ No raw taxa, coordinates or original plot identities exported.
 """
 import argparse, json
 from pathlib import Path
+import re
 from collections import Counter, defaultdict
 import numpy as np
 from openpyxl import load_workbook
@@ -99,15 +100,34 @@ def miren(src,tr,mn,gate,zones=(1,3)):
         else:region_deltas[reg]=np.linalg.lstsq(X*np.sqrt(W[:,None]),Y*np.sqrt(W),rcond=None)[0].tolist()
     return {**base,'retained_regions':len(by),'retained_roads':sum(map(len,by.values())),'qa':dict(qa),'model':result,'region_specific_seed_height_coefficients_descriptive':region_deltas}
 
+def kashmir_name(raw):
+    # Publisher headers include taxonomic authorities; retain binomial only
+    # for an unambiguous species-level label. Do not infer genera, hybrids,
+    # infraspecific aggregates or synonyms. Compare to the previously used
+    # original-source binomial parser and report the number of exclusions.
+    if not isinstance(raw,str):return None
+    m=re.fullmatch(r'\s*([A-Z][A-Za-z-]+)\s+([a-z][a-z-]+)(?:\s+(.+))?\s*',raw)
+    if not m or m.group(2) in ('sp','spp','agg','cf','aff','indet','sect'):return None
+    suffix=(m.group(3) or '').strip()
+    if suffix and (not re.match(r'^[A-Z(]',suffix) or re.search(r'(?:^|\s)(?:subsp\.?|ssp\.?|var\.?|forma|f\.|agg\.?|cf\.?|aff\.?|x|×)(?:\s|$)',suffix,re.I)):return None
+    if suffix and ('×' in suffix or ' x ' in suffix):return None
+    return name(m.group(1)+' '+m.group(2))
+
 def kashmir(path):
     p,qa=parse_xlsx_matrix(path)
     w=load_workbook(path,read_only=True,data_only=True)
     try:headers=list(next(w.worksheets[0].values))[6:]
     finally:w.close()
     if len(headers)!=123:raise ValueError('Wrong Kashmir taxon headers')
-    v=[name(x) for x in headers];counts=Counter(x for x in v if x is not None)
+    from audit_SI_CZ_original_continuous_trait_coverage_v220 import binomial
+    qa['verbatim_binomial_headers']=sum(name(x) is not None for x in headers)
+    qa['previous_parser_binomial_headers']=sum(binomial(x) is not None for x in headers)
+    v=[kashmir_name(x) for x in headers];counts=Counter(x for x in v if x is not None)
+    qa['authority_stripped_binomial_headers']=sum(x is not None for x in v)
+    qa['ambiguous_duplicate_binomial_columns']=sum(n for n in counts.values() if n>1)
     mapping={i:x for i,x in enumerate(v) if x is not None and counts[x]==1}
     qa['unambiguous_exact_binomial_headers']=len(mapping)
+    if not mapping:raise ValueError('No species-level names parsed; original header format counts: '+str(qa))
     return p,mapping,qa
 
 def india(plots,mapping,tr,mn,gate,ref,years=YEARS):
@@ -137,7 +157,10 @@ def selftest():
     q=pairsets(set(map(str,range(5))),set(map(str,range(3,8))),lambda x:x,tr,5,.5)
     assert len(q[0]&q[1])==2 and len(observations(*q,tr,1,1,1))==6
     assert pairsets({'1'},{'2'},lambda x:x,tr,5,.5) is None
-    print('discordant-pair coverage tests passed',flush=True)
+    assert kashmir_name('Poa pratensis L.')==name('Poa pratensis')
+    assert kashmir_name('Poa pratensis (L.) Smith')==name('Poa pratensis')
+    assert kashmir_name('Poa sp.') is None and kashmir_name('Poa pratensis subsp. alpina') is None
+    print('discordant-pair coverage and authority parsing tests passed',flush=True)
 
 def main():
     p=argparse.ArgumentParser()
