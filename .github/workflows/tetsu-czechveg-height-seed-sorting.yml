@@ -1,0 +1,39 @@
+name: Same-study CzechVeg rail-road seed sorting
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/tetsu-joint-species-20261129
+    paths:
+      - .github/workflows/tetsu-czechveg-height-seed-sorting.yml
+      - scripts/validate_czechveg_height_seed_sorting.py
+permissions:
+  contents: read
+  actions: read
+jobs:
+  czechveg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4'
+      - run: python scripts/validate_czechveg_height_seed_sorting.py --selftest
+      - name: Retrieve original CzechVeg v1.1 source files
+        run: |
+          set -euo pipefail
+          mkdir -p source/czechveg
+          curl -LfsS --retry 3 --max-time 600 'https://zenodo.org/api/records/19231152/files/CzechVeg-Open_headers_v1-1_2026-03-26.csv/content' -o source/czechveg/headers.csv
+          curl -LfsS --retry 3 --max-time 1200 'https://zenodo.org/api/records/19231152/files/CzechVeg_Open_species_v1-1_2026-03-26.csv/content' -o source/czechveg/species.csv
+          printf '%s  %s\n' '0bc920462d1f9eac473e7b2a231e6782' source/czechveg/headers.csv 'b296e5e19f03fb3bad0a8347c317f8a3' source/czechveg/species.csv | md5sum --check
+      - run: python -u scripts/validate_czechveg_height_seed_sorting.py --headers source/czechveg/headers.csv --species source/czechveg/species.csv --out results/czechveg_height_seed_sorting.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-czechveg-height-seed-sorting
+          path: results/czechveg_height_seed_sorting.json
+          if-no-files-found: error
