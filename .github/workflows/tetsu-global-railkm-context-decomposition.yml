@@ -1,0 +1,31 @@
+name: Global railway-km forest context decomposition
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - 'scripts/analyze_global_railkm_context_decomposition.py'
+      - '.github/workflows/tetsu-global-railkm-context-decomposition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Download exact probability sample ZIP
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15472293168/zip > source/sample.zip
+      - run: python -u scripts/analyze_global_railkm_context_decomposition.py --source source/sample.zip --out results/railstatus/global_railkm_context.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-global-railkm-context
+          path: results/railstatus/global_railkm_context.json
+          if-no-files-found: error
