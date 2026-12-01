@@ -1,0 +1,34 @@
+name: Road and HWI geometry support audit
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - 'scripts/audit_road_hwi_geometry_support.py'
+      - '.github/workflows/tetsu-road-hwi-support-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Download exact source ZIPs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15469283682/zip > source/cross.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15464564542/zip > source/single.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15470015646/zip > source/road.zip
+      - run: python scripts/audit_road_hwi_geometry_support.py --frame source/frame.zip --cross source/cross.zip --single source/single.zip --road source/road.zip --out results/railstatus/road_hwi_support_audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-road-hwi-support-audit
+          path: results/railstatus/road_hwi_support_audit.json
+          if-no-files-found: error
