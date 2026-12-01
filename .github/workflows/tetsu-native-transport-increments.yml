@@ -1,0 +1,199 @@
+name: Native-support focal transport prediction increments
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - '.github/workflows/tetsu-native-transport-increments.yml'
+      - 'scripts/analyze_native_transport_increments.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  plant_bird:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: be89fd8e817d980b9f296f5662409e18f676b53b
+          path: frozen-helpers
+      - run: cp scripts/analyze_native_transport_increments.py frozen-helpers/scripts/
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'fiona>=1.10,<2'
+      - name: Download and verify exact prior artifact archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/common
+          get() {
+            local id="$1" digest="$2" name="$3"
+            curl -fsSL --retry 3 --max-time 180 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "source/common/$name.zip"
+            echo "$digest  source/common/$name.zip" | sha256sum --check
+            unzip -q "source/common/$name.zip" -d "source/common/$name"
+          }
+          get 15164063687 7fed9d0074371a75d892f2d263586512a293b56871c96531473b836661e70568 plants
+          get 15300049577 ca5f25007663577f2386b676daf6c8d3bce031ac65319323446e822e2421cb35 birds
+          get 15393361377 eadea20a6e9ae944313f3e44afa426995ec0aa438cf7893dce30f4f14de63067 butterflies
+          get 15435914614 a09f67ef7128d9ae3677f14ef0769a74b206e22f7b72ff9eeeabbb20de0702c5 previous
+          get 15453550198 8cc9d7926deb8a3f658e62e1f52bfe6a1376d7ab88ee6479f0ff5a98593f3fc1 prior_context
+      - name: Exact replay and selection audit
+        run: |
+          set -euo pipefail
+          python -u frozen-helpers/scripts/analyze_native_transport_increments.py plantbird \
+            --prior-context "$(find source/common/prior_context -name context_transfer_plantbird.json)" \
+            --increment-out results/transport_increment_plantbird.json \
+            --design "$(find source/common/birds -name design.json)" \
+            --birds "$(find source/common/birds -name birds.json)" \
+            --bird-result "$(find source/common/birds -name result.json)" \
+            --plants "$(find source/common/plants -name annual_plant_size_cells.json)" \
+            --butterflies "$(find source/common/butterflies -name butterfly_host_wing_joint_cells.json)" \
+            --previous "$(find source/common/previous -name common_functional_panel.json)" \
+            --out results/context_transfer_plantbird.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-transport-increment-plantbird
+          path: results/transport_increment_plantbird.json
+          if-no-files-found: error
+  butterfly_native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: be89fd8e817d980b9f296f5662409e18f676b53b
+          path: frozen-helpers
+      - run: cp scripts/analyze_native_transport_increments.py frozen-helpers/scripts/
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'fiona>=1.10,<2'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-world-rail-km-by-status
+          run-id: 45556359068
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/status
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v369-original-world-plant-2025-coarse-100km-200km-gridded-richness-and-effort
+          run-id: 45375453375
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/plants
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v370-original-fullworld-normal-rail-100km-200km-grid-exposure
+          run-id: 45373985228
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v376b-JRC-GHSL-2020-global-builtup-100km-200km-real-source
+          run-id: 45382671629
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/built
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v380a-EarthEnv-original-global-tree-consensus-macro-grid
+          run-id: 45394188340
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/tree
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v381a-original-GRIP4-global-road-density-grid
+          run-id: 45394776556
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/road
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v391-original-JRC-GHS-POP2020-global-coarse-counts
+          run-id: 45425219960
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/pop
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-four-taxa-2025-grid-counts
+          run-id: 45560367041
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/taxa
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-ESA-CCI-woody-AGB-coarse
+          run-id: 45600821930
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/agb
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-observer-split-beta
+          run-id: 45568727573
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/split
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-disturbance-trait-cells
+          run-id: 45789605316
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/trait_cells
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-disturbance-traits
+          run-id: 45789605316
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/trait_model
+      - name: Download pinned butterfly aggregate and reference
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          get() {
+            local id="$1" digest="$2" name="$3"
+            curl -fsSL --retry 3 --max-time 180 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "source/rs/$name.zip"
+            echo "$digest  source/rs/$name.zip" | sha256sum --check
+            unzip -q "source/rs/$name.zip" -d "source/rs/$name"
+          }
+          get 15393361377 eadea20a6e9ae944313f3e44afa426995ec0aa438cf7893dce30f4f14de63067 butterfly_cells
+          get 15394290249 78cd3e2a3ff08ad2a1f9435a347c70bb302802c9a2af40d574743cb141ffee3e butterfly_model
+          get 15453420445 72a9aee953209936acee05f55de6c06da3e38c548727968f1ea963008cc90159 prior_context
+      - name: Frozen land units and climate
+        run: |
+          set -euo pipefail
+          mkdir -p source/rs/land
+          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_map_units.geojson' -o source/rs/land/ne.geojson
+          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 1800 --retry-max-time 2400 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip' -o source/rs/land/wc2.1_10m_bio.zip
+      - name: Common-species and common-geography joint trait contrasts
+        run: |
+          cd frozen-helpers/scripts
+          python -u analyze_native_transport_increments.py butterfly \
+            --prior-context ../../source/rs/prior_context/context_transfer_butterfly.json \
+            --increment-out ../../results/transport_increment_butterfly.json \
+            --reference ../../source/rs/butterfly_model/railstatus_butterfly_host_wing_joint.json \
+            --context-out ../../results/context_transfer_butterfly.json \
+            --annual_edge ../../source/rs/butterfly_cells/butterfly_host_wing_joint_cells.json \
+            --prior_model ../../source/rs/trait_model/railstatus_disturbance_traits.json \
+            --traits ../../source/rs/trait_cells/disturbance_trait_cells.json \
+            --taxa ../../source/rs/taxa/four_taxa_counts.json \
+            --split ../../source/rs/split/observer_split_beta.json \
+            --agb ../../source/rs/agb/ESA_CCI_woody_AGB_2020_2024.json \
+            --plant ../../source/rs/plants/v369_original_fullworld_2025_plant_100km_200km_grid_counts.json \
+            --rail ../../source/rs/rail/v370_original_fullworld_railkm_100km_200km_grid_counts.json \
+            --status ../../source/rs/status/world_rail_km_by_status_100km_200km.json \
+            --built ../../source/rs/built/v376b_JRC_GHSL2020_real_world_builtup_m2_100km_200km.json \
+            --tree ../../source/rs/tree/v380a_original_global_EarthEnv_tree_consensus_100km_200km.json \
+            --road ../../source/rs/road/v381a_original_GRIP4_global_road_density_100km_200km.json \
+            --population ../../source/rs/pop/v391_original_global_GHS_POP2020_100km_200km.json \
+            --ne ../../source/rs/land/ne.geojson \
+            --climate ../../source/rs/land/wc2.1_10m_bio.zip \
+            --out ../../results/butterfly_native_replay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-transport-increment-butterfly
+          path: results/transport_increment_butterfly.json
+          if-no-files-found: error
