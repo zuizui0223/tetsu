@@ -1,0 +1,99 @@
+name: Local butterfly rail distance record support
+on:
+  push:
+    branches: [research/tetsu-common-functional-panel-20261201]
+    paths:
+      - '.github/workflows/tetsu-local-butterfly-support.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: tetsu-local-butterfly-support
+  cancel-in-progress: false
+jobs:
+  local_support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: b26d1fe834d0e8a92129385e565f38ae2d4b7101
+          path: edge-source
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2' 'fiona>=1.10,<2'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/rail
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-world-rail-km-by-status
+          run-id: 45556359068
+          github-token: ${{ github.token }}
+          path: source/rs/status
+      - name: Download frozen high-coverage frame
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15491438258/zip > source/rs/frames.zip
+          echo '79333ca52331b5f5bc8c35014c420d918185b44d3f8097607ccf053f235bb65f  source/rs/frames.zip' | sha256sum --check
+      - name: Outcome-blind eligible-length census and frozen sample geometry
+        run: |
+          set -euo pipefail
+          python -u scripts/sample_butterfly_stratified_habitat.py geometry \
+            --edge-scripts edge-source/scripts --helper-scripts frozen-helpers/scripts \
+            --frames-zip source/rs/frames.zip --rail-dir source/rs/rail \
+            --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json \
+            --status source/rs/status/world_rail_km_by_status_100km_200km.json \
+            --geometry-out results/butterfly_stratified_geometry.json \
+            --private-points "$RUNNER_TEMP/butterfly_stratified_points.json"
+      - name: Download exact original geometry, satellite and biological support
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          get() {
+            local id="$1" digest="$2" name="$3"
+            gh api repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip > "source/rs/$name.zip"
+            echo "$digest  source/rs/$name.zip" | sha256sum --check
+            unzip -q "source/rs/$name.zip" -d "source/rs/$name"
+          }
+          get 15492623484 5091555f2cd6c869e605cd887ef0eca799483eca71b4ff3a3bcfb4652aed7fa9 geometry_ref
+          get 15493669279 07801ae04f0c681ff760131a1ce808ca1b3b0348836dbdf199812a9bd0ac1ded habitat_ref
+          get 15576726022 53b84ff953f1f1459a64f084ae9b3604a835d552cdcf4efa70575ef3c7b7dbb5 biological_ref
+      - name: Fixed local near-far observation support without outcome fitting
+        run: |
+          set -euo pipefail
+          python -u scripts/audit_local_butterfly_rail_support.py \
+            --edge-scripts edge-source/scripts --helper-scripts frozen-helpers/scripts \
+            --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json \
+            --geometry results/butterfly_stratified_geometry.json \
+            --geometry-reference source/rs/geometry_ref/butterfly_stratified_geometry.json \
+            --private-points "$RUNNER_TEMP/butterfly_stratified_points.json" \
+            --habitat source/rs/habitat_ref/butterfly_stratified_habitat.json \
+            --biological source/rs/biological_ref/butterfly_measured_habitat_biological.json \
+            --out results/local_butterfly_rail_support.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-local-butterfly-rail-support
+          path: results/local_butterfly_rail_support.json
+          if-no-files-found: error
+      - name: Remove temporary point file
+        if: always()
+        run: rm -f "$RUNNER_TEMP/butterfly_stratified_points.json"
