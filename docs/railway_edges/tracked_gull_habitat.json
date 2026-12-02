@@ -1,0 +1,408 @@
+{
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "urls": [
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2017.tif",
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2018.tif",
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2019.tif",
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2020.tif",
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2021.tif",
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2022.tif",
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2023.tif",
+    "https://io-10m-annual-lulc.s3.amazonaws.com/31U_2024.tif"
+  ],
+  "axes": {
+    "active_rail": {
+      "transects": 147,
+      "annual": {
+        "2017": {
+          "available": 147,
+          "tree": 0,
+          "open": 118,
+          "built": 29,
+          "both_forest_central_open": 0
+        },
+        "2018": {
+          "available": 147,
+          "tree": 0,
+          "open": 110,
+          "built": 37,
+          "both_forest_central_open": 0
+        },
+        "2019": {
+          "available": 147,
+          "tree": 0,
+          "open": 111,
+          "built": 36,
+          "both_forest_central_open": 0
+        },
+        "2020": {
+          "available": 147,
+          "tree": 0,
+          "open": 109,
+          "built": 38,
+          "both_forest_central_open": 0
+        },
+        "2021": {
+          "available": 147,
+          "tree": 0,
+          "open": 108,
+          "built": 39,
+          "both_forest_central_open": 0
+        },
+        "2022": {
+          "available": 147,
+          "tree": 0,
+          "open": 108,
+          "built": 39,
+          "both_forest_central_open": 0
+        },
+        "2023": {
+          "available": 147,
+          "tree": 0,
+          "open": 100,
+          "built": 47,
+          "both_forest_central_open": 0
+        },
+        "2024": {
+          "available": 147,
+          "tree": 0,
+          "open": 108,
+          "built": 39,
+          "both_forest_central_open": 0
+        }
+      },
+      "initial_two_year_forest_open": 0,
+      "strict_tree_closure": 0,
+      "central_open_to_tree": 0
+    },
+    "active_left": {
+      "transects": 141,
+      "annual": {
+        "2017": {
+          "available": 141,
+          "tree": 0,
+          "open": 104,
+          "built": 15,
+          "both_forest_central_open": 0
+        },
+        "2018": {
+          "available": 141,
+          "tree": 2,
+          "open": 102,
+          "built": 14,
+          "both_forest_central_open": 0
+        },
+        "2019": {
+          "available": 141,
+          "tree": 1,
+          "open": 104,
+          "built": 13,
+          "both_forest_central_open": 0
+        },
+        "2020": {
+          "available": 141,
+          "tree": 0,
+          "open": 104,
+          "built": 16,
+          "both_forest_central_open": 0
+        },
+        "2021": {
+          "available": 141,
+          "tree": 2,
+          "open": 102,
+          "built": 17,
+          "both_forest_central_open": 0
+        },
+        "2022": {
+          "available": 141,
+          "tree": 1,
+          "open": 103,
+          "built": 16,
+          "both_forest_central_open": 0
+        },
+        "2023": {
+          "available": 141,
+          "tree": 2,
+          "open": 98,
+          "built": 15,
+          "both_forest_central_open": 0
+        },
+        "2024": {
+          "available": 141,
+          "tree": 3,
+          "open": 94,
+          "built": 15,
+          "both_forest_central_open": 0
+        }
+      },
+      "initial_two_year_forest_open": 0,
+      "strict_tree_closure": 0,
+      "central_open_to_tree": 0
+    },
+    "active_right": {
+      "transects": 148,
+      "annual": {
+        "2017": {
+          "available": 148,
+          "tree": 12,
+          "open": 108,
+          "built": 27,
+          "both_forest_central_open": 0
+        },
+        "2018": {
+          "available": 148,
+          "tree": 9,
+          "open": 106,
+          "built": 31,
+          "both_forest_central_open": 1
+        },
+        "2019": {
+          "available": 148,
+          "tree": 8,
+          "open": 103,
+          "built": 35,
+          "both_forest_central_open": 0
+        },
+        "2020": {
+          "available": 148,
+          "tree": 9,
+          "open": 102,
+          "built": 35,
+          "both_forest_central_open": 1
+        },
+        "2021": {
+          "available": 148,
+          "tree": 5,
+          "open": 107,
+          "built": 34,
+          "both_forest_central_open": 0
+        },
+        "2022": {
+          "available": 148,
+          "tree": 6,
+          "open": 105,
+          "built": 35,
+          "both_forest_central_open": 0
+        },
+        "2023": {
+          "available": 148,
+          "tree": 11,
+          "open": 100,
+          "built": 35,
+          "both_forest_central_open": 0
+        },
+        "2024": {
+          "available": 148,
+          "tree": 10,
+          "open": 105,
+          "built": 31,
+          "both_forest_central_open": 0
+        }
+      },
+      "initial_two_year_forest_open": 0,
+      "strict_tree_closure": 0,
+      "central_open_to_tree": 0
+    },
+    "former_rail": {
+      "transects": 164,
+      "annual": {
+        "2017": {
+          "available": 164,
+          "tree": 0,
+          "open": 122,
+          "built": 42,
+          "both_forest_central_open": 0
+        },
+        "2018": {
+          "available": 164,
+          "tree": 0,
+          "open": 117,
+          "built": 47,
+          "both_forest_central_open": 0
+        },
+        "2019": {
+          "available": 164,
+          "tree": 0,
+          "open": 118,
+          "built": 46,
+          "both_forest_central_open": 0
+        },
+        "2020": {
+          "available": 164,
+          "tree": 0,
+          "open": 116,
+          "built": 48,
+          "both_forest_central_open": 0
+        },
+        "2021": {
+          "available": 164,
+          "tree": 0,
+          "open": 119,
+          "built": 45,
+          "both_forest_central_open": 0
+        },
+        "2022": {
+          "available": 164,
+          "tree": 0,
+          "open": 115,
+          "built": 49,
+          "both_forest_central_open": 0
+        },
+        "2023": {
+          "available": 164,
+          "tree": 0,
+          "open": 116,
+          "built": 48,
+          "both_forest_central_open": 0
+        },
+        "2024": {
+          "available": 164,
+          "tree": 0,
+          "open": 118,
+          "built": 46,
+          "both_forest_central_open": 0
+        }
+      },
+      "initial_two_year_forest_open": 0,
+      "strict_tree_closure": 0,
+      "central_open_to_tree": 0
+    },
+    "former_left": {
+      "transects": 163,
+      "annual": {
+        "2017": {
+          "available": 163,
+          "tree": 0,
+          "open": 111,
+          "built": 51,
+          "both_forest_central_open": 0
+        },
+        "2018": {
+          "available": 163,
+          "tree": 2,
+          "open": 108,
+          "built": 52,
+          "both_forest_central_open": 0
+        },
+        "2019": {
+          "available": 163,
+          "tree": 1,
+          "open": 109,
+          "built": 52,
+          "both_forest_central_open": 0
+        },
+        "2020": {
+          "available": 163,
+          "tree": 0,
+          "open": 108,
+          "built": 54,
+          "both_forest_central_open": 0
+        },
+        "2021": {
+          "available": 163,
+          "tree": 1,
+          "open": 107,
+          "built": 54,
+          "both_forest_central_open": 0
+        },
+        "2022": {
+          "available": 163,
+          "tree": 2,
+          "open": 105,
+          "built": 55,
+          "both_forest_central_open": 0
+        },
+        "2023": {
+          "available": 163,
+          "tree": 2,
+          "open": 105,
+          "built": 55,
+          "both_forest_central_open": 1
+        },
+        "2024": {
+          "available": 163,
+          "tree": 3,
+          "open": 106,
+          "built": 53,
+          "both_forest_central_open": 0
+        }
+      },
+      "initial_two_year_forest_open": 0,
+      "strict_tree_closure": 0,
+      "central_open_to_tree": 1
+    },
+    "former_right": {
+      "transects": 172,
+      "annual": {
+        "2017": {
+          "available": 172,
+          "tree": 0,
+          "open": 145,
+          "built": 26,
+          "both_forest_central_open": 0
+        },
+        "2018": {
+          "available": 172,
+          "tree": 0,
+          "open": 139,
+          "built": 31,
+          "both_forest_central_open": 0
+        },
+        "2019": {
+          "available": 172,
+          "tree": 0,
+          "open": 139,
+          "built": 30,
+          "both_forest_central_open": 0
+        },
+        "2020": {
+          "available": 172,
+          "tree": 0,
+          "open": 135,
+          "built": 34,
+          "both_forest_central_open": 0
+        },
+        "2021": {
+          "available": 172,
+          "tree": 0,
+          "open": 139,
+          "built": 32,
+          "both_forest_central_open": 0
+        },
+        "2022": {
+          "available": 172,
+          "tree": 0,
+          "open": 140,
+          "built": 31,
+          "both_forest_central_open": 0
+        },
+        "2023": {
+          "available": 172,
+          "tree": 4,
+          "open": 136,
+          "built": 30,
+          "both_forest_central_open": 0
+        },
+        "2024": {
+          "available": 172,
+          "tree": 4,
+          "open": 137,
+          "built": 30,
+          "both_forest_central_open": 0
+        }
+      },
+      "initial_two_year_forest_open": 0,
+      "strict_tree_closure": 0,
+      "central_open_to_tree": 4
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # tetsu — Railway-mediated plant redistribution
 
+## 鉄道生態の肯定結果と論文原稿（2026年12月2日）
+
+6大陸の200 km格子では、現役線と非現役線を比べた鳥相の共有度の差が、翼の丸い低HWI種でより大きかった。植物では、現役線の延長に伴う非木本種の平均草丈の変化が道路に比べて負だった。ポーランドの現地調査では、運休10年超で周囲が森林の5地点すべてに成熟木本が記録され、草地に囲まれた4地点では記録されなかった。
+
+[肯定結果の総覧](docs/railway_edges/publication_evidence_map_ja.md)では、調査地点・路線・200 km景観ごとに、何を比べ、どの条件で傾向が再現したかを確認できる。[日本語原稿](docs/railway_edges/railway_edges_manuscript_ja.md)・[英語原稿](docs/railway_edges/railway_landscape_manuscript_en.md)・[幼虫・寄主・鳥の原記録との照合](docs/railway_edges/timed_cessation/host_larva_ja.md)
+
 ## 交通量・都市化と二つの群集類似性（v305、2026-11-20）
 
 [解析結果](docs/tetsu_v305_traffic_urbanization_results_ja.md)：Slovenia89原地点に2021衛星人工被覆を結合。実交通量対応9区間では、人工被覆調整後も局所BS–BT共有は交通量に対して負、複数ゾーン合成群集の区間間類似性は正の関連。主対象BS単独の区間間貨物関連は不安定。G/Rの生の局所類似性と頻度帰無からの超過共有は逆方向であり、幹線区分と実交通量を区別する。一国の探索的関連で、列車散布・風・草刈りの因果実証ではない。[解析前仕様](docs/tetsu_v305_traffic_urbanization_analysis_plan_ja.md)・[衛星取得監査](docs/tetsu_v305_urbanization_source_audit_ja.md)。
@@ -10,7 +16,7 @@
 
 ## 全結果の論文化・先行研究との対応（2026-11-20）
 
-[全結果から組み直した論文化案](docs/tetsu_all_results_publication_synthesis_ja.md)を現在の統合入口とする。草丈に限定せず、種輸送、局所共有、遠隔路線、種・形質の予測、標高応答、写真・衛星・進化まで扱う。[全198文書の索引](docs/evidence_inventory/all_reports_index_ja.md)、[全ファイル台帳](docs/evidence_inventory/repository_files.csv)、[47件の先行研究・差別化](docs/tetsu_literature_scope_and_prior_art_ja.md)から肯定・反証・判定不能と出典を追跡できる。基準はda8cc06の1,190追跡ファイル。新たな生態解析・全計算再現・完了した系統的レビューではなく、既存成果の統合監査である。以下は各時点の研究履歴として保持する。
+[全結果から組み直した論文化案](docs/tetsu_all_results_publication_synthesis_ja.md)には、11月20日時点の全研究系列と先行研究を収録した。草丈に限定せず、種輸送、局所共有、遠隔路線、種・形質の予測、標高応答、写真・衛星・進化まで扱う。[全198文書の索引](docs/evidence_inventory/all_reports_index_ja.md)、[全ファイル台帳](docs/evidence_inventory/repository_files.csv)、[47件の先行研究・差別化](docs/tetsu_literature_scope_and_prior_art_ja.md)から肯定・反証・判定不能と出典を追跡できる。基準はda8cc06の1,190追跡ファイル。新たな生態解析・全計算再現・完了した系統的レビューではなく、既存成果の統合監査である。以下は各時点の研究履歴として保持する。
 
 ## v17.6 VERIFIED: independent ORIGINAL CzechVeg rail-text station candidate A + unlicensed-pixel-free iNaturalist full public flower-label audit D (2026-11-15)
 

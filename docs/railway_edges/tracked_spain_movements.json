@@ -1,0 +1,450 @@
+{
+  "source": "Nine public GPS studies and the matched railway sections specified in tracking_spain_ja.md",
+  "coverage": {
+    "n_iberian_rows_before_dedup": 3368083,
+    "n_conflicting_indiv_timestamp_records": 0,
+    "rail_km": {
+      "stop": 113.45224760267288,
+      "live": 559.9821623412591
+    },
+    "stop_1000_same_individuals": 1,
+    "stop_1000_pre": {
+      "fixes": 11,
+      "birds": 8,
+      "bird_days": 9,
+      "months": 4
+    },
+    "stop_1000_post": {
+      "fixes": 797,
+      "birds": 5,
+      "bird_days": 7,
+      "months": 2
+    },
+    "stop_1000_prior": {
+      "fixes": 4,
+      "birds": 3,
+      "bird_days": 3,
+      "months": 2
+    },
+    "stop_5000_same_individuals": 2,
+    "stop_5000_pre": {
+      "fixes": 64,
+      "birds": 10,
+      "bird_days": 11,
+      "months": 5
+    },
+    "stop_5000_post": {
+      "fixes": 1024,
+      "birds": 7,
+      "bird_days": 9,
+      "months": 3
+    },
+    "stop_5000_prior": {
+      "fixes": 26,
+      "birds": 3,
+      "bird_days": 4,
+      "months": 2
+    },
+    "stop_10000_same_individuals": 2,
+    "stop_10000_pre": {
+      "fixes": 116,
+      "birds": 11,
+      "bird_days": 12,
+      "months": 5
+    },
+    "stop_10000_post": {
+      "fixes": 1221,
+      "birds": 8,
+      "bird_days": 10,
+      "months": 3
+    },
+    "stop_10000_prior": {
+      "fixes": 39,
+      "birds": 4,
+      "bird_days": 5,
+      "months": 3
+    },
+    "live_1000_same_individuals": 5,
+    "live_1000_pre": {
+      "fixes": 2519,
+      "birds": 16,
+      "bird_days": 106,
+      "months": 7
+    },
+    "live_1000_post": {
+      "fixes": 253,
+      "birds": 8,
+      "bird_days": 18,
+      "months": 7
+    },
+    "live_1000_prior": {
+      "fixes": 2111,
+      "birds": 16,
+      "bird_days": 128,
+      "months": 9
+    },
+    "live_5000_same_individuals": 6,
+    "live_5000_pre": {
+      "fixes": 9082,
+      "birds": 20,
+      "bird_days": 237,
+      "months": 9
+    },
+    "live_5000_post": {
+      "fixes": 453,
+      "birds": 9,
+      "bird_days": 28,
+      "months": 8
+    },
+    "live_5000_prior": {
+      "fixes": 8223,
+      "birds": 24,
+      "bird_days": 254,
+      "months": 11
+    },
+    "live_10000_same_individuals": 7,
+    "live_10000_pre": {
+      "fixes": 17013,
+      "birds": 24,
+      "bird_days": 273,
+      "months": 10
+    },
+    "live_10000_post": {
+      "fixes": 1328,
+      "birds": 11,
+      "bird_days": 35,
+      "months": 8
+    },
+    "live_10000_prior": {
+      "fixes": 15607,
+      "birds": 28,
+      "bird_days": 284,
+      "months": 11
+    },
+    "both_sites_both_periods_1000": 0,
+    "both_sites_both_periods_5000": 0,
+    "both_sites_both_periods_10000": 0
+  },
+  "strict_by_rail_period": [
+    {
+      "site": "stop",
+      "period": "prior",
+      "species": "ALL",
+      "n": 0,
+      "birds": 0,
+      "days": 0,
+      "birddays": 0,
+      "eligible_cross": 0,
+      "crosses": 0,
+      "cross_birds": 0,
+      "cross_days": 0,
+      "near_steps": 0,
+      "along": 0,
+      "along_birds": 0,
+      "along_days": 0
+    },
+    {
+      "site": "stop",
+      "period": "pre",
+      "species": "ALL",
+      "n": 0,
+      "birds": 0,
+      "days": 0,
+      "birddays": 0,
+      "eligible_cross": 0,
+      "crosses": 0,
+      "cross_birds": 0,
+      "cross_days": 0,
+      "near_steps": 0,
+      "along": 0,
+      "along_birds": 0,
+      "along_days": 0
+    },
+    {
+      "site": "stop",
+      "period": "post",
+      "species": "ALL",
+      "n": 0,
+      "birds": 0,
+      "days": 0,
+      "birddays": 0,
+      "eligible_cross": 0,
+      "crosses": 0,
+      "cross_birds": 0,
+      "cross_days": 0,
+      "near_steps": 0,
+      "along": 0,
+      "along_birds": 0,
+      "along_days": 0
+    },
+    {
+      "site": "live",
+      "period": "prior",
+      "species": "ALL",
+      "n": 0,
+      "birds": 0,
+      "days": 0,
+      "birddays": 0,
+      "eligible_cross": 0,
+      "crosses": 0,
+      "cross_birds": 0,
+      "cross_days": 0,
+      "near_steps": 0,
+      "along": 0,
+      "along_birds": 0,
+      "along_days": 0
+    },
+    {
+      "site": "live",
+      "period": "prior",
+      "species": "Ciconia ciconia",
+      "n": 0,
+      "birds": 0,
+      "days": 0,
+      "birddays": 0,
+      "eligible_cross": 0,
+      "crosses": 0,
+      "cross_birds": 0,
+      "cross_days": 0,
+      "near_steps": 0,
+      "along": 0,
+      "along_birds": 0,
+      "along_days": 0
+    },
+    {
+      "site": "live",
+      "period": "pre",
+      "species": "ALL",
+      "n": 1,
+      "birds": 1,
+      "days": 1,
+      "birddays": 1,
+      "eligible_cross": 1,
+      "crosses": 0,
+      "cross_birds": 0,
+      "cross_days": 0,
+      "near_steps": 0,
+      "along": 0,
+      "along_birds": 0,
+      "along_days": 0
+    },
+    {
+      "site": "live",
+      "period": "pre",
+      "species": "Ciconia ciconia",
+      "n": 1,
+      "birds": 1,
+      "days": 1,
+      "birddays": 1,
+      "eligible_cross": 1,
+      "crosses": 0,
+      "cross_birds": 0,
+      "cross_days": 0,
+      "near_steps": 0,
+      "along": 0,
+      "along_birds": 0,
+      "along_days": 0
+    },
+    {
+      "site": "live",
+      "period": "post",
+      "species": "ALL",
+      "n": 2,
+      "birds": 1,
+      "days": 1,
+      "birddays": 1,
+      "eligible_cross": 2,
+      "crosses": 1,
+      "cross_birds": 1,
+      "cross_days": 1,
+      "near_steps": 1,
+      "along": 1,
+      "along_birds": 1,
+      "along_days": 1
+    },
+    {
+      "site": "live",
+      "period": "post",
+      "species": "Ciconia ciconia",
+      "n": 2,
+      "birds": 1,
+      "days": 1,
+      "birddays": 1,
+      "eligible_cross": 2,
+      "crosses": 1,
+      "cross_birds": 1,
+      "cross_days": 1,
+      "near_steps": 1,
+      "along": 1,
+      "along_birds": 1,
+      "along_days": 1
+    }
+  ],
+  "broad_by_species": [
+    {
+      "rail": "stop",
+      "species": "Ciconia ciconia",
+      "period": "post",
+      "steps": 42,
+      "birds": 4,
+      "bird_days": 6,
+      "crossings": 6,
+      "crossing_birds": 3,
+      "crossing_bird_days": 3
+    },
+    {
+      "rail": "stop",
+      "species": "Ciconia ciconia",
+      "period": "pre",
+      "steps": 3,
+      "birds": 3,
+      "bird_days": 3,
+      "crossings": 2,
+      "crossing_birds": 2,
+      "crossing_bird_days": 2
+    },
+    {
+      "rail": "stop",
+      "species": "Ciconia ciconia",
+      "period": "prior",
+      "steps": 14,
+      "birds": 3,
+      "bird_days": 4,
+      "crossings": 3,
+      "crossing_birds": 2,
+      "crossing_bird_days": 2
+    },
+    {
+      "rail": "stop",
+      "species": "Circus aeruginosus",
+      "period": "post",
+      "steps": 2,
+      "birds": 1,
+      "bird_days": 1,
+      "crossings": 1,
+      "crossing_birds": 1,
+      "crossing_bird_days": 1
+    },
+    {
+      "rail": "stop",
+      "species": "Circus aeruginosus",
+      "period": "pre",
+      "steps": 9,
+      "birds": 2,
+      "bird_days": 2,
+      "crossings": 2,
+      "crossing_birds": 2,
+      "crossing_bird_days": 2
+    },
+    {
+      "rail": "stop",
+      "species": "Circus pygargus",
+      "period": "post",
+      "steps": 5,
+      "birds": 1,
+      "bird_days": 1,
+      "crossings": 1,
+      "crossing_birds": 1,
+      "crossing_bird_days": 1
+    },
+    {
+      "rail": "stop",
+      "species": "Circus pygargus",
+      "period": "pre",
+      "steps": 20,
+      "birds": 3,
+      "bird_days": 4,
+      "crossings": 3,
+      "crossing_birds": 3,
+      "crossing_bird_days": 3
+    },
+    {
+      "rail": "live",
+      "species": "Ciconia ciconia",
+      "period": "post",
+      "steps": 119,
+      "birds": 6,
+      "bird_days": 16,
+      "crossings": 13,
+      "crossing_birds": 4,
+      "crossing_bird_days": 8
+    },
+    {
+      "rail": "live",
+      "species": "Ciconia ciconia",
+      "period": "pre",
+      "steps": 952,
+      "birds": 11,
+      "bird_days": 124,
+      "crossings": 64,
+      "crossing_birds": 8,
+      "crossing_bird_days": 32
+    },
+    {
+      "rail": "live",
+      "species": "Ciconia ciconia",
+      "period": "prior",
+      "steps": 671,
+      "birds": 13,
+      "bird_days": 104,
+      "crossings": 29,
+      "crossing_birds": 10,
+      "crossing_bird_days": 24
+    },
+    {
+      "rail": "live",
+      "species": "Circus aeruginosus",
+      "period": "pre",
+      "steps": 4,
+      "birds": 1,
+      "bird_days": 1,
+      "crossings": 1,
+      "crossing_birds": 1,
+      "crossing_bird_days": 1
+    },
+    {
+      "rail": "live",
+      "species": "Circus pygargus",
+      "period": "post",
+      "steps": 3,
+      "birds": 1,
+      "bird_days": 1,
+      "crossings": 1,
+      "crossing_birds": 1,
+      "crossing_bird_days": 1
+    },
+    {
+      "rail": "live",
+      "species": "Larus fuscus",
+      "period": "post",
+      "steps": 9,
+      "birds": 2,
+      "bird_days": 3,
+      "crossings": 4,
+      "crossing_birds": 2,
+      "crossing_bird_days": 2
+    },
+    {
+      "rail": "live",
+      "species": "Larus fuscus",
+      "period": "pre",
+      "steps": 455,
+      "birds": 2,
+      "bird_days": 56,
+      "crossings": 27,
+      "crossing_birds": 2,
+      "crossing_bird_days": 15
+    },
+    {
+      "rail": "live",
+      "species": "Larus fuscus",
+      "period": "prior",
+      "steps": 659,
+      "birds": 3,
+      "bird_days": 97,
+      "crossings": 54,
+      "crossing_birds": 1,
+      "crossing_bird_days": 38
+    }
+  ]
+}

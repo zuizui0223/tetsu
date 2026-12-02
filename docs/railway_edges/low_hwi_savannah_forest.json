@@ -1,0 +1,111 @@
+{
+  "year": 2013,
+  "tile": "https://data.source.coop/portolan-mirrors/glc-fcs30d/glc_fcs30d/2013/W85-W90/2013-W85N35/2013-W85N35.tif",
+  "geometry": {
+    "transects_by_type": {
+      "sections": 3950,
+      "complete": 3950,
+      "forest_both": 1805,
+      "forest_open": 118
+    },
+    "eligible_reaches": 3,
+    "reaches_with_any_opening": 69,
+    "eligible_rail_km": 4.637799743472917,
+    "eligible_reach_transects_by_type": {
+      "sections": 48,
+      "complete": 48,
+      "forest_both": 22,
+      "forest_open": 15
+    }
+  },
+  "species": {
+    "Coragyps atratus": {
+      "alignment": {
+        "birds": 1,
+        "bird_quarters": 1,
+        "reach_bird_quarters": 1,
+        "reaches": 1,
+        "positive_birds": 1,
+        "observed_bouts": {
+          "rail": 2,
+          "left": 3,
+          "right": 4
+        },
+        "matched_bouts": {
+          "rail": 2,
+          "left": 2,
+          "right": 3
+        },
+        "rail": 0.4941342648659923,
+        "reference": -0.058853271725214,
+        "difference": 0.5529875365912064,
+        "bird_bootstrap95": null
+      },
+      "crossing": {
+        "birds": 1,
+        "bird_quarters": 1,
+        "reach_bird_quarters": 1,
+        "reaches": 1,
+        "positive_birds": 0,
+        "observed_bouts": {
+          "rail": 2,
+          "left": 3,
+          "right": 4
+        },
+        "matched_bouts": {
+          "rail": 2,
+          "left": 2,
+          "right": 3
+        },
+        "rail": 0.5,
+        "reference": 0.8333333333333333,
+        "difference": -0.33333333333333326,
+        "bird_bootstrap95": null
+      }
+    },
+    "Cathartes aura": {
+      "alignment": {
+        "birds": 2,
+        "bird_quarters": 2,
+        "reach_bird_quarters": 2,
+        "reaches": 1,
+        "positive_birds": 2,
+        "observed_bouts": {
+          "rail": 8,
+          "left": 5,
+          "right": 6
+        },
+        "matched_bouts": {
+          "rail": 6,
+          "left": 5,
+          "right": 3
+        },
+        "rail": 0.45105654434778597,
+        "reference": 0.13069714270520053,
+        "difference": 0.3203594016425855,
+        "bird_bootstrap95": null
+      },
+      "crossing": {
+        "birds": 2,
+        "bird_quarters": 2,
+        "reach_bird_quarters": 2,
+        "reaches": 1,
+        "positive_birds": 0,
+        "observed_bouts": {
+          "rail": 8,
+          "left": 5,
+          "right": 6
+        },
+        "matched_bouts": {
+          "rail": 6,
+          "left": 5,
+          "right": 3
+        },
+        "rail": 0.5,
+        "reference": 0.5625,
+        "difference": -0.0625,
+        "bird_bootstrap95": null
+      }
+    }
+  }
+}

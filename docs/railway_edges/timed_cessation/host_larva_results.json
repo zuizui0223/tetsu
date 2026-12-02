@@ -1,0 +1,2440 @@
+{
+  "rows": [
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "years": [
+        2019,
+        2020
+      ],
+      "larvae": 57,
+      "butterflies": 18,
+      "moths": 39,
+      "unknown": 0,
+      "butterfly_species": {
+        "Aglais urticae": 4,
+        "Papilio machaon": 3,
+        "Cacyreus marshalli": 2,
+        "Pieris brassicae": 2,
+        "Aglais io": 2,
+        "Zegris eupheme": 2,
+        "Pontia daplidice": 1,
+        "Euphydryas aurinia": 1,
+        "Aporia crataegi": 1
+      },
+      "days_observers": 44,
+      "adults": 506,
+      "tits": 41,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.3157894736842105,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "years": [
+        2022,
+        2023
+      ],
+      "larvae": 85,
+      "butterflies": 27,
+      "moths": 58,
+      "unknown": 0,
+      "butterfly_species": {
+        "Pieris brassicae": 7,
+        "Zerynthia rumina": 4,
+        "Iphiclides feisthamelii": 4,
+        "Aglais io": 3,
+        "Papilio machaon": 3,
+        "Aglais urticae": 1,
+        "Nymphalis polychloros": 1,
+        "Cacyreus marshalli": 1,
+        "Euphydryas aurinia": 1,
+        "Parnassius apollo": 1,
+        "Melitaea cinxia": 1
+      },
+      "days_observers": 75,
+      "adults": 1271,
+      "tits": 160,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.3176470588235294,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "years": [
+        2024,
+        2025
+      ],
+      "larvae": 165,
+      "butterflies": 74,
+      "moths": 91,
+      "unknown": 0,
+      "butterfly_species": {
+        "Pieris brassicae": 31,
+        "Papilio machaon": 23,
+        "Vanessa cardui": 6,
+        "Iphiclides feisthamelii": 4,
+        "Euphydryas aurinia": 2,
+        "Carcharodus alceae": 1,
+        "Nymphalis polychloros": 1,
+        "Aglais urticae": 1,
+        "Muschampia proto": 1,
+        "Zerynthia rumina": 1,
+        "Zegris eupheme": 1,
+        "Vanessa atalanta": 1,
+        "Vanessa virginiensis": 1
+      },
+      "days_observers": 134,
+      "adults": 1346,
+      "tits": 89,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.4484848484848485,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "years": [
+        2019,
+        2020
+      ],
+      "larvae": 21,
+      "butterflies": 12,
+      "moths": 9,
+      "unknown": 0,
+      "butterfly_species": {
+        "Papilio machaon": 7,
+        "Pieris brassicae": 3,
+        "Zerynthia rumina": 2
+      },
+      "days_observers": 19,
+      "adults": 156,
+      "tits": 1,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.5714285714285714,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "years": [
+        2022,
+        2023
+      ],
+      "larvae": 64,
+      "butterflies": 27,
+      "moths": 37,
+      "unknown": 0,
+      "butterfly_species": {
+        "Zerynthia rumina": 13,
+        "Pieris brassicae": 7,
+        "Papilio machaon": 5,
+        "Tuttiola spini": 1,
+        "Tomares ballus": 1
+      },
+      "days_observers": 58,
+      "adults": 614,
+      "tits": 37,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.421875,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 1,
+          "birds": 1,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "years": [
+        2024,
+        2025
+      ],
+      "larvae": 114,
+      "butterflies": 67,
+      "moths": 47,
+      "unknown": 0,
+      "butterfly_species": {
+        "Zerynthia rumina": 28,
+        "Pieris brassicae": 13,
+        "Papilio machaon": 11,
+        "Charaxes jasius": 4,
+        "Vanessa atalanta": 3,
+        "Cacyreus marshalli": 2,
+        "Pieris rapae": 2,
+        "Vanessa cardui": 1,
+        "Euphydryas aurinia": 1,
+        "Danaus plexippus": 1,
+        "Iphiclides feisthamelii": 1
+      },
+      "days_observers": 107,
+      "adults": 1224,
+      "tits": 40,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 2,
+      "butterfly_fraction": 0.5877192982456141,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 1,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "years": [
+        2017,
+        2018
+      ],
+      "larvae": 1,
+      "butterflies": 1,
+      "moths": 0,
+      "unknown": 0,
+      "butterfly_species": {
+        "Papilio machaon": 1
+      },
+      "days_observers": 1,
+      "adults": 7,
+      "tits": 1,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 1.0,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "years": [
+        2020,
+        2021
+      ],
+      "larvae": 1,
+      "butterflies": 0,
+      "moths": 1,
+      "unknown": 0,
+      "butterfly_species": {},
+      "days_observers": 1,
+      "adults": 9,
+      "tits": 0,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 1
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.0,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "years": [
+        2022,
+        2023
+      ],
+      "larvae": 6,
+      "butterflies": 0,
+      "moths": 6,
+      "unknown": 0,
+      "butterfly_species": {},
+      "days_observers": 6,
+      "adults": 33,
+      "tits": 7,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 3
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.0,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "years": [
+        2017,
+        2018
+      ],
+      "larvae": 0,
+      "butterflies": 0,
+      "moths": 0,
+      "unknown": 0,
+      "butterfly_species": {},
+      "days_observers": 0,
+      "adults": 2,
+      "tits": 0,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": null,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "years": [
+        2020,
+        2021
+      ],
+      "larvae": 0,
+      "butterflies": 0,
+      "moths": 0,
+      "unknown": 0,
+      "butterfly_species": {},
+      "days_observers": 0,
+      "adults": 1,
+      "tits": 0,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 1
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": null,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "years": [
+        2022,
+        2023
+      ],
+      "larvae": 1,
+      "butterflies": 0,
+      "moths": 1,
+      "unknown": 0,
+      "butterfly_species": {},
+      "days_observers": 1,
+      "adults": 17,
+      "tits": 0,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 6
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.0,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "years": [
+        2016,
+        2017
+      ],
+      "larvae": 0,
+      "butterflies": 0,
+      "moths": 0,
+      "unknown": 0,
+      "butterfly_species": {},
+      "days_observers": 0,
+      "adults": 5,
+      "tits": 2,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": null,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "years": [
+        2019,
+        2020
+      ],
+      "larvae": 5,
+      "butterflies": 2,
+      "moths": 3,
+      "unknown": 0,
+      "butterfly_species": {
+        "Argynnis hyperbius": 1,
+        "Papilio xuthus": 1
+      },
+      "days_observers": 5,
+      "adults": 41,
+      "tits": 0,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.4,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "years": [
+        2021,
+        2022
+      ],
+      "larvae": 18,
+      "butterflies": 5,
+      "moths": 13,
+      "unknown": 0,
+      "butterfly_species": {
+        "Argynnis hyperbius": 3,
+        "Cyrestis thyodamas": 1,
+        "Graphium doson": 1
+      },
+      "days_observers": 17,
+      "adults": 33,
+      "tits": 1,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.2777777777777778,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "years": [
+        2016,
+        2017
+      ],
+      "larvae": 6,
+      "butterflies": 1,
+      "moths": 5,
+      "unknown": 0,
+      "butterfly_species": {
+        "Argynnis hyperbius": 1
+      },
+      "days_observers": 6,
+      "adults": 21,
+      "tits": 0,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.16666666666666666,
+      "supported": false,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "years": [
+        2019,
+        2020
+      ],
+      "larvae": 20,
+      "butterflies": 5,
+      "moths": 15,
+      "unknown": 0,
+      "butterfly_species": {
+        "Argynnis hyperbius": 2,
+        "Hestina persimilis": 1,
+        "Melanitis phedima": 1,
+        "Papilio xuthus": 1
+      },
+      "days_observers": 18,
+      "adults": 231,
+      "tits": 2,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 1
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.25,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "years": [
+        2021,
+        2022
+      ],
+      "larvae": 27,
+      "butterflies": 6,
+      "moths": 21,
+      "unknown": 0,
+      "butterfly_species": {
+        "Argynnis hyperbius": 1,
+        "Byasa alcinous": 1,
+        "Papilio machaon": 1,
+        "Papilio xuthus": 1,
+        "Curetis acuta": 1,
+        "Nymphalis xanthomelas": 1
+      },
+      "days_observers": 25,
+      "adults": 356,
+      "tits": 5,
+      "focal_hosts": {
+        "Brassica oleracea": 0,
+        "Barbarea vulgaris": 0
+      },
+      "pieris_rapae": 0,
+      "butterfly_fraction": 0.2222222222222222,
+      "supported": true,
+      "bands": {
+        "rail": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        },
+        "surroundings": {
+          "larvae": 0,
+          "birds": 0,
+          "hosts": 0,
+          "larva_bird_pairs": [],
+          "host_pieris_pairs": []
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "area": "ES",
+      "post": "early",
+      "difference": 0.15141115656789028
+    },
+    {
+      "area": "ES",
+      "post": "late",
+      "difference": 0.11640464798359529
+    },
+    {
+      "area": "JP",
+      "post": "early",
+      "difference": null
+    },
+    {
+      "area": "JP",
+      "post": "late",
+      "difference": null
+    },
+    {
+      "area": "SK",
+      "post": "early",
+      "difference": null
+    },
+    {
+      "area": "SK",
+      "post": "late",
+      "difference": null
+    }
+  ],
+  "local": [
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "band": "rail",
+      "group": "larvae",
+      "distance_m": 182,
+      "source": "https://www.inaturalist.org/observations/111524512",
+      "name": "Pieris brassicae",
+      "date": "2022-04-15",
+      "error_m": 35.0
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "band": "rail",
+      "group": "birds",
+      "distance_m": 300,
+      "source": "https://www.inaturalist.org/observations/126067496",
+      "name": "Parus major",
+      "date": "2022-07-13",
+      "error_m": 46.0
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "band": "surroundings",
+      "group": "birds",
+      "distance_m": 1409,
+      "source": "https://www.inaturalist.org/observations/312300443",
+      "name": "Parus major",
+      "date": "2025-06-21",
+      "error_m": 15.0
+    }
+  ],
+  "manifest": [
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:39.128927+00:00",
+      "count": 29
+    },
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:39.011838+00:00",
+      "count": 28
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:39.413563+00:00",
+      "count": 61
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:39.123977+00:00",
+      "count": 24
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:43.991796+00:00",
+      "count": 121
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:41.294606+00:00",
+      "count": 44
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:40.661238+00:00",
+      "count": 13
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:40.878643+00:00",
+      "count": 8
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:43.637340+00:00",
+      "count": 47
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:43.230938+00:00",
+      "count": 17
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:44.294439+00:00",
+      "count": 67
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:45.270812+00:00",
+      "count": 47
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:44.562560+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:44.830397+00:00",
+      "count": 1
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:45.159368+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:45.379392+00:00",
+      "count": 1
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:46.377495+00:00",
+      "count": 2
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:46.761035+00:00",
+      "count": 4
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:46.487494+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:46.527242+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:47.294345+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:47.318710+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:47.362305+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:47.604126+00:00",
+      "count": 1
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:48.369377+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:48.370417+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:48.403991+00:00",
+      "count": 2
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:48.670582+00:00",
+      "count": 3
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:49.317154+00:00",
+      "count": 1
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:49.894862+00:00",
+      "count": 17
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:49.377952+00:00",
+      "count": 1
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:49.765385+00:00",
+      "count": 5
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:50.615726+00:00",
+      "count": 8
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:50.803477+00:00",
+      "count": 12
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:50.942755+00:00",
+      "count": 6
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "larvae",
+      "retrieved": "2026-12-02T09:56:51.469216+00:00",
+      "count": 21
+    },
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:52.428949+00:00",
+      "count": 40
+    },
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:51.627624+00:00",
+      "count": 1
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:55.245968+00:00",
+      "count": 146
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:52.977749+00:00",
+      "count": 14
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:53.670727+00:00",
+      "count": 76
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:53.829025+00:00",
+      "count": 13
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:53.837216+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:54.499487+00:00",
+      "count": 1
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:55.419429+00:00",
+      "count": 22
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:55.345485+00:00",
+      "count": 15
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:56.148753+00:00",
+      "count": 23
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:56:56.761034+00:00",
+      "count": 17
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:09.598555+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:09.565968+00:00",
+      "count": 1
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:09.534690+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:09.550338+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:10.925147+00:00",
+      "count": 5
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:10.655411+00:00",
+      "count": 2
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:10.545633+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:10.655411+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:11.584992+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:11.625477+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:11.632331+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:11.758406+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:12.579401+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:12.642397+00:00",
+      "count": 2
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:12.579401+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:12.721571+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:13.413279+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:13.397713+00:00",
+      "count": 1
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:13.679948+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:13.869101+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:14.467433+00:00",
+      "count": 1
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:14.467433+00:00",
+      "count": 1
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:14.530250+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "birds",
+      "retrieved": "2026-12-02T09:58:15.252647+00:00",
+      "count": 5
+    },
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:03.460685+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:03.994118+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:03.994118+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:04.319798+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:04.318077+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:05.088290+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:05.083135+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:05.151496+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:05.160867+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:06.003710+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:06.211450+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:06.237189+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:06.232131+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:07.360619+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:07.428532+00:00",
+      "count": 1
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:07.593420+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:07.594054+00:00",
+      "count": 2
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:08.219525+00:00",
+      "count": 1
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:08.232393+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:08.670076+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:08.680760+00:00",
+      "count": 1
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:09.045205+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:09.077274+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:10.011890+00:00",
+      "count": 6
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:09.745469+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:09.895697+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:09.919124+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:10.744544+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:10.927193+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:10.954061+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:10.942255+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:11.690914+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:11.849676+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:11.855185+00:00",
+      "count": 1
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:11.851685+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "hosts",
+      "retrieved": "2026-12-02T09:57:12.675604+00:00",
+      "count": 0
+    },
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:12.711954+00:00",
+      "count": 411
+    },
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:12.860451+00:00",
+      "count": 95
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:12.721871+00:00",
+      "count": 950
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:13.494110+00:00",
+      "count": 321
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        85,
+        60
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:13.527464+00:00",
+      "count": 1051
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "cell": [
+        86,
+        60
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:13.557042+00:00",
+      "count": 295
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:13.707896+00:00",
+      "count": 107
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:14.427961+00:00",
+      "count": 49
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:14.715460+00:00",
+      "count": 354
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:14.699654+00:00",
+      "count": 260
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        83,
+        59
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:14.955849+00:00",
+      "count": 450
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "cell": [
+        84,
+        59
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:15.378413+00:00",
+      "count": 774
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:15.636824+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:15.636824+00:00",
+      "count": 7
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:16.286828+00:00",
+      "count": 7
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:16.574660+00:00",
+      "count": 2
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        61
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:16.578265+00:00",
+      "count": 9
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "cell": [
+        155,
+        62
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:16.584489+00:00",
+      "count": 24
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:17.162280+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:17.479738+00:00",
+      "count": 2
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:17.479738+00:00",
+      "count": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:17.479738+00:00",
+      "count": 1
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        61
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:18.087773+00:00",
+      "count": 3
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "cell": [
+        156,
+        62
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:18.322888+00:00",
+      "count": 14
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:18.325888+00:00",
+      "count": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:18.330759+00:00",
+      "count": 5
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:19.577745+00:00",
+      "count": 19
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:19.599881+00:00",
+      "count": 22
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        150,
+        57
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:19.602130+00:00",
+      "count": 2
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "cell": [
+        151,
+        57
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:19.577745+00:00",
+      "count": 31
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:20.495308+00:00",
+      "count": 8
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:20.478143+00:00",
+      "count": 13
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:20.460509+00:00",
+      "count": 91
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:20.494233+00:00",
+      "count": 140
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        152,
+        58
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:21.491472+00:00",
+      "count": 37
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "cell": [
+        153,
+        58
+      ],
+      "group": "adults",
+      "retrieved": "2026-12-02T09:57:21.535342+00:00",
+      "count": 319
+    }
+  ]
+}

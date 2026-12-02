@@ -1,0 +1,1228 @@
+{
+  "years": [
+    2018,
+    2025
+  ],
+  "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "draws": 1000,
+  "all_full_protocol_visits": 6093,
+  "with_no_low_detection": 37,
+  "routes": {
+    "ZA_knysna": {
+      "coverage_2018_2025_both": [
+        [
+          161,
+          200,
+          138
+        ],
+        [
+          73,
+          85,
+          54
+        ]
+      ],
+      "all": {
+        "counts": [
+          [
+            [
+              2225,
+              48,
+              67
+            ],
+            [
+              4719,
+              61,
+              70
+            ],
+            [
+              2586,
+              43,
+              85
+            ],
+            [
+              4920,
+              39,
+              82
+            ]
+          ],
+          [
+            [
+              6121,
+              68,
+              79
+            ],
+            [
+              10352,
+              83,
+              78
+            ],
+            [
+              2930,
+              43,
+              84
+            ],
+            [
+              4674,
+              52,
+              85
+            ]
+          ]
+        ],
+        "jaccard": [
+          0.6615467367917762,
+          0.7532677848467322
+        ],
+        "visits": [
+          [
+            183,
+            394,
+            220,
+            396
+          ],
+          [
+            438,
+            717,
+            216,
+            303
+          ]
+        ],
+        "equal_records": {
+          "per_half": 72,
+          "means": [
+            0.46913252430440755,
+            0.465732013129694
+          ],
+          "change": -0.003400511174713572,
+          "species_contribution": {
+            "sphenoeacus afer": -0.003829034783987652,
+            "promerops cafer": -0.0030303731077210394,
+            "ploceus velatus": -0.002986939177273724,
+            "tchagra tchagra": -0.0029655679737261523,
+            "nectarinia famosa": -0.00293056840053304,
+            "telophorus zeylonus": -0.0027637191143531806,
+            "vidua macroura": -0.0024113214337622914,
+            "cisticola subruficapilla": -0.002055611294806286,
+            "oenanthe familiaris": -0.0019397910065725738,
+            "cinnyris chalybeus": -0.0019340816725383898,
+            "saxicola torquatus": -0.0018836216378634522,
+            "cryptillas victorini": -0.0017981456880372584,
+            "emberiza capensis": -0.0014383511215764933,
+            "laniarius ferrugineus": -0.001393180654136623,
+            "campethera notata": -0.0012768240447026326,
+            "cinnyris afer": -0.001188022338794599,
+            "apalis thoracica": -0.0010692383011647803,
+            "andropadus importunus": -0.0008974479999419724,
+            "anthobaphes violacea": -0.0008601079494990738,
+            "pycnonotus capensis": -0.0008557688101254464,
+            "terpsiphone viridis": -0.0008072539403764899,
+            "prinia maculosa": -0.0007979403145664415,
+            "estrilda astrild": -0.0004960340709056391,
+            "chalcomitra amethystina": -0.00025969239704392964,
+            "rallus caerulescens": -0.00021857834134546115,
+            "crithagra leucoptera": -6.86890806276257e-05,
+            "emberiza tahapisi": -5.312104854836842e-05,
+            "chaetops frenatus": -4.2287277577859336e-05,
+            "melaniparus afer": -3.234698134572978e-05,
+            "tauraco corythaix": -2.5272318230769594e-05,
+            "anthoscopus minutus": 5.856132268732711e-06,
+            "sylvietta rufescens": 1.1540245637509834e-05,
+            "ortygospiza atricollis": 1.9675925925925925e-05,
+            "rhinopomastus cyanomelas": 2.0842379504993486e-05,
+            "struthio camelus": 2.2538744937966246e-05,
+            "chersomanes albofasciata": 2.9835972850678733e-05,
+            "stenostira scita": 4.747837244943575e-05,
+            "numida meleagris": 6.059485359130007e-05,
+            "pogonocichla stellata": 6.830635309549003e-05,
+            "cisticola fulvicapilla": 7.615332584492538e-05,
+            "pternistis afer": 8.524126748617723e-05,
+            "eremomela icteropygialis": 0.00010728854444981662,
+            "lagonosticta rubricata": 0.0001244712968839109,
+            "cinnyris fuscus": 0.00013881864905291254,
+            "chlorophoneus olivaceus": 0.0001419045075622999,
+            "sarothrura rufa": 0.00016923827628094245,
+            "batis pririt": 0.00017713129120036332,
+            "phragmacia substriata": 0.00020357132973908732,
+            "sarothrura elegans": 0.00030010790665580635,
+            "tricholaema leucomelas": 0.00038676797091073483,
+            "cisticola textrix": 0.0003900928483600488,
+            "muscicapa adusta": 0.00041484000983574987,
+            "batis capensis": 0.0005050807940018737,
+            "cisticola juncidis": 0.0007950416454330313,
+            "phylloscopus ruficapilla": 0.0008043664011610626,
+            "malcorus pectoralis": 0.0008841021407172781,
+            "cisticola tinniens": 0.0009035429833680226,
+            "bradypterus baboecala": 0.0009348202166421978,
+            "crithagra scotops": 0.0012507391340852063,
+            "phyllastrephus terrestris": 0.0014993204048918691,
+            "halcyon albiventris": 0.0016383948915877392,
+            "dryoscopus cubla": 0.001641470722955667,
+            "zapornia flavirostra": 0.0017435409139811362,
+            "acrocephalus gracilirostris": 0.001844961163846043,
+            "trochocercus cyanomelas": 0.002346055003631498,
+            "camaroptera brachyura": 0.002364948776609194,
+            "coccopygia melanotis": 0.0025883702571207075,
+            "bradypterus sylvaticus": 0.0031857681433509646,
+            "lybius torquatus": 0.00354973647081979,
+            "hedydipna collaris": 0.0037083587389258057,
+            "cossypha dichroa": 0.0037175060993166376
+          }
+        }
+      },
+      "same_pentads": {
+        "counts": [
+          [
+            [
+              2094,
+              43,
+              64
+            ],
+            [
+              4616,
+              61,
+              70
+            ],
+            [
+              2439,
+              43,
+              76
+            ],
+            [
+              4660,
+              37,
+              80
+            ]
+          ],
+          [
+            [
+              5241,
+              66,
+              79
+            ],
+            [
+              9164,
+              73,
+              75
+            ],
+            [
+              2701,
+              40,
+              82
+            ],
+            [
+              4263,
+              46,
+              82
+            ]
+          ]
+        ],
+        "jaccard": [
+          0.6861392832995267,
+          0.7384054506335166
+        ],
+        "visits": [
+          [
+            168,
+            380,
+            206,
+            373
+          ],
+          [
+            369,
+            621,
+            197,
+            278
+          ]
+        ],
+        "equal_records": {
+          "per_half": 72,
+          "means": [
+            0.4737112861021948,
+            0.484082332528927
+          ],
+          "change": 0.0103710464267322,
+          "species_contribution": {
+            "cisticola subruficapilla": -0.00386465727925758,
+            "nectarinia famosa": -0.00382004760887307,
+            "emberiza capensis": -0.0036019658707084207,
+            "sphenoeacus afer": -0.003404967459384784,
+            "telophorus zeylonus": -0.0032700110574340555,
+            "promerops cafer": -0.0027821641692957633,
+            "oenanthe familiaris": -0.0027665636419770628,
+            "ploceus velatus": -0.002564839599240023,
+            "saxicola torquatus": -0.00223321678234507,
+            "tchagra tchagra": -0.002000334448428467,
+            "anthobaphes violacea": -0.0014236975643534728,
+            "cryptillas victorini": -0.0013046654391140496,
+            "vidua macroura": -0.0013003151554182406,
+            "sylvietta rufescens": -0.0012957281428378463,
+            "estrilda astrild": -0.0011742424094746654,
+            "cinnyris chalybeus": -0.0010636212836570512,
+            "laniarius ferrugineus": -0.0008677016612181065,
+            "prinia maculosa": -0.0007521921409457098,
+            "andropadus importunus": -0.0006980654419665974,
+            "pycnonotus capensis": -0.0006856123403528328,
+            "apalis thoracica": -0.0003987931976452751,
+            "tricholaema leucomelas": -0.00034727040823210226,
+            "campethera notata": -0.0002690304935709992,
+            "cinnyris afer": -0.0002194425629666527,
+            "rallus caerulescens": -0.0001581869258923097,
+            "cisticola fulvicapilla": -0.00015580792295237432,
+            "stenostira scita": -0.00014510265013514665,
+            "chaetops frenatus": -0.00011743437230678768,
+            "struthio camelus": -6.070638569821136e-05,
+            "emberiza tahapisi": -1.0416666666666666e-05,
+            "crithagra leucoptera": -5.815179607196406e-06,
+            "chersomanes albofasciata": 9.615384615384616e-06,
+            "anthoscopus minutus": 9.795525329093232e-06,
+            "phragmacia substriata": 1.727224636242065e-05,
+            "cinnyris fuscus": 2.097902097902098e-05,
+            "ortygospiza atricollis": 2.2739018087855297e-05,
+            "lagonosticta rubricata": 3.0637254901960784e-05,
+            "cisticola lais": 6.30509150931418e-05,
+            "batis pririt": 6.400183205592176e-05,
+            "terpsiphone viridis": 0.00011571588022759275,
+            "pogonocichla stellata": 0.00017043190102546823,
+            "sarothrura elegans": 0.00020013213897073097,
+            "sarothrura rufa": 0.00020578916596255818,
+            "malcorus pectoralis": 0.0002370486878042748,
+            "numida meleagris": 0.0003144418665893893,
+            "cisticola textrix": 0.00032053358418512504,
+            "cisticola juncidis": 0.0006203432553229602,
+            "chalcomitra amethystina": 0.0007004233864851883,
+            "pternistis afer": 0.0009040159788360146,
+            "phylloscopus ruficapilla": 0.0009268899323492108,
+            "batis capensis": 0.0012307421137338077,
+            "tauraco corythaix": 0.0013466277179057771,
+            "chlorophoneus olivaceus": 0.0015172471627987513,
+            "cisticola tinniens": 0.0016028351503020093,
+            "acrocephalus gracilirostris": 0.0018642087487937898,
+            "dryoscopus cubla": 0.0018678605628541258,
+            "bradypterus baboecala": 0.001900085429213053,
+            "crithagra scotops": 0.0019824268491765397,
+            "phyllastrephus terrestris": 0.0020320259437168722,
+            "muscicapa adusta": 0.0021750973892373394,
+            "zapornia flavirostra": 0.0027649487675418614,
+            "halcyon albiventris": 0.002786111661627999,
+            "camaroptera brachyura": 0.00289874247200672,
+            "trochocercus cyanomelas": 0.0030172071517505714,
+            "bradypterus sylvaticus": 0.0033059301671065815,
+            "coccopygia melanotis": 0.003515336814460241,
+            "cossypha dichroa": 0.003895219024305488,
+            "hedydipna collaris": 0.0041575908892594856,
+            "lybius torquatus": 0.004319561697713566
+          }
+        }
+      },
+      "matched_site_quarter_visits": {
+        "counts": [
+          [
+            [
+              1260,
+              32,
+              59
+            ],
+            [
+              3078,
+              54,
+              66
+            ],
+            [
+              1394,
+              36,
+              63
+            ],
+            [
+              3654,
+              35,
+              75
+            ]
+          ],
+          [
+            [
+              2855,
+              55,
+              74
+            ],
+            [
+              6093,
+              58,
+              71
+            ],
+            [
+              2025,
+              31,
+              75
+            ],
+            [
+              3287,
+              39,
+              78
+            ]
+          ]
+        ],
+        "visits_per_half": [
+          92,
+          219,
+          99,
+          181
+        ],
+        "stratum_count": [
+          57,
+          119,
+          41,
+          66
+        ],
+        "means": [
+          0.7144994016081249,
+          0.7467472232451453
+        ],
+        "change": 0.03224782163702036
+      },
+      "pooled_observer_site_quarter": {
+        "n_pentads": [
+          110,
+          42
+        ],
+        "visits_per_year": [
+          383,
+          326
+        ],
+        "means": [
+          0.6938172705174674,
+          0.7476239032984106
+        ],
+        "change": 0.053806632780943116
+      }
+    },
+    "ZA_barkly": {
+      "coverage_2018_2025_both": [
+        [
+          60,
+          80,
+          17
+        ],
+        [
+          42,
+          19,
+          9
+        ]
+      ],
+      "all": {
+        "counts": [
+          [
+            [
+              590,
+              19,
+              53
+            ],
+            [
+              732,
+              21,
+              51
+            ],
+            [
+              188,
+              7,
+              37
+            ],
+            [
+              358,
+              8,
+              48
+            ]
+          ],
+          [
+            [
+              2318,
+              24,
+              55
+            ],
+            [
+              798,
+              21,
+              53
+            ],
+            [
+              80,
+              8,
+              28
+            ],
+            [
+              72,
+              6,
+              28
+            ]
+          ]
+        ],
+        "jaccard": [
+          0.5223958333333334,
+          0.3226645849596669
+        ],
+        "visits": [
+          [
+            51,
+            51,
+            33,
+            39
+          ],
+          [
+            192,
+            54,
+            13,
+            10
+          ]
+        ],
+        "equal_records": {
+          "per_half": 72,
+          "means": [
+            0.43196932496944307,
+            0.33234743444486986
+          ],
+          "change": -0.09962189052457321,
+          "species_contribution": {
+            "chersomanes albofasciata": -0.014940559439408753,
+            "stenostira scita": -0.014410472243978272,
+            "ortygospiza atricollis": -0.014151349658773767,
+            "trachyphonus vaillantii": -0.013657593270167844,
+            "myrmecocichla formicivora": -0.011490074304528322,
+            "tricholaema leucomelas": -0.009995704574795216,
+            "emberiza tahapisi": -0.007157335142744575,
+            "vidua macroura": -0.0063970471248851425,
+            "prinia flavicans": -0.006357949461275087,
+            "cisticola aridulus": -0.004904327479906037,
+            "plocepasser mahali": -0.004662713137446309,
+            "saxicola torquatus": -0.0043323884923601435,
+            "zosterops pallidus": -0.0041982569093561755,
+            "cisticola textrix": -0.0037933611473749906,
+            "jynx ruficollis": -0.0026435229496948403,
+            "sylvietta rufescens": -0.0026148193955929894,
+            "certhilauda semitorquata": -0.0020413465159587205,
+            "oenanthe familiaris": -0.0019758886094218015,
+            "acrocephalus gracilirostris": -0.0014675518477986194,
+            "batis pririt": -0.0014331133635802325,
+            "pycnonotus nigricans": -0.0013915151039860338,
+            "numida meleagris": -0.001200795801015684,
+            "telophorus zeylonus": -0.0011798689447375286,
+            "laniarius ferrugineus": -0.0011340348003152857,
+            "struthio camelus": -0.0009662581478841988,
+            "emberiza capensis": -0.0003552345889504035,
+            "terpsiphone viridis": -0.0003471678645775387,
+            "ploceus velatus": 8.411726127620246e-07,
+            "nectarinia famosa": 0.0002531779848452096,
+            "euplectes progne": 0.0008024369290646507,
+            "lamprotornis nitens": 0.0008466807650927778,
+            "emarginata sinuata": 0.0011057107247126924,
+            "cisticola fulvicapilla": 0.0023774400220655987,
+            "cisticola tinniens": 0.0029953384982009004,
+            "prinia maculosa": 0.0033174481785223043,
+            "cisticola ayresii": 0.003398410202911736,
+            "melaniparus afer": 0.00400624895329403,
+            "estrilda astrild": 0.004074792827776965,
+            "cisticola juncidis": 0.006976363080448395,
+            "anthus crenatus": 0.009423470456393464
+          }
+        }
+      },
+      "same_pentads": {
+        "counts": [
+          [
+            [
+              220,
+              14,
+              46
+            ],
+            [
+              277,
+              13,
+              45
+            ],
+            [
+              101,
+              6,
+              25
+            ],
+            [
+              27,
+              4,
+              16
+            ]
+          ],
+          [
+            [
+              351,
+              15,
+              48
+            ],
+            [
+              253,
+              14,
+              46
+            ],
+            [
+              48,
+              5,
+              21
+            ],
+            [
+              27,
+              2,
+              22
+            ]
+          ]
+        ],
+        "jaccard": [
+          0.30572998430141285,
+          null
+        ],
+        "visits": [
+          [
+            21,
+            18,
+            17,
+            6
+          ],
+          [
+            27,
+            16,
+            8,
+            3
+          ]
+        ]
+      },
+      "matched_site_quarter_visits": {
+        "counts": [
+          [
+            [
+              164,
+              11,
+              46
+            ],
+            [
+              99,
+              8,
+              33
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              169,
+              9,
+              45
+            ],
+            [
+              106,
+              5,
+              40
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "visits_per_half": [
+          12,
+          5,
+          0,
+          0
+        ],
+        "stratum_count": [
+          11,
+          5,
+          0,
+          0
+        ],
+        "means": null,
+        "change": null
+      },
+      "pooled_observer_site_quarter": {
+        "n_pentads": [
+          9,
+          0
+        ],
+        "visits_per_year": [
+          21,
+          0
+        ],
+        "means": null,
+        "change": null
+      }
+    },
+    "ZA_bellville": {
+      "coverage_2018_2025_both": [
+        [
+          38,
+          44,
+          36
+        ],
+        [
+          202,
+          236,
+          141
+        ]
+      ],
+      "all": {
+        "counts": [
+          [
+            [
+              3213,
+              68,
+              42
+            ],
+            [
+              2207,
+              59,
+              41
+            ],
+            [
+              2689,
+              72,
+              57
+            ],
+            [
+              3217,
+              71,
+              53
+            ]
+          ],
+          [
+            [
+              3609,
+              60,
+              44
+            ],
+            [
+              3484,
+              61,
+              45
+            ],
+            [
+              4170,
+              73,
+              62
+            ],
+            [
+              5596,
+              87,
+              62
+            ]
+          ]
+        ],
+        "jaccard": [
+          0.6637931034482759,
+          0.6773313492063492
+        ],
+        "visits": [
+          [
+            318,
+            254,
+            279,
+            348
+          ],
+          [
+            325,
+            350,
+            387,
+            522
+          ]
+        ],
+        "equal_records": {
+          "per_half": 72,
+          "means": [
+            0.5747214293605322,
+            0.5706328765357879
+          ],
+          "change": -0.004088552824744296,
+          "species_contribution": {
+            "struthio camelus": -0.003962230449880221,
+            "vidua macroura": -0.0027291627845412647,
+            "bradypterus baboecala": -0.0027204289839565503,
+            "cisticola tinniens": -0.0021138615264291037,
+            "telophorus zeylonus": -0.0019663445627189475,
+            "cinnyris chalybeus": -0.0019612403217593995,
+            "pycnonotus capensis": -0.0019095715638384298,
+            "estrilda astrild": -0.0018831511471151428,
+            "zapornia flavirostra": -0.0018821143896290847,
+            "numida meleagris": -0.001805632488885764,
+            "prinia maculosa": -0.0017019567622486077,
+            "saxicola torquatus": -0.0014995408680204578,
+            "emberiza capensis": -0.0013868864681207136,
+            "apalis thoracica": -0.0013596636574001468,
+            "sylvietta rufescens": -0.0013480701698836003,
+            "ploceus velatus": -0.0011289404633785004,
+            "acrocephalus gracilirostris": -0.0009977069841810983,
+            "anthobaphes violacea": -0.0009105130478129956,
+            "muscicapa adusta": -0.0006821637851286374,
+            "cisticola subruficapilla": -0.0004022378950915071,
+            "calendulauda albescens": -0.00024990704237027765,
+            "batis capensis": -0.00018653097325752608,
+            "crithagra scotops": -5.460828475534358e-05,
+            "sarothrura affinis": 1.3157894736842106e-05,
+            "melaniparus afer": 1.700543113459368e-05,
+            "sarothrura elegans": 2.6084010840108402e-05,
+            "emarginata sinuata": 3.917140825035562e-05,
+            "myrmecocichla formicivora": 9.447661178292455e-05,
+            "sarothrura rufa": 0.00015370921888917244,
+            "laniarius ferrugineus": 0.00030786227417151064,
+            "spheniscus demersus": 0.00035503121072855235,
+            "anthoscopus minutus": 0.0003552210838239306,
+            "rallus caerulescens": 0.00041556876520960554,
+            "nectarinia famosa": 0.0005515436491942065,
+            "promerops cafer": 0.0006947602742131396,
+            "sphenoeacus afer": 0.0008279584641647833,
+            "cisticola juncidis": 0.001263807302002022,
+            "coccopygia melanotis": 0.001286301154317662,
+            "andropadus importunus": 0.002244063938839864,
+            "terpsiphone viridis": 0.002288336032292123,
+            "cisticola textrix": 0.0029399526532937746,
+            "cisticola fulvicapilla": 0.003024140028045525,
+            "oenanthe familiaris": 0.0032774617405380924,
+            "tricholaema leucomelas": 0.004424068190500913,
+            "chalcomitra amethystina": 0.00615423045868983
+          }
+        }
+      },
+      "same_pentads": {
+        "counts": [
+          [
+            [
+              3211,
+              68,
+              42
+            ],
+            [
+              2199,
+              58,
+              41
+            ],
+            [
+              2352,
+              64,
+              56
+            ],
+            [
+              2802,
+              69,
+              53
+            ]
+          ],
+          [
+            [
+              3565,
+              60,
+              44
+            ],
+            [
+              3402,
+              61,
+              45
+            ],
+            [
+              3259,
+              66,
+              58
+            ],
+            [
+              4553,
+              83,
+              58
+            ]
+          ]
+        ],
+        "jaccard": [
+          0.6698427102238355,
+          0.6668429402432575
+        ],
+        "visits": [
+          [
+            317,
+            252,
+            237,
+            301
+          ],
+          [
+            320,
+            341,
+            307,
+            434
+          ]
+        ],
+        "equal_records": {
+          "per_half": 72,
+          "means": [
+            0.575420757064645,
+            0.580032772219569
+          ],
+          "change": 0.004612015154923932,
+          "species_contribution": {
+            "struthio camelus": -0.00608255496178493,
+            "vidua macroura": -0.002342702790007377,
+            "sylvietta rufescens": -0.0021515650412448845,
+            "cisticola tinniens": -0.0018871603155461174,
+            "estrilda astrild": -0.0018647402516305622,
+            "ploceus velatus": -0.0016100578129286626,
+            "emberiza capensis": -0.0014767313070338107,
+            "telophorus zeylonus": -0.0014440953895877393,
+            "pycnonotus capensis": -0.0014135188133395668,
+            "bradypterus baboecala": -0.0013855406779633337,
+            "prinia maculosa": -0.001338618215226958,
+            "numida meleagris": -0.0013009084629033603,
+            "cinnyris chalybeus": -0.0012908255788014204,
+            "saxicola torquatus": -0.0008340821249793888,
+            "zapornia flavirostra": -0.0008279337849143203,
+            "apalis thoracica": -0.0007427709256165632,
+            "muscicapa adusta": -0.0006943512444169689,
+            "anthobaphes violacea": -0.0004760524874444845,
+            "calendulauda albescens": -0.00037136816539967455,
+            "cisticola juncidis": -0.00022028011432516977,
+            "acrocephalus gracilirostris": -0.00013914835023802027,
+            "crithagra scotops": -6.858718766613503e-05,
+            "melaniparus afer": -3.1152872290643345e-06,
+            "emarginata sinuata": 2.77992277992278e-05,
+            "sarothrura affinis": 4.166666666666667e-05,
+            "sarothrura elegans": 4.2925278219395865e-05,
+            "anthoscopus minutus": 4.984660940543293e-05,
+            "sarothrura rufa": 8.010708076497552e-05,
+            "cisticola subruficapilla": 0.00012159271699785448,
+            "rallus caerulescens": 0.00031097264264150356,
+            "batis capensis": 0.0004969549208813871,
+            "spheniscus demersus": 0.0006663863246647775,
+            "laniarius ferrugineus": 0.0009439084321054839,
+            "nectarinia famosa": 0.0013891296933494332,
+            "coccopygia melanotis": 0.0014445885254409073,
+            "promerops cafer": 0.0019090328983417373,
+            "sphenoeacus afer": 0.002000983768039261,
+            "cisticola textrix": 0.0024825646132785924,
+            "andropadus importunus": 0.0024832101342090523,
+            "terpsiphone viridis": 0.0026426893894334674,
+            "cisticola fulvicapilla": 0.0030725245604204085,
+            "oenanthe familiaris": 0.0033150736913980256,
+            "tricholaema leucomelas": 0.004552698685424942,
+            "chalcomitra amethystina": 0.006504068585670779
+          }
+        }
+      },
+      "matched_site_quarter_visits": {
+        "counts": [
+          [
+            [
+              2936,
+              66,
+              41
+            ],
+            [
+              1970,
+              53,
+              41
+            ],
+            [
+              1411,
+              51,
+              51
+            ],
+            [
+              1880,
+              57,
+              49
+            ]
+          ],
+          [
+            [
+              3175,
+              55,
+              43
+            ],
+            [
+              2506,
+              57,
+              44
+            ],
+            [
+              1579,
+              46,
+              53
+            ],
+            [
+              2424,
+              60,
+              53
+            ]
+          ]
+        ],
+        "visits_per_half": [
+          193,
+          166,
+          104,
+          139
+        ],
+        "stratum_count": [
+          61,
+          51,
+          67,
+          90
+        ],
+        "means": [
+          0.6511632393113452,
+          0.6815639761008303
+        ],
+        "change": 0.030400736789485107
+      },
+      "pooled_observer_site_quarter": {
+        "n_pentads": [
+          33,
+          97
+        ],
+        "visits_per_year": [
+          403,
+          310
+        ],
+        "means": [
+          0.6522881355932263,
+          0.677244206080681
+        ],
+        "change": 0.024956070487454667
+      }
+    }
+  },
+  "local": {
+    "focal": {
+      "pentads": [
+        {
+          "pentad": [
+            275,
+            -409
+          ],
+          "visits": [
+            14,
+            22
+          ],
+          "matched_months": [
+            2,
+            4,
+            6,
+            7,
+            8,
+            11
+          ],
+          "low_species_per_visit": [
+            13.511111111111111,
+            12.541666666666666
+          ],
+          "delta": -0.969444444444445
+        }
+      ],
+      "eligible": 1,
+      "change": -0.969444444444445
+    },
+    "background": {
+      "pentads": [
+        {
+          "pentad": [
+            274,
+            -410
+          ],
+          "visits": [
+            0,
+            0
+          ],
+          "matched_months": []
+        },
+        {
+          "pentad": [
+            274,
+            -408
+          ],
+          "visits": [
+            1,
+            1
+          ],
+          "matched_months": []
+        },
+        {
+          "pentad": [
+            275,
+            -410
+          ],
+          "visits": [
+            0,
+            2
+          ],
+          "matched_months": []
+        },
+        {
+          "pentad": [
+            275,
+            -408
+          ],
+          "visits": [
+            5,
+            3
+          ],
+          "matched_months": [
+            10
+          ],
+          "low_species_per_visit": [
+            15,
+            6
+          ],
+          "delta": -9
+        },
+        {
+          "pentad": [
+            276,
+            -410
+          ],
+          "visits": [
+            0,
+            0
+          ],
+          "matched_months": []
+        },
+        {
+          "pentad": [
+            276,
+            -409
+          ],
+          "visits": [
+            71,
+            76
+          ],
+          "matched_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "low_species_per_visit": [
+            10.47900432900433,
+            10.684704184704184
+          ],
+          "delta": 0.20569985569985505
+        },
+        {
+          "pentad": [
+            276,
+            -408
+          ],
+          "visits": [
+            1,
+            5
+          ],
+          "matched_months": []
+        }
+      ],
+      "eligible": 2,
+      "change": -4.3971500721500725
+    },
+    "same_month_pairs": [
+      {
+        "focal": [
+          275,
+          -409
+        ],
+        "neighbour": [
+          276,
+          -409
+        ],
+        "months": [
+          2,
+          4,
+          6,
+          7,
+          8,
+          11
+        ],
+        "richness_changes": [
+          -0.969444444444445,
+          -2.561111111111112
+        ],
+        "difference": 1.5916666666666668,
+        "counts": [
+          [
+            [
+              77,
+              4,
+              27
+            ],
+            [
+              101,
+              3,
+              31
+            ],
+            [
+              59,
+              2,
+              26
+            ],
+            [
+              305,
+              6,
+              38
+            ]
+          ],
+          [
+            [
+              74,
+              3,
+              32
+            ],
+            [
+              151,
+              7,
+              33
+            ],
+            [
+              63,
+              5,
+              28
+            ],
+            [
+              270,
+              8,
+              39
+            ]
+          ]
+        ],
+        "jaccard": [
+          null,
+          0.5709401709401709
+        ]
+      }
+    ]
+  }
+}

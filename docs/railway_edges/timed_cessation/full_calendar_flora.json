@@ -1,0 +1,482 @@
+{
+  "ES": {
+    "stop": {
+      "pre": {
+        "species": [
+          784,
+          440
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              439,
+              218
+            ],
+            "supported": true,
+            "mean": -0.611721504737365
+          },
+          "woody_fraction": {
+            "known": [
+              684,
+              383
+            ],
+            "supported": true,
+            "mean": 0.2836429084024247
+          }
+        }
+      },
+      "early": {
+        "species": [
+          1313,
+          1076
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              720,
+              544
+            ],
+            "supported": true,
+            "mean": -0.6619150172434504
+          },
+          "woody_fraction": {
+            "known": [
+              1110,
+              893
+            ],
+            "supported": true,
+            "mean": 0.23406273014335724
+          }
+        }
+      },
+      "late": {
+        "species": [
+          1588,
+          1410
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              871,
+              705
+            ],
+            "supported": true,
+            "mean": -0.6746374077441394
+          },
+          "woody_fraction": {
+            "known": [
+              1350,
+              1164
+            ],
+            "supported": true,
+            "mean": 0.21556319205803742
+          }
+        }
+      }
+    },
+    "live": {
+      "pre": {
+        "species": [
+          938,
+          330
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              468,
+              148
+            ],
+            "supported": true,
+            "mean": -0.675011786565701
+          },
+          "woody_fraction": {
+            "known": [
+              770,
+              291
+            ],
+            "supported": true,
+            "mean": 0.24619761681617353
+          }
+        }
+      },
+      "early": {
+        "species": [
+          1176,
+          809
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              546,
+              408
+            ],
+            "supported": true,
+            "mean": -0.6664615765901278
+          },
+          "woody_fraction": {
+            "known": [
+              959,
+              684
+            ],
+            "supported": true,
+            "mean": 0.2093341626572514
+          }
+        }
+      },
+      "late": {
+        "species": [
+          1388,
+          1015
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              643,
+              504
+            ],
+            "supported": true,
+            "mean": -0.6971075982871546
+          },
+          "woody_fraction": {
+            "known": [
+              1130,
+              849
+            ],
+            "supported": true,
+            "mean": 0.1976062415960474
+          }
+        }
+      }
+    },
+    "change_difference": {
+      "early": {
+        "scaled_height_nonwoody": -0.0587437224816586,
+        "woody_fraction": -0.012716724100145321
+      },
+      "late": {
+        "scaled_height_nonwoody": -0.040820091285320825,
+        "woody_fraction": -0.01948834112426112
+      }
+    }
+  },
+  "JP": {
+    "stop": {
+      "pre": {
+        "species": [
+          29,
+          109
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              12,
+              40
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              25,
+              90
+            ],
+            "supported": true,
+            "mean": 0.24000000000000002
+          }
+        }
+      },
+      "early": {
+        "species": [
+          137,
+          156
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              58,
+              73
+            ],
+            "supported": true,
+            "mean": -0.4674554866739398
+          },
+          "woody_fraction": {
+            "known": [
+              125,
+              134
+            ],
+            "supported": true,
+            "mean": 0.29805970149253735
+          }
+        }
+      },
+      "late": {
+        "species": [
+          138,
+          206
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              56,
+              78
+            ],
+            "supported": true,
+            "mean": -0.6161927734692954
+          },
+          "woody_fraction": {
+            "known": [
+              119,
+              168
+            ],
+            "supported": true,
+            "mean": 0.20500700280112044
+          }
+        }
+      }
+    },
+    "live": {
+      "pre": {
+        "species": [
+          10,
+          34
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              4,
+              11
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              10,
+              28
+            ],
+            "supported": false,
+            "mean": null
+          }
+        }
+      },
+      "early": {
+        "species": [
+          6,
+          31
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              3,
+              10
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              6,
+              26
+            ],
+            "supported": false,
+            "mean": null
+          }
+        }
+      },
+      "late": {
+        "species": [
+          34,
+          157
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              21,
+              84
+            ],
+            "supported": true,
+            "mean": -0.4963835638655004
+          },
+          "woody_fraction": {
+            "known": [
+              30,
+              134
+            ],
+            "supported": true,
+            "mean": 0.1781094527363184
+          }
+        }
+      }
+    },
+    "change_difference": {
+      "early": {
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      },
+      "late": {
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      }
+    }
+  },
+  "SK": {
+    "stop": {
+      "pre": {
+        "species": [
+          9,
+          76
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              3,
+              10
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              6,
+              61
+            ],
+            "supported": false,
+            "mean": null
+          }
+        }
+      },
+      "early": {
+        "species": [
+          265,
+          191
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              71,
+              44
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              221,
+              159
+            ],
+            "supported": true,
+            "mean": 0.30103304021173055
+          }
+        }
+      },
+      "late": {
+        "species": [
+          154,
+          245
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              33,
+              47
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              131,
+              192
+            ],
+            "supported": true,
+            "mean": 0.2761410623409669
+          }
+        }
+      }
+    },
+    "live": {
+      "pre": {
+        "species": [
+          61,
+          147
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              12,
+              33
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              50,
+              122
+            ],
+            "supported": true,
+            "mean": 0.36344262295081964
+          }
+        }
+      },
+      "early": {
+        "species": [
+          426,
+          831
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              97,
+              170
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              353,
+              638
+            ],
+            "supported": true,
+            "mean": 0.31607049295336875
+          }
+        }
+      },
+      "late": {
+        "species": [
+          662,
+          800
+        ],
+        "traits": {
+          "scaled_height_nonwoody": {
+            "known": [
+              126,
+              154
+            ],
+            "supported": false,
+            "mean": null
+          },
+          "woody_fraction": {
+            "known": [
+              530,
+              602
+            ],
+            "supported": true,
+            "mean": 0.28424434275684823
+          }
+        }
+      }
+    },
+    "change_difference": {
+      "early": {
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      },
+      "late": {
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      }
+    }
+  }
+}
