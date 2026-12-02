@@ -1,0 +1,148 @@
+name: Three-label landscape-scale trait association
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/analyze_global_three_label_landscape.py
+      - .github/workflows/tetsu-three-label-landscape.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: tetsu-three-label-landscape
+  cancel-in-progress: false
+jobs:
+  landscape:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/checkout@v4
+        with:
+          ref: be89fd8e817d980b9f296f5662409e18f676b53b
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pyarrow>=18,<25' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'netCDF4>=1.6,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'fiona>=1.10,<2' 'requests>=2.31,<3'
+      - run: PYTHONPATH=frozen-helpers/scripts python scripts/analyze_global_three_label_landscape.py --self-test
+      - name: Authenticate prior aggregated outcomes and mapped status
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/rs/{status,traits,size}
+          gh api repos/${{ github.repository }}/actions/artifacts/14995719075/zip > source/rs/status.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15103925895/zip > source/rs/traits.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15160319611/zip > source/rs/size.zip
+          echo '7338892461cac193d17460cdefd905de007c63384d49d16ce832c55f3631c3c0  source/rs/status.zip' | sha256sum -c -
+          echo '7598beebb387c7e8abd0bbd5ad70892d9f7a5c2a9e5a215262d047c2c2dcb80b  source/rs/traits.zip' | sha256sum -c -
+          echo '3bb482b61aca1ba3b44089c58cd00e5bd47c66f82d15db67a61148a53d390341  source/rs/size.zip' | sha256sum -c -
+          unzip -j source/rs/status.zip -d source/rs/status
+          unzip -j source/rs/traits.zip -d source/rs/traits
+          unzip -j source/rs/size.zip -d source/rs/size
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/geometry
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v369-original-world-plant-2025-coarse-100km-200km-gridded-richness-and-effort
+          run-id: 45375453375
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/plants
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v370-original-fullworld-normal-rail-100km-200km-grid-exposure
+          run-id: 45373985228
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v376b-JRC-GHSL-2020-global-builtup-100km-200km-real-source
+          run-id: 45382671629
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/built
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v380a-EarthEnv-original-global-tree-consensus-macro-grid
+          run-id: 45394188340
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/tree
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v381a-original-GRIP4-global-road-density-grid
+          run-id: 45394776556
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/road
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v391-original-JRC-GHS-POP2020-global-coarse-counts
+          run-id: 45425219960
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/pop
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-four-taxa-2025-grid-counts
+          run-id: 45560367041
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/taxa
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-ESA-CCI-woody-AGB-coarse
+          run-id: 45600821930
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/agb
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-observer-split-beta
+          run-id: 45568727573
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/split
+      - name: Frozen land units and climate
+        run: |
+          set -euo pipefail
+          mkdir -p source/rs/land
+          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_map_units.geojson' -o source/rs/land/ne.geojson
+          curl -LfsS --retry 5 --retry-all-errors --connect-timeout 30 --max-time 780 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip' -o source/rs/land/wc2.1_10m_bio.zip
+      - name: Exact old-grid replay and three-label composition analysis
+        run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/analyze_global_three_label_landscape.py \
+            --rail-dir source/rs/geometry \
+            --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json \
+            --status source/rs/status/world_rail_km_by_status_100km_200km.json \
+            --traits source/rs/traits/disturbance_trait_cells.json \
+            --size source/rs/size/verified_plant_size_cells.json \
+            --taxa source/rs/taxa/four_taxa_counts.json \
+            --split source/rs/split/observer_split_beta.json \
+            --agb source/rs/agb/ESA_CCI_woody_AGB_2020_2024.json \
+            --plant source/rs/plants/v369_original_fullworld_2025_plant_100km_200km_grid_counts.json \
+            --rail source/rs/rail/v370_original_fullworld_railkm_100km_200km_grid_counts.json \
+            --built source/rs/built/v376b_JRC_GHSL2020_real_world_builtup_m2_100km_200km.json \
+            --tree source/rs/tree/v380a_original_global_EarthEnv_tree_consensus_100km_200km.json \
+            --road source/rs/road/v381a_original_GRIP4_global_road_density_100km_200km.json \
+            --population source/rs/pop/v391_original_global_GHS_POP2020_100km_200km.json \
+            --ne source/rs/land/ne.geojson --climate source/rs/land/wc2.1_10m_bio.zip \
+            --out results/railstatus/global_three_label_landscape.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-three-label-landscape
+          path: results/railstatus/global_three_label_landscape.json
+          if-no-files-found: error
