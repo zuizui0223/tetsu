@@ -1,4 +1,6 @@
-# Supplementary material for “Do birds follow railways?”
+# Supplementary material for “Bird wing shape and regional assemblage similarity across active and inactive railway landscapes”
+
+The main manuscript is HWI-centred within an operational-status and habitat-history framework. This supplement retains local movements, plant traits, butterfly comparisons and post-closure evidence, including nonconfirmation and limited common support. The previous graphical abstract and legacy composite figure are archival, not current main figures.
 
 ## Road crossings in the plant–bird sample
 

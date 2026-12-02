@@ -1,5 +1,7 @@
 # Manuscript scope freeze | 2026-12-02 JST
 
+> **Superseded for manuscript framing and figure order** by [HWI_INTEGRATED_SCOPE_20261202.md](HWI_INTEGRATED_SCOPE_20261202.md) after the author requested continuation of the integrated option. The numeric audit and limitations below remain valid; this file preserves the earlier decision.
+
 **Working decision for the single Landscape Ecology manuscript — writing and verification only.** Restore the 20:01 JST framing, preserved at [688fa4e](https://github.com/zuizui0223/tetsu/commit/688fa4e7f0523fde766cd604c28d37b2292ee609). This is the agreed working scope for preparation, not a declaration of author approval to submit. The existing GPS-centred draft and all data/code remain in history. Do not pivot the title or add hypothesis tests without an explicit author decision.
 
 ## Title and central question

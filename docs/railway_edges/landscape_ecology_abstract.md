@@ -1,13 +1,13 @@
-# Do birds follow railways? Wing shape, regional species sharing and flight paths along active and former lines
+# Bird wing shape and regional assemblage similarity across active and inactive railway landscapes
 
-**Context.** Railways can provide a route along an opening and a gap to cross. A former line can retain both features after trains stop.
+**Context.** Linear infrastructure can influence which species occur in neighbouring landscapes through movement and habitat associations. Railway footprints may persist after service ceases.
 
-**Objectives.** We asked whether railway status distinguishes species sharing by birds with different wing shapes. We then examined two explanations for shared species across landscapes by testing movement along tracks and similarities in habitat.
+**Objectives.** We tested whether regional bird species sharing differs with mapped railway status and wing shape, then examined movement and floristic similarity as alternative, nonexclusive explanations.
 
-**Methods.** We compared bird assemblages across 537 neighbouring pairs of 200-km cells on six continents. We matched individual GPS flights to tracks and parallel reference lines, compared active and former lines, and tested plant composition against rail connectivity in independent bird surveys.
+**Methods.** We compared observer-separated assemblages across 537 adjacent 200-km grid boundaries on six continents using the hand-wing index (HWI). We assessed independent breeding-bird counts, existing GPS comparisons with parallel reference lines, and predictions based on floristic similarity versus connected railway length. Plant stature and a Polish post-closure chronosequence characterized complementary dimensions of railway habitat.
 
-**Results.** The active–inactive contrast in species sharing was greater for round-winged than for pointed-winged birds. Across the same US reaches and seasons, GPS segments indicated crossings of mapped tracks in about half of assessable encounters for both black and turkey vultures. Black vultures sometimes followed tracks, but an excess of sustained flights over nearby references was uncertain. In Belgium, the same seven herring gulls showed no clear difference in alignment between an active line and a long-closed line. In North American breeding surveys, plant composition predicted round-winged bird sharing better than connected rail length.
+**Results.** The active-minus-inactive Jaccard coefficient contrast was greater in low- than high-HWI birds (+0.0294, approximate 95% interval 0.0116–0.0471), primarily in the balanced species-composition component. The relative contrast was directionally consistent but uncertain in independent counts, and smaller in a historical habitat/migration-standardized sample. Two tracked vulture species had similar inferred crossing proportions; evidence of preferential sustained along-track movement was inconclusive. In North American counts, the floristic model had 19.8% lower region-held-out mean squared error than the connected-length model. Active railway length was associated with shorter-statured plant assemblages relative to inactive length. Mature woody plants occurred on five of five older former-track plots adjoining forest alone and zero of four adjoining grassland alone.
 
-**Conclusions.** Wing shape distinguished regional patterns of species sharing, but the local tracks gave limited support for preferential flight along railways. Tracking round-winged species across known interruptions would help distinguish the influence of train traffic from use of the habitat that remains.
+**Conclusions.** Wing shape distinguished railway-associated regional assemblage patterns, but these patterns do not establish movement along tracks or a causal role of vegetation. Persistent and changing railway habitats provide a landscape context for testing both explanations.
 
-**Keywords** Bird movement, hand-wing index, landscape connectivity, railways, species turnover, telemetry
+**Keywords** Hand-wing index, landscape connectivity, railway status, species composition, floristic similarity, telemetry
