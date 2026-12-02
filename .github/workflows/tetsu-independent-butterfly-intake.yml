@@ -1,0 +1,23 @@
+name: Independent structured butterfly data intake
+on:
+  push:
+    branches: [research/tetsu-common-functional-panel-20261201]
+    paths:
+      - '.github/workflows/tetsu-independent-butterfly-intake.yml'
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq antiword
+      - run: python -u scripts/audit_independent_butterfly_intake.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-independent-butterfly-intake
+          path: results/independent_butterfly_intake.json
+          if-no-files-found: error
