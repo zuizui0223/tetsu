@@ -1,0 +1,96 @@
+name: UKBMS independent road and land-cover adjustment support
+on:
+  push:
+    branches: [research/tetsu-common-functional-panel-20261201]
+    paths:
+      - '.github/workflows/tetsu-ukbms-landscape-adjustment.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  road:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'fiona>=1.10,<2' 'pyarrow>=18,<25' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2'
+      - name: Verify exact rail support archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/rail_ref
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15592399723/zip > source/rail_ref.zip
+          echo 'e7dc9d0b3ff7fbdb9b566f4716e2d708b7c010b555c0a8f6c594f4b17d5ef052  source/rail_ref.zip' | sha256sum --check
+          unzip -q source/rail_ref.zip -d source/rail_ref
+      - run: python -u scripts/audit_ukbms_landscape_adjustment.py roads --reference source/rail_ref/ukbms_rail_geometry.json --out results/ukbms_roads.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-ukbms-roads
+          path: results/ukbms_roads.json
+          if-no-files-found: error
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'fiona>=1.10,<2' 'pyarrow>=18,<25' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2'
+      - name: Verify exact rail support archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/rail_ref
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15592399723/zip > source/rail_ref.zip
+          echo 'e7dc9d0b3ff7fbdb9b566f4716e2d708b7c010b555c0a8f6c594f4b17d5ef052  source/rail_ref.zip' | sha256sum --check
+          unzip -q source/rail_ref.zip -d source/rail_ref
+      - uses: actions/checkout@v4
+        with:
+          ref: b26d1fe834d0e8a92129385e565f38ae2d4b7101
+          path: edge-source
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - run: python -u scripts/audit_ukbms_landscape_adjustment.py cover --reference source/rail_ref/ukbms_rail_geometry.json --edge-scripts edge-source/scripts --helper-scripts frozen-helpers/scripts --out results/ukbms_landcover.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-ukbms-landcover
+          path: results/ukbms_landcover.json
+          if-no-files-found: error
+  join:
+    needs: [road, cover]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'fiona>=1.10,<2' 'pyarrow>=18,<25' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2'
+      - name: Verify exact rail support archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/rail_ref
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15592399723/zip > source/rail_ref.zip
+          echo 'e7dc9d0b3ff7fbdb9b566f4716e2d708b7c010b555c0a8f6c594f4b17d5ef052  source/rail_ref.zip' | sha256sum --check
+          unzip -q source/rail_ref.zip -d source/rail_ref
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-ukbms-roads
+          path: source/roads
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-ukbms-landcover
+          path: source/cover
+      - run: python -u scripts/audit_ukbms_landscape_adjustment.py join --reference source/rail_ref/ukbms_rail_geometry.json --roads source/roads/ukbms_roads.json --cover source/cover/ukbms_landcover.json --out results/ukbms_landscape_adjustment.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-ukbms-landscape-adjustment
+          path: results/ukbms_landscape_adjustment.json
+          if-no-files-found: error
