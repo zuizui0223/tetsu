@@ -1,0 +1,7 @@
+# UKBMS 2023–2024 support and geometry serialization correction (2026-12-02)
+
+Run 46861260466 successfully audited raw sources and selected 900 sites/82 blocks (England 857, Scotland 25, Wales 18). All 60 species codes unique by name; 37 exact edge-affinity known species. 1,393 excess duplicate keys across all years, 1,343 identical, 50 conflicting; 44 conflicting recent shared site-years, 40 excluded sites after pre-existing geographic/route gates. 184,100 raw -2 records, 109,928 zero rows. 3,752 joined sites -> 3,636 GB -> 3,632 grid precision <=100m -> 3,081 route length and section gate -> 900 both-year positive index/multispecies/coverage gate. No country mismatches among recent joined rows. Source CSV and document members now pinned to verified hashes.
+
+The geometry computation reached final JSON output but failed on a NumPy int64 (run 46861260466, job 143390857854). No geometry support results were printed or archived; do not infer success. Convert NumPy integer counts to native Python and accept NumPy scalar serialization, no modification to support gates or spatial calculations. Retry using exact CSV member hashes rather than mutable ZIP wrappers. No biological model fitted. Main unchanged.
+
+Contains UK Butterfly Monitoring Scheme (UKBMS) data © copyright and database right Butterfly Conservation, the UK Centre for Ecology & Hydrology, British Trust for Ornithology, and the Joint Nature Conservation Committee.

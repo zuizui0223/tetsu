@@ -16,7 +16,7 @@ META={
 }
 def norm(s):return " ".join(s.strip().lower().split())
 def write(p,z):
-    p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(z,allow_nan=False))
+    p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(z,allow_nan=False,default=lambda x:x.item() if isinstance(x,np.generic) else (_ for _ in ()).throw(TypeError(type(x).__name__))))
 def source(label,path):
     uid=intake.IDS[label];p=Path(path)/(label+".zip")
     receipt=intake.get("https://data-package.ceh.ac.uk/data/"+uid+".zip",p)
@@ -29,7 +29,10 @@ def source(label,path):
     if rr.fieldnames!=m["cols"]:raise ValueError("source columns drift")
     rows=list(rr)
     if len(rows)!=m["rows"] or any(None in r or any(v is None for v in r.values()) for r in rows):raise ValueError("source census drift")
-    return rows,dict(receipt,csv_sha256=hashlib.sha256(raw).hexdigest(),doc_sha256=m["doc_sha"],rows=len(rows))
+    member_sha=hashlib.sha256(raw).hexdigest()
+    expected={"locations":"1e3d7abb5a094c6a2d194038f7476034d78a514511dfef789088d24f0ede8ffd","indices":"fbfc45b590b10178cc084aa5017f63933b49dabdddbf3ee31db737f5b813d823"}[label]
+    if member_sha!=expected:raise ValueError("CSV member changed after exact audit")
+    return rows,dict(receipt,csv_sha256=member_sha,doc_sha256=m["doc_sha"],rows=len(rows))
 def optional_number(x):
     if norm(x) in ("","na","nan","null"):return None
     v=float(x);return v if math.isfinite(v) else None
@@ -155,7 +158,7 @@ def support(rows):
         return "both" if a and b else "active_only" if a else "inactive_only" if b else "neither"
     out={"sites":len(rows),"blocks":len(groups),"within_block_sites":len(kept),"within_block_blocks":len(use),"by_radius":{}}
     for R in map(str,RADII):
-        var={c:sum(np.ptp([r["rail_km"][R][c] for r in v])>1e-8 for v in use.values()) for c in CATS}
+        var={c:sum(bool(np.ptp([r["rail_km"][R][c] for r in v])>1e-8) for v in use.values()) for c in CATS}
         raw={c:sum(r["rail_km"][R][c]>0 for r in rows) for c in CATS}
         classes=collections.Counter(cls(r,R) for r in kept)
         paired=sum({"active_only","inactive_only"}<={cls(r,R) for r in v} for v in use.values())
