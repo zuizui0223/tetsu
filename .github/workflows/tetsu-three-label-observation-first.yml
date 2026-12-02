@@ -1,0 +1,65 @@
+name: Three-label observation-first corridor support
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/audit_global_three_label_observation_first.py
+      - .github/workflows/tetsu-three-label-observation-first.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: tetsu-three-label-observation-first
+  cancel-in-progress: false
+jobs:
+  support-only:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/checkout@v4
+        with:
+          ref: be89fd8e817d980b9f296f5662409e18f676b53b
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2' 'fiona>=1.10,<2' 'requests>=2.31,<3'
+      - run: PYTHONPATH=frozen-helpers/scripts python scripts/audit_global_three_label_observation_first.py --self-test
+      - name: Authenticate original geometry
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source/rs
+          gh api repos/${{ github.repository }}/actions/artifacts/15500080375/zip > source/rs/geometry.zip
+          echo 'd996b1095e751575360abbc50e80071852073dde8faaa884eef4a8e73a46f428  source/rs/geometry.zip' | sha256sum -c -
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-disturbance-trait-cells
+          run-id: 45789605316
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/trait_cells
+      - run: PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_global_three_label_observation_first.py --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --geometry source/rs/geometry.zip --reference source/rs/trait_cells/disturbance_trait_cells.json --out results/railstatus/global_three_label_observation_first.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-three-label-observation-first
+          path: results/railstatus/global_three_label_observation_first.json
+          if-no-files-found: error
