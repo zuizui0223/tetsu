@@ -41,20 +41,28 @@ def precision(s):
 def select(loc,idx,known):
     sites={int(r["Site_Number"]):r for r in loc}
     if len(sites)!=6082:raise ValueError("site key drift")
-    ind=set();spec={};keyset=set();annual=collections.defaultdict(dict);neg=collections.Counter();zero=0;country_mismatch=0
+    ind=set();spec={};keyset={};annual=collections.defaultdict(dict);neg=collections.Counter();zero=0;country_mismatch=0
+    duplicate=collections.Counter();conflicts=set();bad_names=set()
     for r in idx:
         s=int(r["SITE_CODE"]);y=int(r["YEAR"]);t=int(r["SPECIES_CODE"]);v=float(r["SITE_INDEX"]);name=norm(r["SPECIES"])
         ind.add(s)
-        if (s,y,t) in keyset:raise ValueError("duplicate site species year")
-        keyset.add((s,y,t))
-        if t in spec and spec[t]!=name:raise ValueError("species code drift")
-        spec[t]=name
+        if t in spec and spec[t]!=name:bad_names.add(t)
+        spec.setdefault(t,name)
+        key=(s,y,t);payload=(norm(r["COUNTRY"]),name,v)
+        if key in keyset:
+            duplicate["extra_rows"]+=1
+            if keyset[key]==payload:duplicate["identical_rows"]+=1
+            else:
+                duplicate["conflicting_rows"]+=1;conflicts.add((s,y))
+            continue
+        keyset[key]=payload
         if v<0:neg[str(v)]+=1
         if v==0:zero+=1
         if s not in sites or y not in YEARS:continue
         if norm(sites[s]["Country"])!=norm(r["COUNTRY"]):country_mismatch+=1;continue
         annual[s,y][name]=v
     common=set(sites)&ind
+    if bad_names:raise ValueError("species code name conflict; no outcome fit")
     if len(ind)!=4910 or len(common)!=3752 or len(spec)!=60:raise ValueError("prior audited overlap drift")
     stages=collections.Counter();survey=collections.Counter();countries=collections.Counter();prec=collections.Counter()
     out=[]
@@ -71,6 +79,8 @@ def select(loc,idx,known):
         L=optional_number(r["Length"]);nsec=optional_number(r["N_sections"])
         if L is None or not 60<=L<=4000 or nsec is None or nsec<2:continue
         stages["known_length_60_to_4000_and_sections_ge2"]+=1
+        if any((s,y) in conflicts for y in YEARS):
+            stages["excluded_conflicting_recent_site_year"]+=1;continue
         counts={}
         for y in YEARS:
             q=annual.get((s,y),{});valid={k for k,v in q.items() if v>0};recorded={k for k,v in q.items() if v>0 or v==-2}
@@ -81,7 +91,7 @@ def select(loc,idx,known):
         if not (0<=x<=700000 and 0<=y<=1300000):raise ValueError("unexpected GB coordinate")
         out.append({"ordinal":ordinal,"country":c,"block":[int(x//BLOCK),int(y//BLOCK)],"x":x,"y":y,"length_m":L,"sections":int(nsec),"precision_m":p,"counts":counts})
     qa={"site_location_n":len(sites),"index_sites_n":len(ind),"shared_sites":len(common),"unlocated_index_sites":len(ind-common),"species_codes":len(spec),
-        "species_names_exact_trait_known":sum(v in known for v in spec.values()),"negative_codes":dict(neg),"zero_rows":zero,"recent_shared_country_mismatch_rows":country_mismatch,
+        "species_names_exact_trait_known":sum(v in known for v in spec.values()),"duplicate_key_audit":dict(duplicate),"conflicting_site_years_all":len(conflicts),"conflicting_recent_shared_site_years":sum(s in common and y in YEARS for s,y in conflicts),"species_codes_with_name_conflicts":len(bad_names),"negative_codes":dict(neg),"zero_rows":zero,"recent_shared_country_mismatch_rows":country_mismatch,
         "shared_by_survey_type":dict(survey),"shared_by_country":dict(countries),"shared_by_grid_precision_m":dict(prec),"stages":dict(stages),
         "selected_sites":len(out),"selected_blocks":len({tuple(r["block"]) for r in out}),"selected_by_country":dict(collections.Counter(r["country"] for r in out))}
     return out,qa

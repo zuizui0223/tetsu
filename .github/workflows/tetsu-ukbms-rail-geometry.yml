@@ -46,7 +46,7 @@ jobs:
           run-id: 45556359068
           github-token: ${{ github.token }}
           path: source/rs/status
-      - name: Verify UKBMS sources and compute mapped rail buffer lengths
+      - name: Audit duplicate site-year-species keys and compute mapped rail buffers
         run: |
           python -u scripts/audit_ukbms_rail_geometry.py \
             --edge-scripts edge-source/scripts --helper-scripts frozen-helpers/scripts \

@@ -1,0 +1,3 @@
+# Duplicate key handling (2026-12-02)
+
+Run 46861028033 stopped before geometry or trait outcome fitting because the assumed unique (site,year,species-code) key was not unique. Preserve that failure. Audit all duplicate rows by full normalized country/scientific name/index payload. Identical rows counted once; conflicting payloads flag the entire site-year and exclude a site if either fixed recent year is affected. Report all conflicts and recent shared conflicts. Taxon code with changing scientific name is a separate stop gate. No changes to years, geography, trait coverage, exposure radii or outcome support criteria. This is a source-integrity repair prior to outcome estimates, not an alternative analysis to improve significance.
