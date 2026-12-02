@@ -8,14 +8,14 @@ This supersedes the earlier framing in [MANUSCRIPT_SCOPE_FREEZE_20261202.md](MAN
 
 ## Four main figures, in order
 1. [HWI status contrast, partition and sensitivity](hwi_integrated_fig1.svg), replacing the former mixed grass-height/openness composite.
-2. [Local GPS examples and individual contrasts](sustained_flights.png); paired gull and dated interruption figures remain supplementary.
+2. [Local GPS examples and individual contrasts](hwi_integrated_fig2.svg); paired gull and dated interruption figures remain supplementary.
 3. [Floristic association and comparative held-out prediction](hwi_integrated_fig3.svg), explicitly including French STOC and historical European atlas limits.
 4. [Vegetation context across scales](hwi_integrated_fig4.svg), landscape stature and Polish woody occurrence, neither a before/after trajectory nor a mechanistic model.
 
-[Figure source-value ledger](hwi_integrated_figure_values.csv) records displayed values and source files; all biological estimates are existing outputs. SVGs are vector draft figures, not verified publisher-ready production files. No new statistical fitting. Preserve the original GPS manuscript and prior operation-centred version in git history.
+[Figure source-value ledger](hwi_integrated_figure_values.csv) records displayed values and source files; all biological estimates are existing outputs. All four figures now have vector sources, with Figure 2 redrawn from the existing GPS-relative coordinates and archived contrasts. Final production export/inspection remains a separate gate. No new biological estimands or sample changes; replays verify existing models. Preserve the original GPS manuscript and prior operation-centred version in git history.
 
 ## Remaining checks before submission
-- Formula and Baselga reference recovered; baseline partition and group coefficients reproduced from archived inputs in run 46893606336 (15 checks, including intervals and annual covariance). Original partition-specific executable, raw occurrence rescan and biomass-adjusted replay are not covered. Retain exploratory status, not independent biological replication. See [readiness audit](HWI_SUBMISSION_READINESS_20261202.md).
+- Formula and Baselga reference recovered; baseline and biomass-adjusted partition and group coefficients reproduced from archived inputs in run 46894805458 (15 checks per model, including intervals and annual covariance). Original partition-specific executable and raw occurrence rescan are not covered; historical 396-boundary standardization was not replayed. Retain exploratory status, not independent biological replication. See [readiness audit](HWI_SUBMISSION_READINESS_20261202.md).
 - Verify figure legibility and journal export format, captions and supplemental numbering; the older graphical abstract is archival.
 - Confirm bibliographic metadata, data/code availability, licensing and archives; author affiliations, lab review and explicit submission approval remain open.
 - No new road-only comparison, GPS study or scope expansion without author direction.

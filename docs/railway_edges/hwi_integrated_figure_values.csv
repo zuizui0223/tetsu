@@ -31,3 +31,7 @@
 "4","B","over10 all","0.6428571428571429","","","poland_woody_recovery.json; 9/14"
 "4","B","over10 forest only","1","","","poland_woody_recovery.json; 5/5"
 "4","B","over10 grassland only","0","","","poland_woody_recovery.json; 0/4"
+"2","C","Black vulture: near line (percentage points)","5.7169289763053195","-1.2625949354464978","13.89214547601776","sustained_flights_us.json"
+"2","C","Black vulture: one side (percentage points)","1.131205939511174","-0.5096726190476191","3.6788670744858996","sustained_flights_us.json"
+"2","C","Turkey vulture: near line (percentage points)","1.251483798303896","-1.268910170861224","4.02428910532942","sustained_flights_us.json"
+"2","C","Turkey vulture: one side (percentage points)","0.7403408758216616","-0.36482069517783805","2.71857461298397","sustained_flights_us.json"
