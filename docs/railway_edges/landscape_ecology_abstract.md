@@ -1,13 +1,13 @@
-# Plant stature, bird species sharing and the persistence of railway habitats after service interruption
+# What changes when trains stop and tracks remain? Plant and bird assemblages in railway landscapes
 
-**Context.** Commercial traffic can stop while the railway opening and its management persist. These events may affect species assemblages at different times.
+**Context.** Train service can end decades before an embankment disappears. Former railways offer a natural experiment in how a landscape responds when traffic ceases but a linear habitat persists.
 
-**Objectives.** We asked which birds and plants distinguish landscapes with active and inactive railways, and which vegetation features persist after service ends.
+**Objectives.** We asked how plant stature and bird species sharing vary with railway status. We also examined which features of the surrounding vegetation correspond to regional bird assemblages and to woody establishment on disused tracks.
 
-**Methods.** We compared bird species sharing across 537 adjacent pairs of 200-km cells on six continents and nonwoody plant stature across 369 cells. We related these patterns to dated interruptions, mapped changes in land cover and 41 equal-area vegetation plots on Polish railways.
+**Methods.** We compared plant records and bird assemblages across 200-km landscapes, including 537 neighbouring pairs on six continents for birds. We tested predictions against independent breeding-bird surveys and examined vegetation plots on Polish railways with known closure histories.
 
-**Results.** The active–inactive contrast in species sharing was greater for round-winged than for pointed-winged birds (difference in Jaccard coefficients +0.0294). The association with species-average stature was more negative for active railway length (coefficient difference −0.0160). On average, 89.8% of pre-existing track-to-flank cover contrasts persisted five years after mapped end dates across 15 boundaries. In Poland, mature woody plants occurred in 0/11 active plots, 4/16 closed for under ten years and 9/14 closed for longer. In the oldest group they occurred in all five plots adjoining forest alone and none of four adjoining grassland alone. Three documented interruptions in Japan and Spain showed no common first-year decline in round-winged bird sharing.
+**Results.** The difference in species sharing between active and inactive railway crossings was greater for round-winged than for pointed-winged birds. Active railway length was more strongly associated with short-statured plant assemblages than either inactive railway length or road length. Neighbouring landscapes with similar floras also shared more bird and butterfly species. Floristic similarity predicted round-winged bird sharing better than connected rail length in North America and reconstructed the historical European atlas more accurately. On Polish tracks closed for over a decade, mature woody plants occurred in all five plots adjoining forest alone and none of four adjoining grassland alone.
 
-**Conclusions.** Railway status distinguishes regional assemblages. Physical habitat contrasts can persist after mapped closure, and woody establishment varies with neighbouring vegetation. The timing of local plant turnover relative to service loss and canopy closure remains unresolved.
+**Conclusions.** Railway status distinguished regional assemblages, while neighbouring habitat distinguished which older tracks supported woody vegetation. Closure histories can help separate responses to the loss of traffic from succession on the land it occupied.
 
-**Keywords** Beta diversity, bird movement, landscape connectivity, plant stature, railways, succession
+**Keywords** Bird assemblages, landscape history, plant stature, railways, species turnover, succession
