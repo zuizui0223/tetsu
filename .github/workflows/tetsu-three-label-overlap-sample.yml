@@ -1,0 +1,49 @@
+name: Global three-label overlap probability sample geometry
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/audit_global_three_label_overlap_sample.py
+      - .github/workflows/tetsu-three-label-overlap-sample.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry-only:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/checkout@v4
+        with:
+          ref: be89fd8e817d980b9f296f5662409e18f676b53b
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2' 'fiona>=1.10,<2' 'requests>=2.31,<3'
+      - run: PYTHONPATH=frozen-helpers/scripts python scripts/audit_global_three_label_overlap_sample.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+          merge-multiple: true
+      - run: PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_global_three_label_overlap_sample.py --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --out results/railstatus/global_three_label_overlap_geometry.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-three-label-overlap-geometry
+          path: results/railstatus/global_three_label_overlap_geometry.json
+          if-no-files-found: error

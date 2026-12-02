@@ -1,0 +1,32 @@
+name: "SNCF railway structural-state geometry gate"
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/audit_sncF_structure_support.py
+      - scripts/audit_europe_closure_sources.py
+      - .github/workflows/tetsu-sncf-structure-support.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  geometry-only:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5' 'openpyxl>=3.1,<4' 'shapely>=2,<3' 'pyproj>=3.6,<4'
+      - run: python scripts/audit_sncF_structure_support.py --self-test
+      - run: python -u scripts/audit_sncF_structure_support.py --out results/railstatus/sncf_structure_support.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-sncf-structure-support
+          path: results/railstatus/sncf_structure_support.json
+          if-no-files-found: error

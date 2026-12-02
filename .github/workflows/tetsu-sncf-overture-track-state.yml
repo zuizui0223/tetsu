@@ -1,0 +1,49 @@
+name: "SNCF versus global Overture track state calibration"
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/audit_sncf_overture_track_state.py
+      - .github/workflows/tetsu-sncf-overture-track-state.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  calibration:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5' 'openpyxl>=3.1,<4' 'numpy>=1.26,<3' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2'
+      - run: PYTHONPATH=frozen-helpers/scripts python scripts/audit_sncf_overture_track_state.py --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+          merge-multiple: true
+      - run: PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_sncf_overture_track_state.py --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --out results/railstatus/sncf_overture_track_state.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-sncf-overture-track-state
+          path: results/railstatus/sncf_overture_track_state.json
+          if-no-files-found: error

@@ -1,0 +1,31 @@
+name: "European dated closure source intake"
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/audit_europe_closure_sources.py
+      - .github/workflows/tetsu-europe-closure-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-only:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5' 'openpyxl>=3.1,<4'
+      - run: python scripts/audit_europe_closure_sources.py --self-test
+      - run: python -u scripts/audit_europe_closure_sources.py --out results/railstatus/europe_closure_source_intake.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-europe-closure-source-intake
+          path: results/railstatus/europe_closure_source_intake.json
+          if-no-files-found: error

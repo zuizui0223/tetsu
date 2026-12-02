@@ -1,0 +1,64 @@
+name: "US dated railway biological support ceiling"
+on:
+  pull_request:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/audit_stb_dated_biotic_support.py
+      - .github/workflows/tetsu-stb-dated-biotic-support.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  calendar-and-support:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'pyshp==2.3.1' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2'
+      - name: Source-only calendar ceiling (no observations)
+        id: calendar
+        run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_stb_dated_biotic_support.py --self-test
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_stb_dated_biotic_support.py --source-only --out results/railstatus/dated_biotic_calendar.json
+          echo "proceed=$(jq -r '.candidate_abandoned_total >= 25' results/railstatus/dated_biotic_calendar.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-dated-biotic-calendar
+          path: results/railstatus/dated_biotic_calendar.json
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        if: steps.calendar.outputs.proceed == 'true'
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        if: steps.calendar.outputs.proceed == 'true'
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail
+          merge-multiple: true
+      - name: Geometry and optimistic observation support ceiling
+        if: steps.calendar.outputs.proceed == 'true'
+        run: PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_stb_dated_biotic_support.py --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --out results/railstatus/dated_biotic_support_ceiling.json
+      - uses: actions/upload-artifact@v4
+        if: steps.calendar.outputs.proceed == 'true'
+        with:
+          name: tetsu-dated-biotic-support-ceiling
+          path: results/railstatus/dated_biotic_support_ceiling.json
+          if-no-files-found: error
