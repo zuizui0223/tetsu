@@ -1,0 +1,35 @@
+{
+  "docket": "AB512X;AB880X",
+  "legal_completion_year": 2006,
+  "commercial_embargo": "2004-06",
+  "operational_source": "https://www.stb.gov/wp-content/uploads/Transcript-2005-02-23-g-1.pdf",
+  "later_track_use_source": "https://amcrr.org/amchistory",
+  "plot_source": "https://api.vegbank.org/plot-observations/ob.136926",
+  "plot_date": "2006-05-01",
+  "plot_area_m2": 10.0,
+  "published_point_to_line_m": 66.7,
+  "location_accuracy": null,
+  "recorded_herb_layer_height": null,
+  "taxon_entries": 21,
+  "author_binomials": 19,
+  "gbif_all_datasets": {
+    "2002,2003": {
+      "present_bbox": 0,
+      "near": 0,
+      "near_coordinate_pairs": 0,
+      "background": 0
+    },
+    "2005,2006": {
+      "present_bbox": 7,
+      "near": 0,
+      "near_coordinate_pairs": 0,
+      "background": 0
+    },
+    "2007,2008": {
+      "present_bbox": 26,
+      "near": 24,
+      "near_coordinate_pairs": 2,
+      "background": 0
+    }
+  }
+}
