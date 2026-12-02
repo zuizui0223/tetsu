@@ -1,0 +1,52 @@
+name: UKBMS independent edge affinity model
+on:
+  push:
+    branches: [research/tetsu-edge-recovery-audit-20261201]
+    paths:
+      - 'scripts/analyze_ukbms_independent_edge_model.py'
+      - '.github/workflows/tetsu-ukbms-independent-edge-model.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 2a7c5120de94828520ae6e33dfff0148806ddcec
+          path: ukbms-source
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2' 'fiona>=1.10,<2' 'requests>=2.31,<3'
+      - name: Authenticate frozen geometry and both contextual measurements
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15592399723/zip > source/geometry.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15599748318/zip > source/primary.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15599248100/zip > source/alternative.zip
+          echo 'e7dc9d0b3ff7fbdb9b566f4716e2d708b7c010b555c0a8f6c594f4b17d5ef052  source/geometry.zip' | sha256sum -c -
+          echo '5eca4942a9f19177a7450cfbc583ffaa3df02a7762cf26c02e73c9a45c6facda  source/primary.zip' | sha256sum -c -
+          echo '043dcabfce1d8d92c52f72d117af1682fc5dc0c34a4edb63be247510eebb14a5  source/alternative.zip' | sha256sum -c -
+      - run: |
+          PYTHONPATH=ukbms-source/scripts:frozen-helpers/scripts python -u scripts/analyze_ukbms_independent_edge_model.py \
+            --geometry source/geometry.zip --primary source/primary.zip --alternative source/alternative.zip \
+            --out results/ukbms_independent_edge_model.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-ukbms-independent-edge-model
+          path: results/ukbms_independent_edge_model.json
+          if-no-files-found: error
