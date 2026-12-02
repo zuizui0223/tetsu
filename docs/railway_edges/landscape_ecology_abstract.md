@@ -1,13 +1,13 @@
-# What changes when trains stop and tracks remain? Plant and bird assemblages in railway landscapes
+# Do birds follow railways? Wing shape, regional species sharing and flight paths along active and former lines
 
-**Context.** Train service can end decades before an embankment disappears. Former railways offer a natural experiment in how a landscape responds when traffic ceases but a linear habitat persists.
+**Context.** Railways can provide a route along an opening and a gap to cross. A former line can retain both features after trains stop.
 
-**Objectives.** We asked how plant stature and bird species sharing vary with railway status. We also examined which features of the surrounding vegetation correspond to regional bird assemblages and to woody establishment on disused tracks.
+**Objectives.** We asked whether railway status distinguishes species sharing by birds with different wing shapes. We then examined two explanations for shared species across landscapes by testing movement along tracks and similarities in habitat.
 
-**Methods.** We compared plant records and bird assemblages across 200-km landscapes, including 537 neighbouring pairs on six continents for birds. We tested predictions against independent breeding-bird surveys and examined vegetation plots on Polish railways with known closure histories.
+**Methods.** We compared bird assemblages across 537 neighbouring pairs of 200-km cells on six continents. We matched individual GPS flights to tracks and parallel reference lines, compared active and former lines, and tested plant composition against rail connectivity in independent bird surveys.
 
-**Results.** The difference in species sharing between active and inactive railway crossings was greater for round-winged than for pointed-winged birds. Active railway length was more strongly associated with short-statured plant assemblages than either inactive railway length or road length. Neighbouring landscapes with similar floras also shared more bird and butterfly species. Floristic similarity predicted round-winged bird sharing better than connected rail length in North America and reconstructed the historical European atlas more accurately. On Polish tracks closed for over a decade, mature woody plants occurred in all five plots adjoining forest alone and none of four adjoining grassland alone.
+**Results.** The active–inactive contrast in species sharing was greater for round-winged than for pointed-winged birds. Across the same US reaches and seasons, GPS segments indicated crossings of mapped tracks in about half of assessable encounters for both black and turkey vultures. Black vultures sometimes followed tracks, but an excess of sustained flights over nearby references was uncertain. In Belgium, the same seven herring gulls showed no clear difference in alignment between an active line and a long-closed line. In North American breeding surveys, plant composition predicted round-winged bird sharing better than connected rail length.
 
-**Conclusions.** Railway status distinguished regional assemblages, while neighbouring habitat distinguished which older tracks supported woody vegetation. Closure histories can help separate responses to the loss of traffic from succession on the land it occupied.
+**Conclusions.** Wing shape distinguished regional patterns of species sharing, but the local tracks gave limited support for preferential flight along railways. Tracking round-winged species across known interruptions would help distinguish the influence of train traffic from use of the habitat that remains.
 
-**Keywords** Bird assemblages, landscape history, plant stature, railways, species turnover, succession
+**Keywords** Bird movement, hand-wing index, landscape connectivity, railways, species turnover, telemetry

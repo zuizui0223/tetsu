@@ -1,4 +1,4 @@
-# Supplementary material for “What changes when trains stop and tracks remain?”
+# Supplementary material for “Do birds follow railways?”
 
 ## Road crossings in the plant–bird sample
 
@@ -32,10 +32,6 @@ At one Polish forest railway, low-HWI birds accounted for 54.7% of detections at
 
 Across matched US approaches, three consecutive fixes met the sustained-movement rule in 45 real-line encounters for black vultures and 56 for turkey vultures. Giving equal weight to individuals after matching quarters and reaches yielded real-minus-reference differences of +5.7 percentage points (−1.3 to +13.9; eight birds) and +1.3 points (−1.3 to +4.0; seven birds), respectively. Inspection of the paths showed that oblique crossings could satisfy the original rule. Requiring all three fixes on the same side with both legs aligned reduced the black-vulture difference to +1.13 points (−0.51 to +3.68). The Belgian gull fixes supplied no individual-quarter with comparable sequences at both operational and former lines. [Observed paths and denominators](sustained_flights_ja.md)
 
-![Two actual black-vulture tracks in relative coordinates and real-minus-reference contrasts for both species](sustained_flights.png)
-
-**Figure S1.** Three measured fixes near different US railway segments illustrate a flight on one side and an oblique crossing. Lines between fixes are interpolated. The interval plot uses all matched encounters and weights individuals equally.
-
 In coastal Belgium, a former rail alignment remained open as a walking and cycling route decades after service ceased. Eleven of 14 herring gulls showed greater directional alignment with the former line than with its nearby references. For the seven birds observed at both active and former lines and their respective references in the same quarters, the active-minus-former alignment difference was +0.137 (−0.215 to +0.478). [Gull fixes, operational history and land cover](tracked_movements_ja.md)
 
 ## Food plants, bird diet and larval observations
@@ -45,6 +41,28 @@ In coastal Belgium, a former rail alignment remained open as a walking and cycli
 **Food plants and low-HWI birds.** In North America, 4,170 vegetation plots, 19 boundaries and four regions supplied diet-linked comparisons for eight birds and 58 plant genera. An interquartile increase in the index of shared food genera corresponded to a 1.32 percentage-point increase in joint bird detection (−1.77 to +4.41). Reassigning food lists within diet guilds often yielded associations as large (one-sided permutation probability 0.475). All eight birds had records of feeding on lepidopteran larvae. Of 30 diet entries, 24 lacked family identification and six identified moths. A separate garden observation documented a Northern Cardinal feeding on black swallowtail caterpillars. The cardinal and butterfly larvae were also independently recorded in the same three 200-km cells each year, although feeding at railway sites remains unmeasured. In Spain, five documented fruit-feeding links joined three of the 13 baseline low-HWI bird species to three plant species. Each cell recorded the same subset of those three plants before service interruption and 1–2 and 3–4 years later. These records identify potential food plants; fruit crop size and caterpillar abundance on the railways were unmeasured. [Food plants and larval diets](bird_food_ja.md)
 
 **Larval prey following service interruption.** We identified 591 April–July lepidopteran larval records across the 200-km cells encompassing three interrupted railways and their active comparators. In the Cuenca–Utiel landscape the butterfly share of larval records was 31.6% before interruption, 31.8% in years 1–2 and 44.8% in years 3–4. Corresponding shares in the comparator landscape were 57.1%, 42.2% and 58.8%. The early relative change arose predominantly from a decline in the comparator. Both Japanese events lacked adequate baseline records. A *Zerynthia rumina* larva was documented feeding on *Aristolochia paucinervis* 89 km from the focal active alignment in the Iberian comparator cells. Only one lepidopteran larval record qualified within 500 m of the six alignments. Local observations did not establish caterpillar provisioning or changes in prey density following service interruption. [Larval records, host associations and bird observations](timed_cessation/host_larva_ja.md)
+
+## Regional plant stature and local woody establishment
+
+**Plant stature in railway landscapes.** Across 369 cells, the slope for active versus inactive railway length differed by −0.0160 (−0.0268 to −0.0053) for the mean stature of recorded nonwoody species. The analogous active railway versus road difference was −0.0353 (−0.0557 to −0.0150). The road contrast persisted after adjustment for woody biomass (−0.0354, −0.0558 to −0.0150) and in the 227 cells shared with the bird and butterfly analyses (−0.0243, −0.0387 to −0.0099). In 2025 the road contrast was smaller and less precise (−0.0197, −0.0460 to +0.0066). Independent sPlotOpen surveys agreed in direction with the road comparison, with a wider interval (−0.0185, −0.0441 to +0.0072, 179 cells). [Species traits, units and survey comparisons](plant_evidence_ja.md)
+
+Across 206 boundaries, a 0.150 increase in floristic Jaccard similarity, the observed interquartile range, corresponded to a +0.0662 increase in low-HWI bird similarity (95% interval +0.0282 to +0.1043). The association was positive in high-HWI birds too (+0.0325, +0.0070 to +0.0580). The group difference was uncertain. Similarity in mean nonwoody stature added little once plant composition was included (+0.0024, −0.0110 to +0.0158 for low-HWI birds). In 193 boundaries, the same interquartile difference in floristic similarity corresponded to higher butterfly similarity (+0.0642, +0.0347 to +0.0937). After conditioning on plant composition, the butterfly association with low-HWI birds was small (+0.0037, −0.0405 to +0.0479), and adding butterflies did not improve same-year prediction in held-out regions. [Plant and bird coefficients](plant_bird_bridge_ja.md) · [Butterfly coefficients](plant_bird_butterfly_ja.md)
+
+In northeastern Poland, Galera and colleagues surveyed 41 track plots of 120 m² in 2007–2008. We joined the sites where they recorded mature trees or shrubs to the individual closure years and neighbouring vegetation in their Table 1. We retained all sampled plots in the denominator and calculated the age classes from the survey and closure years. Each plot contributed to one class. The comparison describes sites with different closure histories surveyed during the same period. [Original field records](https://apcz.umk.pl/EQ/article/download/v10090-012-0003-5/2369/8684) · [Plot-level reconstruction](poland_woody_recovery.json)
+
+We used annual land cover at fixed transects to examine a different aspect of succession. At dated changes in railway maps, we followed transects where the central 30-m cell initially differed from two matching flanks 150 m away. We calculated the proportion retaining all three cover classes, weighting transects by represented length within boundaries and boundaries equally. In US legal abandonment dockets, we estimated both how much the cover composition of each area changed over five years and how quickly track and background cover distributions converged. Legal completion can follow the end of train service. [Transect definitions](global_200km_edge_persistence_ja.md) · [US cover estimates](us_rail_recovery_windows.json) · [Operating dates and survey coverage](timed_cessation/historical_plots_ja.md)
+
+Mature woody plants occurred most often on the oldest Polish tracks (Table S1). Among plots closed for more than ten years, all five bordered exclusively by forest had mature trees or shrubs, and none of the four bordered exclusively by grassland did. The remaining five older plots had other surroundings. Using the age classes printed in the original paper instead of calculating them from individual closure years assigned two sites differently and retained the same ordering (0/11, 2/14, 11/16). [Source and classification check](operation_and_plant_recovery_ja.md)
+
+**Table S1.** Polish track plots with mature trees or shrubs, by closure history and surrounding vegetation. The first row includes every plot. The two habitat rows are subsets, and other or mixed surroundings account for the remaining plots. Each plot covered 120 m².
+
+| Surrounding vegetation | Active | Closed <10 years | Closed >10 years |
+|---|---:|---:|---:|
+| All plots | 0/11 | 4/16 | 9/14 |
+| Forest alone | 0/1 | 3/7 | 5/5 |
+| Grassland alone | 0/2 | 1/5 | 0/4 |
+
+A contrast between the railway and its surroundings could persist in mapped cover after a line’s mapped end date. Across 15 boundaries with an initial centre-to-flank difference, the mean proportion of transects retaining all three cover classes five years later was 89.8%. In 89 US legal abandonment dockets, the five-year amount of compositional change along the line exceeded that of its surroundings by 1.87 points before abandonment and 0.67 afterwards. That excess shrank by 1.20 percentage points (95% interval for the change −2.401 to −0.004). The estimated increase in the rate at which track and surrounding cover compositions converged was only +0.08 points per five years (−0.77 to +0.92 on the total-variation × 100 scale). A reduction in the difference in turnover therefore gives little evidence for faster convergence. [Dated-map contrasts](global_200km_edge_persistence_ja.md) · [US turnover and convergence estimates](us_rail_recovery_windows.json)
 
 ## Vegetation and bird records around documented interruptions
 
@@ -58,13 +76,12 @@ In Spain, the interrupted-minus-active change in mean stature of species recorde
 
 ![Mature woody plants in Polish track plots and species-average stature before and after interruption in Spain](plant_cessation.png)
 
-**Figure S2.** Left, counts from equal-area track plots grouped by operational status and individual closure year. Right, mean stature of nonwoody species recorded across two 200-km cells per Spanish route group. Each panel retains its own observational unit.
+**Figure S1.** Left, counts from equal-area track plots grouped by operational status and individual closure year. Right, mean stature of nonwoody species recorded across two 200-km cells per Spanish route group. Each panel retains its own observational unit.
 
 Along South Africa’s George–Knysna line, which lost service in 2006, woody regrowth followed a 2017 fire on part of the corridor. The longest continuously reclassified strip was about 1.5 km. With site and season matched, the change in regional low-HWI species sharing was close to the active comparator. Fire, landscape differences and the lack of a common pre-interruption survey limit interpretation. The Belgian former line provides a different post-closure history in which an open path was maintained. [South African sites and survey coverage](canopy_world/README.md) · [Belgian line history](tracked_movements_ja.md)
 
 ## Additional sources
 
-- Holland AE, Byrne ME, Bryan AL, DeVault TL, Rhodes OE, Beasley JC (2017). Fine-scale assessment of home ranges and activity patterns for resident black vultures (Coragyps atratus) and turkey vultures (Cathartes aura). *PLOS ONE* 12, e0179819. [Publisher record](https://doi.org/10.1371/journal.pone.0179819)
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M (2019). Does railway noise affect forest birds during the winter?. *European Journal of Forest Research* 138, 907-915. [Publisher record](https://doi.org/10.1007/s10342-019-01212-3)
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Bohatkiewicz J (2015). Do Birds Avoid Railroads as Has Been Found for Roads?. *Environmental Management* 56, 643-652. [Publisher record](https://doi.org/10.1007/s00267-015-0528-7)
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Dawidowicz Ł (2020). Do railway lines affect the distribution of woodland birds during autumn?. *PLOS ONE* 15, e0231301. [Publisher record](https://doi.org/10.1371/journal.pone.0231301)
