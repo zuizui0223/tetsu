@@ -24,13 +24,27 @@ def get(url,p,cap=CAP):
     except urllib.error.HTTPError as e:return {"status":"http_"+str(e.code),"url":url}
     except (urllib.error.URLError,TimeoutError,ValueError) as e:return {"status":type(e).__name__,"url":url}
 def norm(s):return re.sub(r"[^a-z0-9]","",s.lower())
+def detect_encoding(z,n):
+    import codecs
+    for enc in ("utf-8-sig","cp1252"):
+        dec=codecs.getincrementaldecoder(enc)(errors="strict")
+        try:
+            with z.open(n) as f:
+                while True:
+                    b=f.read(1024*1024)
+                    if not b:break
+                    dec.decode(b)
+            dec.decode(b"",final=True)
+            return enc
+        except UnicodeDecodeError:
+            continue
+    raise UnicodeError("CSV is neither strict UTF-8 nor Windows-1252")
+
 def csv_audit(z,n):
     with z.open(n) as f:
         sample=f.read(65536)
-    enc="utf-8-sig"
-    try:sample.decode(enc)
-    except UnicodeDecodeError:enc="cp1252"
-    txt=sample.decode(enc)
+    enc=detect_encoding(z,n)
+    txt=sample.decode(enc,errors='ignore')
     try:dia=csv.Sniffer().sniff(txt,delimiters=",;\t")
     except csv.Error:dia=csv.excel
     with z.open(n) as f:
@@ -53,7 +67,7 @@ def csv_audit(z,n):
                 if k in selected and bounded[k]:
                     selected[k].add(v)
                     if len(selected[k])>50000:bounded[k]=False;selected[k].clear()
-    return {"member":n,"rows":rows,"malformed":bad,"columns":cols,"nonmissing":dict(counts),
+    return {"member":n,"encoding":enc,"rows":rows,"malformed":bad,"columns":cols,"nonmissing":dict(counts),
             "numeric_ranges":{k:{"n":v[0],"min":v[1],"max":v[2]} for k,v in numeric.items() if v[0]},
             "distinct_candidate_keys":{k:len(v) if bounded[k] else ">50000" for k,v in selected.items()}}
 def archive(p):

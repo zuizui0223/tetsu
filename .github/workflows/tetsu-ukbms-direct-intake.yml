@@ -14,7 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: python -u scripts/audit_ukbms_direct_intake.py
+      - name: Audit full-file CSV encoding and public site keys
+        run: python -u scripts/audit_ukbms_direct_intake.py
       - uses: actions/upload-artifact@v4
         with:
           name: tetsu-ukbms-direct-intake

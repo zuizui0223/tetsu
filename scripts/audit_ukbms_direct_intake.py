@@ -23,9 +23,8 @@ def inspect_ids(p):
             if not n.lower().endswith(".csv"):continue
             with z.open(n) as f:
                 sample=f.read(65536)
-            enc="utf-8-sig"
-            try:t=sample.decode(enc)
-            except UnicodeDecodeError:enc="cp1252";t=sample.decode(enc)
+            enc=prior.detect_encoding(z,n)
+            t=sample.decode(enc,errors="ignore")
             try:dia=csv.Sniffer().sniff(t,delimiters=",;\t")
             except csv.Error:dia=csv.excel
             with z.open(n) as f:
