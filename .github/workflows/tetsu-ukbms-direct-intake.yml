@@ -1,0 +1,22 @@
+name: UKBMS public data and documentation audit
+on:
+  push:
+    branches: [research/tetsu-common-functional-panel-20261201]
+    paths:
+      - '.github/workflows/tetsu-ukbms-direct-intake.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -u scripts/audit_ukbms_direct_intake.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-ukbms-direct-intake
+          path: results/ukbms_direct_intake.json
+          if-no-files-found: error
