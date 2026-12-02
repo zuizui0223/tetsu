@@ -2,9 +2,9 @@
 
 **Scope remains fixed:** Landscape Ecology Research article; no new biological analyses. Input revision [2f6f699](https://github.com/zuizui0223/tetsu/commit/2f6f6996ee5a64e5c6f1709e75d010a586a6865f). Do not interpret this audit as clearance to submit.
 
-## Partition: method recovered, executable unresolved
+## Partition: method recovered and baseline replay passed
 
-The Japanese manuscript at [6716e96](https://github.com/zuizui0223/tetsu/blob/6716e96a4f08a459bc28039bb47a204fb4f4cdc2/docs/railway_edges/railway_edges_manuscript_ja.md) describes the exploratory additive decomposition: J=a/(a+b+c), T=a/(a+2min(b,c)), J=T+(J−T). The source is Baselga (2012), [DOI](https://doi.org/10.1111/j.1466-8238.2011.00756.x). T is the complement of Jaccard turnover dissimilarity; J−T is the negative nestedness-resultant dissimilarity component, not an index of nestedness itself. The document specifies opposite observer halves, fixed covariates and weights, annual covariance. The source commit introduced the output JSON but no clearly named partition-specific executable; the synthesis tree and v416 branch were checked for relevant paths. The precise implementation and handling of empty denominators remain unverified. Do not infer that the existing Japanese methods prove code-level reproduction. The abstract no longer depends on this exploratory component.
+The Japanese manuscript at [6716e96](https://github.com/zuizui0223/tetsu/blob/6716e96a4f08a459bc28039bb47a204fb4f4cdc2/docs/railway_edges/railway_edges_manuscript_ja.md) describes the exploratory additive decomposition: J=a/(a+b+c), T=a/(a+2min(b,c)), J=T+(J−T). The source is Baselga (2012), [DOI](https://doi.org/10.1111/j.1466-8238.2011.00756.x). T is the complement of Jaccard turnover dissimilarity; J−T is the negative nestedness-resultant dissimilarity component, not an index of nestedness itself. The document specifies opposite observer halves, fixed covariates and weights, annual covariance. The source commit introduced the output JSON but no clearly named partition-specific executable; the synthesis tree and v416 branch were checked for relevant paths. The original partition-specific executable remains unlocated. A new wrapper around the original estimator explicitly verifies endpoint count gates, positive denominators, split counts and the nonlinear transformation before averaging. The successful replay reproduced the original non-biomass model and decomposition; this is computational reproduction from archived aggregates, not raw-data or external validation. The abstract now describes the decomposition as exploratory.
 
 Stored point-estimate identity checks (no fit, no raw counts):
 {
@@ -18,7 +18,7 @@ Stored point-estimate identity checks (no fit, no raw counts):
   }
 }
 
-Both component-sum and group-contrast identities pass at absolute tolerance 1e−12. Do not add confidence limits. Output sources: [partition](hwi_similarity_partition.json), [group components](hwi_group_components.json). If exact generating source and independent replay cannot be recovered, retain as explicitly exploratory supplementary evidence or remove the partition claim before submission.
+Both component-sum and group-contrast identities pass at absolute tolerance 1e−12. Do not add confidence limits. Output sources: [partition](hwi_similarity_partition.json), [group components](hwi_group_components.json). The baseline has now been reproduced in [successful run 46893606336](https://github.com/zuizui0223/tetsu/actions/runs/46893606336) using pinned archive hashes and the original temporal estimator. All 15 checks passed (tolerance 1e−8), including annual covariance. See [gate](HWI_537_REPLAY_GATE_20261202.md) and [verified stdout JSON](hwi_537_partition_replay_verified.json). The original executable and biomass-adjusted replay remain unresolved; neither is claimed as reproduced.
 
 ## Submission requirements verified against publisher pages
 
@@ -27,7 +27,7 @@ Checked 2026-12-02: [instructions](https://link.springer.com/journal/10980/submi
 | Item | Current state |
 |---|---|
 | Article type | Research, maximum 8,500 words excluding abstract/references; captions and tables count. Draft is well below this limit by whitespace count, not a final Word count. |
-| Abstract | Five required headings; 213 whitespace-separated words including heading labels, six keywords. Main and standalone abstract synchronized. |
+| Abstract | Five required headings; 225 whitespace-separated words including heading labels, six keywords. Main and standalone abstract synchronized. |
 | Figure format | EPS preferred for vector work, fonts embedded; TIFF for raster, combination art 600 dpi. Figures labelled in order, captions in text. Draft SVG lettering increased to 16–20 viewBox units; lower-case panel letters. Figure 2 remains original PNG and needs final physical-size/resolution review. |
 | Figure visual QA | Static dimensions and lettering only checked here. Container could not retrieve GitHub raw bytes (DNS failure), so no claim of rendered/visual or EPS inspection; final figure exports remain open. |
 | Text & SI | Word or appropriate LaTeX; source Markdown is not final submission package. Supplement as PDF and consecutive online-resource identifiers, with author/title information and captions. |
@@ -81,7 +81,8 @@ Do not upload the entire research branch or original third-party files indiscrim
 ## Final gates
 - [x] Recover partition formula and literature; check archived coefficient identities.
 - [x] Shorten/synchronize abstract; add data and AI disclosure drafts; enlarge vector draft lettering.
-- [ ] Recover partition source and raw replay or demote/remove it.
+- [x] Replay original non-biomass HWI model and exploratory decomposition from exact archived model frame and guild counts; all 15 checks passed.
+- [ ] Preserve source archives durably; raw observation reconstruction and biomass-adjusted replay are not covered by this check.
 - [ ] Export/visually inspect all 4 figures, ensure caption/panel and source attributions agree; legacy graphical abstract not current.
 - [ ] Final reference formatting and complete data citations; source/rights review, permanent archive.
 - [ ] Verify institutional APC support and author's declarations/approval, then create submission-format package.

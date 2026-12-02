@@ -15,7 +15,7 @@ This supersedes the earlier framing in [MANUSCRIPT_SCOPE_FREEZE_20261202.md](MAN
 [Figure source-value ledger](hwi_integrated_figure_values.csv) records displayed values and source files; all biological estimates are existing outputs. SVGs are vector draft figures, not verified publisher-ready production files. No new statistical fitting. Preserve the original GPS manuscript and prior operation-centred version in git history.
 
 ## Remaining checks before submission
-- Formula and Baselga reference recovered from the Japanese methods; point-estimate additivity confirmed in both archived models. Partition-specific executable, zero-denominator handling and full independent replay remain outstanding; retain exploratory status. See [readiness audit](HWI_SUBMISSION_READINESS_20261202.md).
+- Formula and Baselga reference recovered; baseline partition and group coefficients reproduced from archived inputs in run 46893606336 (15 checks, including intervals and annual covariance). Original partition-specific executable, raw occurrence rescan and biomass-adjusted replay are not covered. Retain exploratory status, not independent biological replication. See [readiness audit](HWI_SUBMISSION_READINESS_20261202.md).
 - Verify figure legibility and journal export format, captions and supplemental numbering; the older graphical abstract is archival.
 - Confirm bibliographic metadata, data/code availability, licensing and archives; author affiliations, lab review and explicit submission approval remain open.
 - No new road-only comparison, GPS study or scope expansion without author direction.
