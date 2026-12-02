@@ -3,7 +3,8 @@
 
 No new samples, predictors, thresholds or biological estimands.
 Use the exact two previously generated ZIP archives and original estimator.
-Biomass-adjusted results are intentionally outside this replay.
+Optional --agb verifies the already reported 2020 woody-AGB model on the same frame.
+The log1p endpoint mean and absolute gap are frozen from the existing plant-bird code.
 """
 import argparse
 import hashlib
@@ -14,6 +15,8 @@ from zipfile import ZipFile
 
 FRAME_SHA = "808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f"
 GUILD_SHA = "27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2"
+AGB_SHA = "4bb22b00236eae01332ba322519b4c8bafe0a4e37249d7810c51aa3eb065ea43"
+AGB_DOI = "10.5285/6429d1aafe1e43b9b414e4a5a7f8b903"
 YEARS = ("2023", "2024", "2025")
 TOL = 1e-8
 ROOT = Path(__file__).resolve().parents[1]
@@ -93,7 +96,25 @@ def self_test():
         return
     raise ValueError("Invalid row was accepted")
 
-def replay(frame_path,guild_path,out):
+def agb_lookup(archive):
+    require(archive["version"]=="railstatus-ESA-CCI-v7-10km-woody-agb-2020-2024-v1"
+            and archive["DOI"]==AGB_DOI and set(archive["grids"])=={"2020","2024"},
+            "Wrong AGB source or epoch")
+    source=archive["grids"]["2020"]["200000"]
+    lookup={(r["source_equal_area_grid_ix"],r["source_equal_area_grid_iy"]):r for r in source}
+    require(len(lookup)==len(source),"Duplicate AGB cells")
+    return lookup
+
+def agb_pair(row,lookup):
+    cells=[lookup[tuple(row[k])] for k in ("a","b")]
+    for c in cells:
+        require(math.isfinite(c["agb_Mg_ha"]) and c["agb_Mg_ha"]>=0
+                and 0<c["valid_area_m2"]<=200000**2*1.000001,"Invalid AGB support")
+    # No support or model tuning: use exact original 537 keys, as in the saved result.
+    a,b=[math.log1p(c["agb_Mg_ha"]) for c in cells]
+    return {"agb_mean":(a+b)/2,"agb_gap":abs(a-b)}
+
+def replay(frame_path,guild_path,out,agb_path=None):
     from analyze_world_railstatus_bird_temporal_influence import prepare, average
     from analyze_world_railstatus_bird_avonet_connectivity import PRED, EFF_PAIR
     frame=load_zip(frame_path,FRAME_SHA,"frozen_hwi_537_frame.json")
@@ -104,6 +125,11 @@ def replay(frame_path,guild_path,out):
             guild["guild_half_gate"]==[10,3,5],"Wrong guild source")
     fields=tuple(frame["model_fields"])
     require(fields==PRED+tuple(f"g{i}_"+k for i in (0,1) for k in EFF_PAIR),"Design changed")
+    agb=None
+    if agb_path is not None:
+        agb=load_zip(agb_path,AGB_SHA,"ESA_CCI_woody_AGB_2020_2024.json")
+        lookup=agb_lookup(agb)
+        fields=fields+("agb_mean","agb_gap")
     rows={}
     for y in YEARS:
         source={key(r):r["guilds"] for r in guild["pairs"][y]}
@@ -116,6 +142,8 @@ def replay(frame_path,guild_path,out):
             v=dict(r,a=p[0],b=p[1],block=tuple(r["block"]),
                    g0_jaccard=lo[0],g1_jaccard=hi[0],low_minus_high=lo[0]-hi[0],
                    balanced_difference=lo[1]-hi[1],imbalance_difference=lo[2]-hi[2])
+            if agb is not None:
+                v.update(agb_pair(v,lookup))
             near(v["low_minus_high"],v["balanced_difference"]+v["imbalance_difference"],1e-12)
             result.append(v)
         require(len(result)==len({key(r) for r in result})==537,"Support changed")
@@ -130,9 +158,12 @@ def replay(frame_path,guild_path,out):
         require(all(m[y]["keys"]==m[YEARS[0]]["keys"] for y in YEARS),"Cluster keys changed")
         effects[target]={term:average(m,YEARS,term)
                          for term in ("active","inactive","active_minus_inactive")}
-    group=json.loads((DOCS/"hwi_group_components.json").read_text())["original"]
-    partition=json.loads((DOCS/"hwi_similarity_partition.json").read_text())["original"]
-    primary=json.loads((DOCS/"global_200km_edge_results.json").read_text())["replay"]["baseline"]
+    mode="biomass" if agb is not None else "original"
+    group=json.loads((DOCS/"hwi_group_components.json").read_text())[mode]
+    partition=json.loads((DOCS/"hwi_similarity_partition.json").read_text())[mode]
+    global_results=json.loads((DOCS/"global_200km_edge_results.json").read_text())
+    primary=(global_results["woody_biomass"]["adjusted"] if agb is not None
+             else global_results["replay"]["baseline"])
     checks=[]
     for t in group:
         for term in group[t]:
@@ -148,7 +179,14 @@ def replay(frame_path,guild_path,out):
             "frame_zip_sha256":FRAME_SHA,"guild_zip_sha256":GUILD_SHA,
             "original_estimator_ref":"f778fd07eff06a3b8fce5690688c3419276f2132",
             "years":list(YEARS),"tolerance":TOL,"checks":checks,
-            "effects":effects,"scope":"Original unadjusted model and archived decomposition only; biomass adjustment not replayed. No raw observation scan or new hypotheses."}
+            "effects":effects,"mode":mode,
+            "scope":"Existing "+mode+" model and decomposition; no raw occurrence rescan or new hypotheses."}
+    if agb is not None:
+        report["agb"]={"archive_sha256":AGB_SHA,"doi":AGB_DOI,"epoch":2020,
+                       "source_sha256":agb.get("source_sha256"),
+                       "source_url":agb.get("source_url"),
+                       "resolution_m":200000,"covariates":["mean(log1p(AGB))","absolute difference(log1p(AGB))"],
+                       "n_pairs_each_year":537,"support":"same original keys; no missing-to-zero or subset changes"}
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
     print(json.dumps(report,allow_nan=False))
@@ -159,13 +197,14 @@ def main():
     p.add_argument("--frame",type=Path)
     p.add_argument("--guild",type=Path)
     p.add_argument("--out",type=Path)
+    p.add_argument("--agb",type=Path)
     a=p.parse_args()
     self_test()
     if a.self_test:
         print("partition self-test PASS (synthetic counts, not empirical replay)")
     else:
         require(all((a.frame,a.guild,a.out)),"--frame, --guild, --out required")
-        replay(a.frame,a.guild,a.out)
+        replay(a.frame,a.guild,a.out,a.agb)
 
 if __name__=="__main__":
     main()
