@@ -69,15 +69,23 @@ def axes(work, rebuild=False):
 def steps(path):
     cols=["timestamp","individual-local-identifier","tag-local-identifier","location-long","location-lat",
           "visible","location-error-numerical","import-marked-outlier","manually-marked-outlier","sensor-type"]
-    df=pd.read_csv(path,usecols=cols,low_memory=False)
+    return steps_from_fixes(pd.read_csv(path,usecols=cols,low_memory=False))
+
+
+def steps_from_fixes(df, use_hdop=False):
     n=len(df)
     df.columns=[c.replace("-","_") for c in df.columns]
     df["bird"]=df["individual_local_identifier"].astype("string")
     df["time"]=pd.to_datetime(df.timestamp,format="mixed",utc=True)
     df=df.dropna(subset=["bird","time"]).sort_values(["bird","time"])
     df=df.drop_duplicates(["bird","time","location_long","location_lat"])
-    quality=(df.visible.eq(True) & ~df.import_marked_outlier.eq(True) & ~df.manually_marked_outlier.eq(True)
-             & df.sensor_type.eq("gps") & df.location_error_numerical.between(0,25)
+    if use_hdop:
+        position_ok = df["gps:hdop"].gt(0) & df["gps:hdop"].le(5) & df["gps:satellite_count"].ge(4)
+    else:
+        position_ok = df.location_error_numerical.between(0,25)
+    manual = df.get("manually_marked_outlier", pd.Series(False, index=df.index))
+    quality=(df.visible.eq(True) & ~df.import_marked_outlier.eq(True) & ~manual.eq(True)
+             & df.sensor_type.eq("gps") & position_ok
              & ~df.duplicated(["bird","time"],keep=False))
     # Shift before imposing the local bounds or location quality filters.
     following=df.shift(-1)

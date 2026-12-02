@@ -1,0 +1,70 @@
+{
+  "last_train": "2013-04-02",
+  "rail": {
+    "census_sha256": "15d7bdee86687200b83f9916433e39d551f78bef82696d388e19af136301add8",
+    "length_km": 12.289598402597889,
+    "edges": 39,
+    "named_edges": 16
+  },
+  "banding_md5": "44e728300588cf2662609648238d7b95",
+  "eligible_state_records": 1571,
+  "bands": {
+    "250": {
+      "before": {
+        "records": 0,
+        "birds": 0,
+        "low_HWI_records": 0,
+        "low_HWI_birds": 0,
+        "missing_traits": 0,
+        "low_species": {},
+        "live_event_codes": {}
+      },
+      "after": {
+        "records": 0,
+        "birds": 0,
+        "low_HWI_records": 0,
+        "low_HWI_birds": 0,
+        "missing_traits": 0,
+        "low_species": {},
+        "live_event_codes": {}
+      },
+      "low_birds_both_periods": 0
+    },
+    "5000": {
+      "before": {
+        "records": 0,
+        "birds": 0,
+        "low_HWI_records": 0,
+        "low_HWI_birds": 0,
+        "missing_traits": 0,
+        "low_species": {},
+        "live_event_codes": {}
+      },
+      "after": {
+        "records": 0,
+        "birds": 0,
+        "low_HWI_records": 0,
+        "low_HWI_birds": 0,
+        "missing_traits": 0,
+        "low_species": {},
+        "live_event_codes": {}
+      },
+      "low_birds_both_periods": 0
+    }
+  },
+  "gps_md5": "cc655eda8daca9ddd8c583ef87b44268",
+  "vulture_gps": {
+    "Coragyps atratus": {
+      "rows": 995361,
+      "first_utc": "2013-06-18 23:26:49.000",
+      "last_utc": "2015-09-01 04:54:57.000",
+      "within_5km": 0
+    },
+    "Cathartes aura": {
+      "rows": 1610897,
+      "first_utc": "2013-06-17 13:19:20.000",
+      "last_utc": "2015-09-01 04:58:46.000",
+      "within_5km": 0
+    }
+  }
+}

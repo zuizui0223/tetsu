@@ -23,11 +23,11 @@ def triplets(steps):
                                    travelled=total[keep]).reset_index(drop=True)
 
 
-def encounters(triples, reaches, keep_paths=False):
+def encounters(triples, reaches, keep_paths=False, sides=us.SIDES):
     points = sh.points(triples.x, triples.y)
     collected = []
     keys = ["bird", "quarter", "reach"]
-    for side in us.SIDES:
+    for side in sides:
         parts = [(i, line) for i, reach in enumerate(reaches) for line in reach[side]]
         ids = np.array([i for i, line in parts])
         lines = np.array([line for i, line in parts], dtype=object)
