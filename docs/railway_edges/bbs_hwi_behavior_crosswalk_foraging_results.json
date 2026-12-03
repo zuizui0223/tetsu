@@ -1,0 +1,1236 @@
+{
+  "input_sha": {
+    "frame": "886c81db3b174ecbdbb83b19625fea49bda10c2c",
+    "counts": "594ee2382a9c5602f88530680cb24781525a1ce5",
+    "territory": "e27505c3e9593d0533d1284a6a552206d0234beb",
+    "crosswalk": "09e64cb034ed867bba92cc0d9ce9532c0531e13b",
+    "elton": "14a919e49088818aa80776c5b61472b9a778b787"
+  },
+  "source": {
+    "territory": "https://github.com/stephchia/bird-morphology-tda/blob/main/data/raw/Tobias_etal_2016_territoriality.csv",
+    "crosswalk": "https://github.com/pwilliams0/Bird_biotic_homogenization/blob/main/Data/Raw/Species_names.csv",
+    "elton": "https://github.com/esalves/atlantic_birds/blob/master/Analysis/data/raw/BirdFuncDat.txt"
+  },
+  "audit": {
+    "territory": {
+      "low": {
+        "total": 95,
+        "exact": 75,
+        "crosswalk": 3,
+        "missing": [
+          "Artemisiospiza belli",
+          "Cardellina pusilla",
+          "Melozone crissalis",
+          "Troglodytes pacificus",
+          "Artemisiospiza nevadensis",
+          "Melozone aberti",
+          "Ammospiza leconteii",
+          "Melozone fusca",
+          "Leiothlypis virginiae",
+          "Cistothorus stellaris",
+          "Peucaea carpalis",
+          "Aphelocoma wollweberi",
+          "Peucaea botterii",
+          "Peucaea cassinii",
+          "Troglodytes hiemalis",
+          "Peucaea aestivalis",
+          "Setophaga kirtlandii"
+        ],
+        "territory": {
+          "1": 4,
+          "2": 49,
+          "3": 25
+        }
+      },
+      "high": {
+        "total": 325,
+        "exact": 267,
+        "crosswalk": 31,
+        "missing": [
+          "Dryobates nuttallii",
+          "Setophaga nigrescens",
+          "Setophaga occidentalis",
+          "Setophaga petechia",
+          "Spinus psaltria",
+          "Geothlypis tolmiei",
+          "Circus hudsonius",
+          "Setophaga townsendi",
+          "Spinus lawrencei",
+          "Spatula cyanoptera",
+          "Haemorhous cassinii",
+          "Selasphorus calliope",
+          "Psiloscops flammeolus",
+          "Ammospiza nelsoni",
+          "Leiothlypis peregrina",
+          "Buteo plagiatus",
+          "Dryobates scalaris",
+          "Leiothlypis luciae",
+          "Columbina inca",
+          "Rhynchophanes mccownii",
+          "Setophaga graciae",
+          "Gallinula galeata",
+          "Geranoaetus albicaudatus",
+          "Rallus crepitans",
+          "Setophaga tigrina",
+          "Setophaga castanea",
+          "Setophaga striata"
+        ],
+        "territory": {
+          "1": 104,
+          "2": 169,
+          "3": 25
+        }
+      }
+    },
+    "foraging": {
+      "low": {
+        "total": 95,
+        "exact": 63,
+        "crosswalk": 6,
+        "missing": [
+          "Artemisiospiza belli",
+          "Cardellina pusilla",
+          "Melozone crissalis",
+          "Poecile rufescens",
+          "Troglodytes pacificus",
+          "Vireo huttoni",
+          "Psaltriparus minimus",
+          "Poecile gambeli",
+          "Artemisiospiza nevadensis",
+          "Auriparus flaviceps",
+          "Melozone aberti",
+          "Ammospiza leconteii",
+          "Melozone fusca",
+          "Vireo vicinior",
+          "Leiothlypis virginiae",
+          "Cistothorus stellaris",
+          "Myiarchus tuberculifer",
+          "Peucaea carpalis",
+          "Vireo bellii",
+          "Aphelocoma wollweberi",
+          "Peucaea botterii",
+          "Peucaea cassinii",
+          "Vireo atricapilla",
+          "Troglodytes hiemalis",
+          "Peucaea aestivalis",
+          "Setophaga kirtlandii"
+        ],
+        "means": {
+          "ground": 0.46376811594202894,
+          "understory": 0.2898550724637681,
+          "upper": 0.2217391304347826,
+          "aerial": 0.002898550724637681,
+          "water": 0.021739130434782608
+        },
+        "dominant": {
+          "ground": 30,
+          "understory": 11,
+          "upper": 10,
+          "water": 1
+        }
+      },
+      "high": {
+        "total": 325,
+        "exact": 241,
+        "crosswalk": 31,
+        "missing": [
+          "Certhia americana",
+          "Dryobates nuttallii",
+          "Ixoreus naevius",
+          "Setophaga nigrescens",
+          "Sitta carolinensis",
+          "Vireo gilvus",
+          "Setophaga occidentalis",
+          "Setophaga petechia",
+          "Spinus psaltria",
+          "Buteo jamaicensis",
+          "Buteo lineatus",
+          "Contopus sordidulus",
+          "Haemorhous mexicanus",
+          "Haemorhous purpureus",
+          "Sitta canadensis",
+          "Spinus tristis",
+          "Vireo cassinii",
+          "Geothlypis tolmiei",
+          "Circus hudsonius",
+          "Empidonax hammondii",
+          "Setophaga townsendi",
+          "Spinus lawrencei",
+          "Spatula cyanoptera",
+          "Hydroprogne caspia",
+          "Haemorhous cassinii",
+          "Selasphorus calliope",
+          "Psiloscops flammeolus",
+          "Falco columbarius",
+          "Ammospiza nelsoni",
+          "Leiothlypis peregrina",
+          "Vireo plumbeus",
+          "Pheucticus ludovicianus",
+          "Buteo plagiatus",
+          "Dryobates scalaris",
+          "Leiothlypis luciae",
+          "Rhynchophanes mccownii",
+          "Setophaga graciae",
+          "Contopus virens",
+          "Gallinula galeata",
+          "Geranoaetus albicaudatus",
+          "Rallus crepitans",
+          "Sternula antillarum",
+          "Thalasseus maximus",
+          "Thalasseus sandvicensis",
+          "Gelochelidon nilotica",
+          "Empidonax virescens",
+          "Porphyrio martinicus",
+          "Passer montanus",
+          "Setophaga tigrina",
+          "Vireo solitarius",
+          "Vireo philadelphicus",
+          "Setophaga castanea",
+          "Setophaga striata"
+        ],
+        "means": {
+          "ground": 0.39742647058823544,
+          "understory": 0.1498161764705883,
+          "upper": 0.20919117647058827,
+          "aerial": 0.0395220588235294,
+          "water": 0.20404411764705882
+        },
+        "dominant": {
+          "ground": 96,
+          "understory": 12,
+          "upper": 48,
+          "water": 50,
+          "aerial": 7
+        }
+      }
+    },
+    "excluded_split_candidates": [
+      "Cistothorus stellaris",
+      "Troglodytes hiemalis",
+      "Troglodytes pacificus",
+      "Circus hudsonius",
+      "Rallus crepitans",
+      "Gallinula galeata",
+      "Artemisiospiza nevadensis",
+      "Artemisiospiza belli",
+      "Aphelocoma wollweberi",
+      "Buteo plagiatus",
+      "Setophaga petechia"
+    ],
+    "crosswalk_territory": [
+      [
+        "Ammospiza maritima",
+        "Ammodramus maritimus"
+      ],
+      [
+        "Setophaga discolor",
+        "Dendroica discolor"
+      ],
+      [
+        "Setophaga palmarum",
+        "Dendroica palmarum"
+      ],
+      [
+        "Leiothlypis celata",
+        "Vermivora celata"
+      ],
+      [
+        "Antigone canadensis",
+        "Grus canadensis"
+      ],
+      [
+        "Haemorhous mexicanus",
+        "Carpodacus mexicanus"
+      ],
+      [
+        "Haemorhous purpureus",
+        "Carpodacus purpureus"
+      ],
+      [
+        "Leiothlypis ruficapilla",
+        "Vermivora ruficapilla"
+      ],
+      [
+        "Spinus tristis",
+        "Carduelis tristis"
+      ],
+      [
+        "Dryobates pubescens",
+        "Picoides pubescens"
+      ],
+      [
+        "Spinus pinus",
+        "Carduelis pinus"
+      ],
+      [
+        "Mareca strepera",
+        "Anas strepera"
+      ],
+      [
+        "Setophaga coronata",
+        "Dendroica coronata"
+      ],
+      [
+        "Parkesia noveboracensis",
+        "Seiurus noveboracensis"
+      ],
+      [
+        "Setophaga magnolia",
+        "Dendroica magnolia"
+      ],
+      [
+        "Spatula clypeata",
+        "Anas clypeata"
+      ],
+      [
+        "Spatula discors",
+        "Anas discors"
+      ],
+      [
+        "Mareca americana",
+        "Anas americana"
+      ],
+      [
+        "Antrostomus carolinensis",
+        "Caprimulgus carolinensis"
+      ],
+      [
+        "Setophaga dominica",
+        "Dendroica dominica"
+      ],
+      [
+        "Setophaga americana",
+        "Parula americana"
+      ],
+      [
+        "Setophaga pinus",
+        "Dendroica pinus"
+      ],
+      [
+        "Setophaga citrina",
+        "Wilsonia citrina"
+      ],
+      [
+        "Geothlypis formosa",
+        "Oporornis formosus"
+      ],
+      [
+        "Parkesia motacilla",
+        "Seiurus motacilla"
+      ],
+      [
+        "Setophaga pensylvanica",
+        "Dendroica pensylvanica"
+      ],
+      [
+        "Antrostomus vociferus",
+        "Caprimulgus vociferus"
+      ],
+      [
+        "Geothlypis philadelphia",
+        "Oporornis philadelphia"
+      ],
+      [
+        "Setophaga fusca",
+        "Dendroica fusca"
+      ],
+      [
+        "Cardellina canadensis",
+        "Wilsonia canadensis"
+      ],
+      [
+        "Setophaga virens",
+        "Dendroica virens"
+      ],
+      [
+        "Vermivora cyanoptera",
+        "Vermivora pinus"
+      ],
+      [
+        "Setophaga cerulea",
+        "Dendroica cerulea"
+      ],
+      [
+        "Setophaga caerulescens",
+        "Dendroica caerulescens"
+      ]
+    ],
+    "crosswalk_foraging": [
+      [
+        "Poecile atricapillus",
+        "Parus atricapillus"
+      ],
+      [
+        "Poecile hudsonicus",
+        "Parus hudsonicus"
+      ],
+      [
+        "Poecile carolinensis",
+        "Parus carolinensis"
+      ],
+      [
+        "Ammospiza maritima",
+        "Ammodramus maritimus"
+      ],
+      [
+        "Setophaga discolor",
+        "Dendroica discolor"
+      ],
+      [
+        "Setophaga palmarum",
+        "Dendroica palmarum"
+      ],
+      [
+        "Leiothlypis celata",
+        "Vermivora celata"
+      ],
+      [
+        "Antigone canadensis",
+        "Grus canadensis"
+      ],
+      [
+        "Gallinago delicata",
+        "Gallinago gallinago"
+      ],
+      [
+        "Leiothlypis ruficapilla",
+        "Vermivora ruficapilla"
+      ],
+      [
+        "Dryobates pubescens",
+        "Picoides pubescens"
+      ],
+      [
+        "Spinus pinus",
+        "Carduelis pinus"
+      ],
+      [
+        "Ardea alba",
+        "Casmerodius albus"
+      ],
+      [
+        "Mareca strepera",
+        "Anas strepera"
+      ],
+      [
+        "Tringa semipalmata",
+        "Catoptrophorus semipalmatus"
+      ],
+      [
+        "Setophaga coronata",
+        "Dendroica coronata"
+      ],
+      [
+        "Parkesia noveboracensis",
+        "Seiurus noveboracensis"
+      ],
+      [
+        "Setophaga magnolia",
+        "Dendroica magnolia"
+      ],
+      [
+        "Spatula clypeata",
+        "Anas clypeata"
+      ],
+      [
+        "Spatula discors",
+        "Anas discors"
+      ],
+      [
+        "Mareca americana",
+        "Anas americana"
+      ],
+      [
+        "Antrostomus carolinensis",
+        "Caprimulgus carolinensis"
+      ],
+      [
+        "Setophaga dominica",
+        "Dendroica dominica"
+      ],
+      [
+        "Setophaga americana",
+        "Parula americana"
+      ],
+      [
+        "Setophaga pinus",
+        "Dendroica pinus"
+      ],
+      [
+        "Setophaga citrina",
+        "Wilsonia citrina"
+      ],
+      [
+        "Geothlypis formosa",
+        "Oporornis formosus"
+      ],
+      [
+        "Parkesia motacilla",
+        "Seiurus motacilla"
+      ],
+      [
+        "Setophaga pensylvanica",
+        "Dendroica pensylvanica"
+      ],
+      [
+        "Antrostomus vociferus",
+        "Caprimulgus vociferus"
+      ],
+      [
+        "Geothlypis philadelphia",
+        "Oporornis philadelphia"
+      ],
+      [
+        "Setophaga fusca",
+        "Dendroica fusca"
+      ],
+      [
+        "Cardellina canadensis",
+        "Wilsonia canadensis"
+      ],
+      [
+        "Setophaga virens",
+        "Dendroica virens"
+      ],
+      [
+        "Vermivora cyanoptera",
+        "Vermivora pinus"
+      ],
+      [
+        "Setophaga cerulea",
+        "Dendroica cerulea"
+      ],
+      [
+        "Setophaga caerulescens",
+        "Dendroica caerulescens"
+      ]
+    ],
+    "foraging_source_rows": 9406
+  },
+  "method": "Exact match then unique published Trait_name crosswalk (exclude possible splits and mapping onto another BBS species). No inferred synonym matches. Foraging weights are published fractions (0–1), upper = midhigh+canopy; lower = ground+understory. Majority >50% sensitivity. Expected Jaccard weighted sum shared/union; >=2 observed species with positive weights per HWI group per side, all 3 years; unfiltered reference no per-side minimum. Equal region-year weight, same 7 controls, spatial block deletion, t approximation. Exploratory. All within-panel differences paired. No causal inference.",
+  "primary": {
+    "support": {
+      "pairs": 182,
+      "blocks": 15,
+      "informative_blocks": 15,
+      "varying_crossing_blocks": [
+        7,
+        11
+      ],
+      "combos": {
+        "10": 25,
+        "11": 148,
+        "00": 6,
+        "01": 3
+      }
+    },
+    "estimates": {
+      "all": [
+        0.032648989425212056,
+        -0.05677567690640637,
+        0.12207365575683049
+      ]
+    },
+    "paired_differences": {}
+  },
+  "strata": {
+    "territory_matched": {
+      "support": {
+        "pairs": 177,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 146,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.032730555647806574,
+          -0.013868607302889226,
+          0.07932971859850238
+        ],
+        "territory_matched": [
+          0.04435177833226836,
+          -0.0001818665923383478,
+          0.08888542325687507
+        ],
+        "territory_matched_low": [
+          -0.008821303532345741,
+          -0.10628875507575936,
+          0.08864614801106788
+        ],
+        "territory_matched_high": [
+          -0.05317308186461407,
+          -0.1203502699128161,
+          0.014004106183587953
+        ]
+      },
+      "paired_differences": {}
+    },
+    "yearround": {
+      "support": {
+        "pairs": 125,
+        "blocks": 14,
+        "informative_blocks": 13,
+        "varying_crossing_blocks": [
+          1,
+          7
+        ],
+        "combos": {
+          "10": 13,
+          "11": 111,
+          "00": 1
+        }
+      },
+      "status": "insufficient support"
+    },
+    "other": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 141,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.02996722027528952,
+          -0.022026800799445034,
+          0.08196124135002407
+        ],
+        "other": [
+          0.08157188086385192,
+          0.031888387692173996,
+          0.13125537403552984
+        ],
+        "other_low": [
+          0.023764287731038846,
+          -0.0789379644904307,
+          0.1264665399525084
+        ],
+        "other_high": [
+          -0.05780759313281309,
+          -0.12237429764355262,
+          0.006759111377926431
+        ]
+      },
+      "paired_differences": {}
+    },
+    "seasonal": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 141,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.02996722027528952,
+          -0.022026800799445034,
+          0.08196124135002407
+        ],
+        "seasonal": [
+          0.08352484649046046,
+          0.008248160803704427,
+          0.1588015321772165
+        ],
+        "seasonal_low": [
+          0.022674159544553308,
+          -0.0853649419980596,
+          0.13071326108716622
+        ],
+        "seasonal_high": [
+          -0.06085068694590723,
+          -0.13857354199297706,
+          0.0168721681011626
+        ]
+      },
+      "paired_differences": {}
+    },
+    "otherAB": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 141,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.02996722027528952,
+          -0.022026800799445034,
+          0.08196124135002407
+        ],
+        "otherAB": [
+          0.08098577645526212,
+          0.02885241452480449,
+          0.13311913838571973
+        ],
+        "otherAB_low": [
+          0.023764287731038846,
+          -0.0789379644904307,
+          0.1264665399525084
+        ],
+        "otherAB_high": [
+          -0.05722148872422327,
+          -0.12146745447273619,
+          0.007024477024289648
+        ]
+      },
+      "paired_differences": {}
+    },
+    "forage_matched": {
+      "support": {
+        "pairs": 177,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 146,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.032730555647806574,
+          -0.013868607302889226,
+          0.07932971859850238
+        ],
+        "forage_matched": [
+          0.031680513968706275,
+          -0.019832596871867197,
+          0.08319362480927975
+        ],
+        "forage_matched_low": [
+          -0.01988518384721885,
+          -0.1130424298225923,
+          0.0732720621281546
+        ],
+        "forage_matched_high": [
+          -0.051565697815925134,
+          -0.12525559388741092,
+          0.02212419825556066
+        ]
+      },
+      "paired_differences": {}
+    },
+    "ground": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          6,
+          10
+        ],
+        "combos": {
+          "10": 22,
+          "11": 143,
+          "00": 4,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.03674076069416534,
+          -0.005604694256371182,
+          0.07908621564470186
+        ],
+        "ground": [
+          0.104488673297957,
+          -0.0018257567479470216,
+          0.21080310334386101
+        ],
+        "ground_low": [
+          0.04913484801319722,
+          -0.11246634825595986,
+          0.21073604428235432
+        ],
+        "ground_high": [
+          -0.05535382528475971,
+          -0.11572769001505254,
+          0.005020039445533121
+        ]
+      },
+      "paired_differences": {}
+    },
+    "ground_majority": {
+      "support": {
+        "pairs": 161,
+        "blocks": 15,
+        "informative_blocks": 14,
+        "varying_crossing_blocks": [
+          6,
+          9
+        ],
+        "combos": {
+          "10": 21,
+          "11": 133,
+          "00": 4,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.03164919723637978,
+          -0.04006909752948891,
+          0.10336749200224847
+        ],
+        "ground_majority": [
+          0.08829539260764262,
+          -0.04057018766158908,
+          0.2171609728768743
+        ],
+        "ground_majority_low": [
+          0.08140948768848717,
+          -0.16514708875056439,
+          0.32796606412753876
+        ],
+        "ground_majority_high": [
+          -0.006885904919155516,
+          -0.1591234609708297,
+          0.14535165113251863
+        ]
+      },
+      "paired_differences": {}
+    },
+    "understory": {
+      "support": {
+        "pairs": 176,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 145,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.03385780337111319,
+          -0.013785010218663789,
+          0.08150061696089017
+        ],
+        "understory": [
+          -0.023250246295043363,
+          -0.21731600548895666,
+          0.17081551289886995
+        ],
+        "understory_low": [
+          -0.04328632971295016,
+          -0.14979845547458212,
+          0.06322579604868181
+        ],
+        "understory_high": [
+          -0.02003608341790667,
+          -0.1879479299558287,
+          0.14787576312001538
+        ]
+      },
+      "paired_differences": {}
+    },
+    "understory_majority": {
+      "support": {
+        "pairs": 56,
+        "blocks": 9,
+        "informative_blocks": 6,
+        "varying_crossing_blocks": [
+          0,
+          4
+        ],
+        "combos": {
+          "10": 6,
+          "11": 50
+        }
+      },
+      "status": "insufficient support"
+    },
+    "upper": {
+      "support": {
+        "pairs": 157,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 21,
+          "11": 128,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.027015832219607364,
+          -0.023498309744198448,
+          0.07752997418341318
+        ],
+        "upper": [
+          0.11331552464754577,
+          -0.012633061719688032,
+          0.23926411101477957
+        ],
+        "upper_low": [
+          0.03171916419793605,
+          -0.07556416606520405,
+          0.13900249446107615
+        ],
+        "upper_high": [
+          -0.08159636044960977,
+          -0.18558059228241436,
+          0.022387871383194827
+        ]
+      },
+      "paired_differences": {}
+    },
+    "upper_majority": {
+      "support": {
+        "pairs": 78,
+        "blocks": 9,
+        "informative_blocks": 8,
+        "varying_crossing_blocks": [
+          0,
+          2
+        ],
+        "combos": {
+          "10": 6,
+          "11": 72
+        }
+      },
+      "status": "insufficient support"
+    },
+    "aerial": {
+      "support": {
+        "pairs": 0,
+        "blocks": 0,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {}
+      },
+      "status": "insufficient support"
+    },
+    "aerial_majority": {
+      "support": {
+        "pairs": 0,
+        "blocks": 0,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {}
+      },
+      "status": "insufficient support"
+    },
+    "lower": {
+      "support": {
+        "pairs": 177,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 146,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.032730555647806574,
+          -0.013868607302889226,
+          0.07932971859850238
+        ],
+        "lower": [
+          0.023109429846882388,
+          -0.04054018897465972,
+          0.08675904866842449
+        ],
+        "lower_low": [
+          -0.028643674285914248,
+          -0.12424534655304709,
+          0.0669579979812186
+        ],
+        "lower_high": [
+          -0.051753104132796636,
+          -0.13185432930106789,
+          0.02834812103547462
+        ]
+      },
+      "paired_differences": {}
+    },
+    "lower_majority": {
+      "support": {
+        "pairs": 177,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 146,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.032730555647806574,
+          -0.013868607302889226,
+          0.07932971859850238
+        ],
+        "lower_majority": [
+          0.010862951289684099,
+          -0.05001417150992974,
+          0.07174007408929794
+        ],
+        "lower_majority_low": [
+          -0.0308005981575896,
+          -0.12461399432489909,
+          0.0630127980097199
+        ],
+        "lower_majority_high": [
+          -0.04166354944727365,
+          -0.12425428368964167,
+          0.040927184795094364
+        ]
+      },
+      "paired_differences": {}
+    }
+  },
+  "paired": {
+    "territory_direct": {
+      "support": {
+        "pairs": 125,
+        "blocks": 14,
+        "informative_blocks": 13,
+        "varying_crossing_blocks": [
+          1,
+          7
+        ],
+        "combos": {
+          "10": 13,
+          "11": 111,
+          "00": 1
+        }
+      },
+      "status": "insufficient support"
+    },
+    "other_vs_matched": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 141,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.02996722027528952,
+          -0.022026800799445034,
+          0.08196124135002407
+        ],
+        "other": [
+          0.08157188086385192,
+          0.031888387692173996,
+          0.13125537403552984
+        ],
+        "territory_matched": [
+          0.041477088275866325,
+          -0.010430331727785937,
+          0.09338450827951858
+        ]
+      },
+      "paired_differences": {
+        "other_minus_territory_matched": [
+          0.040094792587985595,
+          0.0026530075197169767,
+          0.07753657765625421
+        ]
+      }
+    },
+    "forage_weighted": {
+      "support": {
+        "pairs": 155,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          6,
+          10
+        ],
+        "combos": {
+          "10": 20,
+          "11": 128,
+          "00": 4,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.03512429675192614,
+          -0.01212204791618577,
+          0.08237064142003805
+        ],
+        "ground": [
+          0.08401283776459036,
+          -0.028794858763138392,
+          0.1968205342923191
+        ],
+        "understory": [
+          -0.04005259707994843,
+          -0.21569514076356774,
+          0.13558994660367088
+        ],
+        "upper": [
+          0.11034488108588897,
+          -0.02543159067599396,
+          0.2461213528477719
+        ],
+        "forage_matched": [
+          0.03066940409131857,
+          -0.005277941130322147,
+          0.06661674931295929
+        ]
+      },
+      "paired_differences": {
+        "understory_minus_ground": [
+          -0.12406543484453879,
+          -0.39737519859760906,
+          0.14924432890853145
+        ],
+        "understory_minus_upper": [
+          -0.1503974781658374,
+          -0.4424306921108574,
+          0.14163573577918262
+        ],
+        "understory_minus_forage_matched": [
+          -0.07072200117126701,
+          -0.24638485839247667,
+          0.10494085604994266
+        ]
+      }
+    },
+    "forage_majority": {
+      "support": {
+        "pairs": 41,
+        "blocks": 6,
+        "informative_blocks": 5,
+        "varying_crossing_blocks": [
+          0,
+          2
+        ],
+        "combos": {
+          "10": 4,
+          "11": 37
+        }
+      },
+      "status": "insufficient support"
+    },
+    "lower_vs_upper": {
+      "support": {
+        "pairs": 157,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 21,
+          "11": 128,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.027015832219607364,
+          -0.023498309744198448,
+          0.07752997418341318
+        ],
+        "lower": [
+          0.0014077249350126677,
+          -0.0546856774164595,
+          0.05750112728648484
+        ],
+        "upper": [
+          0.11331552464754577,
+          -0.012633061719688032,
+          0.23926411101477957
+        ],
+        "forage_matched": [
+          0.019730666089062415,
+          -0.029448844147089984,
+          0.06891017632521482
+        ]
+      },
+      "paired_differences": {
+        "lower_minus_upper": [
+          -0.1119077997125331,
+          -0.2486215077949709,
+          0.024805908369904664
+        ]
+      }
+    }
+  }
+}
