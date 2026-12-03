@@ -1,0 +1,48 @@
+name: HWI forest configuration on fixed global boundaries
+on:
+  push:
+    branches: [research/tetsu-hwi-habitat-mechanism-audit-20261204]
+    paths:
+      - '.github/workflows/hwi-earthenv-spatial-configuration.yml'
+      - 'scripts/extract_hwi_earthenv_spatial_configuration.py'
+      - 'scripts/analyze_hwi_earthenv_spatial_configuration.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  configuration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.11,<2' 'pandas>=2,<3' 'rasterio>=1.4,<2' 'pyproj>=3.6,<4' 'threadpoolctl>=3,<4' requests
+      - name: Test identical forest proportions and different configuration
+        run: python scripts/extract_hwi_earthenv_spatial_configuration.py --selftest
+      - name: Acquire publisher raster layers
+        run: |
+          set -euo pipefail
+          mkdir -p source/hwi_earthenv
+          for c in 1 2 3 4 10 12; do
+            f="consensus_full_class_${c}.tif"
+            curl -LfS --retry 3 --retry-all-errors --connect-timeout 30 --max-time 600 "https://data.earthenv.org/consensus_landcover/with_DISCover/$f" -o "source/hwi_earthenv/$f"
+            sha256sum "source/hwi_earthenv/$f"
+          done
+      - name: Extract actual map adjacency and patches at fixed 537 boundaries
+        run: |
+          python -u scripts/extract_hwi_earthenv_spatial_configuration.py --source-dir source/hwi_earthenv --output results/hwi_earthenv/cell_metrics.json
+      - name: Fit frozen composition-adjusted models
+        run: |
+          python -u scripts/analyze_hwi_earthenv_spatial_configuration.py results/hwi_earthenv/cell_metrics.json results/hwi_earthenv/moderation.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: hwi-earthenv-spatial-configuration
+          path: results/hwi_earthenv/*.json
+          if-no-files-found: error
