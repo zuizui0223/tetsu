@@ -1,0 +1,34 @@
+name: Replay WorldCover edge composition decomposition
+on:
+  push:
+    branches: [research/tetsu-hwi-habitat-mechanism-audit-20261204]
+    paths:
+      - '.github/workflows/hwi-railkm-circle-decomposition.yml'
+      - 'scripts/decompose_railkm_circle_edge_configuration.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  decomposition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3'
+      - name: Download completed measurement archive and verify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15775212019/zip > source/circles.zip
+          echo '4bf477257c28aeb5a973b1cd7fe9fde81aa8826892f6684da2bbc706f1e48f7f  source/circles.zip' | sha256sum -c -
+      - run: python -u scripts/decompose_railkm_circle_edge_configuration.py --src source/circles.zip --out results/railkm_circle_edge_decomposition.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: railkm-circle-edge-decomposition
+          path: results/railkm_circle_edge_decomposition.json
+          if-no-files-found: error
