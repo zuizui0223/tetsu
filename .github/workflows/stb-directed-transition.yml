@@ -1,0 +1,73 @@
+name: STB directed transitions
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/analyze_stb_directed_transition.py', '.github/workflows/stb-directed-transition.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original-class-summary:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify original archive and extract forest and impervious results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15176922937/zip > original.zip
+          python - <<'PY'
+          import hashlib,json,zipfile
+          assert hashlib.sha256(open("original.zip","rb").read()).hexdigest()=="01b4deb66a8b0ef06350da17ea0fec575a708bb2f3d4511eb728b42546d59163"
+          with zipfile.ZipFile("original.zip") as z:
+              d=json.loads(z.read(next(n for n in z.namelist() if n.endswith("stb_glcfcs30d.json"))))
+          out={k:{c:v["effects"][c]["delta"] for c in ("forest","impervious")} for k,v in d["within_pathways"].items()}
+          print("CLASS_SUMMARY "+json.dumps(out))
+          PY
+  directed-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: b8e6e226870d61b4600531924392bc04365a5f15
+          path: prior-recovery
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pyshp==2.3.1 rasterio pyarrow shapely pyproj boto3 openpyxl netCDF4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 45342573085
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 45342573085
+          pattern: tetsu-v357-rail-geometry-*
+          merge-multiple: true
+          path: source/rs/rail
+      - name: Retrieve immutable original outputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15176922937/zip > source/rs/stb_previous.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15465583439/zip > source/rs/stb_composition_previous.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15469395969/zip > source/rs/stb_turnover_previous.zip
+      - name: Reconstruct directional transition matrices
+        env:
+          PYTHONPATH: prior-recovery/scripts:frozen-helpers/scripts
+        run: |
+          python -u scripts/analyze_stb_directed_transition.py --rail-dir source/rs/rail --census source/rs/census --previous source/rs/stb_previous.zip --composition source/rs/stb_composition_previous.zip --turnover source/rs/stb_turnover_previous.zip --out results/stb_directed_transition.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stb-directed-transition
+          path: results/
