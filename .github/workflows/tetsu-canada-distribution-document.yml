@@ -1,0 +1,29 @@
+name: Canadian historical original distribution document audit
+on:
+  push:
+    branches: [research/tetsu-joint-species-20261129]
+    paths:
+      - .github/workflows/tetsu-canada-distribution-document.yml
+      - scripts/audit_canada_distribution_document.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  document:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y antiword
+          python -m pip install 'pyshp>=2.3,<3' 'pyproj>=3.6,<4' 'shapely>=2,<3'
+      - run: python -u scripts/audit_canada_distribution_document.py --out results/canada_distribution_document.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-canada-distribution-document
+          path: results/canada_distribution_document.json
+          if-no-files-found: error
