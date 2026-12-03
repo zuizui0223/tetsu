@@ -24,9 +24,9 @@ DEP=["dependent_edge_"+c for c in CATS]
 TERMS=[NAT[0],DEP[0],NAT[1],DEP[1]]
 SCALE=.25
 
-def run(frame,measure,out):
+def run(frame,measurement,out):
     f=read_zip(frame,FRAME_SHA,"frozen_hwi_537_frame.json")
-    g=read_zip(measure,MEASURE_SHA,"hwi_point_scoped_crossing_edge.json")
+    g=read_zip(measurement,MEASURE_SHA,"hwi_point_scoped_crossing_edge.json")
     rows,models,qa=prepare(f,g)
     assert qa["boundaries"]==532 and qa["active_varying_blocks"]==27
     # Reconstruct the boundary identity independently rather than rely on order.
