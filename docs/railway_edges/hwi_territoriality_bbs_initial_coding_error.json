@@ -1,0 +1,593 @@
+{
+  "status": "invalid_for_prespecified_comparison",
+  "reason": "literal none excluded although weak+none was prespecified",
+  "workflow_run": 47140288791,
+  "job": 144373589748,
+  "output": {
+    "status": "completed",
+    "scope": "BBS only; exploratory follow-up; no global species re-scan, no direct predation or territory maps",
+    "source": {
+      "sheard_doi": "10.5281/zenodo.3832215",
+      "sheard_ref": "153308188d0232574efaab19a53a1c27fb20b5ad",
+      "sheard_sha256": "539e27284b7c9c58ee85f0f568e6656ae6160d73487f1b4ed7b83de5382d19b1",
+      "avonet_sha256": "eb645e83dddb40f1654a3e8d721998dbca76eff540231b7b809267c1e96f8d3e",
+      "capsules": {
+        "bbs_cell_incidences.json.gz": "a0783f5a323a6b566efa19db592e46d64b523efb238f7f3b18e6832240a6fb81",
+        "bbs_landscape_frame.json.gz": "34f5659ee329daa2c9fce558c44897c425a74f1926d1aee4785518bebf462f21",
+        "plant_bird_bridge_inputs.json.gz": "234ac05db6ba1c90c34fe4052f12fe31a1d24fa891b70da007006e8614716261"
+      }
+    },
+    "original_bbs_replay": {
+      "estimable_omissions": 15,
+      "informative_blocks": 15,
+      "bbs_difference": [
+        {
+          "estimate": -0.01105790699377763,
+          "interval": [
+            -0.10883529068401729,
+            0.08671947669646202
+          ]
+        },
+        {
+          "estimate": -0.04370689641898976,
+          "interval": [
+            -0.10110300134938181,
+            0.01368920851140229
+          ]
+        },
+        {
+          "estimate": 0.03264898942521213,
+          "interval": [
+            -0.056777461598123594,
+            0.12207544044854786
+          ]
+        }
+      ]
+    },
+    "original_support": {
+      "edges": 182,
+      "cells": 156,
+      "blocks": 15,
+      "continents": {
+        "North America": 182
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 6,
+        "0active_1inactive": 3,
+        "1active_0inactive": 25,
+        "1active_1inactive": 148
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 7,
+        "cross_inactive_normal": 11
+      },
+      "informative_blocks": 15
+    },
+    "trait_audit": {
+      "species": 420,
+      "matched_species": 295,
+      "matched_fraction": 0.7023809523809523,
+      "matched_route_incidences": 64744,
+      "all_route_incidences": 84052,
+      "unmatched": {
+        "Aeronautes saxatalis": "unmatched",
+        "Aix sponsa": "unmatched",
+        "Alectoris chukar": "unmatched",
+        "Ammospiza nelsoni": "unmatched",
+        "Anas acuta": "unmatched",
+        "Anas crecca": "unmatched",
+        "Anas fulvigula": "unmatched",
+        "Anas platyrhynchos": "unmatched",
+        "Anas rubripes": "unmatched",
+        "Anhinga anhinga": "unmatched",
+        "Aphelocoma wollweberi": "unmatched",
+        "Archilochus alexandri": "unmatched",
+        "Archilochus colubris": "unmatched",
+        "Ardea alba": "unmatched",
+        "Ardea herodias": "unmatched",
+        "Artemisiospiza belli": "unmatched",
+        "Artemisiospiza nevadensis": "unmatched",
+        "Aythya affinis": "unmatched",
+        "Aythya valisineria": "unmatched",
+        "Bombycilla cedrorum": "unmatched",
+        "Brachyramphus marmoratus": "unmatched",
+        "Branta canadensis": "unmatched",
+        "Bucephala albeola": "unmatched",
+        "Bucephala clangula": "unmatched",
+        "Buteo plagiatus": "unmatched",
+        "Calypte anna": "unmatched",
+        "Cathartes aura": "unmatched",
+        "Catharus ustulatus": "unmatched",
+        "Chaetura pelagica": "unmatched",
+        "Chaetura vauxi": "unmatched",
+        "Chlidonias niger": "unmatched",
+        "Circus hudsonius": "unmatched",
+        "Cistothorus stellaris": "unmatched",
+        "Columba livia": "unmatched",
+        "Columbina inca": "unmatched",
+        "Columbina passerina": "unmatched",
+        "Coragyps atratus": "unmatched",
+        "Corvus brachyrhynchos": "unmatched",
+        "Corvus ossifragus": "unmatched",
+        "Cynanthus latirostris": "unmatched",
+        "Dendragapus fuliginosus": "unmatched",
+        "Dendragapus obscurus": "unmatched",
+        "Dendrocygna autumnalis": "unmatched",
+        "Dendrocygna bicolor": "unmatched",
+        "Egretta caerulea": "unmatched",
+        "Egretta rufescens": "unmatched",
+        "Egretta thula": "unmatched",
+        "Egretta tricolor": "unmatched",
+        "Empidonax wrightii": "unmatched",
+        "Eudocimus albus": "unmatched",
+        "Gallinula galeata": "unmatched",
+        "Gavia immer": "unmatched",
+        "Gelochelidon nilotica": "unmatched",
+        "Hirundo rustica": "unmatched",
+        "Hydroprogne caspia": "unmatched",
+        "Icterus galbula": "unmatched",
+        "Icterus spurius": "unmatched",
+        "Ictinia mississippiensis": "unmatched",
+        "Larus argentatus": "unmatched",
+        "Larus californicus": "unmatched",
+        "Larus delawarensis": "unmatched",
+        "Larus glaucescens": "unmatched",
+        "Limosa fedoa": "unmatched",
+        "Loxia curvirostra": "unmatched",
+        "Loxia leucoptera": "unmatched",
+        "Mareca americana": "unmatched",
+        "Mareca strepera": "unmatched",
+        "Meleagris gallopavo": "unmatched",
+        "Molothrus aeneus": "unmatched",
+        "Molothrus ater": "unmatched",
+        "Mycteria americana": "unmatched",
+        "Numenius americanus": "unmatched",
+        "Nyctanassa violacea": "unmatched",
+        "Nycticorax nycticorax": "unmatched",
+        "Oxyura jamaicensis": "unmatched",
+        "Passer domesticus": "unmatched",
+        "Passer montanus": "unmatched",
+        "Patagioenas fasciata": "unmatched",
+        "Pelecanus erythrorhynchos": "unmatched",
+        "Pelecanus occidentalis": "unmatched",
+        "Petrochelidon fulva": "unmatched",
+        "Petrochelidon pyrrhonota": "unmatched",
+        "Phalaenoptilus nuttallii": "unmatched",
+        "Phasianus colchicus": "unmatched",
+        "Platalea ajaja": "unmatched",
+        "Plegadis chihi": "unmatched",
+        "Plegadis falcinellus": "unmatched",
+        "Progne subis": "unmatched",
+        "Psaltriparus minimus": "unmatched",
+        "Quiscalus major": "unmatched",
+        "Quiscalus mexicanus": "unmatched",
+        "Quiscalus quiscula": "unmatched",
+        "Rallus crepitans": "unmatched",
+        "Recurvirostra americana": "unmatched",
+        "Riparia riparia": "unmatched",
+        "Rynchops niger": "unmatched",
+        "Scolopax minor": "unmatched",
+        "Selasphorus calliope": "unmatched",
+        "Selasphorus platycercus": "unmatched",
+        "Selasphorus rufus": "unmatched",
+        "Selasphorus sasin": "unmatched",
+        "Setophaga coronata": "unmatched",
+        "Setophaga nigrescens": "unmatched",
+        "Setophaga petechia": "unmatched",
+        "Spatula clypeata": "unmatched",
+        "Spatula cyanoptera": "unmatched",
+        "Spatula discors": "unmatched",
+        "Stelgidopteryx serripennis": "unmatched",
+        "Sterna forsteri": "unmatched",
+        "Sterna hirundo": "unmatched",
+        "Sternula antillarum": "unmatched",
+        "Sturnus vulgaris": "unmatched",
+        "Tachycineta bicolor": "unmatched",
+        "Tachycineta thalassina": "unmatched",
+        "Thalasseus maximus": "unmatched",
+        "Thalasseus sandvicensis": "unmatched",
+        "Tringa flavipes": "unmatched",
+        "Tringa melanoleuca": "unmatched",
+        "Troglodytes hiemalis": "unmatched",
+        "Troglodytes pacificus": "unmatched",
+        "Tympanuchus cupido": "unmatched",
+        "Tympanuchus phasianellus": "unmatched",
+        "Vireo vicinior": "unmatched",
+        "Zenaida asiatica": "unmatched",
+        "Zenaida macroura": "unmatched"
+      },
+      "source_labels": {
+        "weak": 4525,
+        "strong": 3080,
+        "none": 2673
+      },
+      "species_by_group": {
+        "high_weak": 183,
+        "low_strong": 29,
+        "low_weak": 56,
+        "high_strong": 27
+      },
+      "incidences_by_group": {
+        "low_strong": 7288,
+        "low_weak": 14426,
+        "high_strong": 4617,
+        "high_weak": 38413
+      },
+      "species_by_group_and_habitat_migration": {
+        "('high_weak', (2, 3))": 29,
+        "('high_weak', (1, 3))": 57,
+        "('high_weak', (3, 3))": 40,
+        "('high_weak', (1, 2))": 5,
+        "('low_strong', (2, 1))": 15,
+        "('high_weak', (3, 2))": 11,
+        "('low_weak', (3, 3))": 1,
+        "('low_weak', (3, 2))": 4,
+        "('low_weak', (2, 2))": 9,
+        "('low_strong', (3, 1))": 9,
+        "('high_weak', (2, 2))": 11,
+        "('high_weak', (3, 1))": 9,
+        "('low_weak', (2, 1))": 12,
+        "('low_strong', (1, 1))": 2,
+        "('high_weak', (1, 1))": 8,
+        "('high_strong', (2, 1))": 10,
+        "('high_strong', (2, 3))": 3,
+        "('high_weak', (2, 1))": 13,
+        "('low_weak', (2, 3))": 16,
+        "('low_weak', (1, 3))": 4,
+        "('high_strong', (1, 3))": 3,
+        "('low_weak', (1, 1))": 8,
+        "('low_strong', (1, 3))": 1,
+        "('high_strong', (3, 2))": 3,
+        "('high_strong', (3, 1))": 2,
+        "('high_strong', (3, 3))": 1,
+        "('high_strong', (1, 1))": 4,
+        "('low_strong', (2, 2))": 1,
+        "('high_strong', (2, 2))": 1,
+        "('low_weak', (3, 1))": 1,
+        "('low_weak', (1, 2))": 1,
+        "('low_strong', (2, 3))": 1
+      }
+    },
+    "panels": {
+      "four_group_nonempty_union": {
+        "status": "estimated",
+        "support": {
+          "edges": 178,
+          "cells": 151,
+          "blocks": 15,
+          "continents": {
+            "North America": 178
+          },
+          "crossing_combinations": {
+            "0active_0inactive": 5,
+            "0active_1inactive": 3,
+            "1active_0inactive": 23,
+            "1active_1inactive": 147
+          },
+          "varying_crossing_blocks": {
+            "cross_active_normal": 6,
+            "cross_inactive_normal": 11
+          },
+          "informative_blocks": 15
+        },
+        "terms": [
+          "active",
+          "inactive",
+          "active_minus_inactive"
+        ],
+        "effects": {
+          "estimable_omissions": 15,
+          "informative_blocks": 15,
+          "low_strong": [
+            {
+              "estimate": -0.06236162883849445,
+              "interval": [
+                -0.1685353412109308,
+                0.04381208353394191
+              ]
+            },
+            {
+              "estimate": 0.018049850079852284,
+              "interval": [
+                -0.09674997537593721,
+                0.13284967553564178
+              ]
+            },
+            {
+              "estimate": -0.08041147891834674,
+              "interval": [
+                -0.2752583635219076,
+                0.1144354056852141
+              ]
+            }
+          ],
+          "low_weak": [
+            {
+              "estimate": -0.045665150414471486,
+              "interval": [
+                -0.15267815734914986,
+                0.0613478565202069
+              ]
+            },
+            {
+              "estimate": -0.06517955242262967,
+              "interval": [
+                -0.12270758044597421,
+                -0.007651524399285119
+              ]
+            },
+            {
+              "estimate": 0.019514402008158183,
+              "interval": [
+                -0.0902905087016103,
+                0.12931931271792668
+              ]
+            }
+          ],
+          "high_strong": [
+            {
+              "estimate": 0.013679307025175672,
+              "interval": [
+                -0.1391807224286461,
+                0.16653933647899744
+              ]
+            },
+            {
+              "estimate": -0.02976289738867806,
+              "interval": [
+                -0.12487595971120559,
+                0.06535016493384947
+              ]
+            },
+            {
+              "estimate": 0.04344220441385373,
+              "interval": [
+                -0.1286994378763952,
+                0.21558384670410263
+              ]
+            }
+          ],
+          "high_weak": [
+            {
+              "estimate": -0.06814294887571179,
+              "interval": [
+                -0.11302598509416253,
+                -0.023259912657261045
+              ]
+            },
+            {
+              "estimate": 0.017417844950224564,
+              "interval": [
+                -0.032871564646190496,
+                0.06770725454663962
+              ]
+            },
+            {
+              "estimate": -0.08556079382593636,
+              "interval": [
+                -0.17028450139791662,
+                -0.0008370862539561069
+              ]
+            }
+          ],
+          "territory_within_low": [
+            {
+              "estimate": -0.01669647842402288,
+              "interval": [
+                -0.09492509669756904,
+                0.06153213984952329
+              ]
+            },
+            {
+              "estimate": 0.08322940250248204,
+              "interval": [
+                -0.023973800682150742,
+                0.19043260568711481
+              ]
+            },
+            {
+              "estimate": -0.09992588092650492,
+              "interval": [
+                -0.2355402699767603,
+                0.03568850812375046
+              ]
+            }
+          ],
+          "territory_within_high": [
+            {
+              "estimate": 0.08182225590088743,
+              "interval": [
+                -0.05884058333341691,
+                0.22248509513519177
+              ]
+            },
+            {
+              "estimate": -0.04718074233890261,
+              "interval": [
+                -0.11805020254261091,
+                0.023688717864805683
+              ]
+            },
+            {
+              "estimate": 0.12900299823979006,
+              "interval": [
+                -0.011833621831967706,
+                0.2698396183115478
+              ]
+            }
+          ],
+          "hwi_within_strong": [
+            {
+              "estimate": -0.07604093586367001,
+              "interval": [
+                -0.3021444057383774,
+                0.15006253401103736
+              ]
+            },
+            {
+              "estimate": 0.047812747468530356,
+              "interval": [
+                -0.06375753422504647,
+                0.15938302916210717
+              ]
+            },
+            {
+              "estimate": -0.12385368333220037,
+              "interval": [
+                -0.387198335121163,
+                0.13949096845676223
+              ]
+            }
+          ],
+          "hwi_within_weak": [
+            {
+              "estimate": 0.022477798461240293,
+              "interval": [
+                -0.0900635607003557,
+                0.13501915762283628
+              ]
+            },
+            {
+              "estimate": -0.08259739737285429,
+              "interval": [
+                -0.14343459959046986,
+                -0.02176019515523872
+              ]
+            },
+            {
+              "estimate": 0.10507519583409458,
+              "interval": [
+                -0.0023627849788453448,
+                0.2125131766470345
+              ]
+            }
+          ],
+          "hwi_x_territory": [
+            {
+              "estimate": -0.09851873432491033,
+              "interval": [
+                -0.24275937973261996,
+                0.04572191108279931
+              ]
+            },
+            {
+              "estimate": 0.13041014484138463,
+              "interval": [
+                0.020412706221001067,
+                0.24040758346176822
+              ]
+            },
+            {
+              "estimate": -0.22892887916629495,
+              "interval": [
+                -0.45267922801147287,
+                -0.005178530321117064
+              ]
+            }
+          ],
+          "hwi_matched": [
+            {
+              "estimate": 0.010636933789652504,
+              "interval": [
+                -0.10546628246144732,
+                0.12674015004075231
+              ]
+            },
+            {
+              "estimate": -0.04928864782097697,
+              "interval": [
+                -0.10631192997763508,
+                0.007734634335681147
+              ]
+            },
+            {
+              "estimate": 0.059925581610629476,
+              "interval": [
+                -0.05345492134222601,
+                0.17330608456348495
+              ]
+            }
+          ],
+          "bbs_difference": [
+            {
+              "estimate": -0.002136614714427345,
+              "interval": [
+                -0.10609338203981165,
+                0.10182015261095696
+              ]
+            },
+            {
+              "estimate": -0.04146073975623693,
+              "interval": [
+                -0.08902047401230395,
+                0.0060989944998300835
+              ]
+            },
+            {
+              "estimate": 0.039324125041809585,
+              "interval": [
+                -0.060396537620850704,
+                0.13904478770446987
+              ]
+            }
+          ]
+        },
+        "common_strata_per_row": null
+      },
+      "four_group_endpoint_min1": {
+        "status": "not_estimable",
+        "support": {
+          "edges": 128,
+          "cells": 111,
+          "blocks": 14,
+          "continents": {
+            "North America": 128
+          },
+          "crossing_combinations": {
+            "0active_0inactive": 2,
+            "1active_0inactive": 13,
+            "1active_1inactive": 113
+          },
+          "varying_crossing_blocks": {
+            "cross_active_normal": 2,
+            "cross_inactive_normal": 7
+          },
+          "informative_blocks": 12
+        },
+        "reason": "Frozen spatial/crossing support gate"
+      },
+      "habitat_migration_standardized": {
+        "status": "not_estimable",
+        "support": {
+          "edges": 1,
+          "cells": 2,
+          "blocks": 1,
+          "continents": {
+            "North America": 1
+          },
+          "crossing_combinations": {
+            "1active_1inactive": 1
+          },
+          "varying_crossing_blocks": {
+            "cross_active_normal": 0,
+            "cross_inactive_normal": 0
+          },
+          "informative_blocks": 0
+        },
+        "reason": "Frozen spatial/crossing support gate"
+      },
+      "habitat_migration_family_standardized": {
+        "status": "not_estimable",
+        "edges": 0,
+        "reason": "No common support"
+      }
+    },
+    "primary_contrast": "active-minus-inactive coefficient of strong-minus-weak territoriality within low HWI; HWI x territoriality is direct difference of HWI contrasts across territory groups",
+    "limits": [
+      "strong means year-round territoriality, weak combines weak/seasonal/nonterritorial",
+      "matched species and overlap-selected samples differ from original; compare original HWI on identical support",
+      "standardized strata can be sparse; do not change thresholds after results",
+      "correlational assemblage sharing; not territory size, individual movement, or predation"
+    ]
+  }
+}

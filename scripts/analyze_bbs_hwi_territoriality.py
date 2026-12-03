@@ -42,15 +42,17 @@ def read_traits(workbook, avonet, observed):
     require(len(tr)==10338,"Unexpected Sheard species count")
     labels=tr["Territoriality"].dropna().astype(str).str.strip().str.lower()
     print("SOURCE_LABELS "+json.dumps(labels.value_counts().to_dict()),flush=True)
-    require({"strong","weak"}<=set(labels),"Missing source categories")
+    require(set(labels)=={"strong","weak","none"},"Unexpected source categories")
     # Exact names in either of the two published taxonomy columns. If multiple rows
     # give discordant values, retain as unresolved; no fuzzy/genus imputation.
     lookup=defaultdict(set)
     for row in tr.itertuples(index=False,name=None):
         s,i,t=row
         t=str(t).strip().lower()
-        if t not in ("strong","weak"):
+        if t not in ("strong","weak","none"):
             continue
+        # The frozen target is year-round defense versus all other species.
+        t="strong" if t=="strong" else "weak"
         for n in (s,i):
             if pd.notna(n):
                 lookup[name(n)].add(t)
