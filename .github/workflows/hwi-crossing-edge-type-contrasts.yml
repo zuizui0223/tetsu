@@ -1,0 +1,46 @@
+name: HWI measured crossing edge-type association
+on:
+  push:
+    branches: [research/tetsu-hwi-habitat-mechanism-audit-20261204]
+    paths:
+      - '.github/workflows/hwi-crossing-edge-type-contrasts.yml'
+      - 'scripts/analyze_hwi_crossing_edge_type_contrasts.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  contrasts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: c7e64e9b19f7266d79308163da300072c9a37cd6
+          path: frozen-crossing
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pandas>=2,<3' 'pyproj>=3.6,<4' 'threadpoolctl>=3,<4' requests
+      - name: Acquire exact original frame and measured crossing archive
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15480268908/zip > source/measurement.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/frame.zip' | sha256sum -c -
+          echo '91e0cc684b16f6cfa23a8fc31ea1ef5845fed44e748fc06c84e316e740849c18  source/measurement.zip' | sha256sum -c -
+      - name: Estimate natural vs crop-built dependent edge contrasts
+        run: |
+          PYTHONPATH=frozen-crossing/scripts python -u scripts/analyze_hwi_crossing_edge_type_contrasts.py --frame source/frame.zip --measurement source/measurement.zip --out results/hwi_crossing_edge_type_contrasts.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: hwi-crossing-edge-type-contrasts
+          path: results/hwi_crossing_edge_type_contrasts.json
+          if-no-files-found: error
