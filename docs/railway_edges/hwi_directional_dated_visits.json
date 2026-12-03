@@ -17,6 +17,7 @@
       "records_in_rectangle": 1285,
       "distinct_lists_in_1km": 72,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 10,
       "distinct_positions": 10,
       "max_repeat_positions_one_observer_year": 1,
       "observer_years_with_three_repeat_positions": 0,
@@ -37,6 +38,7 @@
       "records_in_rectangle": 15,
       "distinct_lists_in_1km": 2,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 1,
       "distinct_positions": 1,
       "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
@@ -57,6 +59,7 @@
       "records_in_rectangle": 47,
       "distinct_lists_in_1km": 2,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 1,
       "distinct_positions": 1,
       "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
@@ -77,6 +80,7 @@
       "records_in_rectangle": 82,
       "distinct_lists_in_1km": 5,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 2,
       "distinct_positions": 2,
       "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
@@ -97,6 +101,7 @@
       "records_in_rectangle": 4,
       "distinct_lists_in_1km": 1,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 1,
       "distinct_positions": 1,
       "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
@@ -117,6 +122,7 @@
       "records_in_rectangle": 208,
       "distinct_lists_in_1km": 9,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 6,
       "distinct_positions": 6,
       "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
@@ -137,6 +143,7 @@
       "records_in_rectangle": 211,
       "distinct_lists_in_1km": 11,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 9,
       "distinct_positions": 9,
       "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
@@ -157,6 +164,7 @@
       "records_in_rectangle": 139,
       "distinct_lists_in_1km": 2,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 2,
       "distinct_positions": 2,
       "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
@@ -177,8 +185,150 @@
       "records_in_rectangle": 822,
       "distinct_lists_in_1km": 7,
       "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 6,
       "distinct_positions": 6,
       "max_repeat_positions_one_observer_year": 1,
+      "observer_years_with_three_repeat_positions": 0,
+      "supplied_protocols": []
+    }
+  ],
+  "regional_sources": {
+    "AU_nsw": {
+      "Birdata": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+      "NSW BioNet": "0645ccdb-e001-4ab0-9729-51f1755e007e"
+    },
+    "ZA_knysna": {
+      "SABAP2": "906e6978-e292-4a8b-9c39-adf6bb0f3323"
+    }
+  },
+  "regional_screens": [
+    {
+      "route": "AU_nsw",
+      "reach": 0,
+      "gbif_query": {
+        "taxonKey": 212,
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "hasCoordinate": "true",
+        "eventDate": "2024-01-01,2025-12-31",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459"
+      },
+      "record_fields_sha256": "f02a76e15f55c4671f1d13af7bdff8cb122dc796efecf2f3c9be1c26a72f6ac6",
+      "records_in_rectangle": 631,
+      "distinct_lists_in_1km": 22,
+      "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 10,
+      "distinct_positions": 10,
+      "max_repeat_positions_one_observer_year": 1,
+      "observer_years_with_three_repeat_positions": 0,
+      "supplied_protocols": [
+        "2ha, 20 minute search",
+        "500m area search",
+        "Bird list"
+      ]
+    },
+    {
+      "route": "AU_nsw",
+      "reach": 0,
+      "gbif_query": {
+        "taxonKey": 212,
+        "datasetKey": "0645ccdb-e001-4ab0-9729-51f1755e007e",
+        "hasCoordinate": "true",
+        "eventDate": "2024-01-01,2025-12-31",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459"
+      },
+      "record_fields_sha256": "9e604524bc6aaf297d03bc4923b3cbc227becb497d6d39f0c2b22028e4c18008",
+      "records_in_rectangle": 38,
+      "distinct_lists_in_1km": 0,
+      "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 6,
+      "distinct_positions": 6,
+      "max_repeat_positions_one_observer_year": 0,
+      "observer_years_with_three_repeat_positions": 0,
+      "supplied_protocols": []
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 0,
+      "gbif_query": {
+        "taxonKey": 212,
+        "datasetKey": "906e6978-e292-4a8b-9c39-adf6bb0f3323",
+        "hasCoordinate": "true",
+        "eventDate": "2024-01-01,2025-12-31",
+        "decimalLongitude": "22.90555,22.94929",
+        "decimalLatitude": "-34.05028,-34.02279"
+      },
+      "record_fields_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "records_in_rectangle": 0,
+      "distinct_lists_in_1km": 0,
+      "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 0,
+      "distinct_positions": 0,
+      "max_repeat_positions_one_observer_year": 0,
+      "observer_years_with_three_repeat_positions": 0,
+      "supplied_protocols": []
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 1,
+      "gbif_query": {
+        "taxonKey": 212,
+        "datasetKey": "906e6978-e292-4a8b-9c39-adf6bb0f3323",
+        "hasCoordinate": "true",
+        "eventDate": "2024-01-01,2025-12-31",
+        "decimalLongitude": "22.92153,22.96465",
+        "decimalLatitude": "-34.05257,-34.02492"
+      },
+      "record_fields_sha256": "bd929ccb93ecb57ac79a63b3c623308d98d9732945bbdc5c287456239a205b6c",
+      "records_in_rectangle": 2727,
+      "distinct_lists_in_1km": 0,
+      "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 0,
+      "distinct_positions": 0,
+      "max_repeat_positions_one_observer_year": 0,
+      "observer_years_with_three_repeat_positions": 0,
+      "supplied_protocols": []
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 2,
+      "gbif_query": {
+        "taxonKey": 212,
+        "datasetKey": "906e6978-e292-4a8b-9c39-adf6bb0f3323",
+        "hasCoordinate": "true",
+        "eventDate": "2024-01-01,2025-12-31",
+        "decimalLongitude": "22.95162,22.99707",
+        "decimalLatitude": "-34.05244,-34.02352"
+      },
+      "record_fields_sha256": "bd929ccb93ecb57ac79a63b3c623308d98d9732945bbdc5c287456239a205b6c",
+      "records_in_rectangle": 2727,
+      "distinct_lists_in_1km": 0,
+      "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 0,
+      "distinct_positions": 0,
+      "max_repeat_positions_one_observer_year": 0,
+      "observer_years_with_three_repeat_positions": 0,
+      "supplied_protocols": []
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 3,
+      "gbif_query": {
+        "taxonKey": 212,
+        "datasetKey": "906e6978-e292-4a8b-9c39-adf6bb0f3323",
+        "hasCoordinate": "true",
+        "eventDate": "2024-01-01,2025-12-31",
+        "decimalLongitude": "22.95916,23.00670",
+        "decimalLatitude": "-34.05292,-34.02667"
+      },
+      "record_fields_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "records_in_rectangle": 0,
+      "distinct_lists_in_1km": 0,
+      "missing_observer_or_date_records": 0,
+      "all_positions_in_1km": 0,
+      "distinct_positions": 0,
+      "max_repeat_positions_one_observer_year": 0,
       "observer_years_with_three_repeat_positions": 0,
       "supplied_protocols": []
     }
