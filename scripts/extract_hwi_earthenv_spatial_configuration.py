@@ -88,8 +88,15 @@ def sample_cell(ds,cell):
     r=ds[0]
     cx=np.floor((lon-r.transform.c)/r.transform.a)
     cy=np.floor((lat-r.transform.f)/r.transform.e)
-    vx=np.isfinite(cx)&(cx>=0)&(cx<r.width)
-    vy=np.isfinite(cy)&(cy>=0)&(cy<r.height)
+    # PROJ normalizes longitude beyond ±180; reject projected positions
+    # outside the source domain before accepting their wrapped inverse.
+    forward=Transformer.from_crs(4326,6933,always_xy=True)
+    xmin,_=forward.transform(-180,0)
+    xmax,_=forward.transform(180,0)
+    _,ymin=forward.transform(0,-56)
+    _,ymax=forward.transform(0,90)
+    vx=np.isfinite(cx)&(cx>=0)&(cx<r.width)&(xs>=xmin)&(xs<xmax)
+    vy=np.isfinite(cy)&(cy>=0)&(cy<r.height)&(ys>=ymin)&(ys<ymax)
     valid=vy[:,None]&vx[None,:]
     tree=np.zeros((200,200),float)
     if not valid.any():return tree,valid
@@ -117,7 +124,9 @@ def sample_cell(ds,cell):
 
 def run(src,out):
     paths={i:src/f"consensus_full_class_{i}.tif" for i in CLASSES}
-    sha={i:hashlib.file_digest(p.open("rb"),"sha256").hexdigest() for i,p in paths.items()}
+    sha={}
+    for i,p in paths.items():
+        with p.open("rb") as f:sha[i]=hashlib.file_digest(f,"sha256").hexdigest()
     for k,v in SHA256.items():assert sha[k]==v,(k,sha[k])
     frame=(DOCS/"bbs_landscape_frame.json.gz").read_bytes()
     assert hashlib.sha1(f"blob {len(frame)}\0".encode()+frame).hexdigest()==FRAME_BLOB
