@@ -78,7 +78,7 @@ def evaluate(rows,group_distance):
         g=unary_union([geom[i] for i in ids])
         if g.geom_type=='MultiLineString':g=linemerge(g)
         lines=list(g.geoms) if g.geom_type in ('MultiLineString','GeometryCollection') else [g]
-        total=clean=isolated=0.;blocks=set();all_blocks=set()
+        total=clean=isolated=0.;blocks=set();all_blocks=set();isolated_blocks=set()
         for line in lines:
             if line.geom_type!='LineString' or line.length<=0:continue
             L=line.length;total+=L;n=max(1,math.ceil(L/1000))
@@ -87,14 +87,14 @@ def evaluate(rows,group_distance):
                 other=[int(k) for k in tree.query(p,predicate='dwithin',distance=500) if int(k) not in source_ids]
                 if any(rows[k][2] is None or rows[k][2]>=y or rows[k][1] is None or rows[k][1]>rows[k][2] for k in other):continue
                 clean+=L/n;blocks.add(block)
-                if not other:isolated+=L/n
-        out.append(dict(year=y,rows=len(ids),total=total/1000,clean=clean/1000,isolated=isolated/1000,blocks=blocks,all_blocks=all_blocks))
+                if not other:isolated+=L/n;isolated_blocks.add(block)
+        out.append(dict(year=y,rows=len(ids),total=total/1000,clean=clean/1000,isolated=isolated/1000,blocks=blocks,all_blocks=all_blocks,isolated_blocks=isolated_blocks))
     def summarize(field):
         v=[q for q in out if q[field]>=5]
-        bs=set().union(*(q['all_blocks'] if field=='total' else q['blocks'] for q in v)) if v else set()
+        bs=set().union(*(q['all_blocks'] if field=='total' else q['isolated_blocks'] if field=='isolated' else q['blocks'] for q in v)) if v else set()
         # One component can span several blocks. Count one deterministic
         # anchor per component, so long routes never inflate cluster support.
-        anchors={min(q['all_blocks'] if field=='total' else q['blocks']) for q in v if (q['all_blocks'] if field=='total' else q['blocks'])}
+        anchors={min(q['all_blocks'] if field=='total' else q['isolated_blocks'] if field=='isolated' else q['blocks']) for q in v if (q['all_blocks'] if field=='total' else q['isolated_blocks'] if field=='isolated' else q['blocks'])}
         return {'components_ge5km':len(v),'all_touched_blocks':len(bs),'anchor_blocks':len(anchors),'sum_proxy_km':sum(q[field] for q in v),'year_counts':dict(sorted(collections.Counter(q['year'] for q in v).items())),'provisional_gate_25_components_8_anchor_blocks':len(v)>=25 and len(anchors)>=8}
     return {'same_year_proximity_m':group_distance,'candidate_components':len(out),'candidate_features':len(idx),'largest_component_feature_count':max((q['rows'] for q in out),default=0),'total_length_gate':summarize('total'),'exclude_undated_or_later_nearby_rail_500m':summarize('clean'),'exclude_all_other_historical_rail_500m':summarize('isolated')}
 def selftest():
