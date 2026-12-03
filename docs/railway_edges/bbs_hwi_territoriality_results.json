@@ -1,0 +1,447 @@
+{
+  "input_sha": {
+    "frame": "886c81db3b174ecbdbb83b19625fea49bda10c2c",
+    "counts": "594ee2382a9c5602f88530680cb24781525a1ce5",
+    "territory": "e27505c3e9593d0533d1284a6a552206d0234beb"
+  },
+  "source": "https://github.com/stephchia/bird-morphology-tda/blob/main/data/raw/Tobias_etal_2016_territoriality.csv",
+  "audit": {
+    "source_rows": 10329,
+    "duplicates": [],
+    "groups": {
+      "low": {
+        "total": 95,
+        "matched": 75,
+        "territory": {
+          "1": 4,
+          "2": 46,
+          "3": 25
+        },
+        "quality": {
+          "A": 40,
+          "B": 35
+        },
+        "missing": [
+          "Artemisiospiza belli",
+          "Cardellina pusilla",
+          "Melozone crissalis",
+          "Troglodytes pacificus",
+          "Artemisiospiza nevadensis",
+          "Melozone aberti",
+          "Ammospiza leconteii",
+          "Melozone fusca",
+          "Leiothlypis virginiae",
+          "Cistothorus stellaris",
+          "Peucaea carpalis",
+          "Aphelocoma wollweberi",
+          "Peucaea botterii",
+          "Peucaea cassinii",
+          "Ammospiza maritima",
+          "Troglodytes hiemalis",
+          "Setophaga discolor",
+          "Peucaea aestivalis",
+          "Setophaga palmarum",
+          "Setophaga kirtlandii"
+        ]
+      },
+      "high": {
+        "total": 325,
+        "matched": 267,
+        "territory": {
+          "1": 100,
+          "2": 144,
+          "3": 23
+        },
+        "quality": {
+          "A": 128,
+          "B": 137,
+          "C": 2
+        },
+        "missing": [
+          "Dryobates nuttallii",
+          "Setophaga nigrescens",
+          "Leiothlypis celata",
+          "Setophaga occidentalis",
+          "Setophaga petechia",
+          "Spinus psaltria",
+          "Antigone canadensis",
+          "Haemorhous mexicanus",
+          "Haemorhous purpureus",
+          "Leiothlypis ruficapilla",
+          "Spinus tristis",
+          "Dryobates pubescens",
+          "Geothlypis tolmiei",
+          "Circus hudsonius",
+          "Setophaga townsendi",
+          "Spinus pinus",
+          "Spinus lawrencei",
+          "Spatula cyanoptera",
+          "Haemorhous cassinii",
+          "Mareca strepera",
+          "Selasphorus calliope",
+          "Psiloscops flammeolus",
+          "Setophaga coronata",
+          "Parkesia noveboracensis",
+          "Setophaga magnolia",
+          "Ammospiza nelsoni",
+          "Leiothlypis peregrina",
+          "Spatula clypeata",
+          "Spatula discors",
+          "Mareca americana",
+          "Buteo plagiatus",
+          "Dryobates scalaris",
+          "Leiothlypis luciae",
+          "Columbina inca",
+          "Rhynchophanes mccownii",
+          "Setophaga graciae",
+          "Antrostomus carolinensis",
+          "Setophaga dominica",
+          "Gallinula galeata",
+          "Geranoaetus albicaudatus",
+          "Rallus crepitans",
+          "Setophaga americana",
+          "Setophaga pinus",
+          "Setophaga citrina",
+          "Geothlypis formosa",
+          "Parkesia motacilla",
+          "Setophaga pensylvanica",
+          "Antrostomus vociferus",
+          "Geothlypis philadelphia",
+          "Setophaga fusca",
+          "Cardellina canadensis",
+          "Setophaga virens",
+          "Vermivora cyanoptera",
+          "Setophaga tigrina",
+          "Setophaga cerulea",
+          "Setophaga caerulescens",
+          "Setophaga castanea",
+          "Setophaga striata"
+        ]
+      }
+    }
+  },
+  "method": "Tobias et al 2016 Territory 1 nonterritorial 2 weak/seasonal 3 year-round. Exact scientific-name join; no synonym imputation; A/B confidence sensitivity. Same BBS expected two-route Jaccard, per-side >=2 detected species per HWI group/stratum, 3 complete years; pooled original has no per-side threshold. Same compact region-year FE model and spatial-block deletion, approximate t quantile. Exploratory. Paired primary comparison on shared boundaries: year-round vs pooled other; standardization equal mean. No causal inference.",
+  "primary": {
+    "support": {
+      "pairs": 182,
+      "blocks": 15,
+      "informative_blocks": 15,
+      "varying_crossing_blocks": [
+        7,
+        11
+      ],
+      "combos": {
+        "10": 25,
+        "11": 148,
+        "00": 6,
+        "01": 3
+      }
+    },
+    "estimates": {
+      "all": [
+        0.032648989425212056,
+        -0.05677567690640637,
+        0.12207365575683049
+      ]
+    },
+    "paired_differences": {}
+  },
+  "strata": {
+    "matched": {
+      "support": {
+        "pairs": 177,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 146,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.032730555647806574,
+          -0.013868607302889226,
+          0.07932971859850238
+        ],
+        "matched": [
+          0.037813816017877686,
+          -0.0117018296900354,
+          0.08732946172579077
+        ],
+        "matched_low": [
+          -0.005537703375899503,
+          -0.10474700756363828,
+          0.09367160081183928
+        ],
+        "matched_high": [
+          -0.04335151939377714,
+          -0.10509232973790691,
+          0.018389290950352633
+        ]
+      },
+      "paired_differences": {}
+    },
+    "yearround": {
+      "support": {
+        "pairs": 119,
+        "blocks": 14,
+        "informative_blocks": 12,
+        "varying_crossing_blocks": [
+          1,
+          7
+        ],
+        "combos": {
+          "10": 12,
+          "11": 106,
+          "00": 1
+        }
+      },
+      "status": "insufficient support"
+    },
+    "other": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 141,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.02996722027528952,
+          -0.022026800799445034,
+          0.08196124135002407
+        ],
+        "other": [
+          0.07576060047044586,
+          0.019875679069659972,
+          0.13164552187123174
+        ],
+        "other_low": [
+          0.02788279838167018,
+          -0.07653020445774773,
+          0.13229580122108808
+        ],
+        "other_high": [
+          -0.047877802088775796,
+          -0.10883404263903843,
+          0.013078438461486826
+        ]
+      },
+      "paired_differences": {}
+    },
+    "non": {
+      "support": {
+        "pairs": 0,
+        "blocks": 0,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {}
+      },
+      "status": "insufficient support"
+    },
+    "seasonal": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 141,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.02996722027528952,
+          -0.022026800799445034,
+          0.08196124135002407
+        ],
+        "seasonal": [
+          0.07231377177541816,
+          -0.01674491085724067,
+          0.161372454408077
+        ],
+        "seasonal_low": [
+          0.02708229787501794,
+          -0.0830391224444688,
+          0.13720371819450466
+        ],
+        "seasonal_high": [
+          -0.04523147390040027,
+          -0.12373559724541167,
+          0.033272649444611134
+        ]
+      },
+      "paired_differences": {}
+    },
+    "matchedAB": {
+      "support": {
+        "pairs": 177,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 146,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.032730555647806574,
+          -0.013868607302889226,
+          0.07932971859850238
+        ],
+        "matchedAB": [
+          0.03670400713530235,
+          -0.014236427606417586,
+          0.08764444187702228
+        ],
+        "matchedAB_low": [
+          -0.005537703375899503,
+          -0.10474700756363828,
+          0.09367160081183928
+        ],
+        "matchedAB_high": [
+          -0.04224171051120178,
+          -0.10239941434688261,
+          0.01791599332447906
+        ]
+      },
+      "paired_differences": {}
+    },
+    "yearroundAB": {
+      "support": {
+        "pairs": 119,
+        "blocks": 14,
+        "informative_blocks": 12,
+        "varying_crossing_blocks": [
+          1,
+          7
+        ],
+        "combos": {
+          "10": 12,
+          "11": 106,
+          "00": 1
+        }
+      },
+      "status": "insufficient support"
+    },
+    "otherAB": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 23,
+          "11": 141,
+          "00": 5,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.02996722027528952,
+          -0.022026800799445034,
+          0.08196124135002407
+        ],
+        "otherAB": [
+          0.0751782885467424,
+          0.016085694476387892,
+          0.1342708826170969
+        ],
+        "otherAB_low": [
+          0.02788279838167018,
+          -0.07653020445774773,
+          0.13229580122108808
+        ],
+        "otherAB_high": [
+          -0.04729549016507227,
+          -0.1075089057953878,
+          0.012917925465243257
+        ]
+      },
+      "paired_differences": {}
+    }
+  },
+  "paired": {
+    "all_quality": {
+      "support": {
+        "pairs": 119,
+        "blocks": 14,
+        "informative_blocks": 12,
+        "varying_crossing_blocks": [
+          1,
+          7
+        ],
+        "combos": {
+          "10": 12,
+          "11": 106,
+          "00": 1
+        }
+      },
+      "status": "insufficient support"
+    },
+    "AB": {
+      "support": {
+        "pairs": 119,
+        "blocks": 14,
+        "informative_blocks": 12,
+        "varying_crossing_blocks": [
+          1,
+          7
+        ],
+        "combos": {
+          "10": 12,
+          "11": 106,
+          "00": 1
+        }
+      },
+      "status": "insufficient support"
+    },
+    "three_levels": {
+      "support": {
+        "pairs": 0,
+        "blocks": 0,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {}
+      },
+      "status": "insufficient support"
+    }
+  }
+}
