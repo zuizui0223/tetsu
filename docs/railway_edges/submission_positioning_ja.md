@@ -1,8 +1,8 @@
 # 鉄道景観の論文をどこに投稿するか
 
-2026年12月2日、統合方針に改訂。**第一候補は Landscape Ecology。** HWI別の広域鳥相共有を主発見にし、運行状態と生息地構造の残存・変化を景観生態学的枠組みとする。GPSは移動機構の吟味、植物相は代替説明の予測比較、草丈と廃線の成熟木本は景観文脈である。因果連鎖は未検証。新規解析は追加しない。[統合方針](HWI_INTEGRATED_SCOPE_20261202.md)
+2026年12月3日改訂。第一候補は **Landscape Ecology**。現役線と非現役線の係数差が低HWI群の種共有で相対的に大きく、同じ537境界で3年続いたことを本文の中心に置く。2018～22年の別標本、北米の独立調査、生息環境・渡り区分をそろえた部分標本を併記する。主稿の表1は元の年別モデルから値を取り出したもので、同じ境界を繰り返し測っている。[現行の英文主稿](railway_landscape_manuscript_en.md)・[年別推定値](hwi_537_partition_replay_verified.json)
 
-投稿時の主張は、同じ鉄道用地の履歴をもつ現役線と非現役線を比べると、隣接景観間の鳥種共有に対する係数差が翼形態群によって異なることである。独立した北米の182境界では方向の再現にとどまった。北米89境界の植物相による鳥相予測は、この鉄道の結果を解釈するための検証に置く。景観全体の植物相を測っているため、この予測結果だけで沿線の林縁が形成された効果や、鉄道のない景観との差は決められない。実運休後も残る開放帯と、運休前後の鳥相の応答を並べると、鉄道における運行と生息地の履歴を区別して問える。[鉄道用地・非鉄道対照の証拠](manuscript_evidence_selection_ja.md)・[独立観測での予測比較](bbs_rail_validation_ja.md)
+「沿って進める景観の縁」という鉄道の役割を、次に検証する移動仮説とする。開放帯の続く廃線でも同様の方向性が残るかが予測になる。植物相は共通の生息環境による説明を評価し、草丈と木本は沿線環境の違いを記述する。地域の種共有を測った場所と時期が異なるGPS軌跡は補足図S1にまとめた。[ネットワークと植物相の予測比較](bbs_rail_validation_ja.md)・[個体追跡の照合](railway_landscape_supplement_en.md#local-movement-at-active-former-and-temporarily-interrupted-railways)
 
 英文要旨は同誌の5項目と250語の上限に合わせ、主稿の要旨と同じ本文を使う。旧図解はアーカイブとして扱い、投稿用図解は改訂原稿と整合させる。投稿前には著者・所属、データ公開先と投稿形式を確定し、著者が最終原稿を確認する。[英文主稿](railway_landscape_manuscript_en.md)・[英文要旨](landscape_ecology_abstract.md)・[英文補足資料](railway_landscape_supplement_en.md)・[図解](railway_graphical_abstract.pdf)・[投稿規定](https://link.springer.com/journal/10980/submission-guidelines)
 

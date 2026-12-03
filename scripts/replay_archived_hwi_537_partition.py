@@ -7,6 +7,7 @@ Optional --agb verifies the already reported 2020 woody-AGB model on the same fr
 The log1p endpoint mean and absolute gap are frozen from the existing plant-bird code.
 """
 import argparse
+from collections import Counter
 import hashlib
 import json
 import math
@@ -150,6 +151,15 @@ def replay(frame_path,guild_path,out,agb_path=None):
         rows[y]=result
     base_keys={key(r) for r in rows[YEARS[0]]}
     require(all({key(r) for r in rows[y]}==base_keys for y in YEARS),"Pair keys changed")
+    def boundary_status(annual):
+        return {key(row): (row["cross_active_normal"], row["cross_inactive_normal"]) for row in annual}
+    status = boundary_status(rows[YEARS[0]])
+    require(all(boundary_status(rows[y]) == status for y in YEARS), "Mapped status changed")
+    require(all(value in (0, 1) for pair in status.values() for value in pair), "Nonbinary crossing")
+    counts = Counter(status.values())
+    status_counts = {name: counts[flags] for name, flags in
+                     (("active_only", (1, 0)), ("inactive_only", (0, 1)),
+                      ("both", (1, 1)), ("neither", (0, 0)))}
     effects={}
     for target in ("g0_jaccard","g1_jaccard","low_minus_high","balanced_difference","imbalance_difference"):
         m={y:prepare(rows[y],fields,target,False) for y in YEARS}
@@ -158,6 +168,13 @@ def replay(frame_path,guild_path,out,agb_path=None):
         require(all(m[y]["keys"]==m[YEARS[0]]["keys"] for y in YEARS),"Cluster keys changed")
         effects[target]={term:average(m,YEARS,term)
                          for term in ("active","inactive","active_minus_inactive")}
+        if target == "low_minus_high":
+            annual_status = {}
+            for year in YEARS:
+                annual = average(m, (year,), "active_minus_inactive")
+                annual_status[year] = {k: annual[k] for k in ("estimate", "interval95_approx")}
+            near(math.fsum(v["estimate"] for v in annual_status.values()) / len(YEARS),
+                 effects[target]["active_minus_inactive"]["estimate"])
     mode="biomass" if agb is not None else "original"
     group=json.loads((DOCS/"hwi_group_components.json").read_text())[mode]
     partition=json.loads((DOCS/"hwi_similarity_partition.json").read_text())[mode]
@@ -179,6 +196,8 @@ def replay(frame_path,guild_path,out,agb_path=None):
             "frame_zip_sha256":FRAME_SHA,"guild_zip_sha256":GUILD_SHA,
             "original_estimator_ref":"f778fd07eff06a3b8fce5690688c3419276f2132",
             "years":list(YEARS),"tolerance":TOL,"checks":checks,
+            "annual_low_minus_high_active_minus_inactive":annual_status,
+            "mapped_crossings_on_fixed_boundaries":status_counts,
             "effects":effects,"mode":mode,
             "scope":"Existing "+mode+" model and decomposition; no raw occurrence rescan or new hypotheses."}
     if agb is not None:

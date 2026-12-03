@@ -4,15 +4,17 @@ This supersedes the earlier framing in [MANUSCRIPT_SCOPE_FREEZE_20261202.md](MAN
 
 **Title:** Bird wing shape and regional assemblage similarity across active and inactive railway landscapes
 
-**Journal:** Landscape Ecology, first choice. **Primary response:** HWI-specific regional Jaccard similarity on adjacent 200-km landscapes. **Framework:** operational status and habitat persistence or change. **Competing explanations:** local movement (limited GPS support) and habitat similarity (positive floristic predictive comparison, but not causal mediation). Plant stature and woody occurrence are independent contextual evidence, not links in a demonstrated operation–plant–bird chain.
+**Updated 2026-12-03 JST.** Landscape Ecology remains the target. The primary response is annual HWI-specific bird sharing across neighbouring 200-km landscapes. Mapped inactive railway is the historical-footprint reference in the status comparison. Visible linear edges could guide movements under either status. The hypothesis requires directional site-level evidence. Floristic similarity addresses shared habitat, and individual tracks provide local examples.
 
-## Four main figures, in order
-1. [HWI status contrast, partition and sensitivity](hwi_integrated_fig1.svg), replacing the former mixed grass-height/openness composite.
-2. [Local GPS examples and individual contrasts](hwi_integrated_fig2.svg); paired gull and dated interruption figures remain supplementary.
-3. [Floristic association and comparative held-out prediction](hwi_integrated_fig3.svg), explicitly including French STOC and historical European atlas limits.
-4. [Vegetation context across scales](hwi_integrated_fig4.svg), landscape stature and Polish woody occurrence, neither a before/after trajectory nor a mechanistic model.
+## Manuscript tables and figures
 
-[Figure source-value ledger](hwi_integrated_figure_values.csv) records displayed values and source files; all biological estimates are existing outputs. All four figures now have vector sources, with Figure 2 redrawn from the existing GPS-relative coordinates and archived contrasts. Final production export/inspection remains a separate gate. No new biological estimands or sample changes; replays verify existing models. Preserve the original GPS manuscript and prior operation-centred version in git history.
+- Table 1. The same 537 boundaries in 2023, 2024 and 2025, with and without biomass adjustment. The [original](hwi_537_partition_replay_verified.json) and [adjusted](hwi_537_partition_agb_replay_verified.json) replay files now also report annual terms and the four crossing categories.
+- [Figure 1](hwi_integrated_fig1.svg). HWI status contrast, composition partition and comparisons with earlier records and independent bird counts.
+- [Figure 2](hwi_integrated_fig3.svg). Floristic similarity and held-out predictions in independent bird surveys.
+- [Figure 3](hwi_integrated_fig4.svg). Landscape plant stature and woody establishment in Polish plots.
+- [Supplementary Figure S1](hwi_integrated_fig2.svg). Local flight examples and comparison with parallel reference lines.
+
+The [figure source-value ledger](hwi_integrated_figure_values.csv) uses the current publication labels. The source SVG filenames retain their archival identifiers. The export program applies the publication labels to PDFs, EPS files and TIFFs. The four existing graphics and their estimates are unchanged.
 
 ## Remaining checks before submission
 - Formula and Baselga reference recovered; baseline and biomass-adjusted partition and group coefficients reproduced from archived inputs in run 46894805458 (15 checks per model, including intervals and annual covariance). Original partition-specific executable and raw occurrence rescan are not covered; historical 396-boundary standardization was not replayed. Retain exploratory status, not independent biological replication. See [readiness audit](HWI_SUBMISSION_READINESS_20261202.md).

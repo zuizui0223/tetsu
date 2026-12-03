@@ -29,6 +29,35 @@
     "global/active",
     "global/inactive"
   ],
+  "annual_low_minus_high_active_minus_inactive": {
+    "2023": {
+      "estimate": 0.037483387545387964,
+      "interval95_approx": [
+        0.0067762521308526585,
+        0.06819052295992327
+      ]
+    },
+    "2024": {
+      "estimate": 0.02159903124836413,
+      "interval95_approx": [
+        0.0005455048174499919,
+        0.042652557679278266
+      ]
+    },
+    "2025": {
+      "estimate": 0.028993117653873947,
+      "interval95_approx": [
+        0.0024061130872514644,
+        0.05558012222049643
+      ]
+    }
+  },
+  "mapped_crossings_on_fixed_boundaries": {
+    "active_only": 149,
+    "inactive_only": 31,
+    "both": 324,
+    "neither": 33
+  },
   "effects": {
     "g0_jaccard": {
       "active": {

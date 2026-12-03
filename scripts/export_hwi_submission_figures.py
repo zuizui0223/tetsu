@@ -29,12 +29,15 @@ def main():
     a = p.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     report = []
-    manuscript = (DOCS / "railway_landscape_manuscript_en.md").read_text()
-    for n in range(1, 5):
+    manuscript = (DOCS / "railway_landscape_manuscript_en.md").read_text(encoding="utf-8")
+    supplement = (DOCS / "railway_landscape_supplement_en.md").read_text(encoding="utf-8")
+    # Source filenames retain their original archive numbers.
+    for n, label, document in [(1, 1, manuscript), (3, 2, manuscript),
+                               (4, 3, manuscript), (2, "S1", supplement)]:
         name = f"hwi_integrated_fig{n}.svg"
         src = DOCS / name
         raw = src.read_bytes()
-        require(f"]({name})" in manuscript and f"**Fig. {n}**" in manuscript, "Manuscript reference missing")
+        require(f"]({name})" in document and f"**Fig. {label}**" in document, "Figure reference missing")
         root = ET.fromstring(raw)
         view = [float(x) for x in root.attrib["viewBox"].split()]
         w, h = view[2:]
@@ -50,7 +53,7 @@ def main():
         require(height_mm < 234, "Figure exceeds page height")
         root.attrib.update(width=f"{WIDTH_MM}mm", height=f"{height_mm:.10f}mm")
         content = ET.tostring(root, encoding="utf-8")
-        prefix = a.out / f"Fig{n}"
+        prefix = a.out / f"Fig{label}"
         pdf = prefix.with_suffix(".pdf")
         eps = prefix.with_suffix(".eps")
         tiff = prefix.with_suffix(".tif")
@@ -73,10 +76,10 @@ def main():
         fonts = subprocess.check_output(["pdffonts",str(pdf)],text=True)
         require(all(re.search(r"\byes\s+(yes|no)\s+(yes|no)\s+\d+\s+\d+\s*$", f) for f in fonts.splitlines()[2:] if f.strip()), "PDF has a nonembedded font")
         require(eps.read_bytes().startswith(b"%!PS-Adobe"), "Invalid EPS output")
-        row = {"figure":n,"source_sha256":hashlib.sha256(raw).hexdigest(),"width_mm":WIDTH_MM,"height_mm":height_mm,"min_font_pt":min(sizes)*WIDTH_MM/w*72/25.4,"tiff_pixels":[pix_w,pix_h],"tiff_dpi":DPI,"pdf_font_report":fonts,"files":{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in (pdf,eps,tiff,png)}}
+        row = {"figure":label,"source":name,"source_sha256":hashlib.sha256(raw).hexdigest(),"width_mm":WIDTH_MM,"height_mm":height_mm,"min_font_pt":min(sizes)*WIDTH_MM/w*72/25.4,"tiff_pixels":[pix_w,pix_h],"tiff_dpi":DPI,"pdf_font_report":fonts,"files":{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in (pdf,eps,tiff,png)}}
         report.append(row)
         if a.log_previews:
-            print(f"FIGURE_PREVIEW_{n} "+base64.b64encode(png.read_bytes()).decode(),flush=True)
+            print(f"FIGURE_PREVIEW_{label} "+base64.b64encode(png.read_bytes()).decode(),flush=True)
     result = {"status":"exported","figures":report,"limits":"Automated render, physical dimensions and file checks; visual and scientific author review separate."}
     (a.out / "figure_export_report.json").write_text(json.dumps(result,indent=2)+"\n")
     print("FIGURE_EXPORT_REPORT "+json.dumps(result),flush=True)
