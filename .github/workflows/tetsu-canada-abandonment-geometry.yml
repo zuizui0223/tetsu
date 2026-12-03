@@ -1,0 +1,27 @@
+name: Canadian historical abandonment geometry preflight
+on:
+  push:
+    branches: [research/tetsu-joint-species-20261129]
+    paths:
+      - .github/workflows/tetsu-canada-abandonment-geometry.yml
+      - scripts/audit_canada_abandonment_geometry.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy>=1.26,<3' 'pyshp>=2.3,<3' 'pyproj>=3.6,<4' 'shapely>=2,<3'
+      - run: python scripts/audit_canada_abandonment_geometry.py --selftest
+      - run: python -u scripts/audit_canada_abandonment_geometry.py --out results/canada_abandonment_geometry.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-canada-abandonment-geometry
+          path: results/canada_abandonment_geometry.json
+          if-no-files-found: error
