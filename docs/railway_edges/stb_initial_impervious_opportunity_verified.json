@@ -1,0 +1,410 @@
+{
+  "run_id": 47230703317,
+  "job_id": 144696710902,
+  "source_sha256": "f5bcd1b715eda090fef669ac04c05272acaec7d6b2c7064ab8666c24a11f9bb6",
+  "method": "Condition on baseline impervious class by dividing equal-block mean joint path area by equal-block mean baseline impervious area. Paired block bootstrap 4999 draws; initial-impervious opportunity weighted by area; not mean conditional site probability. Observed state at pre1, post0, post1, not exact transition times. Other includes all valid nonforest/nonimpervious classes. Descriptive, retrospective, no active-line control.",
+  "results": {
+    "abandoned": {
+      "blocks": 59,
+      "dockets": 89,
+      "metrics": {
+        "near": {
+          "baseline_impervious": {
+            "estimate": 0.10232328267534606,
+            "interval95": [
+              0.06275696403288272,
+              0.1471547038861726
+            ]
+          },
+          "end_forest": {
+            "estimate": 0.019042436860999174,
+            "interval95": [
+              0.008593862807460013,
+              0.03216817869748953
+            ]
+          },
+          "end_other": {
+            "estimate": 0.031019436709238353,
+            "interval95": [
+              0.018915327800033566,
+              0.05015609392766044
+            ]
+          },
+          "end_impervious": {
+            "estimate": 0.9499381264297625,
+            "interval95": [
+              0.926964798681222,
+              0.966112920197068
+            ]
+          },
+          "early_forest_retained": {
+            "estimate": 0.005120998502845533,
+            "interval95": [
+              0.0019327688990557097,
+              0.009569524639349247
+            ]
+          },
+          "later_forest_from_impervious": {
+            "estimate": 0.012902455911212023,
+            "interval95": [
+              0.004804478970911404,
+              0.023016087445092696
+            ]
+          },
+          "later_forest_via_other": {
+            "estimate": 0.0010189824469416175,
+            "interval95": [
+              0,
+              0.0026101309039674734
+            ]
+          },
+          "left_impervious_then_returned": {
+            "estimate": 0.005799339830225956,
+            "interval95": [
+              0.0016394941322074787,
+              0.010621778847873136
+            ]
+          },
+          "ever_nonimpervious_at_observed_epochs": {
+            "estimate": 0.05586121340046346,
+            "interval95": [
+              0.03962067347742411,
+              0.07802308070331213
+            ]
+          }
+        },
+        "background": {
+          "baseline_impervious": {
+            "estimate": 0.09888777524276499,
+            "interval95": [
+              0.05623597622303393,
+              0.14842943639241007
+            ]
+          },
+          "end_forest": {
+            "estimate": 0.014681588259841153,
+            "interval95": [
+              0.009873035937820721,
+              0.021785163915172878
+            ]
+          },
+          "end_other": {
+            "estimate": 0.026166476356655387,
+            "interval95": [
+              0.016997850711605707,
+              0.04023636750269894
+            ]
+          },
+          "end_impervious": {
+            "estimate": 0.959151935383504,
+            "interval95": [
+              0.9403394209611053,
+              0.970757872381543
+            ]
+          },
+          "early_forest_retained": {
+            "estimate": 0.0054036949507236245,
+            "interval95": [
+              0.0028619908117665507,
+              0.009355752505742923
+            ]
+          },
+          "later_forest_from_impervious": {
+            "estimate": 0.008797636855942623,
+            "interval95": [
+              0.006091795356011567,
+              0.0129845698257085
+            ]
+          },
+          "later_forest_via_other": {
+            "estimate": 0.0004802564531749046,
+            "interval95": [
+              0.00012668589432157437,
+              0.0010211922867218465
+            ]
+          },
+          "left_impervious_then_returned": {
+            "estimate": 0.004071241764308443,
+            "interval95": [
+              0.002626300440769659,
+              0.006387413026617728
+            ]
+          },
+          "ever_nonimpervious_at_observed_epochs": {
+            "estimate": 0.04491930638080455,
+            "interval95": [
+              0.032724202244233384,
+              0.06506580270784071
+            ]
+          }
+        },
+        "near_minus_background": {
+          "baseline_impervious": {
+            "estimate": 0.0034355074325810725,
+            "interval95": [
+              -0.016798066991145062,
+              0.022103836790337127
+            ]
+          },
+          "end_forest": {
+            "estimate": 0.0043608486011580214,
+            "interval95": [
+              -0.0060901643625681096,
+              0.015192372990303777
+            ]
+          },
+          "end_other": {
+            "estimate": 0.004852960352582966,
+            "interval95": [
+              -0.006886391967293896,
+              0.01744222350884459
+            ]
+          },
+          "end_impervious": {
+            "estimate": -0.009213808953741465,
+            "interval95": [
+              -0.023878572977329177,
+              0.005861725641770101
+            ]
+          },
+          "early_forest_retained": {
+            "estimate": -0.0002826964478780912,
+            "interval95": [
+              -0.00326195700273476,
+              0.002788439971682066
+            ]
+          },
+          "later_forest_from_impervious": {
+            "estimate": 0.004104819055269399,
+            "interval95": [
+              -0.005005266309902666,
+              0.014193937456054408
+            ]
+          },
+          "later_forest_via_other": {
+            "estimate": 0.0005387259937667129,
+            "interval95": [
+              -0.0006199738904786588,
+              0.002011322870906699
+            ]
+          },
+          "left_impervious_then_returned": {
+            "estimate": 0.0017280980659175136,
+            "interval95": [
+              -0.0029768089466204826,
+              0.006401914599388756
+            ]
+          },
+          "ever_nonimpervious_at_observed_epochs": {
+            "estimate": 0.010941907019658914,
+            "interval95": [
+              -0.006818638655027465,
+              0.02665813758818667
+            ]
+          }
+        }
+      }
+    },
+    "railbanked": {
+      "blocks": 38,
+      "dockets": 45,
+      "metrics": {
+        "near": {
+          "baseline_impervious": {
+            "estimate": 0.1774577209611888,
+            "interval95": [
+              0.10936999112126296,
+              0.25155005416596843
+            ]
+          },
+          "end_forest": {
+            "estimate": 0.017094003606793997,
+            "interval95": [
+              0.008502429656014112,
+              0.02655622357934559
+            ]
+          },
+          "end_other": {
+            "estimate": 0.01577414476337432,
+            "interval95": [
+              0.007783545080776668,
+              0.027046163451276153
+            ]
+          },
+          "end_impervious": {
+            "estimate": 0.9671318516298316,
+            "interval95": [
+              0.9515179434668379,
+              0.9782128202406556
+            ]
+          },
+          "early_forest_retained": {
+            "estimate": 0.0024200516259063726,
+            "interval95": [
+              0,
+              0.006363010560198482
+            ]
+          },
+          "later_forest_from_impervious": {
+            "estimate": 0.014673951980887626,
+            "interval95": [
+              0.007636152794995855,
+              0.022670795697760343
+            ]
+          },
+          "later_forest_via_other": {
+            "estimate": 0,
+            "interval95": [
+              0,
+              0
+            ]
+          },
+          "left_impervious_then_returned": {
+            "estimate": 0.005124371584199713,
+            "interval95": [
+              0.0009441064114517621,
+              0.011511118278214464
+            ]
+          },
+          "ever_nonimpervious_at_observed_epochs": {
+            "estimate": 0.03799251995436803,
+            "interval95": [
+              0.02456727170477461,
+              0.05836601320097164
+            ]
+          }
+        },
+        "background": {
+          "baseline_impervious": {
+            "estimate": 0.14223742642406242,
+            "interval95": [
+              0.09021385560434889,
+              0.20063895765822595
+            ]
+          },
+          "end_forest": {
+            "estimate": 0.03096569199943105,
+            "interval95": [
+              0.02096239601494411,
+              0.040674608287654075
+            ]
+          },
+          "end_other": {
+            "estimate": 0.026692834957444248,
+            "interval95": [
+              0.016018826395109577,
+              0.04252763042988933
+            ]
+          },
+          "end_impervious": {
+            "estimate": 0.9423414730431252,
+            "interval95": [
+              0.9226656806803062,
+              0.958570560932488
+            ]
+          },
+          "early_forest_retained": {
+            "estimate": 0.008466216023664899,
+            "interval95": [
+              0.005575658111894015,
+              0.011547798800221639
+            ]
+          },
+          "later_forest_from_impervious": {
+            "estimate": 0.02204136612003892,
+            "interval95": [
+              0.014212500267761106,
+              0.029624549297454467
+            ]
+          },
+          "later_forest_via_other": {
+            "estimate": 0.0004581098557272315,
+            "interval95": [
+              0.00007967082555650165,
+              0.0010084953519236453
+            ]
+          },
+          "left_impervious_then_returned": {
+            "estimate": 0.004711914530097685,
+            "interval95": [
+              0.0023954980777318295,
+              0.007414298904691652
+            ]
+          },
+          "ever_nonimpervious_at_observed_epochs": {
+            "estimate": 0.06237044148697246,
+            "interval95": [
+              0.045324284204179874,
+              0.08290365700710775
+            ]
+          }
+        },
+        "near_minus_background": {
+          "baseline_impervious": {
+            "estimate": 0.035220294537126384,
+            "interval95": [
+              0.003460505557713467,
+              0.07404576250254091
+            ]
+          },
+          "end_forest": {
+            "estimate": -0.013871688392637051,
+            "interval95": [
+              -0.02375573310016456,
+              -0.004020318226469759
+            ]
+          },
+          "end_other": {
+            "estimate": -0.010918690194069929,
+            "interval95": [
+              -0.02376095896640909,
+              0.0005156724200096297
+            ]
+          },
+          "end_impervious": {
+            "estimate": 0.024790378586706407,
+            "interval95": [
+              0.009163240623533981,
+              0.04384729998020343
+            ]
+          },
+          "early_forest_retained": {
+            "estimate": -0.0060461643977585255,
+            "interval95": [
+              -0.009914527416734223,
+              -0.0024243898204772923
+            ]
+          },
+          "later_forest_from_impervious": {
+            "estimate": -0.007367414139151294,
+            "interval95": [
+              -0.015937776770161456,
+              0.002048568615068577
+            ]
+          },
+          "later_forest_via_other": {
+            "estimate": -0.0004581098557272315,
+            "interval95": [
+              -0.001008495351923645,
+              -0.00007967082555650157
+            ]
+          },
+          "left_impervious_then_returned": {
+            "estimate": 0.00041245705410202817,
+            "interval95": [
+              -0.0036669012973612977,
+              0.005836928227989151
+            ]
+          },
+          "ever_nonimpervious_at_observed_epochs": {
+            "estimate": -0.02437792153260443,
+            "interval95": [
+              -0.0447011864546715,
+              -0.005430525662736545
+            ]
+          }
+        }
+      }
+    }
+  }
+}
