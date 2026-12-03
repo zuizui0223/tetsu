@@ -1,0 +1,1058 @@
+{
+  "source_ref": "1e60d4966ee45e7929a7bdf71b8f79a6f32cf269",
+  "input_blob": {
+    "transects_100m.json": "702cf45acd82c383c32b2a835f391aeb161f1c28",
+    "transects_100m_sanko.json": "d379769f0997c3634cf036439d8db8a394719bc6",
+    "trait_after_service.json": "8f4f3f4a62e9406191d2ae8f428041548ca14cba"
+  },
+  "method": "Fixed original complete six route-arm transects; 100m samples weighted by represented length; exact replay of previously published tree values; per class center-minus-flanks then stop-minus-live pre/post difference. Endpoint transition composition uses last pre year and last late year. Three events, no independent replication by transect, descriptive only; land cover classification changes are not direct plant demographic change.",
+  "routes": {
+    "ES_live": {
+      "candidate": 5606,
+      "complete": 5509,
+      "km": 550.3304902003988,
+      "periods": {
+        "pre": [
+          2019,
+          2020
+        ],
+        "early": [
+          2022,
+          2023
+        ],
+        "late": [
+          2024,
+          2025
+        ]
+      },
+      "sums": {
+        "pre": {
+          "tree": {
+            "center": 0.03296468926381783,
+            "flank": 0.047176716586379557,
+            "excess": -0.01421202732256173
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0.00009078966330755302,
+            "excess": -0.00009078966330755302
+          },
+          "crop": {
+            "center": 0.4780128215989199,
+            "flank": 0.5014293795911464,
+            "excess": -0.023416557992226528
+          },
+          "built": {
+            "center": 0.13729799238073773,
+            "flank": 0.10625826807867922,
+            "excess": 0.031039724302058508
+          },
+          "bare": {
+            "center": 0.0007263173064604241,
+            "flank": 0.001452618331047913,
+            "excess": -0.0007263010245874889
+          },
+          "rangeland": {
+            "center": 0.3509981794500861,
+            "flank": 0.34359222774946063,
+            "excess": 0.007405951700625468
+          }
+        },
+        "early": {
+          "tree": {
+            "center": 0.04286111405635552,
+            "flank": 0.05407618525841092,
+            "excess": -0.0112150712020554
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.47084560146026133,
+            "flank": 0.4965260134769969,
+            "excess": -0.025680412016735543
+          },
+          "built": {
+            "center": 0.13928914897484992,
+            "flank": 0.10935075773075549,
+            "excess": 0.029938391244094434
+          },
+          "bare": {
+            "center": 0.0007263173064604241,
+            "flank": 0.0016777496599977928,
+            "excess": -0.0009514323535373688
+          },
+          "rangeland": {
+            "center": 0.34627781820209275,
+            "flank": 0.33836929387386044,
+            "excess": 0.007908524328232303
+          }
+        },
+        "late": {
+          "tree": {
+            "center": 0.033055922392602174,
+            "flank": 0.04399860211817913,
+            "excess": -0.010942679725576956
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0.00009078966330755302,
+            "excess": -0.00009078966330755302
+          },
+          "crop": {
+            "center": 0.44776975425912957,
+            "flank": 0.4730900628050169,
+            "excess": -0.02532030854588735
+          },
+          "built": {
+            "center": 0.13829180310957206,
+            "flank": 0.10871106561821971,
+            "excess": 0.029580737491352357
+          },
+          "bare": {
+            "center": 0.000817106969767977,
+            "flank": 0.0014971039594468898,
+            "excess": -0.0006799969896789128
+          },
+          "rangeland": {
+            "center": 0.3800654132689525,
+            "flank": 0.3726123758358512,
+            "excess": 0.007453037433101273
+          }
+        }
+      },
+      "transition": {
+        "center": {
+          "before_year": 2020,
+          "after_year": 2025,
+          "baseline_built_km": 76.51153765488357,
+          "built_to_tree_km": 0,
+          "built_to_nonbuilt_km": 8.39493080863636,
+          "non_tree_to_tree_km": 2.0990853977540427,
+          "built_share_of_tree_gain": 0,
+          "transitions_km": {
+            "crop__crop": 227.42752002900247,
+            "crop__built": 5.195477697126867,
+            "built__built": 68.11660684624721,
+            "built__crop": 3.8973803597093224,
+            "tree__tree": 12.894665261119581,
+            "rangeland__rangeland": 179.62294408815458,
+            "rangeland__crop": 8.694723631866076,
+            "rangeland__built": 1.2991380352195867,
+            "built__rangeland": 4.397621809100693,
+            "crop__rangeland": 30.68885856415826,
+            "crop__tree": 0.19985727965269925,
+            "rangeland__tree": 1.8992281181013433,
+            "bare__bare": 0.3997145593053985,
+            "built__bare": 0.09992863982634963,
+            "tree__rangeland": 5.496825281817853
+          }
+        },
+        "flank": {
+          "before_year": 2020,
+          "after_year": 2025,
+          "baseline_built_km": 58.4274951006254,
+          "built_to_tree_km": 0.04995632374200314,
+          "built_to_nonbuilt_km": 3.347971018033732,
+          "non_tree_to_tree_km": 1.8989373605593574,
+          "built_share_of_tree_gain": 0.026307515339678105,
+          "transitions_km": {
+            "crop__crop": 241.76614147184068,
+            "crop__built": 3.0975645072949543,
+            "built__built": 55.07952408259167,
+            "built__crop": 1.4990372594820638,
+            "crop__rangeland": 32.037484827319545,
+            "crop__tree": 0.2998214374923551,
+            "tree__tree": 18.09251918056707,
+            "rangeland__rangeland": 172.47461751651642,
+            "rangeland__crop": 10.74333623831705,
+            "built__rangeland": 1.6490844750701394,
+            "rangeland__built": 1.4983726179023165,
+            "bare__built": 0.04995535950206099,
+            "rangeland__tree": 1.5491595993249991,
+            "bare__bare": 0.5995718389580977,
+            "tree__rangeland": 9.494593225097404,
+            "built__bare": 0.14989295973952443,
+            "bare__rangeland": 0.09992863982634963,
+            "flooded_vegetation__flooded_vegetation": 0.049964319913174814,
+            "rangeland__flooded_vegetation": 0.049964319913174814,
+            "built__tree": 0.04995632374200314
+          }
+        }
+      }
+    },
+    "ES_stop": {
+      "candidate": 1135,
+      "complete": 1132,
+      "km": 113.15237382054984,
+      "periods": {
+        "pre": [
+          2019,
+          2020
+        ],
+        "early": [
+          2022,
+          2023
+        ],
+        "late": [
+          2024,
+          2025
+        ]
+      },
+      "sums": {
+        "pre": {
+          "tree": {
+            "center": 0.23365724381625896,
+            "flank": 0.23917844522968676,
+            "excess": -0.005521201413427795
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.3445229681978846,
+            "flank": 0.375441696113078,
+            "excess": -0.0309187279151934
+          },
+          "built": {
+            "center": 0.07773851590106051,
+            "flank": 0.05697879858657276,
+            "excess": 0.020759717314487752
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.0006625441696113121,
+            "excess": -0.0006625441696113121
+          },
+          "rangeland": {
+            "center": 0.3440812720848104,
+            "flank": 0.3277385159010653,
+            "excess": 0.01634275618374509
+          }
+        },
+        "early": {
+          "tree": {
+            "center": 0.22791519434629406,
+            "flank": 0.23233215547703628,
+            "excess": -0.00441696113074222
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.31890459363958146,
+            "flank": 0.3403268551236798,
+            "excess": -0.021422261484098315
+          },
+          "built": {
+            "center": 0.07508833922261526,
+            "flank": 0.05874558303886959,
+            "excess": 0.01634275618374567
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.00044169611307420814,
+            "excess": -0.00044169611307420814
+          },
+          "rangeland": {
+            "center": 0.3780918727915231,
+            "flank": 0.36815371024735377,
+            "excess": 0.009938162544169349
+          }
+        },
+        "late": {
+          "tree": {
+            "center": 0.23189045936396208,
+            "flank": 0.24315371024735474,
+            "excess": -0.011263250883392667
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.33568904593640075,
+            "flank": 0.36373674911661186,
+            "excess": -0.028047703180211103
+          },
+          "built": {
+            "center": 0.07243816254417003,
+            "flank": 0.05764134275618407,
+            "excess": 0.014796819787985957
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.0006625441696113121,
+            "excess": -0.0006625441696113121
+          },
+          "rangeland": {
+            "center": 0.35998233215548125,
+            "flank": 0.33480565371025234,
+            "excess": 0.025176678445228917
+          }
+        }
+      },
+      "transition": {
+        "center": {
+          "before_year": 2020,
+          "after_year": 2025,
+          "baseline_built_km": 8.896255538894874,
+          "built_to_tree_km": 0,
+          "built_to_nonbuilt_km": 1.0995372014364468,
+          "non_tree_to_tree_km": 2.398990257679519,
+          "built_share_of_tree_gain": 0,
+          "transitions_km": {
+            "built__built": 7.796718337458427,
+            "rangeland__rangeland": 32.5862843334801,
+            "crop__rangeland": 5.097854297568973,
+            "crop__crop": 33.086073970496685,
+            "built__crop": 0.5997475644198799,
+            "crop__built": 0.2998737822099399,
+            "rangeland__crop": 3.39856953171265,
+            "tree__tree": 25.18939770563491,
+            "rangeland__tree": 2.398990257679519,
+            "tree__rangeland": 1.9991585480662664,
+            "built__rangeland": 0.49978963701656653,
+            "rangeland__built": 0.1999158548066266
+          }
+        },
+        "flank": {
+          "before_year": 2020,
+          "after_year": 2025,
+          "baseline_built_km": 6.547244244917012,
+          "built_to_tree_km": 0,
+          "built_to_nonbuilt_km": 0.34985274591159676,
+          "non_tree_to_tree_km": 2.5489271487844865,
+          "built_share_of_tree_gain": 0,
+          "transitions_km": {
+            "built__built": 6.197391499005415,
+            "rangeland__rangeland": 30.237273039502725,
+            "crop__rangeland": 4.348169842044123,
+            "bare__bare": 0.04997896370165665,
+            "crop__crop": 36.534622465911355,
+            "crop__built": 0.24989481850828327,
+            "built__crop": 0.29987378220993993,
+            "rangeland__crop": 3.8983591687292134,
+            "tree__tree": 26.43887179817669,
+            "tree__crop": 0.14993689110496994,
+            "tree__rangeland": 2.149095439171234,
+            "rangeland__tree": 2.5489271487844865,
+            "built__rangeland": 0.04997896370165665
+          }
+        }
+      }
+    },
+    "JP_live": {
+      "candidate": 157,
+      "complete": 150,
+      "km": 14.943354370193168,
+      "periods": {
+        "pre": [
+          2017,
+          2018
+        ],
+        "early": [
+          2020,
+          2021
+        ],
+        "late": [
+          2022,
+          2023
+        ]
+      },
+      "sums": {
+        "pre": {
+          "tree": {
+            "center": 0.04000000000000008,
+            "flank": 0.08666666666666671,
+            "excess": -0.046666666666666634
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.04333333333333341,
+            "flank": 0.036666666666666736,
+            "excess": 0.006666666666666675
+          },
+          "built": {
+            "center": 0.42000000000000004,
+            "flank": 0.3533333333333334,
+            "excess": 0.06666666666666665
+          },
+          "bare": {
+            "center": 0.0033333333333333396,
+            "flank": 0.01000000000000002,
+            "excess": -0.00666666666666668
+          },
+          "rangeland": {
+            "center": 0.49333333333333335,
+            "flank": 0.5133333333333333,
+            "excess": -0.019999999999999962
+          }
+        },
+        "early": {
+          "tree": {
+            "center": 0.13000000000000012,
+            "flank": 0.16666666666666677,
+            "excess": -0.03666666666666665
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.0033333333333333396,
+            "flank": 0.015000000000000029,
+            "excess": -0.01166666666666669
+          },
+          "built": {
+            "center": 0.41000000000000003,
+            "flank": 0.3483333333333334,
+            "excess": 0.06166666666666665
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "rangeland": {
+            "center": 0.45666666666666667,
+            "flank": 0.47000000000000003,
+            "excess": -0.013333333333333364
+          }
+        },
+        "late": {
+          "tree": {
+            "center": 0.16666666666666677,
+            "flank": 0.16833333333333342,
+            "excess": -0.0016666666666666496
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.013333333333333358,
+            "flank": 0.03666666666666673,
+            "excess": -0.023333333333333373
+          },
+          "built": {
+            "center": 0.3966666666666667,
+            "flank": 0.3400000000000001,
+            "excess": 0.05666666666666664
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "rangeland": {
+            "center": 0.42333333333333334,
+            "flank": 0.455,
+            "excess": -0.031666666666666676
+          }
+        }
+      },
+      "transition": {
+        "center": {
+          "before_year": 2018,
+          "after_year": 2023,
+          "baseline_built_km": 6.176586473013179,
+          "built_to_tree_km": 0.5977341748077278,
+          "built_to_nonbuilt_km": 0.5977341748077274,
+          "non_tree_to_tree_km": 1.5939577994872742,
+          "built_share_of_tree_gain": 0.375,
+          "transitions_km": {
+            "rangeland__rangeland": 6.276208835481133,
+            "tree__tree": 0.4981118123397732,
+            "tree__rangeland": 0.5977341748077278,
+            "rangeland__tree": 0.4981118123397732,
+            "rangeland__crop": 0.19924472493590928,
+            "crop__built": 0.09962236246795464,
+            "built__built": 5.578852298205452,
+            "tree__built": 0.09962236246795464,
+            "built__tree": 0.5977341748077278,
+            "crop__tree": 0.4981118123397732
+          }
+        },
+        "flank": {
+          "before_year": 2018,
+          "after_year": 2023,
+          "baseline_built_km": 5.279985210801588,
+          "built_to_tree_km": 0,
+          "built_to_nonbuilt_km": 0.24905590616988693,
+          "non_tree_to_tree_km": 0.4981118123397732,
+          "built_share_of_tree_gain": 0,
+          "transitions_km": {
+            "rangeland__rangeland": 6.1765864730131765,
+            "tree__rangeland": 0.5977341748077278,
+            "rangeland__tree": 0.4981118123397732,
+            "tree__tree": 1.1954683496154552,
+            "crop__rangeland": 0.4483006311057959,
+            "rangeland__crop": 0.5479229935737505,
+            "crop__crop": 0.14943354370193196,
+            "rangeland__built": 0.04981118123397732,
+            "built__built": 5.030929304631701,
+            "built__rangeland": 0.2490559061698866
+          }
+        }
+      }
+    },
+    "JP_stop": {
+      "candidate": 157,
+      "complete": 84,
+      "km": 8.368278447308242,
+      "periods": {
+        "pre": [
+          2017,
+          2018
+        ],
+        "early": [
+          2020,
+          2021
+        ],
+        "late": [
+          2022,
+          2023
+        ]
+      },
+      "sums": {
+        "pre": {
+          "tree": {
+            "center": 0.23809523809523817,
+            "flank": 0.39285714285714296,
+            "excess": -0.1547619047619048
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0.002976190476190477,
+            "excess": -0.002976190476190477
+          },
+          "crop": {
+            "center": 0.1666666666666667,
+            "flank": 0.14583333333333337,
+            "excess": 0.020833333333333343
+          },
+          "built": {
+            "center": 0.5892857142857135,
+            "flank": 0.4196428571428573,
+            "excess": 0.1696428571428562
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "rangeland": {
+            "center": 0.005952380952380954,
+            "flank": 0.0386904761904762,
+            "excess": -0.03273809523809525
+          }
+        },
+        "early": {
+          "tree": {
+            "center": 0.23809523809523817,
+            "flank": 0.38690476190476203,
+            "excess": -0.14880952380952386
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.1666666666666667,
+            "flank": 0.12202380952380955,
+            "excess": 0.044642857142857165
+          },
+          "built": {
+            "center": 0.5773809523809518,
+            "flank": 0.4494047619047619,
+            "excess": 0.12797619047618985
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "rangeland": {
+            "center": 0.017857142857142863,
+            "flank": 0.04166666666666668,
+            "excess": -0.023809523809523815
+          }
+        },
+        "late": {
+          "tree": {
+            "center": 0.22619047619047625,
+            "flank": 0.3958333333333335,
+            "excess": -0.16964285714285723
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.13690476190476195,
+            "flank": 0.12500000000000003,
+            "excess": 0.011904761904761918
+          },
+          "built": {
+            "center": 0.6011904761904753,
+            "flank": 0.44642857142857145,
+            "excess": 0.15476190476190382
+          },
+          "bare": {
+            "center": 0.005952380952380954,
+            "flank": 0,
+            "excess": 0.005952380952380954
+          },
+          "rangeland": {
+            "center": 0.02976190476190477,
+            "flank": 0.03273809523809525,
+            "excess": -0.002976190476190476
+          }
+        }
+      },
+      "transition": {
+        "center": {
+          "before_year": 2018,
+          "after_year": 2023,
+          "baseline_built_km": 4.981118123397764,
+          "built_to_tree_km": 0,
+          "built_to_nonbuilt_km": 0,
+          "non_tree_to_tree_km": 0,
+          "built_share_of_tree_gain": null,
+          "transitions_km": {
+            "built__built": 4.981118123397764,
+            "tree__rangeland": 0.09962236246795529,
+            "tree__tree": 1.8928248868911506,
+            "crop__crop": 1.1954683496154634,
+            "crop__built": 0.09962236246795529,
+            "crop__rangeland": 0.09962236246795529
+          }
+        },
+        "flank": {
+          "before_year": 2018,
+          "after_year": 2023,
+          "baseline_built_km": 3.7358385925483235,
+          "built_to_tree_km": 0.09962236246795529,
+          "built_to_nonbuilt_km": 0.0996223624679553,
+          "non_tree_to_tree_km": 0.09962236246795529,
+          "built_share_of_tree_gain": 1,
+          "transitions_km": {
+            "tree__tree": 3.237726780208547,
+            "rangeland__rangeland": 0.14943354370193293,
+            "tree__built": 0.049811181233977646,
+            "built__built": 3.636216230080368,
+            "built__tree": 0.09962236246795529,
+            "crop__crop": 0.9962236246795529,
+            "crop__built": 0.049811181233977646,
+            "crop__rangeland": 0.09962236246795529,
+            "tree__crop": 0.049811181233977646
+          }
+        }
+      }
+    },
+    "SK_live": {
+      "candidate": 364,
+      "complete": 361,
+      "km": 36.05356503156108,
+      "periods": {
+        "pre": [
+          2017
+        ],
+        "early": [
+          2019,
+          2020
+        ],
+        "late": [
+          2021,
+          2022
+        ]
+      },
+      "sums": {
+        "pre": {
+          "tree": {
+            "center": 0,
+            "flank": 0.05124653739612167,
+            "excess": -0.05124653739612167
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0.0013850415512465318,
+            "excess": -0.0013850415512465318
+          },
+          "crop": {
+            "center": 0.3157894736842088,
+            "flank": 0.31024930747922264,
+            "excess": 0.005540166204986152
+          },
+          "built": {
+            "center": 0.6648199445983379,
+            "flank": 0.6121883656509689,
+            "excess": 0.05263157894736903
+          },
+          "bare": {
+            "center": 0.0027700831024930635,
+            "flank": 0.004155124653739595,
+            "excess": -0.0013850415512465315
+          },
+          "rangeland": {
+            "center": 0.01662049861495838,
+            "flank": 0.020775623268697977,
+            "excess": -0.004155124653739597
+          }
+        },
+        "early": {
+          "tree": {
+            "center": 0.006925207756232659,
+            "flank": 0.05747922437673102,
+            "excess": -0.050554016620498354
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.254847645429362,
+            "flank": 0.2853185595567864,
+            "excess": -0.03047091412742442
+          },
+          "built": {
+            "center": 0.7340720221606593,
+            "flank": 0.6468144044321295,
+            "excess": 0.0872576177285298
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.0013850415512465318,
+            "excess": -0.0013850415512465318
+          },
+          "rangeland": {
+            "center": 0.004155124653739595,
+            "flank": 0.009002770083102457,
+            "excess": -0.004847645429362862
+          }
+        },
+        "late": {
+          "tree": {
+            "center": 0.01523545706371185,
+            "flank": 0.06024930747922407,
+            "excess": -0.04501385041551222
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.2659279778393344,
+            "flank": 0.27977839335180027,
+            "excess": -0.013850415512465852
+          },
+          "built": {
+            "center": 0.7160664819944547,
+            "flank": 0.6523545706371154,
+            "excess": 0.06371191135733922
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.0006925207756232659,
+            "excess": -0.0006925207756232659
+          },
+          "rangeland": {
+            "center": 0.0027700831024930635,
+            "flank": 0.006925207756232659,
+            "excess": -0.004155124653739595
+          }
+        }
+      },
+      "transition": {
+        "center": {
+          "before_year": 2017,
+          "after_year": 2022,
+          "baseline_built_km": 23.969129106855004,
+          "built_to_tree_km": 0.09987137127856213,
+          "built_to_nonbuilt_km": 0.49935685639281147,
+          "non_tree_to_tree_km": 0.39948548511424853,
+          "built_share_of_tree_gain": 0.25,
+          "transitions_km": {
+            "built__built": 23.469772250462192,
+            "crop__built": 1.8975560542926808,
+            "crop__crop": 9.088294786349142,
+            "rangeland__built": 0.39948548511424853,
+            "built__tree": 0.09987137127856213,
+            "bare__built": 0.09987137127856213,
+            "built__crop": 0.39948548511424853,
+            "rangeland__crop": 0.09987137127856213,
+            "rangeland__tree": 0.09987137127856213,
+            "crop__tree": 0.19974274255712426,
+            "crop__rangeland": 0.19974274255712426
+          }
+        },
+        "flank": {
+          "before_year": 2017,
+          "after_year": 2022,
+          "baseline_built_km": 22.07157305256223,
+          "built_to_tree_km": 0.049935685639281066,
+          "built_to_nonbuilt_km": 0.19974274255712388,
+          "non_tree_to_tree_km": 0.24967842819640532,
+          "built_share_of_tree_gain": 0.2,
+          "transitions_km": {
+            "tree__tree": 1.7477489973748361,
+            "crop__crop": 9.837330070938386,
+            "tree__built": 0.09987137127856213,
+            "built__built": 21.871830310005105,
+            "crop__built": 1.1984564553427455,
+            "flooded_vegetation__built": 0.049935685639281066,
+            "built__tree": 0.049935685639281066,
+            "crop__tree": 0.09987137127856213,
+            "built__crop": 0.09987137127856213,
+            "bare__crop": 0.14980705691784318,
+            "rangeland__crop": 0.049935685639281066,
+            "rangeland__built": 0.3495497994749675,
+            "crop__rangeland": 0.049935685639281066,
+            "built__bare": 0.049935685639281066,
+            "rangeland__rangeland": 0.24967842819640534,
+            "rangeland__tree": 0.09987137127856213
+          }
+        }
+      }
+    },
+    "SK_stop": {
+      "candidate": 854,
+      "complete": 411,
+      "km": 41.07210065146289,
+      "periods": {
+        "pre": [
+          2017
+        ],
+        "early": [
+          2019,
+          2020
+        ],
+        "late": [
+          2021,
+          2022
+        ]
+      },
+      "sums": {
+        "pre": {
+          "tree": {
+            "center": 0.7664233576642351,
+            "flank": 0.7214111922141139,
+            "excess": 0.04501216545012121
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.0024330900243309216,
+            "flank": 0.01703163017031645,
+            "excess": -0.01459854014598553
+          },
+          "built": {
+            "center": 0.21897810218978328,
+            "flank": 0.19221411192214308,
+            "excess": 0.026763990267640203
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.007299270072992765,
+            "excess": -0.007299270072992765
+          },
+          "rangeland": {
+            "center": 0.012165450121654608,
+            "flank": 0.062043795620438554,
+            "excess": -0.04987834549878395
+          }
+        },
+        "early": {
+          "tree": {
+            "center": 0.7420924574209229,
+            "flank": 0.6733576642335755,
+            "excess": 0.06873479318734743
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0,
+            "flank": 0.02615571776155742,
+            "excess": -0.02615571776155742
+          },
+          "built": {
+            "center": 0.23844282238443,
+            "flank": 0.2195863746958651,
+            "excess": 0.018856447688564898
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.008515815085158225,
+            "excess": -0.008515815085158225
+          },
+          "rangeland": {
+            "center": 0.019464720194647372,
+            "flank": 0.07238442822384501,
+            "excess": -0.05291970802919764
+          }
+        },
+        "late": {
+          "tree": {
+            "center": 0.7420924574209229,
+            "flank": 0.6727493917274927,
+            "excess": 0.06934306569343018
+          },
+          "flooded_vegetation": {
+            "center": 0,
+            "flank": 0,
+            "excess": 0
+          },
+          "crop": {
+            "center": 0.0012165450121654608,
+            "flank": 0.026155717761557423,
+            "excess": -0.02493917274939196
+          },
+          "built": {
+            "center": 0.2238442822384447,
+            "flank": 0.2025547445255488,
+            "excess": 0.02128953771289588
+          },
+          "bare": {
+            "center": 0,
+            "flank": 0.008515815085158225,
+            "excess": -0.008515815085158225
+          },
+          "rangeland": {
+            "center": 0.03284671532846745,
+            "flank": 0.09002433090024423,
+            "excess": -0.05717761557177677
+          }
+        }
+      },
+      "transition": {
+        "center": {
+          "before_year": 2017,
+          "after_year": 2022,
+          "baseline_built_km": 8.993890653605103,
+          "built_to_tree_km": 0.4996605918669495,
+          "built_to_nonbuilt_km": 0.7994569469871191,
+          "non_tree_to_tree_km": 0.5995927102403394,
+          "built_share_of_tree_gain": 0.8333333333333333,
+          "transitions_km": {
+            "tree__tree": 30.07956763039017,
+            "tree__rangeland": 0.4996605918669495,
+            "built__built": 8.194433706617984,
+            "crop__built": 0.0999321183733899,
+            "built__tree": 0.4996605918669495,
+            "tree__built": 0.8993890653605091,
+            "rangeland__tree": 0.0999321183733899,
+            "built__rangeland": 0.2997963551201697,
+            "rangeland__rangeland": 0.3997284734935596
+          }
+        },
+        "flank": {
+          "before_year": 2017,
+          "after_year": 2022,
+          "baseline_built_km": 7.894637351497814,
+          "built_to_tree_km": 0.24983029593347475,
+          "built_to_nonbuilt_km": 0.9493551245472043,
+          "non_tree_to_tree_km": 0.3997284734935596,
+          "built_share_of_tree_gain": 0.625,
+          "transitions_km": {
+            "tree__tree": 27.481332552681934,
+            "rangeland__rangeland": 1.7488120715343247,
+            "built__tree": 0.24983029593347475,
+            "built__built": 6.94528222695061,
+            "built__bare": 0.04996605918669495,
+            "bare__bare": 0.2997963551201697,
+            "tree__rangeland": 1.099253302107289,
+            "built__crop": 0.14989817756008486,
+            "tree__crop": 0.14989817756008486,
+            "rangeland__crop": 0.1998642367467798,
+            "crop__crop": 0.4996605918669495,
+            "built__rangeland": 0.4996605918669495,
+            "tree__built": 0.8993890653605091,
+            "rangeland__tree": 0.14989817756008486,
+            "rangeland__built": 0.44969453268025456,
+            "crop__rangeland": 0.1998642367467798
+          }
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "ES": {
+      "early": {
+        "tree": -0.0018927158378207534,
+        "flooded_vegetation": -0.00009078966330755302,
+        "crop": 0.0117603204556041,
+        "built": -0.003315628072778007,
+        "bare": 0.00044597938548698385,
+        "rangeland": -0.006907166267182574
+      },
+      "late": {
+        "tree": -0.009011397066949645,
+        "flooded_vegetation": 0,
+        "crop": 0.004774775288643118,
+        "built": -0.004503910715795645,
+        "bare": -0.00004630403490857608,
+        "rangeland": 0.008786836529008024
+      }
+    },
+    "JP": {
+      "early": {
+        "tree": -0.00404761904761905,
+        "flooded_vegetation": 0.002976190476190477,
+        "crop": 0.04214285714285719,
+        "built": -0.03666666666666635,
+        "bare": -0.00666666666666668,
+        "rangeland": 0.002261904761904833
+      },
+      "late": {
+        "tree": -0.059880952380952424,
+        "flooded_vegetation": 0.002976190476190477,
+        "crop": 0.021071428571428623,
+        "built": -0.004880952380952375,
+        "bare": -0.0007142857142857263,
+        "rangeland": 0.04142857142857148
+      }
+    },
+    "SK": {
+      "early": {
+        "tree": 0.023030106961602903,
+        "flooded_vegetation": -0.0013850415512465318,
+        "crop": 0.024453902716838682,
+        "built": -0.04253358136023608,
+        "bare": -0.0012165450121654606,
+        "rangeland": -0.0023488417547904254
+      },
+      "late": {
+        "tree": 0.018098213262699524,
+        "flooded_vegetation": -0.0013850415512465318,
+        "crop": 0.009049949114045573,
+        "built": -0.01655478496471452,
+        "bare": -0.0019090657877887263,
+        "rangeland": -0.007299270072992825
+      }
+    }
+  }
+}
