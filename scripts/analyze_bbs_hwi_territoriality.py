@@ -14,7 +14,7 @@ import pandas as pd
 
 from analyze_bbs_rail_validation import (
     DOCS, YEARS, CONTEXT, CROSS, read, presence, similarity, key, joined,
-    complete, support, associations,
+    complete, support, associations, estimate,
 )
 
 GROUPS = ("low_strong", "low_weak", "high_strong", "high_weak")
@@ -147,6 +147,8 @@ def analyze(rows):
     # Predeclared support floor; report diagnostics even if the estimate is blocked.
     if sup["edges"]<30 or sup["informative_blocks"]<8 or min(sup["varying_crossing_blocks"].values())<3:
         return {"status":"not_estimable","support":sup,"reason":"Frozen spatial/crossing support gate"}
+    if estimate(d, CONTEXT, CROSS, targets) is None:
+        return {"status":"not_estimable","support":sup,"reason":"Original design has insufficient rank"}
     fit=associations(d,CONTEXT,CROSS,targets,lambda v:np.vstack([v,v[0]-v[1]]))
     return {"status":"estimated","support":sup,"terms":["active","inactive","active_minus_inactive"],"effects":fit,
             "common_strata_per_row":d.n_common_strata.describe().to_dict() if "n_common_strata" in d else None}
