@@ -1,0 +1,31 @@
+name: Denmark and Canada historical rail source intake
+on:
+  push:
+    branches: [research/tetsu-joint-species-20261129]
+    paths:
+      - .github/workflows/tetsu-denmark-canada-rail-history.yml
+      - scripts/audit_denmark_canada_rail_history.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [denmark, canada]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'pyshp>=2.3,<3' 'pyproj>=3.6,<4' 'shapely>=2,<3'
+      - run: python scripts/audit_denmark_canada_rail_history.py --selftest
+      - run: python -u scripts/audit_denmark_canada_rail_history.py --source ${{ matrix.source }} --out results/${{ matrix.source }}_rail_history_audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-${{ matrix.source }}-rail-history-audit
+          path: results/${{ matrix.source }}_rail_history_audit.json
+          if-no-files-found: error
