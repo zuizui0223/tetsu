@@ -1,0 +1,540 @@
+{
+  "method": "Fixed panel, uniformly sample k distinct low-HWI species (without replacement within draw); 4999 draws per k, xorshift32 seed 20261204, fixed regression design. Only compare descriptive sensitivity to selected adversarial deletions, not a valid hypothesis-test p-value. Invalid guild-union rows reject the entire draw. Selected top species single removal also repeated with each informative block omitted; approximate t jackknife interval and paired delta.",
+  "input_sha": "103dee7e39ede5f06f0d6156bee1508d42d9700d",
+  "all": {
+    "low_pool": 95,
+    "pairs": 182,
+    "baseline": 0.03264898942521202,
+    "random_removal": {
+      "1": {
+        "requested": 4999,
+        "valid": 4999,
+        "invalid": 0,
+        "positive": 4999,
+        "median": 0.032594379744067536,
+        "central95": [
+          0.021995919026899916,
+          0.04743607533171831
+        ],
+        "selected_species": [
+          "Spizella pallida"
+        ],
+        "selected_estimate": 0.010609911572974192,
+        "selected_all_low": true,
+        "random_at_or_below_selected": 50
+      },
+      "3": {
+        "requested": 4999,
+        "valid": 4999,
+        "invalid": 0,
+        "positive": 4995,
+        "median": 0.032305222182814446,
+        "central95": [
+          0.01075861815496329,
+          0.05272061759509093
+        ],
+        "selected_species": [
+          "Spizella pallida",
+          "Peucaea cassinii",
+          "Poecile gambeli"
+        ],
+        "selected_estimate": -0.012796484211121457,
+        "selected_all_low": true,
+        "random_at_or_below_selected": 0
+      },
+      "5": {
+        "requested": 4999,
+        "valid": 4999,
+        "invalid": 0,
+        "positive": 4971,
+        "median": 0.03194691210835014,
+        "central95": [
+          0.007991189878231927,
+          0.05598919111449246
+        ],
+        "selected_species": [
+          "Spizella pallida",
+          "Peucaea cassinii",
+          "Poecile gambeli",
+          "Baeolophus bicolor",
+          "Pipilo maculatus"
+        ],
+        "selected_estimate": -0.032335790871531433,
+        "selected_all_low": true,
+        "random_at_or_below_selected": 0
+      },
+      "10": {
+        "requested": 4999,
+        "valid": 4999,
+        "invalid": 0,
+        "positive": 4853,
+        "median": 0.031764924616660924,
+        "central95": [
+          -0.0015426089450384067,
+          0.06916693520055216
+        ],
+        "selected_species": [
+          "Spizella pallida",
+          "Peucaea cassinii",
+          "Poecile gambeli",
+          "Baeolophus bicolor",
+          "Pipilo maculatus",
+          "Dumetella carolinensis",
+          "Pipilo erythrophthalmus",
+          "Mimus polyglottos",
+          "Salpinctes obsoletus",
+          "Cyanocitta stelleri"
+        ],
+        "selected_estimate": -0.08199091359458328,
+        "selected_all_low": true,
+        "random_at_or_below_selected": 0
+      }
+    },
+    "top_species": "Spizella pallida",
+    "top_species_removed": [
+      0.010609911572974192,
+      -0.09919094723270304,
+      0.12041077037865143
+    ],
+    "paired_delta": [
+      -0.02203907785223783,
+      -0.06016914822702486,
+      0.0160909925225492
+    ],
+    "block_deletions": [
+      {
+        "block": [
+          "North America",
+          -12,
+          4
+        ],
+        "baseline": 0.02776506885017554,
+        "without_top_species": 0.003108307378702482,
+        "paired_delta": -0.02465676147147306,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -12,
+          5
+        ],
+        "baseline": 0.05071455807569399,
+        "without_top_species": 0.026372010796767636,
+        "paired_delta": -0.024342547278926357,
+        "top_species_detected_rows": 15
+      },
+      {
+        "block": [
+          "North America",
+          -11,
+          4
+        ],
+        "baseline": 0.026815801535724045,
+        "without_top_species": 0.0036250577508263977,
+        "paired_delta": -0.023190743784897654,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -11,
+          5
+        ],
+        "baseline": 0.04938604054591832,
+        "without_top_species": 0.04408918316681526,
+        "paired_delta": -0.005296857379103038,
+        "top_species_detected_rows": 12
+      },
+      {
+        "block": [
+          "North America",
+          -11,
+          3
+        ],
+        "baseline": 0.03544215724959069,
+        "without_top_species": 0.013450349671623375,
+        "paired_delta": -0.02199180757796728,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -10,
+          3
+        ],
+        "baseline": 0.035001435918313215,
+        "without_top_species": 0.011965353177972407,
+        "paired_delta": -0.023036082740340826,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -10,
+          4
+        ],
+        "baseline": 0.01818428606545366,
+        "without_top_species": -0.006449411763305421,
+        "paired_delta": -0.024633697828759078,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -10,
+          5
+        ],
+        "baseline": 0.0394925422187789,
+        "without_top_species": 0.020314110587997636,
+        "paired_delta": -0.01917843163078129,
+        "top_species_detected_rows": 18
+      },
+      {
+        "block": [
+          "North America",
+          -9,
+          3
+        ],
+        "baseline": 0.03725475866052033,
+        "without_top_species": 0.015242955489484518,
+        "paired_delta": -0.02201180317103587,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -9,
+          4
+        ],
+        "baseline": 0.03170374589055194,
+        "without_top_species": 0.009732966553869515,
+        "paired_delta": -0.021970779336682386,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -9,
+          5
+        ],
+        "baseline": 0.0049277222052030115,
+        "without_top_species": -0.01878144076361006,
+        "paired_delta": -0.023709162968813095,
+        "top_species_detected_rows": 21
+      },
+      {
+        "block": [
+          "North America",
+          -8,
+          3
+        ],
+        "baseline": 0.028275333014358122,
+        "without_top_species": 0.00618796003564372,
+        "paired_delta": -0.022087372978714413,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -8,
+          4
+        ],
+        "baseline": 0.03751722804690474,
+        "without_top_species": 0.014552288795653224,
+        "paired_delta": -0.0229649392512515,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -8,
+          5
+        ],
+        "baseline": 0.04259990458527197,
+        "without_top_species": 0.015494142167912355,
+        "paired_delta": -0.027105762417359593,
+        "top_species_detected_rows": 8
+      },
+      {
+        "block": [
+          "North America",
+          -7,
+          5
+        ],
+        "baseline": 0.0321836370845234,
+        "without_top_species": 0.01015014520138869,
+        "paired_delta": -0.022033491883134675,
+        "top_species_detected_rows": 0
+      }
+    ]
+  },
+  "non_yearround": {
+    "low_pool": 53,
+    "pairs": 172,
+    "baseline": 0.08157188086385195,
+    "random_removal": {
+      "1": {
+        "requested": 4999,
+        "valid": 4999,
+        "invalid": 0,
+        "positive": 4999,
+        "median": 0.08169849646996408,
+        "central95": [
+          0.06600617124112286,
+          0.10577676268507451
+        ],
+        "selected_species": [
+          "Spizella pallida"
+        ],
+        "selected_estimate": 0.022940158645804468,
+        "selected_all_low": true,
+        "random_at_or_below_selected": 89
+      },
+      "3": {
+        "requested": 4999,
+        "valid": 4999,
+        "invalid": 0,
+        "positive": 4991,
+        "median": 0.08221326299143902,
+        "central95": [
+          0.022845264563535507,
+          0.12098680212692509
+        ],
+        "selected_species": [
+          "Spizella pallida",
+          "Poecile gambeli",
+          "Pipilo erythrophthalmus"
+        ],
+        "selected_estimate": -0.005335555021475792,
+        "selected_all_low": true,
+        "random_at_or_below_selected": 4
+      },
+      "5": {
+        "requested": 4999,
+        "valid": 4999,
+        "invalid": 0,
+        "positive": 4953,
+        "median": 0.08225004986124845,
+        "central95": [
+          0.014213588377300218,
+          0.12802467414571733
+        ],
+        "selected_species": [
+          "Spizella pallida",
+          "Poecile gambeli",
+          "Pipilo erythrophthalmus",
+          "Myiarchus cinerascens",
+          "Poecile carolinensis"
+        ],
+        "selected_estimate": -0.023425419453926632,
+        "selected_all_low": true,
+        "random_at_or_below_selected": 4
+      },
+      "10": {
+        "requested": 4999,
+        "valid": 4997,
+        "invalid": 2,
+        "positive": 4816,
+        "median": 0.08423487643663098,
+        "central95": [
+          -0.006263812785574496,
+          0.15409115552330466
+        ],
+        "selected_species": [
+          "Spizella pallida",
+          "Poecile gambeli",
+          "Pipilo erythrophthalmus",
+          "Myiarchus cinerascens",
+          "Poecile carolinensis",
+          "Cyanocitta stelleri",
+          "Pipilo maculatus",
+          "Spizella passerina",
+          "Amphispiza bilineata",
+          "Polioptila caerulea"
+        ],
+        "selected_estimate": -0.06336933900318135,
+        "selected_all_low": false,
+        "random_at_or_below_selected": 3
+      }
+    },
+    "top_species": "Spizella pallida",
+    "top_species_removed": [
+      0.022940158645804468,
+      -0.06904602656750157,
+      0.1149263438591105
+    ],
+    "paired_delta": [
+      -0.05863172221804748,
+      -0.16893755103398406,
+      0.0516741065978891
+    ],
+    "block_deletions": [
+      {
+        "block": [
+          "North America",
+          -12,
+          4
+        ],
+        "baseline": 0.07996793057301058,
+        "without_top_species": 0.018056473128045866,
+        "paired_delta": -0.06191145744496465,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -12,
+          5
+        ],
+        "baseline": 0.08771128700591808,
+        "without_top_species": 0.024528775074731106,
+        "paired_delta": -0.06318251193118692,
+        "top_species_detected_rows": 14
+      },
+      {
+        "block": [
+          "North America",
+          -11,
+          4
+        ],
+        "baseline": 0.0757564973414325,
+        "without_top_species": 0.0137953539873585,
+        "paired_delta": -0.0619611433540741,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -11,
+          5
+        ],
+        "baseline": 0.0702313332708322,
+        "without_top_species": 0.06247660968014212,
+        "paired_delta": -0.007754723590690119,
+        "top_species_detected_rows": 9
+      },
+      {
+        "block": [
+          "North America",
+          -11,
+          3
+        ],
+        "baseline": 0.08556821685807237,
+        "without_top_species": 0.027046588123589083,
+        "paired_delta": -0.058521628734483376,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -10,
+          3
+        ],
+        "baseline": 0.0779625189008134,
+        "without_top_species": 0.016404247023455353,
+        "paired_delta": -0.061558271877358024,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -10,
+          4
+        ],
+        "baseline": 0.07785891373253065,
+        "without_top_species": 0.014255833161909946,
+        "paired_delta": -0.06360308057062072,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -10,
+          5
+        ],
+        "baseline": 0.07446290954617862,
+        "without_top_species": 0.019618228688061224,
+        "paired_delta": -0.05484468085811737,
+        "top_species_detected_rows": 18
+      },
+      {
+        "block": [
+          "North America",
+          -9,
+          3
+        ],
+        "baseline": 0.08875791997636348,
+        "without_top_species": 0.030197148142317738,
+        "paired_delta": -0.058560771834045795,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -9,
+          4
+        ],
+        "baseline": 0.0803182402610991,
+        "without_top_species": 0.021681871781631553,
+        "paired_delta": -0.05863636847946749,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -9,
+          5
+        ],
+        "baseline": 0.08016000188402733,
+        "without_top_species": 0.01719494422068294,
+        "paired_delta": -0.06296505766334443,
+        "top_species_detected_rows": 20
+      },
+      {
+        "block": [
+          "North America",
+          -8,
+          3
+        ],
+        "baseline": 0.07434406238917605,
+        "without_top_species": 0.015712668113807015,
+        "paired_delta": -0.05863139427536905,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -8,
+          4
+        ],
+        "baseline": 0.08758571543837247,
+        "without_top_species": 0.02718398151115425,
+        "paired_delta": -0.06040173392721824,
+        "top_species_detected_rows": 0
+      },
+      {
+        "block": [
+          "North America",
+          -8,
+          5
+        ],
+        "baseline": 0.09333093999347919,
+        "without_top_species": 0.022317215136672293,
+        "paired_delta": -0.07101372485680686,
+        "top_species_detected_rows": 8
+      },
+      {
+        "block": [
+          "North America",
+          -7,
+          5
+        ],
+        "baseline": 0.0823177392684281,
+        "without_top_species": 0.02363275689993061,
+        "paired_delta": -0.058684982368497424,
+        "top_species_detected_rows": 0
+      }
+    ]
+  }
+}
