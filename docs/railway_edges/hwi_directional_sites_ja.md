@@ -34,6 +34,8 @@
 
 豪州の候補は同じ日付範囲のBirdLife AustraliaのBirdataと州のBioNetでも照合した。1 km内の公表位置はそれぞれ10と6あったが、同一観察者が同じ年に再訪した位置の最大数は1と0だった。Birdataには2 ha・20分の標準調査も含まれる。南アのSABAP2が公表する約7×9 kmの調査区中心は、4か所とも1 km内に入らなかった。調査員が候補区間を訪れなかったという意味には取れない。これらの資料でも樹冠閉鎖後の方向差を識別する独立の3地点組は得られなかった。[Birdata](https://doi.org/10.15468/dchsnk)・[NSW BioNet](https://doi.org/10.15468/14jd9g)・[SABAP2の訪問範囲](canopy_world/README.md)・[追加照合の件数](hwi_directional_dated_visits.json)
 
+その後、鳥を観察した2025年にも同じ断面で樹木被覆が続いた6区間を確かめ、3か国で鳥類の種記録1,419件を取得した。豪州1地点では衛星で開放だった時期と樹木化後のリストが得られた。元の方向別設計で必要な独立3地点を満たすかと、樹木化後の周辺の鳥種を把握できるかは別の問いである。[観察原票と開放期との対応](post_canopy_birds_ja.md)
+
 ## 再計算
 
 フランスの原票・AVONET・鉄道地図4点のSHA-256、衛星タイルのETagは結果ファイルに保存した。鳥の観察者名と定点座標はリポジトリに再配布していない。下記で用いる作業フォルダに[STOC原票ZIP](https://apt-inpn.gbif.fr/dataset/75444185-2A1C-4086-E053-2614A8C05C76)と[AVONETの元Excel](https://ndownloader.figshare.com/files/34480856)を置く。指定した鉄道地図がなければ2018年版と2023年版を取得する。Pythonでnumpy、pandas、scipy、shapely 2、pyproj、openpyxl、requests、fsspecのHTTP対応、tifffileとLZW対応imagecodecsを使う。

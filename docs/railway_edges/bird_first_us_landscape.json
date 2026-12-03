@@ -1,0 +1,554 @@
+{
+  "tiles": {
+    "18T_2017": "\"86a4613b8da92881fe3f4d54e419000b-24\"",
+    "18T_2018": "\"67be1e99a465666ed13d0a6548e9bbcc-24\"",
+    "18T_2019": "\"61ed48fc3c92b048fae879a01965e3e1-23\"",
+    "18T_2020": "\"d21eb48d09e6fa66253b34d82eb4d8f8-25\"",
+    "18T_2021": "\"8351b9a34112a2589cb35da0a26f13b5-25\"",
+    "18T_2022": "\"fb96411f867b97f026f3632e45a6406d-24\"",
+    "18T_2023": "\"1a5acc83ae25d04848b5e9dae630a35e-22\"",
+    "18T_2024": "\"99329c194dbc084a796e5da2343d97e8-22\""
+  },
+  "windows": [
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2020,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4500393,
+        40.1117848
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2020,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4442104,
+        40.112064
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2020,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4324792,
+        40.1121139
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2020,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.42708,
+        40.1104353
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2020,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4383436,
+        40.1121065
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2020,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4544297,
+        40.1143918
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2021,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4500393,
+        40.1117848
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2021,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4383436,
+        40.1121065
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2021,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4324792,
+        40.1121139
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2021,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.42708,
+        40.1104353
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2021,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4544297,
+        40.1143918
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2021,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4442104,
+        40.112064
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2022,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4500393,
+        40.1117848
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2022,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4442104,
+        40.112064
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 4,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2022,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4324792,
+        40.1121139
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2022,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.42708,
+        40.1104353
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2022,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4383436,
+        40.1121065
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2022,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4544297,
+        40.1143918
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2023,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4500393,
+        40.1117848
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2023,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4442104,
+        40.112064
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 4,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2023,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4324792,
+        40.1121139
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2023,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.42708,
+        40.1104353
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2023,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4383436,
+        40.1121065
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2023,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4544297,
+        40.1143918
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2024,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4500393,
+        40.1117848
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2024,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4442104,
+        40.112064
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 4,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2024,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4324792,
+        40.1121139
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2024,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.42708,
+        40.1104353
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2024,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4383436,
+        40.1121065
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "year": 2024,
+      "route": "RAIL TRAIL",
+      "center": [
+        -75.4544297,
+        40.1143918
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    }
+  ]
+}

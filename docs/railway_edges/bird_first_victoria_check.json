@@ -1,0 +1,82 @@
+{
+  "cell": [
+    157,
+    14
+  ],
+  "center_separation_m": 49.8,
+  "state_rail": {
+    "closed": [
+      {
+        "ufi": 35848580,
+        "feature_type_code": "rail_dismantled",
+        "tourist_type": "N",
+        "create_date_ufi": 1265040459000
+      },
+      {
+        "ufi": 35848582,
+        "feature_type_code": "rail_dismantled",
+        "tourist_type": "N",
+        "create_date_ufi": 1265040459000
+      }
+    ],
+    "open": [
+      {
+        "ufi": 16290694,
+        "feature_type_code": "rail_dismantled",
+        "tourist_type": "N",
+        "create_date_ufi": 1147443009000
+      }
+    ]
+  },
+  "records_by_year": {
+    "2022": {
+      "cover": [
+        "closed_former",
+        "closed_former"
+      ],
+      "records": 0,
+      "datasets": {},
+      "positions": 0,
+      "positions_within_1km": 0,
+      "nearest_m": null
+    },
+    "2023": {
+      "cover": [
+        "closed_former",
+        "closed_former"
+      ],
+      "records": 0,
+      "datasets": {},
+      "positions": 0,
+      "positions_within_1km": 0,
+      "nearest_m": null
+    },
+    "2024": {
+      "cover": [
+        "closed_former",
+        "closed_former"
+      ],
+      "records": 73,
+      "datasets": {
+        "eBird Australia": 72,
+        "iNaturalist Australia": 1
+      },
+      "positions": 3,
+      "positions_within_1km": 0,
+      "nearest_m": 1601
+    },
+    "2025": {
+      "cover": [
+        "closed_former",
+        "closed_former"
+      ],
+      "records": 82,
+      "datasets": {
+        "eBird Australia": 82
+      },
+      "positions": 5,
+      "positions_within_1km": 1,
+      "nearest_m": 858
+    }
+  }
+}

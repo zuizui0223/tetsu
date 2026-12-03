@@ -1,0 +1,464 @@
+[
+  {
+    "forest_to_rail_filters": {
+      "along": {
+        "week": 26,
+        "length": 5,
+        "length_and_cover": 0,
+        "length_and_offset": 0,
+        "length_offset_and_cover": 0
+      },
+      "across": {
+        "week": 20,
+        "length": 9,
+        "length_and_cover": 0,
+        "length_and_offset": 0,
+        "length_offset_and_cover": 0
+      }
+    },
+    "cell": [
+      157,
+      15
+    ],
+    "year": 2022,
+    "scope": "panel",
+    "visits": 98,
+    "raw_rail_geometry": {
+      "active/along": 26,
+      "active/across": 20
+    },
+    "within_seven_days_of_control": {
+      "active/along": 26,
+      "active/across": 20
+    },
+    "route_directions": [
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5894027"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5894015",
+          "8322155"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5894015",
+          "5893885"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5894021"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5894023"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5895489"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5894026"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5894019"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5894604"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894015",
+          "5894024"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894027",
+          "5894014"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5894027",
+          "5893837"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5894027",
+          "5893872"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894027",
+          "5894024"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "8322155",
+          "5893886"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "8322155",
+          "5893872"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "8322155",
+          "5894019"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893885",
+          "5893886"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893885",
+          "5893882"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893885",
+          "5893872"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893885",
+          "5893874"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893885",
+          "5894019"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893886",
+          "5894021"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893886",
+          "5893872"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893886",
+          "5894023"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893886",
+          "5894019"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894014",
+          "5894021"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894014",
+          "5894023"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894014",
+          "5894026"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5894021",
+          "5893882"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5894021",
+          "5893874"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894021",
+          "5894019"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893837",
+          "5893872"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893837",
+          "5893874"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893837",
+          "5894026"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5893882",
+          "5893874"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893882",
+          "5894019"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893872",
+          "5894023"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893872",
+          "5895489"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893872",
+          "5894026"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893872",
+          "5894024"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893874",
+          "5894023"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893874",
+          "5894026"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "across",
+        [
+          "5893874",
+          "5894024"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894023",
+          "5895489"
+        ]
+      ],
+      [
+        "NORTH EASTERN RAILWAY",
+        "active",
+        "along",
+        [
+          "5894019",
+          "5894604"
+        ]
+      ]
+    ]
+  },
+  {
+    "forest_to_rail_filters": {},
+    "cell": [
+      158,
+      12
+    ],
+    "year": 2023,
+    "scope": "extra",
+    "visits": 11,
+    "raw_rail_geometry": {},
+    "within_seven_days_of_control": {},
+    "route_directions": []
+  }
+]

@@ -2,7 +2,7 @@
 
 **Scope remains fixed:** Landscape Ecology Research article; no new biological analyses. Input revision [2f6f699](https://github.com/zuizui0223/tetsu/commit/2f6f6996ee5a64e5c6f1709e75d010a586a6865f). Do not interpret this audit as clearance to submit.
 
-The figure numbers and production checklist below refer to the December 2 audit. The [current scope and figure crosswalk](HWI_INTEGRATED_SCOPE_20261202.md) records the December 3 move of the GPS figure to Supplementary Figure S1. Table 1 now reports annual terms of the existing model on its original 537 boundaries.
+The figure numbers, table labels and production checklist below describe the December 2 audit. The archived export had three main figures. The current Markdown manuscript contains four main figures and adds a Japanese survey comparison. The [current scope and figure crosswalk](HWI_INTEGRATED_SCOPE_20261202.md) records the December 3 move of the GPS figure to Supplementary Figure S1. In the current manuscript Table 1 reports the active and inactive crossing coefficients, and Table 2 reports the annual terms on the same 537 boundaries.
 
 ## Partition: method recovered; baseline and biomass-adjusted replay passed
 

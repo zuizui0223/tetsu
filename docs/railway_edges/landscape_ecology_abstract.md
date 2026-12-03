@@ -1,13 +1,13 @@
-# Bird wing shape and regional assemblage similarity across active and inactive railway landscapes
+# Wing shape and regional species sharing across active and inactive railway crossings
 
-**Context.** A railway can remain visible after trains stop. Its edge could guide birds through a landscape, while similar habitats along its course could support the same species.
+**Context.** Railway alignments can persist after trains stop. Their contrasting histories offer a way to ask whether the species shared by neighbouring landscapes vary with railway status and wing shape.
 
-**Objectives.** We asked whether neighbouring landscapes share different sets of rounder- and more pointed-winged birds according to mapped railway status, and whether the association recurs across years.
+**Objectives.** We tested whether active and inactive crossings differed more strongly in regional species sharing for rounder-winged birds. We then asked whether local assemblages showed a corresponding difference along and across the track.
 
-**Methods.** We estimated annual Jaccard similarity between observer-separated species lists across 537 shared boundaries of 200-km grid cells on six continents in 2023–2025. We compared active and inactive railway crossing coefficients for birds with low and high hand-wing index (HWI). Earlier records, independent counts, mapped network connectivity and matched directional point counts in France tested further predictions.
+**Methods.** We compared annual species lists across 537 boundaries between adjacent 200-km cells on six continents in 2023–2025. Within cells, we matched point counts on station spacing, distance from the alignment, vegetation, survey timing and effort.
 
-**Results.** The active-minus-inactive contrast was greater for low- than high-HWI birds in all three years. The mean difference was +0.0294 Jaccard units (approximate 95% interval 0.0116–0.0471), mainly attributable to the species-replacement component. A 2018–2022 comparison had the same sign. Its habitat- and migration-standardized subset and independent North American counts gave uncertain contrasts. Mapped connected railway length provided little evidence that sharing increased along a continuous route. In France, low-minus-high excess sharing along active lines versus across them was +0.080 (−0.107 to +0.267). Floristic similarity outpredicted connected length on average in North American counts.
+**Results.** The active-minus-inactive crossing contrast was larger for low- than high-hand-wing-index birds in each year, averaging +0.029 Jaccard units (approximate 95% interval +0.012 to +0.047). On active French lines in early spring, the along-minus-across contrast was also larger for low-index birds when all stations occupied the same track-distance band (+0.169, +0.008 to +0.329). Late spring gave an uncertain estimate. Across 206 regional boundaries, greater floristic similarity also predicted greater low-index bird similarity (+0.066 per interquartile increase).
 
-**Conclusions.** Wing shape distinguishes a recurring pattern of regional species sharing across railway landscapes. The matched directional comparison leaves the guiding role of a visible railway edge unresolved.
+**Conclusions.** Railway status distinguished a recurring regional pattern of trait-dependent species sharing. Matched French counts located an along-line signature in early spring; its transfer to other landscapes remains unresolved. Movement along an alignment, resistance to crossing it and settlement in similar habitat remain plausible explanations.
 
 **Keywords** Hand-wing index, railway status, species turnover, landscape connectivity, linear features, assemblage similarity

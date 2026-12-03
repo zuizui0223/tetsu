@@ -1,6 +1,47 @@
-# Supplementary material for “Bird wing shape and regional assemblage similarity across active and inactive railway landscapes”
+# Supplementary material for “Wing shape and regional species sharing across active and inactive railway crossings”
 
-The main manuscript is HWI-centred within an operational-status and habitat-history framework. This supplement retains local movements, plant traits, butterfly comparisons and post-closure evidence, including nonconfirmation and limited common support. The previous graphical abstract and legacy composite figure are archival, not current main figures.
+Online Resource 1 accompanies the main article. It documents the regional species-sharing model, the local directional tests and the independent evidence from tracking, vegetation and butterfly surveys.
+
+## Regional species sharing and computational verification
+
+For each opposite-observer pairing let a be the number of shared species, and b and c the numbers unique to the two cells. We calculated Jaccard similarity as J = a/(a+b+c). In the exploratory partition, T = a/[a+2 min(b,c)] is the complement of Jaccard turnover dissimilarity, and J−T is the negative nestedness-resultant dissimilarity component (Baselga 2012). We evaluated each function before averaging the two observer pairings. Each endpoint half contributed at least ten observations, three observers and five species. The same model frame, covariates and spatial-block weights were used for J and both components. We averaged the three annual coefficients equally, allowing for covariance across years within spatial blocks. Each replay from the archived counts and model frame reproduced 15 coefficient, interval or covariance checks to absolute tolerance 10⁻⁸, with and without 2020 woody biomass. This verifies the computation conditional on those archived aggregates. [Baseline replay](hwi_537_partition_replay_verified.json) · [Biomass-adjusted replay](hwi_537_partition_agb_replay_verified.json) · [Original estimator and verification code](../../scripts/replay_archived_hwi_537_partition.py)
+
+## Transfer to Japanese railway landscapes
+
+We used the published Monitoring Sites 1000 Satoyama occurrence archive (2005–2013). Of 22,096 April–May occurrence rows, 16,482 matched AVONET by exact scientific name (108 of 137 names). We pooled reports by site code and date. Within the global equal-area grid, neighbouring cells contributed 741 pairs of site-days within seven days of one another, drawn from 295 available site-days. We required a nonempty species union in each HWI group, calculated both Jaccard indices for each pair, then averaged within boundary-years and across years within boundaries. The resulting 58 boundary-years represented 18 distinct boundaries. The archive lacks checklist completeness and visit duration. Calendar matching leaves geographic variation in breeding stage and habitat unresolved.
+
+From the national N05-24 passenger-rail map we counted distinct section identifiers crossing each boundary in each survey year. We classified a section as current during its recorded installation period and as ended only after its identifier's last mapped period, using its final geometry. The historical classification does not establish the date trains stopped or whether rails or trees remained. All 18 boundaries had a current crossing. We fitted the two predictors jointly after transforming each boundary's mean count as log₂(1 + count). The main text reports the current slope minus the ended slope. The leave-one-cell range describes dependence on geographic coverage. [Survey archive](https://doi.org/10.15468/k74slo) · [Railway history](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N05-2024.html) · [Boundary-years](japan_satoyama_hwi_boundaries.csv) · [Estimation code](../../scripts/japan_satoyama_hwi.py)
+
+An independent acoustic survey in Fukushima provided dated recordings with duration and coordinates. In 1,028 May sessions during 2014–2020, six to eight recorder positions per year lay 15–1,000 m from a mapped current section. Only one pair per year also met the required 300–2,000 m separation. No recorder fell in the corresponding band around ended sections. These stations could not supply both along- and across-line pairs in a year. [Acoustic survey](https://www.gbif.org/dataset/6fe80778-1b03-4f2c-a822-e62a998f321b) · [Annual coverage](japan_acoustic_rail_support.csv)
+
+## Species sharing along and across a railway
+
+The two partner stations each lay 300–2,000 m from the common focal station. Along and across bearings fell within 30° of the local parallel and perpendicular, respectively. The along pair remained on one side and the across segment intersected the alignment once. We required a separation ratio of at most 1.25 and a difference of at most 250 m in partner distances to the line. Within each round, the three counts used the same protocol in the same year within seven days. The fractions of trees, crops, built land and other cover within 200 m of the two partners each differed by at most 0.25 (13 samples per partner from the annual land-cover map). The French and Finnish comparisons matched observers or teams. Australian records supplied the number of observers, duration and method but no individual identifier. These design controls permit residual differences in vegetation, time of day and detectability.
+
+For each group, the directional difference is Jaccard similarity along minus across. A positive low-minus-high contrast indicates that the along-line excess was larger for low-HWI birds. An empty union for either direction makes the group contrast undefined. We averaged within route and cell before giving each cell equal weight. Intervals for the French seasonal comparisons are approximate t intervals across cells. Sparse rows describe the sampled stations. Surveys also differed in how the breeding season was defined. For southern Australia we used the spring calendar window 1 September–8 October.
+
+**Table S1** Directional differences by survey and railway status. Support gives estimable triplet-years and cells. French rounds can overlap.
+
+| Survey and status | Triplet-years / cells | Low HWI | High HWI | Low minus high |
+|---|---:|---:|---:|---:|
+| France, active, both visits combined | 25 / 13 | +0.077 | −0.003 | +0.080 |
+| France, active, early visit | 27 / 14 | +0.094 | −0.038 | +0.132 |
+| France, active, late visit | 30 / 13 | +0.045 | +0.039 | +0.006 |
+| France, open former, early visit | 2 / 1 | −0.208 | +0.077 | −0.286 |
+| France, open former, late visit | 2 / 1 | −0.167 | +0.160 | −0.327 |
+| Finland, active | 3 / 2 | 0.000 | −0.036 | +0.036 |
+| Western Australia, active, 2022 | 1 / 1 | +0.500 | +0.033 | +0.467 |
+| Victoria, Australia, active, 2020 | 1 / 1 | 0.000 | −0.014 | +0.014 |
+
+In France the early and late estimates have partly different stations. The paired comparison retained 21 triplet-years on 17 active routes in 13 cells, with an early-minus-late difference of +0.083 (approximate 95% interval −0.153 to +0.319). The open former comparison comprises one triplet observed in two years. In Western Australia only *Colluricincla harmonica* (HWI 19.2) was shared along the track in the low-HWI group. The shared/union counts were 1/2 along and 0/1 across. In Victoria three further active-line triplets had an empty low-HWI union in one direction.
+
+The bird-first search examined 6,193 five-minute Australian point visits and 719 US National Park Service visits in eight parks. The Australian search considered 10,023 area surveys separately. In Pennsylvania, checking the state railway and rail-trail maps excluded three apparent active-line triplets because at least one station in each was closer to the former alignment. In one Victorian cell, active, open former and newly wooded former reaches co-occurred in 2024. We classified former reaches as newly wooded where at least four of five transects per 500 m had an open centre in both 2017 and 2018, followed by trees at the centre and 30 m either side in the survey year and its preceding year. The two qualifying reach centres were about 50 m apart and represent one site cluster. Additional spring records from the Atlas of Living Australia yielded zero stations within 1 km in 2024 and one in 2025. The effect of acquiring tree cover on directional sharing was therefore unestimated. A land-cover transition measures mapped woody cover rather than field canopy closure or height.
+
+Survey and map sources include [STOC-EPS](https://doi.org/10.15468/ocucid), [Finnish point counts](https://doi.org/10.15468/nzqj7y), [Birdata](https://doi.org/10.15468/dchsnk), the [US National Park Service](https://irma.nps.gov/DataStore/Reference/Profile/2319293) and the [annual 10-m land-cover maps](https://livingatlas.arcgis.com/landcover/). [French paired visits](hwi_transfer_seasons.json) · [Regional estimates and denominators](bird_first_verified.json) · [Map and survey provenance](bird_first_inputs.json) · [Victorian station coverage](bird_first_victoria_check.json)
+
+### Distance-band comparison
+
+The expanded search covered 68,203 survey visits in 110 cells. In early French counts, matching the distance band of each corresponding endpoint while allowing the two endpoints to occupy different bands yielded +0.251 (+0.097 to +0.405, 42 sets, 13 cells). The added 2019 sample gave +0.113 (−0.102 to +0.327, 20 sets, eight cells). These estimates overlap the strict sample in Fig. 2. Open former lines contributed three sets in one French cell per season under endpoint matching. None supplied a direct active–former contrast with both directions matched. The interval between service cessation and canopy closure therefore remains outside the inference from these counts. [Visit-level observations](hwi_edge_distance_band_observations.json) · [Grid and year matches](hwi_edge_distance_band_grid_opportunities.csv)
 
 ## Methods for the local movement comparisons
 
@@ -26,7 +67,7 @@ The near-track flight examples and contrasts are shown in Fig. S1.
 
 In Belgium, the former railway had carried no freight since 1967 but retained an open path. Of 14 herring gulls (*Larus argentatus*, HWI 53.4) matched to the former line and its references, 11 flew more nearly parallel to the line. The former-line alignment excess was +0.143 in that sample. Among the seven gulls observed in the same quarters at both lines and all four references, the alignment excess was +0.146 on the active line and +0.009 on the former line. The paired active-minus-former difference was +0.137 (−0.215 to +0.478). Inferred crossing rates relative to references differed by −14.6 percentage points between the two lines (−49.5 to +22.3). Which birds visited both settings mattered to the description of the former line, and the paired intervals left the ranking uncertain. [Gull trajectories](tracked_movements_ja.md) · [Common birds and quarters](hwi_common_flights_be.json)
 
-The paired gull trajectories and individual contrasts are available in the [supplementary movement figure](hwi_gull_paired_flights.png) and [source description](hwi_flight_comparisons_ja.md).
+The paired gull tracks and individual contrasts are archived with their [sampling and flight definitions](hwi_flight_comparisons_ja.md).
 
 One lesser black-backed gull (*Larus fuscus*, HWI 57.4) was recorded within 250 m of Belgian line 50A before, during and after engineering works. Passenger journeys between Oostende and Brugge numbered 876, zero and 857 in the three nine-day windows. For this bird, GPS segments spanning the track occurred on six, seven and one days, respectively (14/252, 12/201 and 2/54 eligible segments). The median interval between fixes on these passages was about 20 minutes in each period. No qualifying short GPS flight began near the sampled track. We could establish passage in each period, while the smaller post-reopening sample and lack of paired flights at the continuing line precluded an estimate of the effect on crossing behaviour. [Flight segments, train logs and comparators](oostende_interruption_ja.md)
 
@@ -37,6 +78,8 @@ None of the 213 mapped US reaches used in the regional telemetry study, or eithe
 ## Road crossings in the plant–bird sample
 
 We identified the 206 unique pairs in the [plant–bird input archive](plant_bird_bridge_inputs.json.gz) by their two grid coordinates. Crossing indicators were constant over 2023–2025. We matched these pairs to the positive type 1 and type 2 road crossings recorded across all seven regions in the archived GRIP4 analysis. Each road had to cross the shared boundary. The classification required a recorded geometric intersection even where both cells had high road density. Rail classes were active conventional railway, inactive conventional railway, subway and tram/light rail. [Archived road intersections and inputs](https://github.com/zuizui0223/tetsu/actions/runs/46084409163)
+
+**Table S2** Availability of major-road crossings on the 206 boundaries with bird and plant data.
 
 | Railway crossing at the boundary | All boundaries | With a verified GRIP4 type 1 or 2 road crossing |
 |---|---:|---:|
@@ -76,11 +119,11 @@ Across 206 boundaries, a 0.150 increase in floristic Jaccard similarity, the obs
 
 In northeastern Poland, Galera and colleagues surveyed 41 track plots of 120 m² in 2007–2008. We joined the sites where they recorded mature trees or shrubs to the individual closure years and neighbouring vegetation in their Table 1. We retained all sampled plots in the denominator and calculated the age classes from the survey and closure years. Each plot contributed to one class. The comparison describes sites with different closure histories surveyed during the same period. [Original field records](https://apcz.umk.pl/EQ/article/download/v10090-012-0003-5/2369/8684) · [Plot-level reconstruction](poland_woody_recovery.json)
 
-We used annual land cover at fixed transects to examine a different aspect of succession. At dated changes in railway maps, we followed transects where the central 30-m cell initially differed from two matching flanks 150 m away. We calculated the proportion retaining all three cover classes, weighting transects by represented length within boundaries and boundaries equally. In US legal abandonment dockets, we estimated both how much the cover composition of each area changed over five years and how quickly track and background cover distributions converged. Legal completion can follow the end of train service. [Transect definitions](global_200km_edge_persistence_ja.md) · [US cover estimates](us_rail_recovery_windows.json) · [Operating dates and survey coverage](timed_cessation/historical_plots_ja.md)
+We used the 30-m GLC_FCS30D annual land-cover maps (Zhang et al. 2024) at fixed transects to examine a different aspect of succession. At dated changes in railway maps, we followed transects where the central 30-m cell initially differed from two matching flanks 150 m away. We calculated the proportion retaining all three cover classes, weighting transects by represented length within boundaries and boundaries equally. In US legal abandonment dockets, we estimated both how much the cover composition of each area changed over five years and how quickly track and background cover distributions converged. Legal completion can follow the end of train service. [Transect definitions](global_200km_edge_persistence_ja.md) · [US cover estimates](us_rail_recovery_windows.json) · [Operating dates and survey coverage](timed_cessation/historical_plots_ja.md)
 
-Mature woody plants occurred most often on the oldest Polish tracks (Table S1). Among plots closed for more than ten years, all five bordered exclusively by forest had mature trees or shrubs, and none of the four bordered exclusively by grassland did. The remaining five older plots had other surroundings. Using the age classes printed in the original paper instead of calculating them from individual closure years assigned two sites differently and retained the same ordering (0/11, 2/14, 11/16). [Source and classification check](operation_and_plant_recovery_ja.md)
+Mature woody plants occurred most often on the oldest Polish tracks (Table S3). Among plots closed for more than ten years, all five bordered exclusively by forest had mature trees or shrubs, and none of the four bordered exclusively by grassland did. The remaining five older plots had other surroundings. Using the age classes printed in the original paper instead of calculating them from individual closure years assigned two sites differently and retained the same ordering (0/11, 2/14, 11/16). [Source and classification check](operation_and_plant_recovery_ja.md)
 
-**Table S1.** Polish track plots with mature trees or shrubs, by closure history and surrounding vegetation. The first row includes every plot. The two habitat rows are subsets, and other or mixed surroundings account for the remaining plots. Each plot covered 120 m².
+**Table S3.** Polish track plots with mature trees or shrubs, by closure history and surrounding vegetation. The first row includes every plot. The two habitat rows are subsets, and other or mixed surroundings account for the remaining plots. Each plot covered 120 m².
 
 | Surrounding vegetation | Active | Closed <10 years | Closed >10 years |
 |---|---:|---:|---:|
@@ -100,9 +143,11 @@ A contrast between the railway and its surroundings could persist in mapped cove
 
 In Spain, the interrupted-minus-active change in mean stature of species recorded in the paired 200-km cells was −0.059 after 1–2 years and −0.041 after 3–4 years. For returning observers in the same seasons, the late-period estimate for stature in their records was +0.249. One reference cell contributed three people. Pre-interruption plant data were insufficient in Japan. [Field and regional plant comparisons](operation_and_plant_recovery_ja.md)
 
+Fig. S2 contrasts local woody establishment in Poland with regional stature observations in Spain.
+
 ![Mature woody plants in Polish track plots and species-average stature before and after interruption in Spain](plant_cessation.png)
 
-**Figure S1.** Left, counts from equal-area track plots grouped by operational status and individual closure year. Right, mean stature of nonwoody species recorded across two 200-km cells per Spanish route group. Each panel retains its own observational unit.
+**Fig. S2** Left, counts from equal-area track plots grouped by operational status and individual closure year. Right, mean stature of nonwoody species recorded across two 200-km cells per Spanish route group. Each panel retains its own observational unit.
 
 Along South Africa’s George–Knysna line, which lost service in 2006, woody regrowth followed a 2017 fire on part of the corridor. The longest continuously reclassified strip was about 1.5 km. With site and season matched, the change in regional low-HWI species sharing was close to the active comparator. Fire, landscape differences and the lack of a common pre-interruption survey limit interpretation. The Belgian former line provides a different post-closure history in which an open path was maintained. [South African sites and survey coverage](canopy_world/README.md) · [Belgian line history](tracked_movements_ja.md)
 
@@ -113,3 +158,5 @@ Along South Africa’s George–Knysna line, which lost service in 2006, woody r
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Dawidowicz Ł (2020). Do railway lines affect the distribution of woodland birds during autumn?. *PLOS ONE* 15, e0231301. [Publisher record](https://doi.org/10.1371/journal.pone.0231301)
 
 The [Savannah River vulture-tracking archive](https://doi.org/10.5441/001/1.67f77j31) contains the US telemetry data.
+
+Zhang X, Zhao T, Xu H et al. (2024). GLC_FCS30D: the first global 30 m land-cover dynamics monitoring product with a fine classification system for the period from 1985 to 2022 generated using dense-time-series Landsat imagery and the continuous change-detection method. *Earth System Science Data* 16, 1353–1381. [Publisher record](https://doi.org/10.5194/essd-16-1353-2024)

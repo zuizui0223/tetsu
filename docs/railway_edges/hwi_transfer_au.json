@@ -1,0 +1,150 @@
+{
+  "program": "AU",
+  "counts": {
+    "source_occurrences": 8574,
+    "visits": 283,
+    "positions": 130,
+    "within_1km": 185,
+    "within_1km_positions": 99,
+    "tracks": 3,
+    "within_1km_by_route": {
+      "AU_nsw": 43,
+      "AU_byron": 126,
+      "AU_casino_kyogle": 16
+    },
+    "minimum_track_distance_m": 27.7,
+    "protocols_near": {
+      "500m area search": 120,
+      "Incidental search": 31,
+      "2ha, 20 minute search": 16,
+      "Bird list": 16,
+      "5km area search": 2
+    },
+    "post_by_track_grid_protocol": [
+      {
+        "route": "AU_byron",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "2ha, 20 minute search",
+        "visits": 3
+      },
+      {
+        "route": "AU_byron",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "500m area search",
+        "visits": 76
+      },
+      {
+        "route": "AU_byron",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "5km area search",
+        "visits": 1
+      },
+      {
+        "route": "AU_byron",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "Bird list",
+        "visits": 12
+      },
+      {
+        "route": "AU_byron",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "Incidental search",
+        "visits": 19
+      },
+      {
+        "route": "AU_casino_kyogle",
+        "cell": [
+          160,
+          19
+        ],
+        "protocol": "2ha, 20 minute search",
+        "visits": 4
+      },
+      {
+        "route": "AU_casino_kyogle",
+        "cell": [
+          160,
+          19
+        ],
+        "protocol": "500m area search",
+        "visits": 2
+      },
+      {
+        "route": "AU_casino_kyogle",
+        "cell": [
+          160,
+          19
+        ],
+        "protocol": "Incidental search",
+        "visits": 2
+      },
+      {
+        "route": "AU_nsw",
+        "cell": [
+          160,
+          19
+        ],
+        "protocol": "500m area search",
+        "visits": 2
+      },
+      {
+        "route": "AU_nsw",
+        "cell": [
+          160,
+          19
+        ],
+        "protocol": "Bird list",
+        "visits": 1
+      },
+      {
+        "route": "AU_nsw",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "2ha, 20 minute search",
+        "visits": 2
+      },
+      {
+        "route": "AU_nsw",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "500m area search",
+        "visits": 18
+      },
+      {
+        "route": "AU_nsw",
+        "cell": [
+          161,
+          19
+        ],
+        "protocol": "Bird list",
+        "visits": 3
+      }
+    ],
+    "fixed_effort_near": 16,
+    "geometry_and_dates": 0,
+    "near_unambiguous_track": 12,
+    "geometry_status": {}
+  },
+  "selection": {},
+  "tiles": {},
+  "rows": []
+}
