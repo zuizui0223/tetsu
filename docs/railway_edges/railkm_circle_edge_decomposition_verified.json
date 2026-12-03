@@ -1,0 +1,473 @@
+{
+  "run_id": 47206812553,
+  "job_id": 144613132019,
+  "source_sha256": "4bf477257c28aeb5a973b1cd7fe9fde81aa8826892f6684da2bbc706f1e48f7f",
+  "method": "Same fixed 524 draws; exact paired identity observed edge = expected under random permutation of class labels + configuration residual. Each component is rail minus mean controls, then active minus inactive. Spatial block bootstrap, same draw seed as original; shared geographic blocks weighted by min counts. Random-mixing reference is not a realistic ecological null or causal mediation. No additional HWI regression.",
+  "decomposition": {
+    "100": {
+      "all": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 2.345063045066589,
+            "interval95": [
+              0.7795113206571984,
+              3.764242947856558
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 5.296687920180103,
+            "interval95": [
+              -1.2254617182370187,
+              11.205722457860395
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.951624875113507,
+            "interval95": [
+              -7.858440927024006,
+              2.3255441498000065
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 2.2241120853338314,
+            "interval95": [
+              0.3176498263756329,
+              3.8919856166691904
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 4.596627671995279,
+            "interval95": [
+              -3.490660571388079,
+              11.921821754580838
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.3725155866614474,
+            "interval95": [
+              -8.45192412997613,
+              4.265241191332754
+            ]
+          }
+        }
+      },
+      "natural": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 0.22158053161374647,
+            "interval95": [
+              -0.9055378041031,
+              1.3059864531337444
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": -0.03243921696570817,
+            "interval95": [
+              -5.0719464242095915,
+              4.555543283370224
+            ]
+          },
+          "configuration_residual": {
+            "estimate": 0.25401974857945353,
+            "interval95": [
+              -3.4151077202900613,
+              4.322828483097492
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 0.07403754069067163,
+            "interval95": [
+              -1.3707237196830397,
+              1.3760511776008915
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": -0.8723313640882706,
+            "interval95": [
+              -7.136975229418985,
+              4.607741375592111
+            ]
+          },
+          "configuration_residual": {
+            "estimate": 0.9463689047789422,
+            "interval95": [
+              -3.314352047422573,
+              5.861330359700111
+            ]
+          }
+        }
+      },
+      "crop_built": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 2.1259830418568693,
+            "interval95": [
+              0.8511468816977094,
+              3.3252138866820697
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 5.351871837513438,
+            "interval95": [
+              1.0244355771562923,
+              9.156337975363462
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -3.2258887956565783,
+            "interval95": [
+              -6.230575040397796,
+              0.09486754217826628
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 2.039119581677773,
+            "interval95": [
+              0.5641285203430957,
+              3.6462743182442434
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 4.983584240369257,
+            "interval95": [
+              -0.3278539133098203,
+              9.89773047680004
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.9444646586914844,
+            "interval95": [
+              -6.731863353471046,
+              1.1522816210562
+            ]
+          }
+        }
+      }
+    },
+    "500": {
+      "all": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 1.2404420963967149,
+            "interval95": [
+              0.43063999096723804,
+              1.981984799731914
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 6.331002802288811,
+            "interval95": [
+              1.0340240151547075,
+              11.094594680406605
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -5.090560705892095,
+            "interval95": [
+              -9.43062909898728,
+              -0.3500780285446466
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 1.6717511315024163,
+            "interval95": [
+              0.7007217469318918,
+              2.5206921185606785
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 10.022022877481806,
+            "interval95": [
+              3.2415972836112967,
+              15.69341190535778
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -8.350271745979384,
+            "interval95": [
+              -13.335948973153647,
+              -2.3219254575515382
+            ]
+          }
+        }
+      },
+      "natural": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 0.15655968126037656,
+            "interval95": [
+              -0.3907073575583386,
+              0.6637261385508382
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 2.7908816517692046,
+            "interval95": [
+              -1.1238776651298041,
+              6.5199621617776
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.6343219705088305,
+            "interval95": [
+              -5.931212171174889,
+              0.8260498141339887
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 0.4301280764110192,
+            "interval95": [
+              -0.2626714522510198,
+              1.0683274898980237
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 5.283615416944129,
+            "interval95": [
+              0.759426486169186,
+              9.44799791377401
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -4.853487340533108,
+            "interval95": [
+              -8.429578571650252,
+              -0.9326149406070632
+            ]
+          }
+        }
+      },
+      "crop_built": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 1.1119562951190298,
+            "interval95": [
+              0.42919518899002806,
+              1.7725888634943803
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 3.8879613636727486,
+            "interval95": [
+              0.38394624896148793,
+              7.043765106105951
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.776005068553714,
+            "interval95": [
+              -5.544402972066977,
+              0.2371961821375796
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 1.2065207388246875,
+            "interval95": [
+              0.43893013937927433,
+              1.9504202407834415
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 4.188174044140273,
+            "interval95": [
+              -0.4513291912680512,
+              7.808308641939985
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.981653305315587,
+            "interval95": [
+              -6.202286406929244,
+              1.1831253985327468
+            ]
+          }
+        }
+      }
+    },
+    "1000": {
+      "all": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 0.9264309754887119,
+            "interval95": [
+              0.26396915213575534,
+              1.5171569245872598
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 4.79114634382349,
+            "interval95": [
+              -0.1255422076730767,
+              9.020508962045128
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -3.86471536833478,
+            "interval95": [
+              -7.7209475388907745,
+              0.6064005563052232
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 1.261785300425551,
+            "interval95": [
+              0.46908210195036865,
+              1.9658945895076094
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 7.83658725322163,
+            "interval95": [
+              1.3936857674466916,
+              13.44495937333111
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -6.574801952796083,
+            "interval95": [
+              -11.667698867674238,
+              -0.6088676294784485
+            ]
+          }
+        }
+      },
+      "natural": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 0.11581810626560962,
+            "interval95": [
+              -0.30321152945154056,
+              0.509813423917676
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 1.5045910190794656,
+            "interval95": [
+              -1.5625061824835589,
+              4.451018715777465
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -1.3887729128138553,
+            "interval95": [
+              -4.034317498753495,
+              1.3374246981447218
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 0.3410652436154795,
+            "interval95": [
+              -0.16669360326734656,
+              0.7956134474053929
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 3.5397293361095676,
+            "interval95": [
+              -0.1632691458550281,
+              6.766203531168805
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -3.1986640924940892,
+            "interval95": [
+              -6.124449727137744,
+              0.10498520735111437
+            ]
+          }
+        }
+      },
+      "crop_built": {
+        "draw_weighted": {
+          "observed": {
+            "estimate": 0.8228502168617324,
+            "interval95": [
+              0.33529200408426135,
+              1.295530190138149
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 3.337037505359544,
+            "interval95": [
+              0.3395419878093109,
+              5.849263490822299
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.514187288497813,
+            "interval95": [
+              -4.794781400086918,
+              0.16563753560381994
+            ]
+          }
+        },
+        "shared_block": {
+          "observed": {
+            "estimate": 0.8800938296904063,
+            "interval95": [
+              0.3090006686738477,
+              1.433266318462265
+            ]
+          },
+          "composition_opportunity": {
+            "estimate": 3.6834431321336503,
+            "interval95": [
+              -0.3616828802416593,
+              7.049109360861949
+            ]
+          },
+          "configuration_residual": {
+            "estimate": -2.8033493024432445,
+            "interval95": [
+              -5.8690427885908845,
+              0.8785493061487152
+            ]
+          }
+        }
+      }
+    }
+  },
+  "corrected_overlap": {
+    "observed_cells": 393,
+    "both_endpoints_any": {
+      "boundaries": 102,
+      "blocks": 21,
+      "active_varying": 2
+    },
+    "both_endpoints_both_status": {
+      "boundaries": 3,
+      "blocks": 3,
+      "active_varying": 0
+    }
+  },
+  "previous_overlap": {
+    "cells": 646,
+    "both_endpoints_any": {
+      "boundaries": 102,
+      "blocks": 21,
+      "active_varying": 2
+    },
+    "both_endpoints_both_status": {
+      "boundaries": 3,
+      "blocks": 3,
+      "active_varying": 0
+    },
+    "note": "Sample represents rail-km population, not specifically boundary crossings. No HWI regression from sparse cell proxies."
+  }
+}
