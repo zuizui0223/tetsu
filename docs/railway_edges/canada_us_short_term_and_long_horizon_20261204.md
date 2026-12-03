@@ -1,0 +1,21 @@
+# Canadian and US short-window land-cover change and longer-horizon follow-up
+
+## Verified short-window Canadian result
+Run 47204649058, job 144605356662, successful. Artifact 15773304548, ZIP SHA256 2ee728a472c899fe914309e210e9fb19f021b66cbece00afd6a1b35b5f13cb40 verified locally, CRC pass. Fixed 54 components / 162 sites / 30 blocks reproduced; 153 sites complete and nine fail background support. All three sites required, giving 46 components / 138 sites / 28 blocks. Same US GLC_FCS30D four-epoch method: near-minus-background span rate per 5y minus pre-5y rate. Forest +0.000266864 [-0.004909435,0.005443164], impervious +0.000486836 [-0.001946813,0.002920485] fraction/5y, two-endpoint family 95% intervals. Forest-gain minus impervious-loss +0.000753700 [-0.004476944,0.005984345] pointwise. Equal-window post-minus-pre also inconclusive. No evidence for accelerated recovery or decoupled fraction-change rates. Documented abandonment is not necessarily actual last train.
+
+## Cross-source uncertainty diagnostic
+US original run 45952064159 artifact 15176922937, ZIP SHA256 01b4deb66a8b0ef06350da17ea0fec575a708bb2f3d4511eb728b42546d59163 verified, CRC pass, 89 abandoned dockets / 59 blocks. Canadian pointwise and family intervals and paired contrasts recalculated from 28 anonymous block vectors for both metrics; US SE recovered from reported t intervals (block vectors unavailable). No pooled estimator or country difference inference. Orient recovery directions as forest increase and impervious decrease. Four-endpoint Bonferroni family intervals per metric, units percentage points / 5y.
+
+| Source/class | Spanning acceleration | Family 95% interval |
+|---|---:|---:|
+| Canada forest | +0.02669 | [-0.55699,0.61036] |
+| Canada impervious loss | -0.04868 | [-0.32310,0.22573] |
+| US forest | +0.02439 | [-0.80814,0.85691] |
+| US impervious loss | +0.15495 | [-0.52536,0.83526] |
+
+All four primary intervals fit within +/-1 pp/5y; not all within +/-0.5 pp. Post-minus-pre sensitivity has Canada forest upper +1.01132 pp in four-endpoint family 95% interval. Conservative four-test TOST sensitivity (97.5% intervals) within +/-1 pp for all four in both metrics, not +/-0.5. Thresholds chosen retrospectively, no preregistered minimum ecologically important difference. Large mean changes in these specific measured class contrasts constrained, not ecological equivalence, absence of narrow-verge change or no recovery. Cohorts differ in dates and event definition, share classifier and may have geographic dependence.
+
+Near forest endpoint gain/loss per 5y: Canada 0.68583 / 0.66188 pp, net +0.02395, gross 1.34771; US 0.76673 / 0.98111 pp, net -0.21438, gross 1.74784. Aggregate balanced fraction (gross minus absolute net)/gross 98.22% and 87.73%, respectively; not cumulative transitions, pixel reversals or an inferential statistic. No net increase does not imply no class transitions. Source archives, calculations and JSON saved in user-side tetsu_canada_us_short_term_20261204.zip (SHA256 29b1f8c832a5ae44efe5be1d3110f3d314ec31768e9b9cf6200c8c0a1328b905); raw inputs not uploaded to repository.
+
+## Distinct long-horizon test, frozen before new outcomes
+Run 47205908577 launched. Same 54 fixed components/162 sites; replay original 46 complete components/28 blocks and all primary and sensitivity endpoint results and tile receipts. Five common epochs 1985, 1990, 2000, 2010, 2020; 1990 prior to all 1991–97 abandonment dates and 2020 23–29 years after. Same 120m near, 240–480m background, exclude within 120m of all modern/historical rail, same common valid-pixel rules. Keep original short-window complete components; all fixed sites required, >=25 components and 8 blocks. Primary signed 1990–2020 near-minus-background forest and impervious change with two-endpoint family intervals. Secondary pre-1990 trend, early vs late per-5-year change (1990–2000 vs 2010–2020), paired signed difference, block-average absolute-gap reduction. Early interval spans abandonment; not an exact post-event lag. No extrapolation of pretrend or causal counterfactual; no claim of convergence solely from signed change. Long-term results not yet checked when this note was written. No new species observations, no main changes.
