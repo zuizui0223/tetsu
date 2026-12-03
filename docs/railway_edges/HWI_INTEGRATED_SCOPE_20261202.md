@@ -4,7 +4,7 @@ This supersedes the earlier framing in [MANUSCRIPT_SCOPE_FREEZE_20261202.md](MAN
 
 **Title:** Bird wing shape and regional assemblage similarity across active and inactive railway landscapes
 
-**Updated 2026-12-03 JST.** Landscape Ecology remains the target. The primary response is annual HWI-specific bird sharing across neighbouring 200-km landscapes. Mapped inactive railway is the historical-footprint reference in the status comparison. Visible linear edges could guide movements under either status. The hypothesis requires directional site-level evidence. Floristic similarity addresses shared habitat, and individual tracks provide local examples.
+**Updated 2026-12-03 JST.** Landscape Ecology remains the target. The primary response is annual HWI-specific bird sharing across neighbouring 200-km landscapes. Mapped inactive railway is the historical-footprint reference in the status comparison. Visible linear edges could guide movements under either status. A [matched directional follow-up in France](hwi_directional_sites_ja.md) now provides an uncertain point-count estimate for mapped active railway. Former-line status required independent historical checks; the canopy transition contrast remains unidentified. Floristic similarity addresses shared habitat, and individual tracks provide local examples.
 
 ## Manuscript tables and figures
 
@@ -20,4 +20,4 @@ The [figure source-value ledger](hwi_integrated_figure_values.csv) uses the curr
 - Formula and Baselga reference recovered; baseline and biomass-adjusted partition and group coefficients reproduced from archived inputs in run 46894805458 (15 checks per model, including intervals and annual covariance). Original partition-specific executable and raw occurrence rescan are not covered; historical 396-boundary standardization was not replayed. Retain exploratory status, not independent biological replication. See [readiness audit](HWI_SUBMISSION_READINESS_20261202.md).
 - Verify figure legibility and journal export format, captions and supplemental numbering; the older graphical abstract is archival.
 - Confirm bibliographic metadata, data/code availability, licensing and archives; author affiliations, lab review and explicit submission approval remain open.
-- No new road-only comparison, GPS study or scope expansion without author direction.
+- The author requested the directional bird comparison on December 3. The new result and its geographic support are documented above.
