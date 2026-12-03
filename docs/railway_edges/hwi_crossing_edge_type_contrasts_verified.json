@@ -1,0 +1,256 @@
+{
+  "run_id": 47205344095,
+  "job_id": 144607840261,
+  "commit": "862528c19a6733a18ed2809014c8d2914fdf9d3b",
+  "results": {
+    "global_photo": {
+      "support": {
+        "pairs": 532,
+        "blocks": 72,
+        "informative_blocks": 51,
+        "varying_crossing_blocks": [
+          27,
+          37
+        ]
+      },
+      "within_positive_crossing_support": {
+        "natural_edge_active_normal": {
+          "positive_crossings": 471,
+          "nonzero": 35,
+          "varying_blocks": 19
+        },
+        "dependent_edge_active_normal": {
+          "positive_crossings": 471,
+          "nonzero": 102,
+          "varying_blocks": 32
+        },
+        "natural_edge_inactive_normal": {
+          "positive_crossings": 352,
+          "nonzero": 38,
+          "varying_blocks": 21
+        },
+        "dependent_edge_inactive_normal": {
+          "positive_crossings": 352,
+          "nonzero": 26,
+          "varying_blocks": 14
+        }
+      },
+      "compact_status_and_flanks": {
+        "difference_active_natural": [
+          -0.008825982516403708,
+          -0.02411177202502563,
+          0.006459806992218214
+        ],
+        "difference_active_dependent": [
+          -0.006016655805369513,
+          -0.021053413253901823,
+          0.009020101643162795
+        ],
+        "difference_inactive_natural": [
+          -0.004739931334520205,
+          -0.017206618828865688,
+          0.0077267561598252784
+        ],
+        "difference_inactive_dependent": [
+          -0.004543123805538667,
+          -0.03497298437613094,
+          0.025886736765053604
+        ],
+        "difference_active_type_difference": [
+          0.002809326711034194,
+          -0.01601602706480548,
+          0.021634680486873867
+        ],
+        "difference_inactive_type_difference": [
+          0.0001968075289815385,
+          -0.034825012234859856,
+          0.035218627292822935
+        ],
+        "difference_status_by_type": [
+          0.0026125191820526557,
+          -0.039793977156740434,
+          0.04501901552084575
+        ]
+      },
+      "compact_full_context": {
+        "difference_active_natural": [
+          -0.002507646696090276,
+          -0.02057448456087679,
+          0.01555919116869624
+        ],
+        "difference_active_dependent": [
+          0.003922029230949328,
+          -0.016340578423790532,
+          0.024184636885689184
+        ],
+        "difference_inactive_natural": [
+          -0.011717091694625342,
+          -0.031930907412570014,
+          0.008496724023319326
+        ],
+        "difference_inactive_dependent": [
+          -0.014116996436536581,
+          -0.03913979195998929,
+          0.010905799086916128
+        ],
+        "difference_active_type_difference": [
+          0.006429675927039604,
+          -0.012771706869206787,
+          0.025631058723285995
+        ],
+        "difference_inactive_type_difference": [
+          -0.0023999047419112386,
+          -0.03514214107775647,
+          0.03034233159393399
+        ],
+        "difference_status_by_type": [
+          0.008829580668950843,
+          -0.030907817794076496,
+          0.04856697913197818
+        ]
+      },
+      "original_rich_status_and_flanks": {
+        "difference_active_natural": [
+          -0.006308710019975097,
+          -0.017494510018252467,
+          0.004877089978302275
+        ],
+        "difference_active_dependent": [
+          -0.0035731444241169346,
+          -0.013716800455968339,
+          0.00657051160773447
+        ],
+        "difference_inactive_natural": [
+          -0.0013962381726171308,
+          -0.012573575665075203,
+          0.009781099319840943
+        ],
+        "difference_inactive_dependent": [
+          -0.005861000624020263,
+          -0.02932721063113511,
+          0.01760520938309458
+        ],
+        "difference_active_type_difference": [
+          0.002735565595858162,
+          -0.012225207046971276,
+          0.0176963382386876
+        ],
+        "difference_inactive_type_difference": [
+          -0.0044647624514031325,
+          -0.03334878455254198,
+          0.02441925964973571
+        ],
+        "difference_status_by_type": [
+          0.0072003280472612945,
+          -0.02385889402867462,
+          0.038259550123197206
+        ]
+      },
+      "original_rich_full_context": {
+        "difference_active_natural": [
+          -0.0026521929499770096,
+          -0.015098204166530637,
+          0.009793818266576618
+        ],
+        "difference_active_dependent": [
+          0.002104593025701907,
+          -0.010122606193857235,
+          0.01433179224526105
+        ],
+        "difference_inactive_natural": [
+          -0.003986885176748926,
+          -0.022685108012005073,
+          0.014711337658507219
+        ],
+        "difference_inactive_dependent": [
+          -0.010746364473880337,
+          -0.03311728602544558,
+          0.011624557077684906
+        ],
+        "difference_active_type_difference": [
+          0.0047567859756789165,
+          -0.010959107943507743,
+          0.020472679894865575
+        ],
+        "difference_inactive_type_difference": [
+          -0.006759479297131411,
+          -0.035161644999261825,
+          0.021642686404999004
+        ],
+        "difference_status_by_type": [
+          0.011516265272810328,
+          -0.018534645850418904,
+          0.04156717639603956
+        ]
+      }
+    },
+    "north_photo": {
+      "support": {
+        "pairs": 182,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          11
+        ]
+      },
+      "within_positive_crossing_support": {
+        "natural_edge_active_normal": {
+          "positive_crossings": 173,
+          "nonzero": 13,
+          "varying_blocks": 7
+        },
+        "dependent_edge_active_normal": {
+          "positive_crossings": 173,
+          "nonzero": 46,
+          "varying_blocks": 12
+        },
+        "natural_edge_inactive_normal": {
+          "positive_crossings": 151,
+          "nonzero": 20,
+          "varying_blocks": 10
+        },
+        "dependent_edge_inactive_normal": {
+          "positive_crossings": 151,
+          "nonzero": 6,
+          "varying_blocks": 3
+        }
+      },
+      "status": "insufficient support"
+    },
+    "north_bbs": {
+      "support": {
+        "pairs": 182,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          11
+        ]
+      },
+      "within_positive_crossing_support": {
+        "natural_edge_active_normal": {
+          "positive_crossings": 173,
+          "nonzero": 13,
+          "varying_blocks": 7
+        },
+        "dependent_edge_active_normal": {
+          "positive_crossings": 173,
+          "nonzero": 46,
+          "varying_blocks": 12
+        },
+        "natural_edge_inactive_normal": {
+          "positive_crossings": 151,
+          "nonzero": 20,
+          "varying_blocks": 10
+        },
+        "dependent_edge_inactive_normal": {
+          "positive_crossings": 151,
+          "nonzero": 6,
+          "varying_blocks": 3
+        }
+      },
+      "status": "insufficient support"
+    }
+  }
+}
