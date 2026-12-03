@@ -18,7 +18,7 @@ The [English manuscript](railway_landscape_manuscript_en.md) leads with the thre
 - [Figure 4](hwi_integrated_fig4.svg). Landscape plant stature and woody establishment in Polish plots.
 - [Supplementary Figure S1](hwi_integrated_fig2.svg). Local flight examples and comparison with parallel reference lines.
 
-The earlier export ledger predates the insertion of the French directional figure. Figure numbers above follow the current Markdown manuscript.
+The December 3 editorial audit reconciled the figure value ledger and export mapping to the current four main figures and Supplementary Fig. S1. Fig. 2 includes all four archived French season-by-matching summaries. No additional biological model was fitted.
 
 ## Remaining checks before submission
 - Formula and Baselga reference recovered; baseline and biomass-adjusted partition and group coefficients reproduced from archived inputs in run 46894805458 (15 checks per model, including intervals and annual covariance). Original partition-specific executable and raw occurrence rescan are not covered; historical 396-boundary standardization was not replayed. Retain exploratory status, not independent biological replication. See [readiness audit](HWI_SUBMISSION_READINESS_20261202.md).

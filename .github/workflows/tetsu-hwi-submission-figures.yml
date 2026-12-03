@@ -6,6 +6,9 @@ on:
       - scripts/export_hwi_submission_figures.py
       - .github/workflows/tetsu-hwi-submission-figures.yml
       - docs/railway_edges/hwi_integrated_fig*.svg
+      - docs/railway_edges/hwi_directional_paper_fig2.svg
+      - docs/railway_edges/railway_landscape_manuscript_en.md
+      - docs/railway_edges/railway_landscape_supplement_en.md
   workflow_dispatch:
 permissions:
   contents: read

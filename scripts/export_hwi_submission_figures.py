@@ -32,9 +32,13 @@ def main():
     manuscript = (DOCS / "railway_landscape_manuscript_en.md").read_text(encoding="utf-8")
     supplement = (DOCS / "railway_landscape_supplement_en.md").read_text(encoding="utf-8")
     # Source filenames retain their original archive numbers.
-    for n, label, document in [(1, 1, manuscript), (3, 2, manuscript),
-                               (4, 3, manuscript), (2, "S1", supplement)]:
-        name = f"hwi_integrated_fig{n}.svg"
+    for name, label, document in [
+        ("hwi_integrated_fig1.svg", 1, manuscript),
+        ("hwi_directional_paper_fig2.svg", 2, manuscript),
+        ("hwi_integrated_fig3.svg", 3, manuscript),
+        ("hwi_integrated_fig4.svg", 4, manuscript),
+        ("hwi_integrated_fig2.svg", "S1", supplement),
+    ]:
         src = DOCS / name
         raw = src.read_bytes()
         require(f"]({name})" in document and f"**Fig. {label}**" in document, "Figure reference missing")
@@ -44,7 +48,7 @@ def main():
         require(w == 980 and h > 0, "Unexpected viewBox")
         texts = list(root.iter(SVG + "text"))
         # SVG defaults here are explicitly set on a group in Fig. 2.
-        inherited = 16 if n == 2 else None
+        inherited = 16 if label in (2, "S1") else None
         sizes = [float(t.attrib.get("font-size", inherited)) for t in texts]
         require(min(sizes) >= 16, "Below frozen minimum lettering")
         require(not list(root.iter(SVG + "image")), "Unexpected embedded raster image")
