@@ -1,0 +1,581 @@
+{
+  "input_sha": {
+    "frame": "886c81db3b174ecbdbb83b19625fea49bda10c2c",
+    "counts": "594ee2382a9c5602f88530680cb24781525a1ce5",
+    "trait_csv": "e210b459a740800551a6b4fa2f79c48f4ab98018"
+  },
+  "trait_url": "https://github.com/BrentPease1/alan/blob/main/data/traits/avonet.csv",
+  "trait_audit": {
+    "low": {
+      "total": 95,
+      "density": {
+        "1": 18,
+        "2": 59,
+        "3": 18
+      },
+      "migration": {
+        "1": 50,
+        "2": 17,
+        "3": 28
+      },
+      "joint": {
+        "2_1": 29,
+        "2_3": 20,
+        "1_3": 7,
+        "1_1": 10,
+        "2_2": 10,
+        "3_1": 11,
+        "3_2": 6,
+        "3_3": 1,
+        "1_2": 1
+      }
+    },
+    "high": {
+      "total": 325,
+      "density": {
+        "1": 90,
+        "2": 89,
+        "3": 146
+      },
+      "migration": {
+        "1": 78,
+        "2": 64,
+        "3": 183
+      },
+      "joint": {
+        "2_1": 35,
+        "1_3": 68,
+        "1_1": 15,
+        "3_2": 43,
+        "3_3": 75,
+        "3_1": 28,
+        "2_3": 40,
+        "2_2": 14,
+        "1_2": 7
+      }
+    }
+  },
+  "method": "BBS stored incidence; exact AVONET species matches and HWI grouping check; expected Jaccard from two distinct routes. Minimum two detected species of each HWI group per side for each stratum, all 3 years; pooled original no per-side minimum. Common regional-year equal-weight regression and informative spatial-block jackknife; approximate t critical. Habitat density is not directly measured edge preference. Equal mean of within-stratum differences only on common eligible boundaries. Posthoc sensitivity.",
+  "primary": {
+    "support": {
+      "pairs": 182,
+      "blocks": 15,
+      "informative_blocks": 15,
+      "varying_crossing_blocks": [
+        7,
+        11
+      ],
+      "combos": {
+        "10": 25,
+        "11": 148,
+        "00": 6,
+        "01": 3
+      }
+    },
+    "estimates": {
+      "all": [
+        0.032648989425212056,
+        -0.05677567690640637,
+        0.12207365575683049
+      ]
+    }
+  },
+  "strata": {
+    "density1": {
+      "support": {
+        "pairs": 125,
+        "blocks": 14,
+        "informative_blocks": 11,
+        "varying_crossing_blocks": [
+          3,
+          7
+        ],
+        "combos": {
+          "10": 16,
+          "11": 104,
+          "00": 3,
+          "01": 2
+        }
+      },
+      "estimates": {
+        "all": [
+          0.0019463987815373568,
+          -0.07826623138851117,
+          0.08215902895158587
+        ],
+        "density1": [
+          0.04026628757988986,
+          -0.18147249045111785,
+          0.2620050656108976
+        ],
+        "density1_low": [
+          -0.04562291241831052,
+          -0.25518716899490484,
+          0.16394134415828382
+        ],
+        "density1_high": [
+          -0.08588919999820055,
+          -0.3354179605177081,
+          0.16363956052130704
+        ]
+      }
+    },
+    "density2": {
+      "support": {
+        "pairs": 172,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          6,
+          10
+        ],
+        "combos": {
+          "10": 22,
+          "11": 143,
+          "00": 4,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.03674076069416534,
+          -0.005604694256371182,
+          0.07908621564470186
+        ],
+        "density2": [
+          0.006211126457997339,
+          -0.08015704500657464,
+          0.0925792979225693
+        ],
+        "density2_low": [
+          0.020773897498332257,
+          -0.13332479388723206,
+          0.17487258888389656
+        ],
+        "density2_high": [
+          0.01456277104033483,
+          -0.08930990628874338,
+          0.11843544836941305
+        ]
+      }
+    },
+    "density3": {
+      "support": {
+        "pairs": 16,
+        "blocks": 6,
+        "informative_blocks": 4,
+        "varying_crossing_blocks": [
+          0,
+          3
+        ],
+        "combos": {
+          "10": 3,
+          "11": 13
+        }
+      },
+      "status": "insufficient support"
+    },
+    "migration1": {
+      "support": {
+        "pairs": 156,
+        "blocks": 15,
+        "informative_blocks": 14,
+        "varying_crossing_blocks": [
+          5,
+          9
+        ],
+        "combos": {
+          "10": 17,
+          "11": 132,
+          "00": 4,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          -0.004586787981817856,
+          -0.12367187441701309,
+          0.11449829845337738
+        ],
+        "migration1": [
+          0.019180625561376823,
+          -0.2531673815393681,
+          0.29152863266212176
+        ],
+        "migration1_low": [
+          -0.05888122830651588,
+          -0.3325992456179864,
+          0.21483678900495468
+        ],
+        "migration1_high": [
+          -0.07806185386789284,
+          -0.20945406772402858,
+          0.053330359988242884
+        ]
+      }
+    },
+    "migration2": {
+      "support": {
+        "pairs": 115,
+        "blocks": 15,
+        "informative_blocks": 12,
+        "varying_crossing_blocks": [
+          3,
+          8
+        ],
+        "combos": {
+          "10": 14,
+          "11": 98,
+          "00": 2,
+          "01": 1
+        }
+      },
+      "estimates": {
+        "all": [
+          0.08372577037657006,
+          -0.11943151670858657,
+          0.2868830574617267
+        ],
+        "migration2": [
+          0.12987845828448227,
+          -0.13606219483551077,
+          0.39581911140447534
+        ],
+        "migration2_low": [
+          0.09233087422153724,
+          -0.29587996172466674,
+          0.4805417101677412
+        ],
+        "migration2_high": [
+          -0.037547584062945207,
+          -0.2191278427112578,
+          0.1440326745853674
+        ]
+      }
+    },
+    "migration3": {
+      "support": {
+        "pairs": 168,
+        "blocks": 15,
+        "informative_blocks": 15,
+        "varying_crossing_blocks": [
+          7,
+          10
+        ],
+        "combos": {
+          "10": 22,
+          "11": 137,
+          "00": 6,
+          "01": 3
+        }
+      },
+      "estimates": {
+        "all": [
+          0.0441040068635682,
+          -0.00730693000483338,
+          0.09551494373196978
+        ],
+        "migration3": [
+          0.04127555229683801,
+          -0.07898796182907478,
+          0.1615390664227508
+        ],
+        "migration3_low": [
+          -0.04674154527224031,
+          -0.15839799245132397,
+          0.06491490190684336
+        ],
+        "migration3_high": [
+          -0.0880170975690784,
+          -0.15206953526943223,
+          -0.023964659868724578
+        ]
+      }
+    },
+    "joint11": {
+      "support": {
+        "pairs": 15,
+        "blocks": 5,
+        "informative_blocks": 3,
+        "varying_crossing_blocks": [
+          0,
+          1
+        ],
+        "combos": {
+          "10": 1,
+          "11": 14
+        }
+      },
+      "status": "insufficient support"
+    },
+    "joint12": {
+      "support": {
+        "pairs": 0,
+        "blocks": 0,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {}
+      },
+      "status": "insufficient support"
+    },
+    "joint13": {
+      "support": {
+        "pairs": 72,
+        "blocks": 10,
+        "informative_blocks": 8,
+        "varying_crossing_blocks": [
+          2,
+          6
+        ],
+        "combos": {
+          "10": 9,
+          "11": 61,
+          "00": 2
+        }
+      },
+      "estimates": {
+        "all": [
+          0.04252453136486788,
+          -0.11096647871544513,
+          0.1960155414451809
+        ],
+        "joint13": [
+          0.07724983307087405,
+          -0.5457840705984804,
+          0.7002837367402286
+        ],
+        "joint13_low": [
+          0.009267957712857273,
+          -0.37042646376676924,
+          0.3889623791924838
+        ],
+        "joint13_high": [
+          -0.06798187535801689,
+          -0.4624036524555549,
+          0.3264399017395212
+        ]
+      }
+    },
+    "joint21": {
+      "support": {
+        "pairs": 103,
+        "blocks": 11,
+        "informative_blocks": 8,
+        "varying_crossing_blocks": [
+          2,
+          4
+        ],
+        "combos": {
+          "10": 7,
+          "11": 94,
+          "00": 1,
+          "01": 1
+        }
+      },
+      "estimates": {
+        "all": [
+          0.05536314530141276,
+          -0.23315591172812092,
+          0.34388220233094646
+        ],
+        "joint21": [
+          -0.0010486556938156693,
+          -0.41853305980604916,
+          0.4164357484184178
+        ],
+        "joint21_low": [
+          0.17741405117236816,
+          -0.06656736038059977,
+          0.4213954627253361
+        ],
+        "joint21_high": [
+          0.17846270686618396,
+          -0.4223364806981247,
+          0.7792618944304925
+        ]
+      }
+    },
+    "joint22": {
+      "support": {
+        "pairs": 74,
+        "blocks": 11,
+        "informative_blocks": 7,
+        "varying_crossing_blocks": [
+          0,
+          4
+        ],
+        "combos": {
+          "10": 10,
+          "11": 64
+        }
+      },
+      "status": "insufficient support"
+    },
+    "joint23": {
+      "support": {
+        "pairs": 133,
+        "blocks": 14,
+        "informative_blocks": 12,
+        "varying_crossing_blocks": [
+          4,
+          7
+        ],
+        "combos": {
+          "10": 12,
+          "11": 116,
+          "00": 3,
+          "01": 2
+        }
+      },
+      "estimates": {
+        "all": [
+          0.04337859495315132,
+          -0.15595717385328806,
+          0.2427143637595907
+        ],
+        "joint23": [
+          0.09814605169556438,
+          -0.3398556820840117,
+          0.5361477854751404
+        ],
+        "joint23_low": [
+          0.06858275203829961,
+          -0.2554275501760366,
+          0.3925930542526358
+        ],
+        "joint23_high": [
+          -0.029563299657264733,
+          -0.1892798056000288,
+          0.13015320628549934
+        ]
+      }
+    },
+    "joint31": {
+      "support": {
+        "pairs": 4,
+        "blocks": 3,
+        "informative_blocks": 1,
+        "varying_crossing_blocks": [
+          0,
+          1
+        ],
+        "combos": {
+          "10": 1,
+          "11": 3
+        }
+      },
+      "status": "insufficient support"
+    },
+    "joint32": {
+      "support": {
+        "pairs": 2,
+        "blocks": 2,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {
+          "11": 2
+        }
+      },
+      "status": "insufficient support"
+    },
+    "joint33": {
+      "support": {
+        "pairs": 0,
+        "blocks": 0,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {}
+      },
+      "status": "insufficient support"
+    }
+  },
+  "standardization": {
+    "density": {
+      "support": {
+        "pairs": 10,
+        "blocks": 3,
+        "informative_blocks": 2,
+        "varying_crossing_blocks": [
+          0,
+          2
+        ],
+        "combos": {
+          "10": 2,
+          "11": 8
+        }
+      },
+      "status": "insufficient support"
+    },
+    "migration": {
+      "support": {
+        "pairs": 110,
+        "blocks": 14,
+        "informative_blocks": 11,
+        "varying_crossing_blocks": [
+          3,
+          7
+        ],
+        "combos": {
+          "10": 13,
+          "11": 94,
+          "00": 2,
+          "01": 1
+        }
+      },
+      "estimates": {
+        "all": [
+          0.09354723171731144,
+          -0.19016322101960043,
+          0.3772576844542233
+        ],
+        "migration1": [
+          0.057922331530631616,
+          -0.27601485404780024,
+          0.3918595171090635
+        ],
+        "migration2": [
+          0.15951810395685967,
+          -0.17983822562491159,
+          0.4988744335386309
+        ],
+        "migration3": [
+          0.06640897134414203,
+          -0.17505504927554089,
+          0.30787299196382495
+        ],
+        "standardized": [
+          0.09461646894387782,
+          -0.19456509228565189,
+          0.3837980301734075
+        ]
+      },
+      "standardized_minus_all": [
+        0.0010692372265663774,
+        -0.025528022046892616,
+        0.02766649650002537
+      ]
+    },
+    "joint": {
+      "support": {
+        "pairs": 0,
+        "blocks": 0,
+        "informative_blocks": 0,
+        "varying_crossing_blocks": [
+          0,
+          0
+        ],
+        "combos": {}
+      },
+      "status": "insufficient support"
+    }
+  }
+}
