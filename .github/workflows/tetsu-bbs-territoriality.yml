@@ -1,0 +1,35 @@
+name: Test bird territoriality on frozen BBS boundaries
+on:
+  push:
+    branches: [research/tetsu-hwi-territoriality-20261204]
+    paths:
+      - 'scripts/analyze_bbs_hwi_territoriality.py'
+      - '.github/workflows/tetsu-bbs-territoriality.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  territory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy scipy pandas openpyxl requests pyproj threadpoolctl
+      - name: Obtain pinned published trait data
+        run: |
+          mkdir -p source/territory
+          curl -LfsS --retry 3 --connect-timeout 20 --max-time 120 'https://raw.githubusercontent.com/catherinesheard/Global-HWI/153308188d0232574efaab19a53a1c27fb20b5ad/Dataset%20HWI%202020-04-10.xlsx' -o source/territory/sheard.xlsx
+          curl -LfsS --retry 3 --connect-timeout 20 --max-time 120 'https://ndownloader.figshare.com/files/34480856' -o source/territory/avonet.xlsx
+      - name: Replay original BBS and test fixed territoriality contrasts
+        run: python -u scripts/analyze_bbs_hwi_territoriality.py --sheard source/territory/sheard.xlsx --avonet source/territory/avonet.xlsx --out results/territory/bbs_hwi_territoriality.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-bbs-hwi-territoriality
+          path: results/territory/bbs_hwi_territoriality.json
+          if-no-files-found: error
