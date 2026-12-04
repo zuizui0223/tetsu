@@ -1,0 +1,442 @@
+{
+  "run_id": 47274786399,
+  "job_id": 144845803596,
+  "method": "Exact component reach and original cell lengths from authenticated archives; normalized reach = maximal component reach / min total same-status endpoint length. Zero for absent direct crossing, missing graph excluded. Reach and fraction centered on pooled positive median and scaled by pooled IQR; zero absent separate from present. Original annual estimator, equal-block weights, block-score covariance. Held-out fixed ridge with same block weights, no tuning, 3 prediction schemes. Posthoc no direct movement or causal evidence.",
+  "boundaries": 537,
+  "blocks": 72,
+  "positive_crossings": {
+    "active_normal": 473,
+    "inactive_normal": 355
+  },
+  "support": {
+    "reach": {
+      "active_normal": {
+        "positive_edges": 473,
+        "within_positive_varying_blocks": 48
+      },
+      "inactive_normal": {
+        "positive_edges": 355,
+        "within_positive_varying_blocks": 40
+      }
+    },
+    "fraction": {
+      "active_normal": {
+        "positive_edges": 473,
+        "within_positive_varying_blocks": 48
+      },
+      "inactive_normal": {
+        "positive_edges": 355,
+        "within_positive_varying_blocks": 40
+      }
+    }
+  },
+  "scales": {
+    "reach": {
+      "quartiles": [
+        2.717734636164904,
+        5.6049887944917085,
+        7.294756636506236
+      ],
+      "status_quantiles": [
+        [
+          1.3730673477172235,
+          6.193662005844749,
+          7.05905021545571,
+          7.797698616108766,
+          9.346421905879527
+        ],
+        [
+          0.001483238166473653,
+          1.36266438559649,
+          2.4741351439231094,
+          3.2953998378482594,
+          6.116431140412134
+        ]
+      ]
+    },
+    "fraction": {
+      "quartiles": [
+        0.026161709249822127,
+        0.9291101165163751,
+        0.9931389644174625
+      ],
+      "status_quantiles": [
+        [
+          0.025781448184809586,
+          0.9675568926693975,
+          0.9884863636735818,
+          0.9972774396605866,
+          1
+        ],
+        [
+          0.0000027308213980971666,
+          0.006736723992123746,
+          0.01746458348026717,
+          0.06096774623783528,
+          1
+        ]
+      ]
+    }
+  },
+  "associations": {
+    "base": {
+      "status_contrast": {
+        "estimate": 0.029358512149208676,
+        "interval95": [
+          0.011624602578495152,
+          0.0470924217199222
+        ]
+      }
+    },
+    "count": {
+      "status_contrast": {
+        "estimate": 0.022971420884833376,
+        "interval95": [
+          -0.006789143347056742,
+          0.052731985116723494
+        ]
+      },
+      "count_active": {
+        "estimate": 0.0023125873752439397,
+        "interval95": [
+          -0.00710767761167643,
+          0.01173285236216431
+        ]
+      },
+      "count_inactive": {
+        "estimate": -0.004209548532118877,
+        "interval95": [
+          -0.02181913622964971,
+          0.013400039165411954
+        ]
+      },
+      "count_difference": {
+        "estimate": 0.006522135907362818,
+        "interval95": [
+          -0.014774289754155633,
+          0.02781856156888127
+        ]
+      }
+    },
+    "reach": {
+      "status_contrast": {
+        "estimate": 0.026799726667343118,
+        "interval95": [
+          0.009171242858117563,
+          0.04442821047656867
+        ]
+      },
+      "reach_active": {
+        "estimate": 0.019679048602634835,
+        "interval95": [
+          -0.03216466766733914,
+          0.07152276487260881
+        ]
+      },
+      "reach_inactive": {
+        "estimate": 0.007624790454785202,
+        "interval95": [
+          -0.012986837160860222,
+          0.028236418070430626
+        ]
+      },
+      "reach_difference": {
+        "estimate": 0.012054258147849635,
+        "interval95": [
+          -0.04379716131999841,
+          0.06790567761569768
+        ]
+      }
+    },
+    "fraction": {
+      "status_contrast": {
+        "estimate": 0.04718588720046532,
+        "interval95": [
+          0.014975601520098851,
+          0.07939617288083178
+        ]
+      },
+      "fraction_active": {
+        "estimate": 0.024955045887095007,
+        "interval95": [
+          -0.01693495513595242,
+          0.06684504691014244
+        ]
+      },
+      "fraction_inactive": {
+        "estimate": -0.01951733781332315,
+        "interval95": [
+          -0.059222659962464494,
+          0.02018798433581819
+        ]
+      },
+      "fraction_difference": {
+        "estimate": 0.044472383700418165,
+        "interval95": [
+          -0.019094978363078087,
+          0.10803974576391442
+        ]
+      }
+    },
+    "count_reach": {
+      "status_contrast": {
+        "estimate": 0.01580659857257386,
+        "interval95": [
+          -0.019827504719507956,
+          0.05144070186465568
+        ]
+      },
+      "reach_active": {
+        "estimate": 0.019814889202438797,
+        "interval95": [
+          -0.03488516162971971,
+          0.0745149400345973
+        ]
+      },
+      "reach_inactive": {
+        "estimate": 0.01257231926089078,
+        "interval95": [
+          -0.007185095764497343,
+          0.0323297342862789
+        ]
+      },
+      "reach_difference": {
+        "estimate": 0.00724256994154802,
+        "interval95": [
+          -0.05430582708134656,
+          0.0687909669644426
+        ]
+      },
+      "count_active": {
+        "estimate": 0.0009947375575481237,
+        "interval95": [
+          -0.009837810735173183,
+          0.01182728585026943
+        ]
+      },
+      "count_inactive": {
+        "estimate": -0.00676825067032531,
+        "interval95": [
+          -0.024364098721471213,
+          0.010827597380820595
+        ]
+      },
+      "count_difference": {
+        "estimate": 0.007762988227873433,
+        "interval95": [
+          -0.015441754082413432,
+          0.0309677305381603
+        ]
+      }
+    },
+    "count_fraction": {
+      "status_contrast": {
+        "estimate": 0.04175104895888112,
+        "interval95": [
+          0.0010362372788172633,
+          0.08246586063894498
+        ]
+      },
+      "fraction_active": {
+        "estimate": 0.023548895213018547,
+        "interval95": [
+          -0.018713367047394985,
+          0.06581115747343208
+        ]
+      },
+      "fraction_inactive": {
+        "estimate": -0.020397822895801415,
+        "interval95": [
+          -0.05972072417439898,
+          0.018925078382796147
+        ]
+      },
+      "fraction_difference": {
+        "estimate": 0.043946718108819956,
+        "interval95": [
+          -0.01901239322926309,
+          0.106905829446903
+        ]
+      },
+      "count_active": {
+        "estimate": 0.001829850871528602,
+        "interval95": [
+          -0.007845902349838191,
+          0.011505604092895395
+        ]
+      },
+      "count_inactive": {
+        "estimate": -0.004279040683870451,
+        "interval95": [
+          -0.02226479612356985,
+          0.013706714755828946
+        ]
+      },
+      "count_difference": {
+        "estimate": 0.006108891555399054,
+        "interval95": [
+          -0.01572169623847188,
+          0.02793947934926999
+        ]
+      }
+    }
+  },
+  "prediction": {
+    "spatial": {
+      "mse": {
+        "base": 0.006188039259110416,
+        "count": 0.0060352574078510095,
+        "reach": 0.006228895448995878,
+        "fraction": 0.006187905401895042,
+        "count_reach": 0.00612556041334812,
+        "count_fraction": 0.006038875938531436
+      },
+      "changes": {
+        "base_to_count": {
+          "delta_mse": 0.00015278185125940487,
+          "relative_improvement": 0.024689864569697087,
+          "interval95_delta": [
+            -0.00006337943097950414,
+            0.00038444525502400167
+          ]
+        },
+        "base_to_reach": {
+          "delta_mse": -0.00004085618988546396,
+          "relative_improvement": -0.006602445164728543,
+          "interval95_delta": [
+            -0.00020709438890928697,
+            0.00008723723465307081
+          ]
+        },
+        "base_to_fraction": {
+          "delta_mse": 1.3385721537277498e-7,
+          "relative_improvement": 0.000021631604094253617,
+          "interval95_delta": [
+            -0.00013968010746714574,
+            0.00012964103681556
+          ]
+        },
+        "count_to_count_reach": {
+          "delta_mse": -0.00009030300549711126,
+          "relative_improvement": -0.014962577301117252,
+          "interval95_delta": [
+            -0.00017979685701675674,
+            -0.000026135502334127494
+          ]
+        },
+        "count_to_count_fraction": {
+          "delta_mse": -0.0000036185306804249396,
+          "relative_improvement": -0.0005995652605832101,
+          "interval95_delta": [
+            -0.0001132966284547656,
+            0.00010089862387315645
+          ]
+        }
+      }
+    },
+    "forward": {
+      "mse": {
+        "base": 0.008829853738546313,
+        "count": 0.0085792979064519,
+        "reach": 0.008877181092885482,
+        "fraction": 0.008839947045277899,
+        "count_reach": 0.008679222058957606,
+        "count_fraction": 0.00860952073394031
+      },
+      "changes": {
+        "base_to_count": {
+          "delta_mse": 0.00025055583209441227,
+          "relative_improvement": 0.028375988947656347,
+          "interval95_delta": [
+            0.00004641329124832024,
+            0.000486188698039347
+          ]
+        },
+        "base_to_reach": {
+          "delta_mse": -0.000047327354339168354,
+          "relative_improvement": -0.00535992506110979,
+          "interval95_delta": [
+            -0.00026382104622926046,
+            0.00012427616099891764
+          ]
+        },
+        "base_to_fraction": {
+          "delta_mse": -0.000010093306731586031,
+          "relative_improvement": -0.0011430887793219238,
+          "interval95_delta": [
+            -0.00016230649329441264,
+            0.00014879568352285953
+          ]
+        },
+        "count_to_count_reach": {
+          "delta_mse": -0.00009992415250570629,
+          "relative_improvement": -0.011647124694266674,
+          "interval95_delta": [
+            -0.00023199292192012868,
+            0.000004715020935603467
+          ]
+        },
+        "count_to_count_fraction": {
+          "delta_mse": -0.00003022282748840904,
+          "relative_improvement": -0.003522762330665838,
+          "interval95_delta": [
+            -0.0001520897511096882,
+            0.000092516098689173
+          ]
+        }
+      }
+    },
+    "continent": {
+      "mse": {
+        "base": 0.009804810227153253,
+        "count": 0.00955568599451274,
+        "reach": 0.009967374830403367,
+        "fraction": 0.00974594689473423,
+        "count_reach": 0.009834920092078269,
+        "count_fraction": 0.009503191351237554
+      },
+      "changes": {
+        "base_to_count": {
+          "delta_mse": 0.0002491242326405114,
+          "relative_improvement": 0.025408368634263975,
+          "interval95_delta": [
+            -0.000015340330421503813,
+            0.0004995242833479624
+          ]
+        },
+        "base_to_reach": {
+          "delta_mse": -0.0001625646032501141,
+          "relative_improvement": -0.016580086659904014,
+          "interval95_delta": [
+            -0.0003619836231892374,
+            0.000012879976888702431
+          ]
+        },
+        "base_to_fraction": {
+          "delta_mse": 0.000058863332419022114,
+          "relative_improvement": 0.00600351572904564,
+          "interval95_delta": [
+            -0.00013575074974805075,
+            0.0002748744290514419
+          ]
+        },
+        "count_to_count_reach": {
+          "delta_mse": -0.00027923409756552885,
+          "relative_improvement": -0.029221774106628903,
+          "interval95_delta": [
+            -0.0004271841027798135,
+            -0.00014745607248389242
+          ]
+        },
+        "count_to_count_fraction": {
+          "delta_mse": 0.000052494643275186064,
+          "relative_improvement": 0.005493550468834011,
+          "interval95_delta": [
+            -0.00011260072115842704,
+            0.00023491397865228324
+          ]
+        }
+      }
+    }
+  }
+}
