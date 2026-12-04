@@ -1,0 +1,632 @@
+{
+  "run_id": 47309425308,
+  "job_id": 144960665898,
+  "commit": "dd722b4364974eaa7c5deedaa240c1246a255e43",
+  "method": "Continuous HWI per 10 units, expected conditional shared species probability pA*pB/(pA+pB-pA*pB), union-weighted within species-block-year and equal species total weight. Original 699 pairs, 156 cells, 3 years. All geography slopes interact with all included traits. Species x block x year FE (not species x endpoint FE); no species absence inference. Separate block and family deletions, not joint. Eligibility 40 distinct pairs and >=3 varying blocks for each distance and status direction interaction; no outcome-driven threshold changes. Exploratory, different estimand from pooled Jaccard.",
+  "support": {
+    "matched_species": 376,
+    "eligible_species": 236,
+    "families": 49,
+    "orders": 17,
+    "species_pair_year_rows": 164430,
+    "guilds": {
+      "high": 195,
+      "low": 41
+    },
+    "density_by_guild": {
+      "low": {
+        "1": 10,
+        "2": 25,
+        "3": 6
+      },
+      "high": {
+        "1": 60,
+        "2": 52,
+        "3": 83
+      }
+    },
+    "territory_by_guild": {
+      "low": {
+        "1": 2,
+        "2": 29,
+        "3": 10
+      },
+      "high": {
+        "1": 55,
+        "2": 123,
+        "3": 17
+      }
+    }
+  },
+  "fields": [
+    "log_dist",
+    "north_axis",
+    "diagonal_axis",
+    "dist_north",
+    "dist_diagonal",
+    "align_active_normal",
+    "align_inactive_normal",
+    "dist_align_active_normal",
+    "dist_align_inactive_normal",
+    "dist_coh_active_normal",
+    "dist_coh_inactive_normal",
+    "dist_log_km_active_normal",
+    "dist_log_km_inactive_normal",
+    "gap_bio1",
+    "gap_tree_consensus_fullcell",
+    "gap_log_road_density",
+    "dist_gap_bio1",
+    "dist_gap_tree_consensus_fullcell",
+    "dist_gap_log_road_density"
+  ],
+  "trait_names": [
+    "intercept",
+    "HWI10",
+    "yearround",
+    "HWI10_x_yearround",
+    "semiopen",
+    "open",
+    "partial_migrant",
+    "migrant",
+    "log_mass",
+    "log_range",
+    "HWI10_x_semiopen",
+    "HWI10_x_open"
+  ],
+  "results": {
+    "HWI": {
+      "species": 236,
+      "families": 49,
+      "blocks": 15,
+      "parameters": 38,
+      "estimable_deletions": {
+        "block": 15,
+        "family": 49
+      },
+      "estimates": {
+        "intercept__status_decay_difference": {
+          "estimate": -0.10898785554843604,
+          "block_interval95": [
+            -0.24456425394094158,
+            0.0265885428440695
+          ],
+          "family_interval95": [
+            -0.16801578384953403,
+            -0.04995992724733807
+          ]
+        },
+        "HWI10__distance": {
+          "estimate": -0.08679112964067129,
+          "block_interval95": [
+            -0.18673752639266905,
+            0.013155267111326488
+          ],
+          "family_interval95": [
+            -0.13811203253071136,
+            -0.035470226750631204
+          ]
+        },
+        "HWI10__active_decay": {
+          "estimate": 0.002498818827964494,
+          "block_interval95": [
+            -0.02796077381286066,
+            0.032958411468789646
+          ],
+          "family_interval95": [
+            -0.01593494564675361,
+            0.020932583302682602
+          ]
+        },
+        "HWI10__inactive_decay": {
+          "estimate": -0.03690773217425667,
+          "block_interval95": [
+            -0.10371909163229942,
+            0.029903627283786073
+          ],
+          "family_interval95": [
+            -0.06301970994759003,
+            -0.010795754400923317
+          ]
+        },
+        "HWI10__status_decay_difference": {
+          "estimate": 0.039406551002221166,
+          "block_interval95": [
+            -0.0351994063147715,
+            0.11401250831921383
+          ],
+          "family_interval95": [
+            0.0012050517511677586,
+            0.07760805025327458
+          ]
+        }
+      }
+    },
+    "adjusted": {
+      "species": 236,
+      "families": 49,
+      "blocks": 15,
+      "parameters": 190,
+      "estimable_deletions": {
+        "block": 15,
+        "family": 49
+      },
+      "estimates": {
+        "intercept__status_decay_difference": {
+          "estimate": -0.19926846034283927,
+          "block_interval95": [
+            -0.4385130117943333,
+            0.03997609110865474
+          ],
+          "family_interval95": [
+            -0.40520934760130023,
+            0.006672426915621671
+          ]
+        },
+        "HWI10__distance": {
+          "estimate": -0.023028049386840332,
+          "block_interval95": [
+            -0.10295077300417627,
+            0.0568946742304956
+          ],
+          "family_interval95": [
+            -0.07707582435914795,
+            0.031019725585467284
+          ]
+        },
+        "HWI10__active_decay": {
+          "estimate": -0.0033873932285698695,
+          "block_interval95": [
+            -0.026964909288073963,
+            0.020190122830934222
+          ],
+          "family_interval95": [
+            -0.02160521627138133,
+            0.01483042981424159
+          ]
+        },
+        "HWI10__inactive_decay": {
+          "estimate": -0.018286007878933166,
+          "block_interval95": [
+            -0.0645476182360623,
+            0.027975602478195968
+          ],
+          "family_interval95": [
+            -0.04785139596844975,
+            0.011279380210583417
+          ]
+        },
+        "HWI10__status_decay_difference": {
+          "estimate": 0.014898614650363295,
+          "block_interval95": [
+            -0.03451428493745368,
+            0.06431151423818027
+          ],
+          "family_interval95": [
+            -0.02419886441677809,
+            0.05399609371750468
+          ]
+        },
+        "yearround__status_decay_difference": {
+          "estimate": 0.0024612356055319813,
+          "block_interval95": [
+            -0.2538535153419223,
+            0.2587759865529862
+          ],
+          "family_interval95": [
+            -0.2688918452116281,
+            0.27381431642269205
+          ]
+        },
+        "HWI10_x_yearround__status_decay_difference": {
+          "estimate": 0.027851031600088276,
+          "block_interval95": [
+            -0.1613856855748332,
+            0.21708774877500978
+          ],
+          "family_interval95": [
+            -0.1835495052385512,
+            0.23925156843872777
+          ]
+        },
+        "semiopen__status_decay_difference": {
+          "estimate": -0.03310053586127861,
+          "block_interval95": [
+            -0.2667161306460777,
+            0.20051505892352045
+          ],
+          "family_interval95": [
+            -0.17312991870015346,
+            0.10692884697759622
+          ]
+        },
+        "open__status_decay_difference": {
+          "estimate": -0.07408674149829579,
+          "block_interval95": [
+            -0.3278870814713092,
+            0.17971359847471757
+          ],
+          "family_interval95": [
+            -0.25797383290919906,
+            0.10980034991260747
+          ]
+        },
+        "partial_migrant__status_decay_difference": {
+          "estimate": 0.2026653990522732,
+          "block_interval95": [
+            -0.132807790352719,
+            0.5381385884572654
+          ],
+          "family_interval95": [
+            0.011073232903134389,
+            0.39425756520141203
+          ]
+        },
+        "migrant__status_decay_difference": {
+          "estimate": 0.13190328905712778,
+          "block_interval95": [
+            -0.11719269528288687,
+            0.38099927339714246
+          ],
+          "family_interval95": [
+            -0.008314128808249166,
+            0.27212070692250473
+          ]
+        },
+        "log_mass__status_decay_difference": {
+          "estimate": 0.06296732004878902,
+          "block_interval95": [
+            -0.016910787427926455,
+            0.1428454275255045
+          ],
+          "family_interval95": [
+            -0.02345673475224913,
+            0.14939137484982717
+          ]
+        },
+        "log_range__status_decay_difference": {
+          "estimate": 0.022822493007783697,
+          "block_interval95": [
+            -0.17988962538979875,
+            0.22553461140536613
+          ],
+          "family_interval95": [
+            -0.19574048802221516,
+            0.24138547403778254
+          ]
+        }
+      }
+    },
+    "habitat_interaction": {
+      "species": 236,
+      "families": 49,
+      "blocks": 15,
+      "parameters": 228,
+      "estimable_deletions": {
+        "block": 15,
+        "family": 49
+      },
+      "estimates": {
+        "intercept__status_decay_difference": {
+          "estimate": -0.247796827155769,
+          "block_interval95": [
+            -0.4717829187036356,
+            -0.023810735607902422
+          ],
+          "family_interval95": [
+            -0.4600353047017832,
+            -0.035558349609754764
+          ]
+        },
+        "HWI10__distance": {
+          "estimate": 0.07406364759668489,
+          "block_interval95": [
+            -0.07347892150112466,
+            0.22160621669449443
+          ],
+          "family_interval95": [
+            -0.13256056360715052,
+            0.2806878588005203
+          ]
+        },
+        "HWI10__active_decay": {
+          "estimate": 0.012185640470177254,
+          "block_interval95": [
+            -0.01879577732514772,
+            0.04316705826550223
+          ],
+          "family_interval95": [
+            -0.0353181912333694,
+            0.05968947217372391
+          ]
+        },
+        "HWI10__inactive_decay": {
+          "estimate": -0.045549906316510284,
+          "block_interval95": [
+            -0.09913485333343147,
+            0.008035040700410903
+          ],
+          "family_interval95": [
+            -0.14750264176291614,
+            0.056402829129895575
+          ]
+        },
+        "HWI10__status_decay_difference": {
+          "estimate": 0.05773554678668754,
+          "block_interval95": [
+            -0.000931556316249027,
+            0.11640264988962411
+          ],
+          "family_interval95": [
+            -0.038720005387601446,
+            0.15419109896097652
+          ]
+        },
+        "yearround__status_decay_difference": {
+          "estimate": -0.001465253944597747,
+          "block_interval95": [
+            -0.25785722615052226,
+            0.2549267182613268
+          ],
+          "family_interval95": [
+            -0.27315207277483927,
+            0.2702215648856438
+          ]
+        },
+        "HWI10_x_yearround__status_decay_difference": {
+          "estimate": 0.021199672339877594,
+          "block_interval95": [
+            -0.1771710847352381,
+            0.2195704294149933
+          ],
+          "family_interval95": [
+            -0.2072569211095755,
+            0.2496562657893307
+          ]
+        },
+        "semiopen__status_decay_difference": {
+          "estimate": 0.002266904702824212,
+          "block_interval95": [
+            -0.24695247500441322,
+            0.25148628441006166
+          ],
+          "family_interval95": [
+            -0.17289715115219334,
+            0.17743096055784174
+          ]
+        },
+        "open__status_decay_difference": {
+          "estimate": 0.0067640008597298525,
+          "block_interval95": [
+            -0.2984323558591116,
+            0.31196035757857127
+          ],
+          "family_interval95": [
+            -0.19663953377403756,
+            0.2101675354934973
+          ]
+        },
+        "partial_migrant__status_decay_difference": {
+          "estimate": 0.20796778659287476,
+          "block_interval95": [
+            -0.13074234425493916,
+            0.5466779174406887
+          ],
+          "family_interval95": [
+            0.028338029142818938,
+            0.38759754404293056
+          ]
+        },
+        "migrant__status_decay_difference": {
+          "estimate": 0.14232864083546176,
+          "block_interval95": [
+            -0.09756914541062067,
+            0.3822264270815442
+          ],
+          "family_interval95": [
+            0.0018018962804636773,
+            0.28285538539045985
+          ]
+        },
+        "log_mass__status_decay_difference": {
+          "estimate": 0.06569869226744833,
+          "block_interval95": [
+            -0.016264239518339732,
+            0.1476616240532364
+          ],
+          "family_interval95": [
+            -0.029360817948629075,
+            0.16075820248352574
+          ]
+        },
+        "log_range__status_decay_difference": {
+          "estimate": 0.030311358013650133,
+          "block_interval95": [
+            -0.17977156064027466,
+            0.24039427666757496
+          ],
+          "family_interval95": [
+            -0.18985203810386242,
+            0.25047475413116266
+          ]
+        },
+        "HWI10_x_semiopen__status_decay_difference": {
+          "estimate": -0.03915605570939576,
+          "block_interval95": [
+            -0.12801247995415793,
+            0.04970036853536641
+          ],
+          "family_interval95": [
+            -0.19489102085235196,
+            0.11657890943356045
+          ]
+        },
+        "HWI10_x_open__status_decay_difference": {
+          "estimate": -0.07292839061365179,
+          "block_interval95": [
+            -0.18882982649411567,
+            0.04297304526681209
+          ],
+          "family_interval95": [
+            -0.1956145498369457,
+            0.049757768609642136
+          ]
+        }
+      }
+    },
+    "passerines_adjusted": {
+      "species": 151,
+      "families": 24,
+      "blocks": 15,
+      "parameters": 190,
+      "estimable_deletions": {
+        "block": 15,
+        "family": 24
+      },
+      "estimates": {
+        "intercept__status_decay_difference": {
+          "estimate": -0.2739014765680311,
+          "block_interval95": [
+            -0.6673717013653777,
+            0.11956874822931551
+          ],
+          "family_interval95": [
+            -0.6197758049636677,
+            0.07197285182760554
+          ]
+        },
+        "HWI10__distance": {
+          "estimate": 0.009032511494645573,
+          "block_interval95": [
+            -0.1064445046971138,
+            0.12450952768640494
+          ],
+          "family_interval95": [
+            -0.18880191634387775,
+            0.20686693933316888
+          ]
+        },
+        "HWI10__active_decay": {
+          "estimate": -0.00021896666805081873,
+          "block_interval95": [
+            -0.052357370879840284,
+            0.05191943754373865
+          ],
+          "family_interval95": [
+            -0.042704435739470054,
+            0.04226650240336842
+          ]
+        },
+        "HWI10__inactive_decay": {
+          "estimate": -0.034997034567441666,
+          "block_interval95": [
+            -0.11918624894791652,
+            0.04919217981303318
+          ],
+          "family_interval95": [
+            -0.0895020426365708,
+            0.01950797350168746
+          ]
+        },
+        "HWI10__status_decay_difference": {
+          "estimate": 0.03477806789939085,
+          "block_interval95": [
+            -0.0797118658314036,
+            0.1492680016301853
+          ],
+          "family_interval95": [
+            -0.05355863707574143,
+            0.12311477287452313
+          ]
+        },
+        "yearround__status_decay_difference": {
+          "estimate": -0.06217275129848339,
+          "block_interval95": [
+            -0.4123966263658086,
+            0.28805112376884184
+          ],
+          "family_interval95": [
+            -0.4438253582611309,
+            0.31947985566416415
+          ]
+        },
+        "HWI10_x_yearround__status_decay_difference": {
+          "estimate": -0.003518409951426854,
+          "block_interval95": [
+            -0.3805245779634445,
+            0.37348775806059087
+          ],
+          "family_interval95": [
+            -0.47091387394867656,
+            0.4638770540458229
+          ]
+        },
+        "semiopen__status_decay_difference": {
+          "estimate": 0.03178720235813895,
+          "block_interval95": [
+            -0.2642616334081719,
+            0.3278360381244497
+          ],
+          "family_interval95": [
+            -0.13182557236154666,
+            0.19539997707782455
+          ]
+        },
+        "open__status_decay_difference": {
+          "estimate": 0.036600219910972565,
+          "block_interval95": [
+            -0.26482093287808917,
+            0.3380213727000343
+          ],
+          "family_interval95": [
+            -0.17855998442143578,
+            0.2517604242433809
+          ]
+        },
+        "partial_migrant__status_decay_difference": {
+          "estimate": 0.20713850131157713,
+          "block_interval95": [
+            -0.17679031489298386,
+            0.5910673175161381
+          ],
+          "family_interval95": [
+            -0.09707933083216769,
+            0.5113563334553219
+          ]
+        },
+        "migrant__status_decay_difference": {
+          "estimate": 0.1938949248019176,
+          "block_interval95": [
+            -0.12488525811511753,
+            0.5126751077189527
+          ],
+          "family_interval95": [
+            -0.029613414554789913,
+            0.41740326415862516
+          ]
+        },
+        "log_mass__status_decay_difference": {
+          "estimate": 0.04258318696855491,
+          "block_interval95": [
+            -0.20837596665477742,
+            0.2935423405918872
+          ],
+          "family_interval95": [
+            -0.32528662296317323,
+            0.41045299690028303
+          ]
+        },
+        "log_range__status_decay_difference": {
+          "estimate": -0.02057000883088337,
+          "block_interval95": [
+            -0.3351597790424389,
+            0.2940197613806721
+          ],
+          "family_interval95": [
+            -0.39344189557839376,
+            0.352301877916627
+          ]
+        }
+      }
+    }
+  }
+}
