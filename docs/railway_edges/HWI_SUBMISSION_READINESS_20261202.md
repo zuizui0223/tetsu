@@ -1,0 +1,100 @@
+# HWI-led manuscript: pre-submission audit | 2026-12-02 JST
+
+**Scope remains fixed:** Landscape Ecology Research article; no new biological analyses. Input revision [2f6f699](https://github.com/zuizui0223/tetsu/commit/2f6f6996ee5a64e5c6f1709e75d010a586a6865f). Do not interpret this audit as clearance to submit.
+
+The figure numbers, table labels and production checklist below describe the December 2 audit. The archived export had three main figures. The current Markdown manuscript contains four main figures and adds a Japanese survey comparison. The [current scope and figure crosswalk](HWI_INTEGRATED_SCOPE_20261202.md) records the December 3 move of the GPS figure to Supplementary Figure S1. In the current manuscript Table 1 reports the active and inactive crossing coefficients, and Table 2 reports the annual terms on the same 537 boundaries. See the [December 3 consistency audit](HWI_CURRENT_MANUSCRIPT_AUDIT_20261203.md) for the updated four-figure crosswalk, complete French matching-rule estimates and current production gates; the older tables below are archival.
+
+## Partition: method recovered; baseline and biomass-adjusted replay passed
+
+The Japanese manuscript at [6716e96](https://github.com/zuizui0223/tetsu/blob/6716e96a4f08a459bc28039bb47a204fb4f4cdc2/docs/railway_edges/railway_edges_manuscript_ja.md) describes the exploratory additive decomposition: J=a/(a+b+c), T=a/(a+2min(b,c)), J=T+(J−T). The source is Baselga (2012), [DOI](https://doi.org/10.1111/j.1466-8238.2011.00756.x). T is the complement of Jaccard turnover dissimilarity; J−T is the negative nestedness-resultant dissimilarity component, not an index of nestedness itself. The document specifies opposite observer halves, fixed covariates and weights, annual covariance. The source commit introduced the output JSON but no clearly named partition-specific executable; the synthesis tree and v416 branch were checked for relevant paths. The original partition-specific executable remains unlocated. A new wrapper around the original estimator explicitly verifies endpoint count gates, positive denominators, split counts and the nonlinear transformation before averaging. The successful replays reproduced both the original non-biomass and 2020 woody-biomass-adjusted models and decompositions; this is computational reproduction from archived aggregates, not raw-data or external validation. The abstract now describes the decomposition as exploratory.
+
+Stored point-estimate identity checks (no fit, no raw counts):
+{
+  "original": {
+    "component_residual": 4.163336342344337e-17,
+    "group_residual": 3.8163916471489756e-17
+  },
+  "biomass": {
+    "component_residual": -1.0408340855860843e-17,
+    "group_residual": -2.1163626406917047e-16
+  }
+}
+
+Both component-sum and group-contrast identities pass at absolute tolerance 1e−12. Do not add confidence limits. Output sources: [partition](hwi_similarity_partition.json), [group components](hwi_group_components.json). The baseline has now been reproduced in [successful run 46893606336](https://github.com/zuizui0223/tetsu/actions/runs/46893606336) using pinned archive hashes and the original temporal estimator. All 15 checks passed (tolerance 1e−8), including annual covariance. See [gate](HWI_537_REPLAY_GATE_20261202.md) and [verified stdout JSON](hwi_537_partition_replay_verified.json). The subsequent [combined run 46894805458](https://github.com/zuizui0223/tetsu/actions/runs/46894805458) passed the same 15 checks for each model (30 checks in total, including redundant identities), with identical support. See [AGB replay gate](HWI_537_AGB_REPLAY_GATE_20261202.md) and [verified stdout JSON](hwi_537_partition_agb_replay_verified.json). The original partition-specific executable, raw observation rescan and historical conditional subset replay remain unresolved.
+
+## Submission requirements verified against publisher pages
+
+Checked 2026-12-02: [instructions](https://link.springer.com/journal/10980/submission-guidelines), [scope](https://link.springer.com/journal/10980/aims-and-scope), [fees](https://link.springer.com/journal/10980/how-to-publish-with-us), [AI manuscript policy](https://www.springernature.com/jp/policies/editorial-policies/ai-manuscript-preparation).
+
+| Item | Current state |
+|---|---|
+| Article type | Research, maximum 8,500 words excluding abstract/references; captions and tables count. Draft is well below this limit by whitespace count, not a final Word count. |
+| Abstract | Five required headings; 225 whitespace-separated words including heading labels, six keywords. Main and standalone abstract synchronized. |
+| Figure format | EPS preferred for vector work, fonts embedded; TIFF for raster, combination art 600 dpi. Figures labelled in order, captions in text. Draft SVG lettering increased to 16–20 viewBox units; lower-case panel letters. Figure 2's original PNG is 2280 × 710 px (333 dpi at 174 mm); it was inspected and replaced by a vector source drawn from the archived GPS-relative coordinates and contrasts. All four SVGs now use consistent lettering. |
+| Figure visual QA | Static dimensions and lettering checked; original Figure 2 PNG visually inspected. A publication export workflow has been added for EPS/PDF and 600-dpi TIFF, but all-four rendered inspection and export verification remain open until a successful run is inspected. |
+| Text & SI | Word or appropriate LaTeX; source Markdown is not final submission package. Supplement as PDF and consecutive online-resource identifiers, with author/title information and captions. |
+| Data statement | Mandatory for original research according to detailed data policy; draft added, archive identifier and data rights unresolved. |
+| AI declaration | AI-assisted framing, writing, numerical interpretation and plotting need transparent declaration and human verification. Draft declaration and specific vector-figure disclosure added. Review full project history; no author approval presumed. |
+| APC | Fully OA; official page lists USD 4,590 / GBP 2,890 / EUR 3,490 before applicable tax at check date. Actual APC is acceptance-date dependent; check corresponding author's institutional agreement, funder and waiver eligibility before submission. No payment or submission authorized. |
+| Authorship | Funding, authorship, affiliation, contributions, competing interests, ethics, acknowledgments and cover letter remain human decisions. |
+
+Vector size audit for planned 174 mm width (points derived from SVG viewBox, not physical typesetting):
+[
+  {
+    "file": "hwi_integrated_fig1.svg",
+    "width": 980,
+    "height": 627,
+    "minFontUserUnits": 16,
+    "at174mmPt": 8.05270769725213,
+    "at174mmHeightMm": 111.32448979591837
+  },
+  {
+    "file": "hwi_integrated_fig2.svg",
+    "width": 980,
+    "height": 633,
+    "minFontUserUnits": 16,
+    "at174mmPt": 8.05270769725213,
+    "at174mmHeightMm": 112.38979591836735
+  },
+  {
+    "file": "hwi_integrated_fig3.svg",
+    "width": 980,
+    "height": 460,
+    "minFontUserUnits": 16,
+    "at174mmPt": 8.05270769725213,
+    "at174mmHeightMm": 81.6734693877551
+  },
+  {
+    "file": "hwi_integrated_fig4.svg",
+    "width": 980,
+    "height": 527,
+    "minFontUserUnits": 16,
+    "at174mmPt": 8.05270769725213,
+    "at174mmHeightMm": 93.56938775510204
+  }
+]
+
+## Source and availability ledger (not a license clearance)
+
+| Evidence | Traceable source | Remaining gate |
+|---|---|---|
+| Global 537 boundaries / HWI | [Global results](global_200km_edge_results.json), [methods and support](global_200km_edge_persistence_ja.md), [iNaturalist dataset](https://doi.org/10.15468/ab3s5x), [AVONET version](https://doi.org/10.6084/m9.figshare.16586228.v7), [archived boundary frame](bbs_landscape_frame.json.gz) | Pin exact snapshot, raw hashes, original workflow and inputs; dataset DOI is not proof of exact downloaded release. Verify per-record terms. |
+| Plant stature | [Original Actions output](https://github.com/zuizui0223/tetsu/actions/runs/46105819255/job/140866321440), [trait source](https://doi.org/10.6084/m9.figshare.25600650), [plant evidence](plant_evidence_ja.md) | Preserve job output and inputs in a durable archive; verify source version and rights. |
+| BBS, flora and reach | [USGS release](https://doi.org/10.5066/P144YU3S), [BBS incidence capsule](bbs_cell_incidences.json.gz), [flora capsule](plant_bird_bridge_inputs.json.gz), [BBS methods and commands](bbs_rail_validation_ja.md) | Existing reimplementation checks documented; not rerun here. |
+| European birds | [EBCC](https://doi.org/10.15468/adtfvf), [STOC](https://doi.org/10.15468/ocucid), [incidence capsule](european_breeding_incidences.json.gz), [methods and source terms](european_breeding_validation_ja.md) | Retain historical vs modern distinction; verify attribution and archived versions. |
+| GPS | [US archive](https://doi.org/10.5441/001/1.67f77j31), [Belgian and Dutch sources](oostende_interruption_ja.md), [movement methods](hwi_flight_comparisons_ja.md) | Check original provider terms, coordinate sensitivity, figure/map attribution, and data redistribution rights; archive only permitted derivatives. |
+| Poland woody occurrence | [Plot-level reconstruction](poland_woody_recovery.json), [original source link](https://doi.org/10.2478/v10090-012-0003-5) | Re-extract original table and mature records; publisher DOI was not accessible in this web session. |
+| Rail geometry and covariates | [Overture schema](https://docs.overturemaps.org/guides/transportation/segments-and-connectors/), original workflows, local source links | Exact releases, licenses, attributions and metadata for network and all climate/land-cover/roads/effort layers. |
+
+Do not upload the entire research branch or original third-party files indiscriminately to Zenodo. Create a scoped minimal reproducibility package with archive DOI only after checking the source and reuse terms. Separate public aggregates and scripts from restricted originals, and preserve exact source versions/hashes and commands.
+
+## Final gates
+- [x] Recover partition formula and literature; check archived coefficient identities.
+- [x] Shorten/synchronize abstract; add data and AI disclosure drafts; enlarge vector draft lettering.
+- [x] Replay original non-biomass HWI model and exploratory decomposition from exact archived model frame and guild counts; all 15 checks passed.
+- [x] Replay woody-biomass-adjusted HWI model and decomposition, exact same 537 boundaries; 15 further checks passed.
+- [x] Replace low-resolution Figure 2 with a vector source; preserve the original plotted values and GPS-relative coordinates.
+- [ ] Preserve source archives durably; raw observation reconstruction and historical conditional subset replay are not covered by these checks.
+- [ ] Export/visually inspect all 4 figures, ensure caption/panel and source attributions agree; legacy graphical abstract not current.
+- [ ] Final reference formatting and complete data citations; source/rights review, permanent archive.
+- [ ] Verify institutional APC support and author's declarations/approval, then create submission-format package.

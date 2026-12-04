@@ -1,0 +1,128 @@
+{
+  "HG_OOSTENDE": {
+    "raw_fixes": 2664936,
+    "eligible_triplets": 625,
+    "active_minus_former": {
+      "bird_quarters": 0,
+      "birds": 0,
+      "estimate": null,
+      "individual_bootstrap95": null,
+      "positive_birds": 0
+    },
+    "active": {
+      "birds": 1,
+      "bird_quarters": 1,
+      "reach_bird_quarters": 1,
+      "reaches": 1,
+      "positive_birds": 0,
+      "observed_bouts": {
+        "rail": 3,
+        "left": 1,
+        "right": 2
+      },
+      "matched_bouts": {
+        "rail": 3,
+        "left": 1,
+        "right": 1
+      },
+      "rail": 0.0,
+      "reference": 0.0,
+      "difference": 0.0,
+      "bird_bootstrap95": null,
+      "successes_on_matched_support": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      }
+    },
+    "former": {
+      "birds": 0,
+      "bird_quarters": 0,
+      "reach_bird_quarters": 0,
+      "reaches": 0,
+      "positive_birds": 0,
+      "observed_bouts": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      },
+      "matched_bouts": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      },
+      "rail": null,
+      "reference": null,
+      "difference": null,
+      "bird_bootstrap95": null,
+      "successes_on_matched_support": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      }
+    }
+  },
+  "LBBG_ZEEBRUGGE": {
+    "raw_fixes": 1228965,
+    "eligible_triplets": 0,
+    "active_minus_former": {
+      "bird_quarters": 0,
+      "birds": 0,
+      "estimate": null,
+      "individual_bootstrap95": null,
+      "positive_birds": 0
+    },
+    "active": {
+      "birds": 0,
+      "bird_quarters": 0,
+      "reach_bird_quarters": 0,
+      "reaches": 0,
+      "positive_birds": 0,
+      "observed_bouts": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      },
+      "matched_bouts": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      },
+      "rail": null,
+      "reference": null,
+      "difference": null,
+      "bird_bootstrap95": null,
+      "successes_on_matched_support": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      }
+    },
+    "former": {
+      "birds": 0,
+      "bird_quarters": 0,
+      "reach_bird_quarters": 0,
+      "reaches": 0,
+      "positive_birds": 0,
+      "observed_bouts": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      },
+      "matched_bouts": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      },
+      "rail": null,
+      "reference": null,
+      "difference": null,
+      "bird_bootstrap95": null,
+      "successes_on_matched_support": {
+        "rail": 0,
+        "left": 0,
+        "right": 0
+      }
+    }
+  }
+}

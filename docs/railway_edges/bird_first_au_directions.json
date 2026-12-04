@@ -1,0 +1,3353 @@
+{
+  "counts": [
+    {
+      "cell": [
+        142,
+        16
+      ],
+      "visits": 109,
+      "positions": 54,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {},
+        "2023": {
+          "active": 2,
+          "former": 1
+        },
+        "2024": {
+          "active": 10
+        }
+      },
+      "active_years": [
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 89,
+          "unambiguous": 3,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 3,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        142,
+        17
+      ],
+      "visits": 4503,
+      "positions": 246,
+      "near": {
+        "2020": {
+          "active": 12
+        },
+        "2021": {
+          "active": 2
+        },
+        "2022": {
+          "active": 11
+        },
+        "2023": {
+          "active": 9
+        },
+        "2024": {
+          "active": 10
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 139,
+          "unambiguous": 29,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 4287,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        142,
+        18
+      ],
+      "visits": 42,
+      "positions": 34,
+      "near": {
+        "2020": {
+          "active": 5
+        },
+        "2021": {
+          "active": 2
+        },
+        "2022": {
+          "active": 2
+        },
+        "2023": {
+          "active": 1
+        },
+        "2024": {
+          "active": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 22,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 3,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        143,
+        15
+      ],
+      "visits": 49,
+      "positions": 11,
+      "near": {
+        "2020": {
+          "active": 1
+        },
+        "2021": {},
+        "2022": {},
+        "2023": {},
+        "2024": {
+          "active": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 5,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "visits": 118,
+      "positions": 83,
+      "near": {
+        "2020": {
+          "active": 2,
+          "former": 2
+        },
+        "2021": {
+          "former": 5,
+          "active": 1
+        },
+        "2022": {
+          "active": 7,
+          "former": 1
+        },
+        "2023": {
+          "former": 4,
+          "active": 1
+        },
+        "2024": {
+          "former": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 55,
+          "unambiguous": 20,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 8,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        143,
+        17
+      ],
+      "visits": 296,
+      "positions": 200,
+      "near": {
+        "2020": {
+          "former": 12,
+          "active": 14
+        },
+        "2021": {
+          "active": 22,
+          "former": 4
+        },
+        "2022": {
+          "active": 52
+        },
+        "2023": {
+          "active": 19
+        },
+        "2024": {
+          "active": 15
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 163,
+          "unambiguous": 69,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 22,
+          "unambiguous": 17,
+          "geometry": {
+            "active": 1
+          },
+          "dated_geometry": {
+            "active": 1
+          }
+        }
+      ]
+    },
+    {
+      "cell": [
+        143,
+        18
+      ],
+      "visits": 73,
+      "positions": 70,
+      "near": {
+        "2020": {
+          "active": 2
+        },
+        "2021": {},
+        "2022": {
+          "active": 6,
+          "former": 1
+        },
+        "2023": {
+          "active": 4
+        },
+        "2024": {
+          "active": 8
+        }
+      },
+      "active_years": [
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 26,
+          "unambiguous": 5,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 3,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        144,
+        16
+      ],
+      "visits": 59,
+      "positions": 53,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {},
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 30,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 4,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        144,
+        17
+      ],
+      "visits": 87,
+      "positions": 61,
+      "near": {
+        "2020": {},
+        "2021": {
+          "active": 5,
+          "former": 1
+        },
+        "2022": {},
+        "2023": {
+          "active": 2
+        },
+        "2024": {
+          "active": 1
+        }
+      },
+      "active_years": [
+        2021,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 53,
+          "unambiguous": 6,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        144,
+        18
+      ],
+      "visits": 64,
+      "positions": 54,
+      "near": {
+        "2020": {
+          "former": 1
+        },
+        "2021": {},
+        "2022": {
+          "former": 1,
+          "active": 1
+        },
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [
+        2022
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 31,
+          "unambiguous": 3,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 1,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        145,
+        16
+      ],
+      "visits": 38,
+      "positions": 38,
+      "near": {
+        "2020": {
+          "active": 1
+        },
+        "2021": {
+          "active": 3
+        },
+        "2022": {},
+        "2023": {
+          "active": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2023
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 9,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 1,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        145,
+        17
+      ],
+      "visits": 118,
+      "positions": 116,
+      "near": {
+        "2020": {},
+        "2022": {
+          "active": 1
+        },
+        "2023": {
+          "active": 1
+        },
+        "2024": {
+          "active": 1
+        }
+      },
+      "active_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 4,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        145,
+        18
+      ],
+      "visits": 97,
+      "positions": 83,
+      "near": {
+        "2020": {
+          "active": 2
+        },
+        "2021": {
+          "former": 1
+        },
+        "2022": {
+          "active": 14,
+          "former": 2
+        },
+        "2023": {
+          "active": 8
+        },
+        "2024": {
+          "former": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2022,
+        2023
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 23,
+          "unambiguous": 8,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        146,
+        16
+      ],
+      "visits": 7,
+      "positions": 7,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        146,
+        17
+      ],
+      "visits": 36,
+      "positions": 36,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        146,
+        18
+      ],
+      "visits": 39,
+      "positions": 27,
+      "near": {
+        "2022": {
+          "active": 21
+        },
+        "2023": {
+          "active": 12
+        }
+      },
+      "active_years": [
+        2022,
+        2023
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 14,
+          "unambiguous": 9,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        147,
+        17
+      ],
+      "visits": 6,
+      "positions": 5,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        148,
+        17
+      ],
+      "visits": 9,
+      "positions": 9,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        148,
+        18
+      ],
+      "visits": 2,
+      "positions": 2,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        149,
+        17
+      ],
+      "visits": 12,
+      "positions": 12,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        150,
+        17
+      ],
+      "visits": 12,
+      "positions": 12,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        151,
+        16
+      ],
+      "visits": 3,
+      "positions": 3,
+      "near": {
+        "2022": {},
+        "2023": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 2,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        151,
+        17
+      ],
+      "visits": 99,
+      "positions": 97,
+      "near": {
+        "2022": {
+          "active": 3
+        },
+        "2023": {
+          "active": 1
+        },
+        "2024": {
+          "active": 2
+        }
+      },
+      "active_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 79,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 6,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        152,
+        15
+      ],
+      "visits": 8,
+      "positions": 5,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "visits": 148,
+      "positions": 125,
+      "near": {
+        "2022": {
+          "active": 3
+        },
+        "2023": {
+          "unclassified": 20,
+          "former": 13
+        },
+        "2024": {
+          "former": 22,
+          "unclassified": 11
+        }
+      },
+      "active_years": [
+        2022
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 127,
+          "unambiguous": 30,
+          "geometry": {
+            "former": 4
+          },
+          "dated_geometry": {
+            "former": 4
+          }
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 3,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        152,
+        17
+      ],
+      "visits": 5,
+      "positions": 5,
+      "near": {
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": []
+    },
+    {
+      "cell": [
+        152,
+        18
+      ],
+      "visits": 28,
+      "positions": 22,
+      "near": {
+        "2020": {
+          "active": 4
+        },
+        "2021": {}
+      },
+      "active_years": [
+        2020
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 25,
+          "unambiguous": 4,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 2,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        153,
+        15
+      ],
+      "visits": 489,
+      "positions": 267,
+      "near": {
+        "2020": {
+          "active": 5,
+          "unclassified": 5
+        },
+        "2021": {
+          "unclassified": 5,
+          "active": 1
+        },
+        "2022": {
+          "unclassified": 3
+        },
+        "2023": {
+          "unclassified": 10,
+          "former": 1
+        },
+        "2024": {
+          "unclassified": 21,
+          "active": 3
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 290,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 19,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "visits": 222,
+      "positions": 137,
+      "near": {
+        "2020": {
+          "active": 1
+        },
+        "2021": {},
+        "2022": {
+          "former": 14,
+          "active": 5
+        },
+        "2023": {
+          "active": 14,
+          "unclassified": 2,
+          "former": 4
+        },
+        "2024": {
+          "active": 8,
+          "former": 8,
+          "unclassified": 3
+        }
+      },
+      "active_years": [
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 181,
+          "unambiguous": 24,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 10,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        153,
+        17
+      ],
+      "visits": 88,
+      "positions": 70,
+      "near": {
+        "2020": {
+          "unclassified": 2,
+          "active": 9
+        },
+        "2021": {
+          "active": 1
+        },
+        "2022": {
+          "former": 1,
+          "unclassified": 3,
+          "active": 1
+        },
+        "2023": {
+          "active": 2
+        },
+        "2024": {
+          "active": 2,
+          "former": 2
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 42,
+          "unambiguous": 10,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 10,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        153,
+        18
+      ],
+      "visits": 19,
+      "positions": 14,
+      "near": {
+        "2020": {},
+        "2021": {
+          "unclassified": 1
+        },
+        "2022": {
+          "unclassified": 2,
+          "former": 1
+        },
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 15,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        154,
+        14
+      ],
+      "visits": 199,
+      "positions": 157,
+      "near": {
+        "2020": {
+          "unclassified": 1
+        },
+        "2021": {},
+        "2022": {
+          "former": 2,
+          "unclassified": 1
+        },
+        "2023": {
+          "unclassified": 5,
+          "former": 2
+        },
+        "2024": {
+          "unclassified": 5
+        }
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 148,
+          "unambiguous": 4,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 2,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "visits": 447,
+      "positions": 370,
+      "near": {
+        "2020": {
+          "unclassified": 2,
+          "active": 3
+        },
+        "2021": {
+          "former": 4,
+          "active": 3
+        },
+        "2022": {
+          "active": 2,
+          "unclassified": 25
+        },
+        "2023": {
+          "unclassified": 5,
+          "active": 4,
+          "former": 3
+        },
+        "2024": {
+          "unclassified": 14,
+          "former": 4,
+          "active": 7
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 321,
+          "unambiguous": 6,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 34,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "visits": 300,
+      "positions": 264,
+      "near": {
+        "2020": {
+          "former": 4
+        },
+        "2021": {
+          "former": 7,
+          "unclassified": 1
+        },
+        "2022": {
+          "former": 1
+        },
+        "2023": {},
+        "2024": {
+          "former": 5
+        }
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 149,
+          "unambiguous": 7,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 66,
+          "unambiguous": 5,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        154,
+        17
+      ],
+      "visits": 10,
+      "positions": 10,
+      "near": {
+        "2022": {
+          "active": 3
+        },
+        "2024": {}
+      },
+      "active_years": [
+        2022
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 5,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 1,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        154,
+        18
+      ],
+      "visits": 1,
+      "positions": 1,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        155,
+        14
+      ],
+      "visits": 184,
+      "positions": 159,
+      "near": {
+        "2020": {
+          "active": 1
+        },
+        "2021": {
+          "former": 2
+        },
+        "2022": {
+          "active": 5
+        },
+        "2023": {
+          "former": 4,
+          "active": 2
+        },
+        "2024": {
+          "active": 5
+        }
+      },
+      "active_years": [
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 119,
+          "unambiguous": 12,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 6,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "visits": 374,
+      "positions": 350,
+      "near": {
+        "2020": {
+          "active": 4,
+          "former": 1
+        },
+        "2021": {
+          "active": 8
+        },
+        "2022": {
+          "active": 16,
+          "unclassified": 7,
+          "former": 8
+        },
+        "2023": {
+          "former": 4,
+          "unclassified": 1,
+          "active": 6
+        },
+        "2024": {
+          "unclassified": 9,
+          "former": 1,
+          "active": 7
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 234,
+          "unambiguous": 37,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 115,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        155,
+        16
+      ],
+      "visits": 174,
+      "positions": 172,
+      "near": {
+        "2020": {
+          "former": 3,
+          "active": 11
+        },
+        "2021": {
+          "active": 2
+        },
+        "2022": {
+          "active": 4,
+          "former": 2,
+          "unclassified": 1
+        },
+        "2023": {
+          "active": 1
+        },
+        "2024": {
+          "active": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 157,
+          "unambiguous": 20,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 3,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        155,
+        17
+      ],
+      "visits": 20,
+      "positions": 20,
+      "near": {
+        "2020": {
+          "unclassified": 1
+        },
+        "2022": {
+          "unclassified": 1,
+          "active": 1
+        },
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [
+        2022
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 10,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        155,
+        18
+      ],
+      "visits": 14,
+      "positions": 12,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        156,
+        13
+      ],
+      "visits": 266,
+      "positions": 178,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "visits": 855,
+      "positions": 573,
+      "near": {
+        "2020": {
+          "active": 90,
+          "former": 9,
+          "unclassified": 1
+        },
+        "2021": {
+          "active": 61,
+          "former": 5,
+          "unclassified": 1
+        },
+        "2022": {
+          "active": 31,
+          "unclassified": 2,
+          "former": 1
+        },
+        "2023": {
+          "active": 56,
+          "former": 11,
+          "unclassified": 1
+        },
+        "2024": {
+          "active": 40,
+          "former": 5,
+          "unclassified": 2
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 478,
+          "unambiguous": 120,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 136,
+          "unambiguous": 64,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "visits": 120,
+      "positions": 103,
+      "near": {
+        "2020": {
+          "former": 5
+        },
+        "2021": {
+          "former": 3,
+          "active": 1
+        },
+        "2022": {
+          "former": 3,
+          "active": 2
+        },
+        "2023": {
+          "former": 3
+        },
+        "2024": {
+          "active": 4,
+          "former": 3
+        }
+      },
+      "active_years": [
+        2021,
+        2022,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 60,
+          "unambiguous": 9,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 15,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        156,
+        16
+      ],
+      "visits": 4,
+      "positions": 4,
+      "near": {
+        "2022": {},
+        "2023": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 3,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        156,
+        17
+      ],
+      "visits": 2,
+      "positions": 2,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        156,
+        18
+      ],
+      "visits": 11,
+      "positions": 11,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        157,
+        11
+      ],
+      "visits": 12,
+      "positions": 4,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {},
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 5,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "visits": 368,
+      "positions": 136,
+      "near": {
+        "2020": {
+          "active": 3,
+          "former": 3
+        },
+        "2021": {
+          "former": 2,
+          "active": 1
+        },
+        "2022": {
+          "active": 2,
+          "former": 4
+        },
+        "2023": {
+          "active": 3,
+          "former": 4
+        },
+        "2024": {
+          "active": 5,
+          "former": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 306,
+          "unambiguous": 13,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 9,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        157,
+        13
+      ],
+      "visits": 33,
+      "positions": 18,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {
+          "former": 1
+        },
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 28,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 2,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "visits": 1446,
+      "positions": 435,
+      "near": {
+        "2020": {
+          "unclassified": 6,
+          "active": 6,
+          "former": 1
+        },
+        "2021": {
+          "active": 33,
+          "former": 1,
+          "unclassified": 2
+        },
+        "2022": {
+          "active": 12,
+          "unclassified": 14
+        },
+        "2023": {
+          "active": 27,
+          "unclassified": 12
+        },
+        "2024": {
+          "former": 7,
+          "active": 17,
+          "unclassified": 14
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 1225,
+          "unambiguous": 78,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 69,
+          "unambiguous": 4,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        157,
+        15
+      ],
+      "visits": 390,
+      "positions": 300,
+      "near": {
+        "2020": {
+          "active": 14,
+          "unclassified": 3
+        },
+        "2021": {
+          "active": 6,
+          "unclassified": 1
+        },
+        "2022": {
+          "active": 21,
+          "former": 2,
+          "unclassified": 2
+        },
+        "2023": {
+          "unclassified": 1,
+          "active": 3
+        },
+        "2024": {
+          "unclassified": 1,
+          "active": 7,
+          "former": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 93,
+          "unambiguous": 15,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 239,
+          "unambiguous": 33,
+          "geometry": {
+            "active": 38
+          },
+          "dated_geometry": {
+            "active": 38
+          }
+        }
+      ]
+    },
+    {
+      "cell": [
+        157,
+        16
+      ],
+      "visits": 107,
+      "positions": 74,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {
+          "unclassified": 4,
+          "active": 2
+        },
+        "2023": {
+          "unclassified": 6
+        },
+        "2024": {
+          "active": 2,
+          "unclassified": 5
+        }
+      },
+      "active_years": [
+        2022,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 48,
+          "unambiguous": 3,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 2,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        157,
+        17
+      ],
+      "visits": 47,
+      "positions": 44,
+      "near": {
+        "2020": {
+          "active": 2
+        },
+        "2021": {},
+        "2022": {
+          "active": 4,
+          "former": 1
+        },
+        "2023": {
+          "former": 1
+        },
+        "2024": {
+          "active": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2022,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 28,
+          "unambiguous": 6,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 2,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        157,
+        18
+      ],
+      "visits": 23,
+      "positions": 22,
+      "near": {
+        "2020": {
+          "unclassified": 1
+        },
+        "2022": {
+          "unclassified": 1
+        },
+        "2023": {},
+        "2024": {
+          "unclassified": 1
+        }
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 12,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        158,
+        11
+      ],
+      "visits": 68,
+      "positions": 15,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "visits": 875,
+      "positions": 252,
+      "near": {
+        "2020": {
+          "former": 1
+        },
+        "2021": {
+          "former": 3
+        },
+        "2022": {
+          "active": 4,
+          "former": 4
+        },
+        "2023": {
+          "former": 4,
+          "active": 1
+        },
+        "2024": {
+          "former": 1
+        }
+      },
+      "active_years": [
+        2022,
+        2023
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 676,
+          "unambiguous": 7,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 114,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        158,
+        13
+      ],
+      "visits": 8,
+      "positions": 3,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        158,
+        14
+      ],
+      "visits": 32,
+      "positions": 24,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {
+          "former": 1
+        },
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 20,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 2,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        158,
+        15
+      ],
+      "visits": 195,
+      "positions": 101,
+      "near": {
+        "2020": {},
+        "2021": {
+          "former": 1
+        },
+        "2022": {
+          "former": 1,
+          "active": 1
+        },
+        "2023": {
+          "active": 1
+        },
+        "2024": {
+          "active": 2
+        }
+      },
+      "active_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 162,
+          "unambiguous": 3,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 12,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        158,
+        16
+      ],
+      "visits": 365,
+      "positions": 241,
+      "near": {
+        "2020": {
+          "former": 4,
+          "active": 10,
+          "unclassified": 3
+        },
+        "2021": {
+          "active": 7,
+          "unclassified": 35
+        },
+        "2022": {
+          "active": 1
+        },
+        "2023": {
+          "unclassified": 2,
+          "active": 3,
+          "former": 2
+        },
+        "2024": {
+          "active": 8,
+          "unclassified": 4
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 195,
+          "unambiguous": 29,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 105,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        158,
+        17
+      ],
+      "visits": 174,
+      "positions": 74,
+      "near": {
+        "2020": {
+          "active": 12,
+          "unclassified": 3
+        },
+        "2021": {
+          "unclassified": 4
+        },
+        "2022": {
+          "unclassified": 6,
+          "active": 1
+        },
+        "2023": {
+          "unclassified": 15,
+          "active": 2
+        },
+        "2024": {
+          "unclassified": 13,
+          "active": 2
+        }
+      },
+      "active_years": [
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 121,
+          "unambiguous": 3,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 42,
+          "unambiguous": 9,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        158,
+        18
+      ],
+      "visits": 53,
+      "positions": 39,
+      "near": {
+        "2020": {
+          "active": 1,
+          "unclassified": 4
+        },
+        "2021": {},
+        "2022": {},
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [
+        2020
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 20,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 32,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        159,
+        14
+      ],
+      "visits": 17,
+      "positions": 13,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        159,
+        15
+      ],
+      "visits": 150,
+      "positions": 79,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {},
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 98,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 15,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "visits": 806,
+      "positions": 485,
+      "near": {
+        "2020": {
+          "active": 54,
+          "former": 1,
+          "unclassified": 3
+        },
+        "2021": {
+          "unclassified": 5,
+          "active": 52
+        },
+        "2022": {
+          "active": 29,
+          "unclassified": 1
+        },
+        "2023": {
+          "active": 52,
+          "unclassified": 1
+        },
+        "2024": {
+          "unclassified": 5,
+          "active": 25,
+          "former": 3
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 580,
+          "unambiguous": 9,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 82,
+          "unambiguous": 1,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        159,
+        17
+      ],
+      "visits": 132,
+      "positions": 112,
+      "near": {
+        "2020": {
+          "active": 6,
+          "unclassified": 1
+        },
+        "2021": {
+          "active": 2
+        },
+        "2022": {
+          "active": 5
+        },
+        "2023": {
+          "active": 4
+        },
+        "2024": {
+          "active": 6,
+          "unclassified": 1
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 79,
+          "unambiguous": 19,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 7,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        159,
+        18
+      ],
+      "visits": 56,
+      "positions": 53,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {},
+        "2023": {
+          "active": 2
+        },
+        "2024": {
+          "unclassified": 2
+        }
+      },
+      "active_years": [
+        2023
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 36,
+          "unambiguous": 2,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 16,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        160,
+        16
+      ],
+      "visits": 248,
+      "positions": 140,
+      "near": {
+        "2020": {
+          "active": 1
+        },
+        "2021": {
+          "active": 8
+        },
+        "2022": {
+          "active": 1
+        },
+        "2023": {
+          "active": 5
+        },
+        "2024": {
+          "active": 3
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 183,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 53,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "visits": 557,
+      "positions": 323,
+      "near": {
+        "2020": {
+          "active": 22
+        },
+        "2021": {
+          "former": 3,
+          "active": 33
+        },
+        "2022": {
+          "former": 1,
+          "active": 10
+        },
+        "2023": {
+          "active": 5
+        },
+        "2024": {
+          "active": 6
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 395,
+          "unambiguous": 21,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 37,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        160,
+        18
+      ],
+      "visits": 188,
+      "positions": 53,
+      "near": {
+        "2020": {
+          "active": 9
+        },
+        "2021": {
+          "active": 3
+        },
+        "2022": {
+          "active": 5
+        },
+        "2023": {
+          "active": 2
+        },
+        "2024": {
+          "active": 2
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "designs": [
+        {
+          "name": "single_observer_effort",
+          "protocol": "2ha, 20 minute search",
+          "eligible": 83,
+          "unambiguous": 14,
+          "geometry": {},
+          "dated_geometry": {}
+        },
+        {
+          "name": "single_observer_effort",
+          "protocol": "5 minute point search",
+          "eligible": 76,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "single_observer_effort/5 minute point search/geometry_active": 39,
+    "single_observer_effort/5 minute point search/vegetation_active": 13,
+    "single_observer_effort/2ha, 20 minute search/geometry_other_former": 4,
+    "single_observer_effort/2ha, 20 minute search/vegetation_other_former": 2
+  },
+  "tiles": {
+    "50J_2022": "\"f120e3c874fe7cf0fed7af3531452ae1-17\"",
+    "53H_2017": "\"09c0a758c09e936bf8bea2211c77660a-9\"",
+    "53H_2018": "\"ef837f3f880823c1ffdacebe361b13c9-9\"",
+    "53H_2023": "\"bbf6b0d23afbb9f71a4f9ea2514793b7-6\"",
+    "53H_2024": "\"76f66a84d18e374d5f4565e28a2356f9-6\"",
+    "55H_2020": "\"7fbf622084c87288ef22076adc4990ca-18\"",
+    "55H_2022": "\"877c3dde3d3995ad880109df0570643a-18\""
+  },
+  "taxa": {
+    "Anthochaera carunculata": {
+      "detections": 10,
+      "avonet": "Anthochaera carunculata"
+    },
+    "Anthus novaeseelandiae": {
+      "detections": 1,
+      "avonet": "Anthus novaeseelandiae"
+    },
+    "Aquila audax": {
+      "detections": 1,
+      "avonet": "Aquila audax"
+    },
+    "Artamus cinereus": {
+      "detections": 1,
+      "avonet": "Artamus cinereus"
+    },
+    "Artamus cyanopterus": {
+      "detections": 1,
+      "avonet": "Artamus cyanopterus"
+    },
+    "Barnardius zonarius": {
+      "detections": 4,
+      "avonet": "Barnardius zonarius"
+    },
+    "Cacomantis flabelliformis": {
+      "detections": 2,
+      "avonet": "Cacomantis flabelliformis"
+    },
+    "Caligavis chrysops": {
+      "detections": 1,
+      "avonet": "Caligavis chrysops"
+    },
+    "Colluricincla harmonica": {
+      "detections": 4,
+      "avonet": "Colluricincla harmonica"
+    },
+    "Coracina novaehollandiae": {
+      "detections": 1,
+      "avonet": "Coracina novaehollandiae"
+    },
+    "Corcorax melanorhamphos": {
+      "detections": 1,
+      "avonet": "Corcorax melanorhamphos"
+    },
+    "Cormobates leucophaea": {
+      "detections": 1,
+      "avonet": "Cormobates leucophaea"
+    },
+    "Corvus coronoides": {
+      "detections": 3,
+      "avonet": "Corvus coronoides"
+    },
+    "Corvus mellori": {
+      "detections": 1,
+      "avonet": "Corvus mellori"
+    },
+    "Dacelo novaeguineae": {
+      "detections": 1,
+      "avonet": "Dacelo novaeguineae"
+    },
+    "Dicaeum hirundinaceum": {
+      "detections": 1,
+      "avonet": "Dicaeum hirundinaceum"
+    },
+    "Entomyzon cyanotis": {
+      "detections": 1,
+      "avonet": "Entomyzon cyanotis"
+    },
+    "Eolophus roseicapilla": {
+      "detections": 5,
+      "avonet": "Eolophus roseicapilla"
+    },
+    "Falco cenchroides": {
+      "detections": 1,
+      "avonet": "Falco cenchroides"
+    },
+    "Falcunculus frontatus": {
+      "detections": 1,
+      "avonet": "Falcunculus frontatus"
+    },
+    "Fulica atra": {
+      "detections": 1,
+      "avonet": "Fulica atra"
+    },
+    "Gerygone fusca": {
+      "detections": 1,
+      "avonet": "Gerygone fusca"
+    },
+    "Glossopsitta concinna": {
+      "detections": 1,
+      "avonet": "Glossopsitta concinna"
+    },
+    "Gymnorhina tibicen": {
+      "detections": 3,
+      "avonet": "Gymnorhina tibicen"
+    },
+    "Hirundo neoxena": {
+      "detections": 3,
+      "avonet": "Hirundo neoxena"
+    },
+    "Lathamus discolor": {
+      "detections": 1,
+      "avonet": "Lathamus discolor"
+    },
+    "Lichenostomus melanops": {
+      "detections": 1,
+      "avonet": "Lichenostomus melanops"
+    },
+    "Malurus cyaneus": {
+      "detections": 3,
+      "avonet": "Malurus cyaneus"
+    },
+    "Manorina flavigula": {
+      "detections": 1,
+      "avonet": "Manorina flavigula"
+    },
+    "Manorina melanocephala": {
+      "detections": 7,
+      "avonet": "Manorina melanocephala"
+    },
+    "Melithreptus brevirostris": {
+      "detections": 4,
+      "avonet": "Melithreptus brevirostris"
+    },
+    "Oriolus sagittatus": {
+      "detections": 1,
+      "avonet": "Oriolus sagittatus"
+    },
+    "Pachycephala pectoralis": {
+      "detections": 2,
+      "avonet": "Pachycephala pectoralis"
+    },
+    "Pardalotus punctatus": {
+      "detections": 1,
+      "avonet": "Pardalotus punctatus"
+    },
+    "Pardalotus striatus": {
+      "detections": 6,
+      "avonet": "Pardalotus striatus"
+    },
+    "Parvipsitta porphyrocephala": {
+      "detections": 3,
+      "avonet": "Glossopsitta porphyrocephala"
+    },
+    "Passer domesticus": {
+      "detections": 2,
+      "avonet": "Passer domesticus"
+    },
+    "Petrochelidon nigricans": {
+      "detections": 2,
+      "avonet": "Petrochelidon nigricans"
+    },
+    "Phaps chalcoptera": {
+      "detections": 2,
+      "avonet": "Phaps chalcoptera"
+    },
+    "Philemon citreogularis": {
+      "detections": 1,
+      "avonet": "Philemon citreogularis"
+    },
+    "Philemon corniculatus": {
+      "detections": 3,
+      "avonet": "Philemon corniculatus"
+    },
+    "Phylidonyris novaehollandiae": {
+      "detections": 2,
+      "avonet": "Phylidonyris novaehollandiae"
+    },
+    "Platycercus eximius": {
+      "detections": 6,
+      "avonet": "Platycercus eximius"
+    },
+    "Psephotus haematonotus": {
+      "detections": 2,
+      "avonet": "Psephotus haematonotus"
+    },
+    "Ptilotula fusca": {
+      "detections": 6,
+      "avonet": "Ptilotula fusca"
+    },
+    "Rhipidura albiscapa": {
+      "detections": 6,
+      "avonet": "Rhipidura albiscapa"
+    },
+    "Rhipidura leucophrys": {
+      "detections": 3,
+      "avonet": "Rhipidura leucophrys"
+    },
+    "Smicrornis brevirostris": {
+      "detections": 5,
+      "avonet": "Smicrornis brevirostris"
+    },
+    "Sturnus vulgaris": {
+      "detections": 3,
+      "avonet": "Sturnus vulgaris"
+    },
+    "Tadorna tadornoides": {
+      "detections": 2,
+      "avonet": "Tadorna tadornoides"
+    },
+    "Trichoglossus moluccanus": {
+      "detections": 3,
+      "avonet": "Trichoglossus moluccanus"
+    },
+    "Zosterops lateralis": {
+      "detections": 2,
+      "avonet": "Zosterops lateralis"
+    }
+  },
+  "rows": [
+    {
+      "status": "active",
+      "route": "PERTH KALGOORLIE RAILWAY",
+      "year": 2022,
+      "cell": [
+        143,
+        17
+      ],
+      "dates": [
+        "2022-09-05",
+        "2022-09-03",
+        "2022-09-06"
+      ],
+      "events": [
+        "5891303",
+        "5890804",
+        "5891640"
+      ],
+      "distance_m": [
+        406.1,
+        458.7
+      ],
+      "cover": [
+        [
+          0.3076923076923077,
+          0.15384615384615385,
+          0.07692307692307693,
+          0.46153846153846156
+        ],
+        [
+          0.07692307692307693,
+          0.23076923076923078,
+          0.07692307692307693,
+          0.6153846153846154
+        ],
+        [
+          0.07692307692307693,
+          0.07692307692307693,
+          0.0,
+          0.8461538461538461
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ]
+      ],
+      "low": 0.5,
+      "high": 0.033333333333333354,
+      "difference": 0.4666666666666667,
+      "design": "single_observer_effort",
+      "protocol": "5 minute point search",
+      "exact_name_shared_union": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "other_former",
+      "route": "PORT LINCOLN - THEVENARD",
+      "year": 2024,
+      "cell": [
+        152,
+        16
+      ],
+      "dates": [
+        "2024-09-03",
+        "2024-09-03",
+        "2024-09-10"
+      ],
+      "events": [
+        "10055533",
+        "10055532",
+        "10058171"
+      ],
+      "distance_m": [
+        599.8,
+        586.2
+      ],
+      "cover": [
+        [
+          0.6153846153846154,
+          0.38461538461538464,
+          0.0,
+          0.0
+        ],
+        [
+          0.46153846153846156,
+          0.23076923076923078,
+          0.0,
+          0.3076923076923077
+        ],
+        [
+          0.6923076923076923,
+          0.23076923076923078,
+          0.0,
+          0.07692307692307693
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            19
+          ]
+        ]
+      ],
+      "low": -0.16666666666666669,
+      "high": -0.09774436090225563,
+      "difference": -0.06892230576441105,
+      "design": "single_observer_effort",
+      "protocol": "2ha, 20 minute search",
+      "exact_name_shared_union": [
+        [
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            18
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "active",
+      "route": "NORTH EASTERN RAILWAY",
+      "year": 2022,
+      "cell": [
+        157,
+        15
+      ],
+      "dates": [
+        "2022-09-13",
+        "2022-09-13",
+        "2022-09-14"
+      ],
+      "events": [
+        "5893872",
+        "5893885",
+        "5894026"
+      ],
+      "distance_m": [
+        1711.4,
+        1800.0
+      ],
+      "cover": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.7692307692307693,
+          0.0,
+          0.0,
+          0.23076923076923078
+        ],
+        [
+          0.6153846153846154,
+          0.0,
+          0.0,
+          0.38461538461538464
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            9
+          ]
+        ]
+      ],
+      "design": "single_observer_effort",
+      "protocol": "5 minute point search",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            9
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "active",
+      "route": "NORTH EASTERN RAILWAY",
+      "year": 2020,
+      "cell": [
+        157,
+        15
+      ],
+      "dates": [
+        "2020-09-26",
+        "2020-09-27",
+        "2020-09-29"
+      ],
+      "events": [
+        "3399634",
+        "3398072",
+        "3399770"
+      ],
+      "distance_m": [
+        1711.4,
+        1805.2
+      ],
+      "cover": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7692307692307693,
+          0.0,
+          0.0,
+          0.23076923076923078
+        ],
+        [
+          0.6153846153846154,
+          0.07692307692307693,
+          0.0,
+          0.3076923076923077
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ],
+      "design": "single_observer_effort",
+      "protocol": "5 minute point search",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "active",
+      "route": "NORTH EASTERN RAILWAY",
+      "year": 2022,
+      "cell": [
+        157,
+        15
+      ],
+      "dates": [
+        "2022-09-14",
+        "2022-09-14",
+        "2022-09-13"
+      ],
+      "events": [
+        "5894023",
+        "5894014",
+        "5893886"
+      ],
+      "distance_m": [
+        1589.6,
+        1431.1
+      ],
+      "cover": [
+        [
+          0.6923076923076923,
+          0.0,
+          0.0,
+          0.3076923076923077
+        ],
+        [
+          0.7692307692307693,
+          0.0,
+          0.0,
+          0.23076923076923078
+        ],
+        [
+          0.8461538461538461,
+          0.0,
+          0.0,
+          0.15384615384615385
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            9
+          ]
+        ]
+      ],
+      "design": "single_observer_effort",
+      "protocol": "5 minute point search",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            9
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "active",
+      "route": "NORTH EASTERN RAILWAY",
+      "year": 2020,
+      "cell": [
+        157,
+        15
+      ],
+      "dates": [
+        "2020-09-29",
+        "2020-09-29",
+        "2020-09-27"
+      ],
+      "events": [
+        "3399678",
+        "3399671",
+        "3398128"
+      ],
+      "distance_m": [
+        1589.1,
+        1430.7
+      ],
+      "cover": [
+        [
+          0.6923076923076923,
+          0.0,
+          0.0,
+          0.3076923076923077
+        ],
+        [
+          0.7692307692307693,
+          0.0,
+          0.0,
+          0.23076923076923078
+        ],
+        [
+          0.8461538461538461,
+          0.15384615384615385,
+          0.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      ],
+      "low": 0.0,
+      "high": -0.013888888888888895,
+      "difference": 0.013888888888888895,
+      "design": "single_observer_effort",
+      "protocol": "5 minute point search",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      ]
+    }
+  ]
+}

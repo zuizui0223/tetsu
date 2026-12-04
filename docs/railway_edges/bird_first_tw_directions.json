@@ -1,0 +1,954 @@
+{
+  "counts": [
+    {
+      "cell": [
+        144,
+        51
+      ],
+      "visits": 80,
+      "positions": 37,
+      "near": {
+        "2020": {
+          "active": 26
+        },
+        "2021": {
+          "active": 16
+        },
+        "2022": {
+          "active": 16
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "6min point",
+          "eligible": 79,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        144,
+        52
+      ],
+      "visits": 130,
+      "positions": 50,
+      "near": {},
+      "active_years": []
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "visits": 341,
+      "positions": 159,
+      "near": {
+        "2020": {
+          "former": 7,
+          "active": 7
+        },
+        "2021": {
+          "former": 23,
+          "active": 9
+        },
+        "2022": {
+          "former": 11,
+          "active": 9
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "6min point",
+          "eligible": 340,
+          "unambiguous": 44,
+          "geometry": {
+            "former": 3
+          },
+          "dated_geometry": {
+            "former": 3
+          }
+        }
+      ]
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "visits": 5304,
+      "positions": 2182,
+      "near": {
+        "2020": {
+          "former": 150,
+          "active": 132,
+          "unclassified": 21
+        },
+        "2021": {
+          "active": 127,
+          "unclassified": 37,
+          "former": 123
+        },
+        "2022": {
+          "former": 163,
+          "active": 116,
+          "unclassified": 37
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "6min point",
+          "eligible": 5282,
+          "unambiguous": 420,
+          "geometry": {
+            "active": 3,
+            "former": 21
+          },
+          "dated_geometry": {
+            "active": 2,
+            "former": 21,
+            "temporary_suspension": 1
+          }
+        }
+      ]
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "visits": 3313,
+      "positions": 1579,
+      "near": {
+        "2020": {
+          "former": 31,
+          "active": 102,
+          "unclassified": 5
+        },
+        "2021": {
+          "unclassified": 6,
+          "active": 62,
+          "former": 29
+        },
+        "2022": {
+          "active": 97,
+          "former": 44,
+          "unclassified": 7
+        }
+      },
+      "active_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "6min point",
+          "eligible": 3290,
+          "unambiguous": 59,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "same_team/geometry_other_former": 24,
+    "same_team/geometry_active": 2,
+    "same_team/vegetation_active": 2,
+    "same_team/vegetation_other_former": 4,
+    "same_team/geometry_temporary_suspension": 1,
+    "same_team/vegetation_temporary_suspension": 1
+  },
+  "tiles": {
+    "51Q_2017": "\"70ffb137dd69bdff3476853a0582144a-11\"",
+    "51Q_2018": "\"5984e1cd3823a6019d5915e2ad8c6caf-10\"",
+    "51Q_2019": "\"044619362727f2c832da4a739ca7129d-10\"",
+    "51Q_2020": "\"1e82749730d9eae6d295a3f5597c677a-10\"",
+    "51Q_2021": "\"3d0c6e035895e1ecbef9d3b65007fc83-10\"",
+    "51Q_2022": "\"44d385756fe134dc2ad63130e5361185-10\""
+  },
+  "taxa": {
+    "Acridotheres javanicus": {
+      "detections": 9,
+      "avonet": "Acridotheres javanicus"
+    },
+    "Acridotheres tristis": {
+      "detections": 2,
+      "avonet": "Acridotheres tristis"
+    },
+    "Apus nipalensis": {
+      "detections": 6,
+      "avonet": "Apus nipalensis"
+    },
+    "Cecropis striolata": {
+      "detections": 4,
+      "avonet": "Cecropis daurica"
+    },
+    "Copsychus malabaricus": {
+      "detections": 1,
+      "avonet": "Kittacincla malabarica"
+    },
+    "Copsychus saularis": {
+      "detections": 1,
+      "avonet": "Copsychus saularis"
+    },
+    "Cyanoderma ruficeps": {
+      "detections": 2,
+      "avonet": "Cyanoderma ruficeps"
+    },
+    "Dendrocitta formosae": {
+      "detections": 3,
+      "avonet": "Dendrocitta formosae"
+    },
+    "Dicrurus macrocercus": {
+      "detections": 6,
+      "avonet": "Dicrurus macrocercus"
+    },
+    "Egretta garzetta": {
+      "detections": 1,
+      "avonet": "Egretta garzetta"
+    },
+    "Gorsachius melanolophus": {
+      "detections": 2,
+      "avonet": "Gorsachius melanolophus"
+    },
+    "Hirundo rustica": {
+      "detections": 5,
+      "avonet": "Hirundo rustica"
+    },
+    "Hirundo tahitica": {
+      "detections": 3,
+      "avonet": "Hirundo tahitica"
+    },
+    "Horornis diphone": {
+      "detections": 1,
+      "avonet": "Horornis diphone"
+    },
+    "Hypothymis azurea": {
+      "detections": 3,
+      "avonet": "Hypothymis azurea"
+    },
+    "Hypsipetes leucocephalus": {
+      "detections": 9,
+      "avonet": "Hypsipetes leucocephalus"
+    },
+    "Lonchura punctulata": {
+      "detections": 3,
+      "avonet": "Lonchura punctulata"
+    },
+    "Motacilla alba": {
+      "detections": 1,
+      "avonet": "Motacilla alba"
+    },
+    "Passer montanus": {
+      "detections": 13,
+      "avonet": "Passer montanus"
+    },
+    "Phylloscopus borealis": {
+      "detections": 1,
+      "avonet": "Phylloscopus borealis"
+    },
+    "Pomatorhinus musicus": {
+      "detections": 2,
+      "avonet": "Pomatorhinus musicus"
+    },
+    "Prinia flaviventris": {
+      "detections": 4,
+      "avonet": "Prinia flaviventris"
+    },
+    "Prinia inornata": {
+      "detections": 4,
+      "avonet": "Prinia inornata"
+    },
+    "Psilopogon nuchalis": {
+      "detections": 3,
+      "avonet": "Psilopogon nuchalis"
+    },
+    "Pycnonotus sinensis": {
+      "detections": 16,
+      "avonet": "Pycnonotus sinensis"
+    },
+    "Sinosuthora webbiana": {
+      "detections": 1,
+      "avonet": "Sinosuthora webbiana"
+    },
+    "Spizixos semitorques": {
+      "detections": 4,
+      "avonet": "Spizixos semitorques"
+    },
+    "Streptopelia chinensis": {
+      "detections": 9,
+      "avonet": "Spilopelia chinensis"
+    },
+    "Streptopelia tranquebarica": {
+      "detections": 11,
+      "avonet": "Streptopelia tranquebarica"
+    },
+    "Zosterops simplex": {
+      "detections": 9,
+      "avonet": "Zosterops simplex"
+    }
+  },
+  "rows": [
+    {
+      "status": "other_former",
+      "route": "小港糖廠林園線",
+      "year": 2020,
+      "cell": [
+        145,
+        51
+      ],
+      "dates": [
+        "2020-03-29",
+        "2020-03-29",
+        "2020-03-29"
+      ],
+      "events": [
+        "TWBBS_2020_A34-34_02_01",
+        "TWBBS_2020_A34-34_04_01",
+        "TWBBS_2020_A34-34_01_01"
+      ],
+      "distance_m": [
+        400.8,
+        368.0
+      ],
+      "cover": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "design": "same_team",
+      "protocol": "6min point",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "other_former",
+      "route": "小港糖廠林園線",
+      "year": 2021,
+      "cell": [
+        145,
+        51
+      ],
+      "dates": [
+        "2021-03-07",
+        "2021-03-07",
+        "2021-03-07"
+      ],
+      "events": [
+        "TWBBS_2021_A34-34_02_01",
+        "TWBBS_2021_A34-34_04_01",
+        "TWBBS_2021_A34-34_01_01"
+      ],
+      "distance_m": [
+        400.8,
+        368.0
+      ],
+      "cover": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      "low": -1.0,
+      "high": -0.19999999999999996,
+      "difference": -0.8,
+      "design": "same_team",
+      "protocol": "6min point",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "other_former",
+      "route": "小港糖廠林園線",
+      "year": 2022,
+      "cell": [
+        145,
+        51
+      ],
+      "dates": [
+        "2022-03-12",
+        "2022-03-12",
+        "2022-03-12"
+      ],
+      "events": [
+        "TWBBS_2022_A34-34_02_01",
+        "TWBBS_2022_A34-34_04_01",
+        "TWBBS_2022_A34-34_01_01"
+      ],
+      "distance_m": [
+        400.8,
+        368.0
+      ],
+      "cover": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "design": "same_team",
+      "protocol": "6min point",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "active",
+      "route": "集集線",
+      "year": 2020,
+      "cell": [
+        145,
+        51
+      ],
+      "dates": [
+        "2020-03-01",
+        "2020-03-01",
+        "2020-03-01"
+      ],
+      "events": [
+        "TWBBS_2020_A33-26_07_01",
+        "TWBBS_2020_A33-26_02_01",
+        "TWBBS_2020_A33-26_08_01"
+      ],
+      "distance_m": [
+        754.6,
+        837.2
+      ],
+      "cover": [
+        [
+          0.0,
+          0.6923076923076923,
+          0.3076923076923077,
+          0.0
+        ],
+        [
+          0.07692307692307693,
+          0.0,
+          0.9230769230769231,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            1,
+            7
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ]
+        ]
+      ],
+      "low": -0.6071428571428572,
+      "high": 0.02777777777777779,
+      "difference": -0.634920634920635,
+      "design": "same_team",
+      "protocol": "6min point",
+      "exact_name_shared_union": [
+        [
+          [
+            1,
+            6
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "active",
+      "route": "集集線",
+      "year": 2021,
+      "cell": [
+        145,
+        51
+      ],
+      "dates": [
+        "2021-03-06",
+        "2021-03-06",
+        "2021-03-06"
+      ],
+      "events": [
+        "TWBBS_2021_A33-26_07_01",
+        "TWBBS_2021_A33-26_02_01",
+        "TWBBS_2021_A33-26_08_01"
+      ],
+      "distance_m": [
+        754.6,
+        837.2
+      ],
+      "cover": [
+        [
+          0.0,
+          0.38461538461538464,
+          0.46153846153846156,
+          0.15384615384615385
+        ],
+        [
+          0.07692307692307693,
+          0.0,
+          0.9230769230769231,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            10
+          ]
+        ]
+      ],
+      "low": -0.125,
+      "high": 0.07500000000000001,
+      "difference": -0.2,
+      "design": "same_team",
+      "protocol": "6min point",
+      "exact_name_shared_union": [
+        [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "temporary_suspension",
+      "route": "集集線",
+      "year": 2022,
+      "cell": [
+        145,
+        51
+      ],
+      "dates": [
+        "2022-03-11",
+        "2022-03-11",
+        "2022-03-11"
+      ],
+      "events": [
+        "TWBBS_2022_A33-26_07_01",
+        "TWBBS_2022_A33-26_02_01",
+        "TWBBS_2022_A33-26_08_01"
+      ],
+      "distance_m": [
+        754.6,
+        837.2
+      ],
+      "cover": [
+        [
+          0.0,
+          0.8461538461538461,
+          0.15384615384615385,
+          0.0
+        ],
+        [
+          0.07692307692307693,
+          0.0,
+          0.9230769230769231,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            1,
+            9
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ],
+      "low": -0.31746031746031744,
+      "high": 0.0,
+      "difference": -0.31746031746031744,
+      "design": "same_team",
+      "protocol": "6min point",
+      "exact_name_shared_union": [
+        [
+          [
+            1,
+            9
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        [
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "status": "other_former",
+      "route": "麻豆糖廠隆田線",
+      "year": 2021,
+      "cell": [
+        145,
+        51
+      ],
+      "dates": [
+        "2021-03-07",
+        "2021-03-07",
+        "2021-03-07"
+      ],
+      "events": [
+        "TWBBS_2021_A34-44_04_01",
+        "TWBBS_2021_A34-44_06_01",
+        "TWBBS_2021_A34-44_02_01"
+      ],
+      "distance_m": [
+        300.8,
+        326.1
+      ],
+      "cover": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.07692307692307693,
+          0.0,
+          0.9230769230769231,
+          0.0
+        ],
+        [
+          0.07692307692307693,
+          0.23076923076923078,
+          0.6923076923076923,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "low": 0.0,
+      "high": 0.15000000000000002,
+      "difference": -0.15000000000000002,
+      "design": "same_team",
+      "protocol": "6min point",
+      "exact_name_shared_union": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      ]
+    }
+  ]
+}

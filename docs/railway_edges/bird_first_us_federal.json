@@ -1,0 +1,281 @@
+{
+  "selection": {
+    "assigned_visits": 180,
+    "geometry": 9,
+    "geometry_active": 9,
+    "vegetation_active": 9
+  },
+  "tiles": {
+    "18T_2022": "\"fb96411f867b97f026f3632e45a6406d-24\"",
+    "18T_2023": "\"1a5acc83ae25d04848b5e9dae630a35e-22\""
+  },
+  "rows": [
+    {
+      "status": "active",
+      "route": "NS HARRISBURG LINE",
+      "year": 2023,
+      "cell": [
+        50,
+        60
+      ],
+      "dates": [
+        "2023-05-29",
+        "2023-05-29",
+        "2023-05-31"
+      ],
+      "events": [
+        "NPS-15186",
+        "NPS-15184",
+        "NPS-15198"
+      ],
+      "distance_m": [
+        1520.7,
+        1581.1
+      ],
+      "cover": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "low": 0.0,
+      "high": 0.0,
+      "difference": 0.0,
+      "state_map_check": [
+        {
+          "nearest_route": "NS Harrisburg Line",
+          "nearest_status": "active",
+          "distance_m": 883,
+          "unambiguous": true
+        },
+        {
+          "nearest_route": "NS Harrisburg Line",
+          "nearest_status": "active",
+          "distance_m": 692,
+          "unambiguous": true
+        },
+        {
+          "nearest_route": "RAIL TRAIL",
+          "nearest_status": "former",
+          "distance_m": 146,
+          "unambiguous": true
+        }
+      ],
+      "passes_state_active_assignment": false,
+      "park": "VAFO"
+    },
+    {
+      "status": "active",
+      "route": "NS HARRISBURG LINE",
+      "year": 2022,
+      "cell": [
+        50,
+        60
+      ],
+      "dates": [
+        "2022-06-01",
+        "2022-06-01",
+        "2022-05-26"
+      ],
+      "events": [
+        "NPS-15110",
+        "NPS-15115",
+        "NPS-15108"
+      ],
+      "distance_m": [
+        1030.8,
+        1030.8
+      ],
+      "cover": [
+        [
+          0.15384615384615385,
+          0.0,
+          0.0,
+          0.8461538461538461
+        ],
+        [
+          0.8461538461538461,
+          0.0,
+          0.07692307692307693,
+          0.07692307692307693
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "low": 0.0,
+      "high": 0.3333333333333333,
+      "difference": -0.3333333333333333,
+      "state_map_check": [
+        {
+          "nearest_route": "NS Harrisburg Line",
+          "nearest_status": "active",
+          "distance_m": 434,
+          "unambiguous": false
+        },
+        {
+          "nearest_route": "RAIL TRAIL",
+          "nearest_status": "former",
+          "distance_m": 115,
+          "unambiguous": true
+        },
+        {
+          "nearest_route": "NS Harrisburg Line",
+          "nearest_status": "active",
+          "distance_m": 558,
+          "unambiguous": true
+        }
+      ],
+      "passes_state_active_assignment": false,
+      "park": "VAFO"
+    },
+    {
+      "status": "active",
+      "route": "NS HARRISBURG LINE",
+      "year": 2023,
+      "cell": [
+        50,
+        60
+      ],
+      "dates": [
+        "2023-05-27",
+        "2023-05-29",
+        "2023-05-31"
+      ],
+      "events": [
+        "NPS-15171",
+        "NPS-15185",
+        "NPS-15199"
+      ],
+      "distance_m": [
+        1520.7,
+        1250.0
+      ],
+      "cover": [
+        [
+          0.15384615384615385,
+          0.0,
+          0.0,
+          0.8461538461538461
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.9230769230769231,
+          0.0,
+          0.07692307692307693,
+          0.0
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "state_map_check": [
+        {
+          "nearest_route": "NS Harrisburg Line",
+          "nearest_status": "active",
+          "distance_m": 604,
+          "unambiguous": true
+        },
+        {
+          "nearest_route": "NS Harrisburg Line",
+          "nearest_status": "active",
+          "distance_m": 558,
+          "unambiguous": true
+        },
+        {
+          "nearest_route": "RAIL TRAIL",
+          "nearest_status": "former",
+          "distance_m": 130,
+          "unambiguous": true
+        }
+      ],
+      "passes_state_active_assignment": false,
+      "park": "VAFO"
+    }
+  ]
+}

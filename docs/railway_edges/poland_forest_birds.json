@@ -1,0 +1,805 @@
+{
+  "breeding": {
+    "source": "https://link.springer.com/article/10.1007/s00267-015-0528-7/tables/3",
+    "distances": {
+      "30m": {
+        "low_detections": 68,
+        "all_detections": 283,
+        "low_species": 6,
+        "all_species": 33
+      },
+      "280m": {
+        "low_detections": 61,
+        "all_detections": 241,
+        "low_species": 7,
+        "all_species": 27
+      },
+      "530m": {
+        "low_detections": 67,
+        "all_detections": 267,
+        "low_species": 6,
+        "all_species": 30
+      }
+    },
+    "species": [
+      {
+        "source_species": "Fringilla coelebs",
+        "species": "Fringilla coelebs",
+        "30m": 88,
+        "280m": 102,
+        "530m": 105,
+        "hwi": 27.6
+      },
+      {
+        "source_species": "Parus major",
+        "species": "Parus major",
+        "30m": 33,
+        "280m": 29,
+        "530m": 8,
+        "hwi": 18.7
+      },
+      {
+        "source_species": "Erithacus rubecula",
+        "species": "Erithacus rubecula",
+        "30m": 14,
+        "280m": 11,
+        "530m": 26,
+        "hwi": 19.9
+      },
+      {
+        "source_species": "Sylvia atricapilla",
+        "species": "Sylvia atricapilla",
+        "30m": 14,
+        "280m": 6,
+        "530m": 14,
+        "hwi": 27.0
+      },
+      {
+        "source_species": "Anthus trivialis",
+        "species": "Anthus trivialis",
+        "30m": 10,
+        "280m": 15,
+        "530m": 9,
+        "hwi": 29.3
+      },
+      {
+        "source_species": "Oriolus oriolus",
+        "species": "Oriolus oriolus",
+        "30m": 8,
+        "280m": 6,
+        "530m": 18,
+        "hwi": 38.5
+      },
+      {
+        "source_species": "Garrulus glandarius",
+        "species": "Garrulus glandarius",
+        "30m": 7,
+        "280m": 7,
+        "530m": 17,
+        "hwi": 19.4
+      },
+      {
+        "source_species": "Lophophanes cristatus",
+        "species": "Lophophanes cristatus",
+        "30m": 7,
+        "280m": 6,
+        "530m": 12,
+        "hwi": 19.8
+      },
+      {
+        "source_species": "Lullula arborea",
+        "species": "Lullula arborea",
+        "30m": 15,
+        "280m": 1,
+        "530m": 7,
+        "hwi": 27.7
+      },
+      {
+        "source_species": "Periparus ater",
+        "species": "Periparus ater",
+        "30m": 7,
+        "280m": 7,
+        "530m": 8,
+        "hwi": 21.9
+      },
+      {
+        "source_species": "Turdus merula",
+        "species": "Turdus merula",
+        "30m": 9,
+        "280m": 7,
+        "530m": 5,
+        "hwi": 23.1
+      },
+      {
+        "source_species": "Phoenicurus phoenicurus",
+        "species": "Phoenicurus phoenicurus",
+        "30m": 8,
+        "280m": 5,
+        "530m": 4,
+        "hwi": 25.8
+      },
+      {
+        "source_species": "Cuculus canorus",
+        "species": "Cuculus canorus",
+        "30m": 7,
+        "280m": 7,
+        "530m": 3,
+        "hwi": 43.9
+      },
+      {
+        "source_species": "Dendrocopos major",
+        "species": "Dendrocopos major",
+        "30m": 7,
+        "280m": 6,
+        "530m": 3,
+        "hwi": 29.3
+      },
+      {
+        "source_species": "Phylloscopus collybita",
+        "species": "Phylloscopus collybita",
+        "30m": 4,
+        "280m": 4,
+        "530m": 3,
+        "hwi": 18.4
+      },
+      {
+        "source_species": "Carduelis spinus",
+        "species": "Spinus spinus",
+        "30m": 2,
+        "280m": 4,
+        "530m": 5,
+        "hwi": 36.5
+      },
+      {
+        "source_species": "Phylloscopus trochilus",
+        "species": "Phylloscopus trochilus",
+        "30m": 7,
+        "280m": 1,
+        "530m": 1,
+        "hwi": 25.9
+      },
+      {
+        "source_species": "Turdus philomelos",
+        "species": "Turdus philomelos",
+        "30m": 3,
+        "280m": 2,
+        "530m": 3,
+        "hwi": 30.7
+      },
+      {
+        "source_species": "Turdus viscivorus",
+        "species": "Turdus viscivorus",
+        "30m": 4,
+        "280m": 1,
+        "530m": 3,
+        "hwi": 35.1
+      },
+      {
+        "source_species": "Columba palumbus",
+        "species": "Columba palumbus",
+        "30m": 5,
+        "280m": 3,
+        "530m": 0,
+        "hwi": 41.2
+      },
+      {
+        "source_species": "C. coccothraustes",
+        "species": "Coccothraustes coccothraustes",
+        "30m": 4,
+        "280m": 2,
+        "530m": 1,
+        "hwi": 32.9
+      },
+      {
+        "source_species": "Poecile montanus",
+        "species": "Poecile montanus",
+        "30m": 3,
+        "280m": 3,
+        "530m": 0,
+        "hwi": 17.7
+      },
+      {
+        "source_species": "Phylloscopus sibilatrix",
+        "species": "Phylloscopus sibilatrix",
+        "30m": 2,
+        "280m": 0,
+        "530m": 2,
+        "hwi": 30.9
+      },
+      {
+        "source_species": "Serinus serinus",
+        "species": "Serinus serinus",
+        "30m": 0,
+        "280m": 1,
+        "530m": 2,
+        "hwi": 29.3
+      },
+      {
+        "source_species": "Cyanistes caeruleus",
+        "species": "Cyanistes caeruleus",
+        "30m": 2,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 21.0
+      },
+      {
+        "source_species": "Ficedula hypoleuca",
+        "species": "Ficedula hypoleuca",
+        "30m": 0,
+        "280m": 2,
+        "530m": 1,
+        "hwi": 30.4
+      },
+      {
+        "source_species": "Certhia familiaris",
+        "species": "Certhia familiaris",
+        "30m": 0,
+        "280m": 1,
+        "530m": 1,
+        "hwi": 19.2
+      },
+      {
+        "source_species": "Sylvia communis",
+        "species": "Sylvia communis",
+        "30m": 2,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 24.2
+      },
+      {
+        "source_species": "Emberiza citrinella",
+        "species": "Emberiza citrinella",
+        "30m": 2,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 25.7
+      },
+      {
+        "source_species": "Upupa epops",
+        "species": "Upupa epops",
+        "30m": 1,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 21.4
+      },
+      {
+        "source_species": "Loxia curvirostra",
+        "species": "Loxia curvirostra",
+        "30m": 2,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 37.6
+      },
+      {
+        "source_species": "Corvus corax",
+        "species": "Corvus corax",
+        "30m": 2,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 39.8
+      },
+      {
+        "source_species": "Buteo buteo",
+        "species": "Buteo buteo",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 38.3
+      },
+      {
+        "source_species": "Regulus regulus",
+        "species": "Regulus regulus",
+        "30m": 0,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 22.0
+      },
+      {
+        "source_species": "Luscinia luscinia",
+        "species": "Luscinia luscinia",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 29.9
+      },
+      {
+        "source_species": "Dryocopus martius",
+        "species": "Dryocopus martius",
+        "30m": 0,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 26.4
+      },
+      {
+        "source_species": "Hippolais icterina",
+        "species": "Hippolais icterina",
+        "30m": 0,
+        "280m": 1,
+        "530m": 0,
+        "hwi": 30.8
+      },
+      {
+        "source_species": "Dendrocopos minor",
+        "species": "Dryobates minor",
+        "30m": 0,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 27.4
+      },
+      {
+        "source_species": "Accipiter nisus",
+        "species": "Accipiter nisus",
+        "30m": 0,
+        "280m": 1,
+        "530m": 0,
+        "hwi": 35.5
+      },
+      {
+        "source_species": "Sylvia nisoria",
+        "species": "Sylvia nisoria",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 27.2
+      },
+      {
+        "source_species": "Lanius collurio",
+        "species": "Lanius collurio",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 31.0
+      },
+      {
+        "source_species": "Gallinago gallinago",
+        "species": "Gallinago gallinago",
+        "30m": 0,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 44.3
+      }
+    ]
+  },
+  "autumn": {
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0231301&type=manuscript",
+    "distances": {
+      "30m": {
+        "low_detections": 129,
+        "all_detections": 236,
+        "low_species": 8,
+        "all_species": 24
+      },
+      "280m": {
+        "low_detections": 93,
+        "all_detections": 224,
+        "low_species": 6,
+        "all_species": 19
+      },
+      "530m": {
+        "low_detections": 48,
+        "all_detections": 154,
+        "low_species": 6,
+        "all_species": 19
+      }
+    },
+    "species": [
+      {
+        "source_species": "Parus major",
+        "species": "Parus major",
+        "30m": 65,
+        "280m": 68,
+        "530m": 24,
+        "hwi": 18.7
+      },
+      {
+        "source_species": "Regulus regulus",
+        "species": "Regulus regulus",
+        "30m": 31,
+        "280m": 20,
+        "530m": 16,
+        "hwi": 22.0
+      },
+      {
+        "source_species": "Dendrocopos major",
+        "species": "Dendrocopos major",
+        "30m": 11,
+        "280m": 19,
+        "530m": 22,
+        "hwi": 29.3
+      },
+      {
+        "source_species": "Spinus spinus",
+        "species": "Spinus spinus",
+        "30m": 14,
+        "280m": 22,
+        "530m": 14,
+        "hwi": 36.5
+      },
+      {
+        "source_species": "Turdus viscivorus",
+        "species": "Turdus viscivorus",
+        "30m": 6,
+        "280m": 30,
+        "530m": 4,
+        "hwi": 35.1
+      },
+      {
+        "source_species": "Garrulus glandarius",
+        "species": "Garrulus glandarius",
+        "30m": 24,
+        "280m": 11,
+        "530m": 2,
+        "hwi": 19.4
+      },
+      {
+        "source_species": "Lophophanes cristatus",
+        "species": "Lophophanes cristatus",
+        "30m": 14,
+        "280m": 5,
+        "530m": 16,
+        "hwi": 19.8
+      },
+      {
+        "source_species": "Fringilla coelebs",
+        "species": "Fringilla coelebs",
+        "30m": 9,
+        "280m": 15,
+        "530m": 0,
+        "hwi": 27.6
+      },
+      {
+        "source_species": "Cyanistes caeruleus",
+        "species": "Cyanistes caeruleus",
+        "30m": 7,
+        "280m": 8,
+        "530m": 4,
+        "hwi": 21.0
+      },
+      {
+        "source_species": "Pyrrhula pyrrhula",
+        "species": "Pyrrhula pyrrhula",
+        "30m": 0,
+        "280m": 2,
+        "530m": 17,
+        "hwi": 24.9
+      },
+      {
+        "source_species": "Periparus ater",
+        "species": "Periparus ater",
+        "30m": 7,
+        "280m": 4,
+        "530m": 7,
+        "hwi": 21.9
+      },
+      {
+        "source_species": "Poecile montana",
+        "species": "Poecile montanus",
+        "30m": 10,
+        "280m": 1,
+        "530m": 4,
+        "hwi": 17.7
+      },
+      {
+        "source_species": "Troglodytes troglodytes",
+        "species": "Troglodytes troglodytes",
+        "30m": 6,
+        "280m": 7,
+        "530m": 1,
+        "hwi": 15.7
+      },
+      {
+        "source_species": "Corvus corax",
+        "species": "Corvus corax",
+        "30m": 6,
+        "280m": 0,
+        "530m": 7,
+        "hwi": 39.8
+      },
+      {
+        "source_species": "Erithacus rubecula",
+        "species": "Erithacus rubecula",
+        "30m": 8,
+        "280m": 1,
+        "530m": 0,
+        "hwi": 19.9
+      },
+      {
+        "source_species": "Chloris chloris",
+        "species": "Chloris chloris",
+        "30m": 0,
+        "280m": 0,
+        "530m": 9,
+        "hwi": 32.5
+      },
+      {
+        "source_species": "Turdus pilaris",
+        "species": "Turdus pilaris",
+        "30m": 1,
+        "280m": 5,
+        "530m": 0,
+        "hwi": 33.3
+      },
+      {
+        "source_species": "Turdus merula",
+        "species": "Turdus merula",
+        "30m": 3,
+        "280m": 3,
+        "530m": 0,
+        "hwi": 23.1
+      },
+      {
+        "source_species": "Picus viridis",
+        "species": "Picus viridis",
+        "30m": 0,
+        "280m": 1,
+        "530m": 3,
+        "hwi": 24.7
+      },
+      {
+        "source_species": "Dryocopus martius",
+        "species": "Dryocopus martius",
+        "30m": 3,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 26.4
+      },
+      {
+        "source_species": "Turdus philomelos",
+        "species": "Turdus philomelos",
+        "30m": 3,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 30.7
+      },
+      {
+        "source_species": "C . coccothraustes",
+        "species": "Coccothraustes coccothraustes",
+        "30m": 2,
+        "280m": 1,
+        "530m": 0,
+        "hwi": 32.9
+      },
+      {
+        "source_species": "Certhia familiaris",
+        "species": "Certhia familiaris",
+        "30m": 1,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 19.2
+      },
+      {
+        "source_species": "Lullula arborea",
+        "species": "Lullula arborea",
+        "30m": 2,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 27.7
+      },
+      {
+        "source_species": "Buteo buteo",
+        "species": "Buteo buteo",
+        "30m": 1,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 38.3
+      },
+      {
+        "source_species": "Accipiter nisus",
+        "species": "Accipiter nisus",
+        "30m": 0,
+        "280m": 1,
+        "530m": 0,
+        "hwi": 35.5
+      },
+      {
+        "source_species": "Phylloscopus trochilus",
+        "species": "Phylloscopus trochilus",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 25.9
+      },
+      {
+        "source_species": "Phylloscopus collybita",
+        "species": "Phylloscopus collybita",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 18.4
+      },
+      {
+        "source_species": "Carduelis carduelis",
+        "species": "Carduelis carduelis",
+        "30m": 0,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 33.4
+      }
+    ]
+  },
+  "winter": {
+    "source": "https://link.springer.com/article/10.1007/s10342-019-01212-3/tables/3",
+    "distances": {
+      "30m": {
+        "low_detections": 41,
+        "all_detections": 145,
+        "low_species": 5,
+        "all_species": 15
+      },
+      "280m": {
+        "low_detections": 21,
+        "all_detections": 80,
+        "low_species": 4,
+        "all_species": 15
+      },
+      "530m": {
+        "low_detections": 58,
+        "all_detections": 123,
+        "low_species": 5,
+        "all_species": 11
+      }
+    },
+    "species": [
+      {
+        "source_species": "Parus major",
+        "species": "Parus major",
+        "30m": 24,
+        "280m": 7,
+        "530m": 27,
+        "hwi": 18.7
+      },
+      {
+        "source_species": "Turdus viscivorus",
+        "species": "Turdus viscivorus",
+        "30m": 13,
+        "280m": 3,
+        "530m": 28,
+        "hwi": 35.1
+      },
+      {
+        "source_species": "Dendrocopos major",
+        "species": "Dendrocopos major",
+        "30m": 21,
+        "280m": 13,
+        "530m": 8,
+        "hwi": 29.3
+      },
+      {
+        "source_species": "Periparus ater",
+        "species": "Periparus ater",
+        "30m": 16,
+        "280m": 7,
+        "530m": 17,
+        "hwi": 21.9
+      },
+      {
+        "source_species": "Lophophanes cristatus",
+        "species": "Lophophanes cristatus",
+        "30m": 13,
+        "280m": 7,
+        "530m": 18,
+        "hwi": 19.8
+      },
+      {
+        "source_species": "Regulus regulus",
+        "species": "Regulus regulus",
+        "30m": 25,
+        "280m": 5,
+        "530m": 6,
+        "hwi": 22.0
+      },
+      {
+        "source_species": "Corvus corax",
+        "species": "Corvus corax",
+        "30m": 8,
+        "280m": 5,
+        "530m": 5,
+        "hwi": 39.8
+      },
+      {
+        "source_species": "Spinus spinus",
+        "species": "Spinus spinus",
+        "30m": 15,
+        "280m": 3,
+        "530m": 0,
+        "hwi": 36.5
+      },
+      {
+        "source_species": "Poecile montana",
+        "species": "Poecile montanus",
+        "30m": 1,
+        "280m": 4,
+        "530m": 6,
+        "hwi": 17.7
+      },
+      {
+        "source_species": "Garrulus glandarius",
+        "species": "Garrulus glandarius",
+        "30m": 2,
+        "280m": 3,
+        "530m": 6,
+        "hwi": 19.4
+      },
+      {
+        "source_species": "Aeghitalos caudatus",
+        "species": "Aegithalos caudatus",
+        "30m": 0,
+        "280m": 11,
+        "530m": 0,
+        "hwi": 22.0
+      },
+      {
+        "source_species": "Pyrrhula pyrrhula",
+        "species": "Pyrrhula pyrrhula",
+        "30m": 1,
+        "280m": 5,
+        "530m": 0,
+        "hwi": 24.9
+      },
+      {
+        "source_species": "Dryocopus martius",
+        "species": "Dryocopus martius",
+        "30m": 1,
+        "280m": 3,
+        "530m": 0,
+        "hwi": 26.4
+      },
+      {
+        "source_species": "Turdus merula",
+        "species": "Turdus merula",
+        "30m": 3,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 23.1
+      },
+      {
+        "source_species": "Dendrocopos minor",
+        "species": "Dryobates minor",
+        "30m": 0,
+        "280m": 3,
+        "530m": 0,
+        "hwi": 27.4
+      },
+      {
+        "source_species": "Chloris chloris",
+        "species": "Chloris chloris",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 32.5
+      },
+      {
+        "source_species": "Troglodytes troglodytes",
+        "species": "Troglodytes troglodytes",
+        "30m": 0,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 15.7
+      },
+      {
+        "source_species": "C. coccothraustes",
+        "species": "Coccothraustes coccothraustes",
+        "30m": 0,
+        "280m": 0,
+        "530m": 1,
+        "hwi": 32.9
+      },
+      {
+        "source_species": "Certhia familiaris",
+        "species": "Certhia familiaris",
+        "30m": 1,
+        "280m": 0,
+        "530m": 0,
+        "hwi": 19.2
+      },
+      {
+        "source_species": "Buteo buteo",
+        "species": "Buteo buteo",
+        "30m": 0,
+        "280m": 1,
+        "530m": 0,
+        "hwi": 38.3
+      }
+    ]
+  }
+}

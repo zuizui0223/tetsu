@@ -1,0 +1,330 @@
+{
+ "plants": {
+  "2018": {
+   "records_per_cell": 29,
+   "three_arm_coverage": true,
+   "routes": {
+    "ZA_knysna": {
+     "2018": {
+      "detections": [
+       3723,
+       2331
+      ],
+      "n_species": [
+       1337,
+       781
+      ],
+      "jaccard": 0.27130852340936373,
+      "equal_records_jaccard": 0.01254369285465699
+     },
+     "2025": {
+      "detections": [
+       16313,
+       7853
+      ],
+      "n_species": [
+       2283,
+       1252
+      ],
+      "jaccard": 0.35181644359464626,
+      "equal_records_jaccard": 0.02229863969442395
+     }
+    },
+    "ZA_barkly": {
+     "2018": {
+      "detections": [
+       29,
+       142
+      ],
+      "n_species": [
+       22,
+       101
+      ],
+      "jaccard": 0.0,
+      "equal_records_jaccard": 0.0
+     },
+     "2025": {
+      "detections": [
+       626,
+       997
+      ],
+      "n_species": [
+       205,
+       297
+      ],
+      "jaccard": 0.1784037558685446,
+      "equal_records_jaccard": 0.03179177296478072
+     }
+    },
+    "ZA_bellville": {
+     "2018": {
+      "detections": [
+       4732,
+       8014
+      ],
+      "n_species": [
+       1401,
+       2285
+      ],
+      "jaccard": 0.26841018582243636,
+      "equal_records_jaccard": 0.009987926379038592
+     },
+     "2025": {
+      "detections": [
+       49204,
+       88112
+      ],
+      "n_species": [
+       2245,
+       3834
+      ],
+      "jaccard": 0.38033605812897364,
+      "equal_records_jaccard": 0.015778000021918183
+     }
+    }
+   }
+  },
+  "2022": {
+   "records_per_cell": 127,
+   "three_arm_coverage": true,
+   "routes": {
+    "ZA_knysna": {
+     "2022": {
+      "detections": [
+       19670,
+       7686
+      ],
+      "n_species": [
+       2375,
+       1525
+      ],
+      "jaccard": 0.42543859649122806,
+      "equal_records_jaccard": 0.06601008619089846
+     },
+     "2025": {
+      "detections": [
+       16313,
+       7853
+      ],
+      "n_species": [
+       2283,
+       1252
+      ],
+      "jaccard": 0.35181644359464626,
+      "equal_records_jaccard": 0.07455361883401468
+     }
+    },
+    "ZA_barkly": {
+     "2022": {
+      "detections": [
+       127,
+       2673
+      ],
+      "n_species": [
+       90,
+       579
+      ],
+      "jaccard": 0.06528662420382166,
+      "equal_records_jaccard": 0.05704497427728802
+     },
+     "2025": {
+      "detections": [
+       626,
+       997
+      ],
+      "n_species": [
+       205,
+       297
+      ],
+      "jaccard": 0.1784037558685446,
+      "equal_records_jaccard": 0.08679983723247948
+     }
+    },
+    "ZA_bellville": {
+     "2022": {
+      "detections": [
+       45724,
+       52857
+      ],
+      "n_species": [
+       2303,
+       3585
+      ],
+      "jaccard": 0.3959222380275012,
+      "equal_records_jaccard": 0.05808388928973674
+     },
+     "2025": {
+      "detections": [
+       49204,
+       88112
+      ],
+      "n_species": [
+       2245,
+       3834
+      ],
+      "jaccard": 0.38033605812897364,
+      "equal_records_jaccard": 0.056375301061072323
+     }
+    }
+   }
+  }
+ },
+ "butterflies": {
+  "2018": {
+   "records_per_cell": 1,
+   "three_arm_coverage": false,
+   "routes": {
+    "ZA_knysna": {
+     "2018": {
+      "detections": [
+       111,
+       101
+      ],
+      "n_species": [
+       52,
+       38
+      ],
+      "jaccard": 0.5
+     },
+     "2025": {
+      "detections": [
+       605,
+       254
+      ],
+      "n_species": [
+       76,
+       49
+      ],
+      "jaccard": 0.5060240963855421
+     }
+    },
+    "ZA_barkly": {
+     "2018": {
+      "detections": [
+       1,
+       5
+      ],
+      "n_species": [
+       1,
+       4
+      ],
+      "jaccard": 0.0
+     },
+     "2025": {
+      "detections": [
+       11,
+       2
+      ],
+      "n_species": [
+       8,
+       2
+      ],
+      "jaccard": 0.0
+     }
+    },
+    "ZA_bellville": {
+     "2018": {
+      "detections": [
+       97,
+       106
+      ],
+      "n_species": [
+       26,
+       43
+      ],
+      "jaccard": 0.46808510638297873
+     },
+     "2025": {
+      "detections": [
+       1233,
+       1292
+      ],
+      "n_species": [
+       51,
+       63
+      ],
+      "jaccard": 0.6056338028169014
+     }
+    }
+   }
+  },
+  "2022": {
+   "records_per_cell": 2,
+   "three_arm_coverage": false,
+   "routes": {
+    "ZA_knysna": {
+     "2022": {
+      "detections": [
+       525,
+       173
+      ],
+      "n_species": [
+       67,
+       51
+      ],
+      "jaccard": 0.475
+     },
+     "2025": {
+      "detections": [
+       605,
+       254
+      ],
+      "n_species": [
+       76,
+       49
+      ],
+      "jaccard": 0.5060240963855421
+     }
+    },
+    "ZA_barkly": {
+     "2022": {
+      "detections": [
+       7,
+       14
+      ],
+      "n_species": [
+       5,
+       10
+      ],
+      "jaccard": 0.15384615384615385
+     },
+     "2025": {
+      "detections": [
+       11,
+       2
+      ],
+      "n_species": [
+       8,
+       2
+      ],
+      "jaccard": 0.0
+     }
+    },
+    "ZA_bellville": {
+     "2022": {
+      "detections": [
+       892,
+       558
+      ],
+      "n_species": [
+       48,
+       57
+      ],
+      "jaccard": 0.5671641791044776
+     },
+     "2025": {
+      "detections": [
+       1233,
+       1292
+      ],
+      "n_species": [
+       51,
+       63
+      ],
+      "jaccard": 0.6056338028169014
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+  "years": [
+    2019,
+    2020,
+    2021
+  ],
+  "geometry": {
+    "osm_date": "2026-12-02T08:03:51Z",
+    "frozen_axes_sha256": "eb0e25120a7d57fe27c23f9bee4d1b86e5ae2c742b50483e84d041754d779708",
+    "axes_km": {
+      "active_rail": 14.672274831465604,
+      "active_left": 13.948287625134341,
+      "active_right": 14.73807092281343,
+      "former_rail": 16.272661404357756,
+      "former_left": 16.152791900681635,
+      "former_right": 17.059571627188742
+    }
+  },
+  "gps_archives": {
+    "HG_OOSTENDE-gps-2019.csv.gz": {
+      "checksum": "md5:01cdc7510a876a9523130dd6fdc3dabf",
+      "rows": 1721109,
+      "local_flight_steps": 42338
+    },
+    "HG_OOSTENDE-gps-2020.csv.gz": {
+      "checksum": "md5:9c48e6e5b9fa9fe5324568cc9e122bd9",
+      "rows": 809512,
+      "local_flight_steps": 16312
+    },
+    "HG_OOSTENDE-gps-2021.csv.gz": {
+      "checksum": "md5:6363170757aa5f7afbe0f9f3992a9e03",
+      "rows": 134315,
+      "local_flight_steps": 2467
+    },
+    "LBBG_ZEEBRUGGE-gps-2019.csv.gz": {
+      "checksum": "md5:11fb7df468cf940495e4173bf79caf54",
+      "rows": 675986,
+      "local_flight_steps": 2614
+    },
+    "LBBG_ZEEBRUGGE-gps-2020.csv.gz": {
+      "checksum": "md5:a59224e9b0a771c422ce757811fb5585",
+      "rows": 446499,
+      "local_flight_steps": 243
+    },
+    "LBBG_ZEEBRUGGE-gps-2021.csv.gz": {
+      "checksum": "md5:676cb20d15ca0ab2583e9648c28ff3e5",
+      "rows": 106480,
+      "local_flight_steps": 53
+    }
+  },
+  "species": {
+    "HG_OOSTENDE": {
+      "support": {
+        "active_left": {
+          "birds": 15,
+          "bird_quarters": 37,
+          "bouts": 200,
+          "steps": 256,
+          "assessable_crossing_bouts": 192,
+          "crossing_bouts": 71
+        },
+        "active_rail": {
+          "birds": 17,
+          "bird_quarters": 39,
+          "bouts": 171,
+          "steps": 234,
+          "assessable_crossing_bouts": 169,
+          "crossing_bouts": 59
+        },
+        "active_right": {
+          "birds": 15,
+          "bird_quarters": 33,
+          "bouts": 111,
+          "steps": 197,
+          "assessable_crossing_bouts": 109,
+          "crossing_bouts": 49
+        },
+        "former_left": {
+          "birds": 17,
+          "bird_quarters": 41,
+          "bouts": 167,
+          "steps": 172,
+          "assessable_crossing_bouts": 165,
+          "crossing_bouts": 62
+        },
+        "former_rail": {
+          "birds": 18,
+          "bird_quarters": 43,
+          "bouts": 208,
+          "steps": 219,
+          "assessable_crossing_bouts": 202,
+          "crossing_bouts": 80
+        },
+        "former_right": {
+          "birds": 20,
+          "bird_quarters": 46,
+          "bouts": 205,
+          "steps": 217,
+          "assessable_crossing_bouts": 197,
+          "crossing_bouts": 97
+        }
+      },
+      "matched": {
+        "alignment": {
+          "active": {
+            "bird_quarters": 20,
+            "birds": 10,
+            "estimate": 0.0006234369539853707,
+            "individual_bootstrap95": [
+              -0.267886308763863,
+              0.23299258302683437
+            ],
+            "positive_birds": 7,
+            "matched_axis_means": {
+              "active_rail": -0.0589764032006118,
+              "active_left": 0.06756957128443833,
+              "active_right": -0.1867692515936326
+            }
+          },
+          "former": {
+            "bird_quarters": 30,
+            "birds": 14,
+            "estimate": 0.14273800123904076,
+            "individual_bootstrap95": [
+              -0.011621127763246386,
+              0.282653508534757
+            ],
+            "positive_birds": 11,
+            "matched_axis_means": {
+              "former_rail": 0.07077454691585042,
+              "former_left": -0.02429244753533972,
+              "former_right": -0.11963446111104092
+            }
+          },
+          "active_minus_former": {
+            "bird_quarters": 10,
+            "birds": 7,
+            "estimate": 0.13708480753720156,
+            "individual_bootstrap95": [
+              -0.2150624167662166,
+              0.4775661012153333
+            ],
+            "positive_birds": 5
+          }
+        },
+        "crossing": {
+          "active": {
+            "bird_quarters": 20,
+            "birds": 10,
+            "estimate": 0.017680353844827537,
+            "individual_bootstrap95": [
+              -0.13085375733303362,
+              0.1774733935941172
+            ],
+            "positive_birds": 5,
+            "matched_axis_means": {
+              "active_rail": 0.4133836366731104,
+              "active_left": 0.29836363636363633,
+              "active_right": 0.49304292929292926
+            }
+          },
+          "former": {
+            "bird_quarters": 30,
+            "birds": 14,
+            "estimate": -0.11193647126682842,
+            "individual_bootstrap95": [
+              -0.3003118726511584,
+              0.07217474935778495
+            ],
+            "positive_birds": 5,
+            "matched_axis_means": {
+              "former_rail": 0.3376131408274265,
+              "former_left": 0.3534488923774638,
+              "former_right": 0.545650331811046
+            }
+          },
+          "active_minus_former": {
+            "bird_quarters": 10,
+            "birds": 7,
+            "estimate": -0.14641590552304837,
+            "individual_bootstrap95": [
+              -0.49460936385043525,
+              0.22309143237714663
+            ],
+            "positive_birds": 2
+          }
+        }
+      }
+    },
+    "LBBG_ZEEBRUGGE": {
+      "support": {
+        "active_left": {
+          "birds": 3,
+          "bird_quarters": 4,
+          "bouts": 13,
+          "steps": 15,
+          "assessable_crossing_bouts": 13,
+          "crossing_bouts": 6
+        },
+        "active_rail": {
+          "birds": 2,
+          "bird_quarters": 3,
+          "bouts": 7,
+          "steps": 7,
+          "assessable_crossing_bouts": 7,
+          "crossing_bouts": 3
+        },
+        "active_right": {
+          "birds": 3,
+          "bird_quarters": 5,
+          "bouts": 5,
+          "steps": 5,
+          "assessable_crossing_bouts": 5,
+          "crossing_bouts": 2
+        },
+        "former_left": {
+          "birds": 2,
+          "bird_quarters": 3,
+          "bouts": 5,
+          "steps": 6,
+          "assessable_crossing_bouts": 5,
+          "crossing_bouts": 2
+        },
+        "former_rail": {
+          "birds": 3,
+          "bird_quarters": 3,
+          "bouts": 7,
+          "steps": 7,
+          "assessable_crossing_bouts": 7,
+          "crossing_bouts": 3
+        },
+        "former_right": {
+          "birds": 2,
+          "bird_quarters": 4,
+          "bouts": 24,
+          "steps": 26,
+          "assessable_crossing_bouts": 23,
+          "crossing_bouts": 9
+        }
+      },
+      "matched": {
+        "alignment": {
+          "active": {
+            "bird_quarters": 2,
+            "birds": 1,
+            "estimate": 0.5757276534736482,
+            "individual_bootstrap95": null,
+            "positive_birds": 1,
+            "matched_axis_means": {
+              "active_rail": 0.2608015210959629,
+              "active_left": 0.14552502373838794,
+              "active_right": -0.7753772884937585
+            }
+          },
+          "former": {
+            "bird_quarters": 2,
+            "birds": 2,
+            "estimate": -0.5253334123652496,
+            "individual_bootstrap95": null,
+            "positive_birds": 0,
+            "matched_axis_means": {
+              "former_rail": -0.42986697443824334,
+              "former_left": 0.15225879005149673,
+              "former_right": 0.03867408580251552
+            }
+          },
+          "active_minus_former": {
+            "bird_quarters": 1,
+            "birds": 1,
+            "estimate": 0.6941640351160223,
+            "individual_bootstrap95": null,
+            "positive_birds": 1
+          }
+        },
+        "crossing": {
+          "active": {
+            "bird_quarters": 2,
+            "birds": 1,
+            "estimate": 0.05833333333333329,
+            "individual_bootstrap95": null,
+            "positive_birds": 1,
+            "matched_axis_means": {
+              "active_rail": 0.3,
+              "active_left": 0.48333333333333334,
+              "active_right": 0.0
+            }
+          },
+          "former": {
+            "bird_quarters": 2,
+            "birds": 2,
+            "estimate": 0.05303030303030305,
+            "individual_bootstrap95": null,
+            "positive_birds": 2,
+            "matched_axis_means": {
+              "former_rail": 0.375,
+              "former_left": 0.25,
+              "former_right": 0.3939393939393939
+            }
+          },
+          "active_minus_former": {
+            "bird_quarters": 1,
+            "birds": 1,
+            "estimate": 0.43333333333333324,
+            "individual_bootstrap95": null,
+            "positive_birds": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "source": "https://apcz.umk.pl/EQ/article/download/v10090-012-0003-5/2369/8684",
+  "sha256": "5ab41f5f42f5c554f61b5bd7cab9254abd816810f3bf6676c1379f80ff8e3f56",
+  "survey_years": [
+    2007,
+    2008
+  ],
+  "plot_area_m2": 120,
+  "age_by_table_year": {
+    "active": {
+      "sites": 11,
+      "mature": 0
+    },
+    "over10": {
+      "sites": 14,
+      "mature": 9
+    },
+    "under10": {
+      "sites": 16,
+      "mature": 4
+    }
+  },
+  "author_classes": {
+    "active": {
+      "sites": 11,
+      "mature": 0
+    },
+    "over10": {
+      "sites": 16,
+      "mature": 11
+    },
+    "under10": {
+      "sites": 14,
+      "mature": 2
+    }
+  },
+  "within_surroundings": {
+    "active/gr": {
+      "sites": 2,
+      "mature": 0
+    },
+    "active/pf": {
+      "sites": 1,
+      "mature": 0
+    },
+    "active/ru": {
+      "sites": 8,
+      "mature": 0
+    },
+    "over10/df": {
+      "sites": 2,
+      "mature": 2
+    },
+    "over10/gr": {
+      "sites": 4,
+      "mature": 0
+    },
+    "over10/gr,ru": {
+      "sites": 2,
+      "mature": 2
+    },
+    "over10/pf": {
+      "sites": 3,
+      "mature": 3
+    },
+    "over10/ru": {
+      "sites": 3,
+      "mature": 2
+    },
+    "under10/df": {
+      "sites": 4,
+      "mature": 2
+    },
+    "under10/gr": {
+      "sites": 5,
+      "mature": 1
+    },
+    "under10/gr,pf": {
+      "sites": 1,
+      "mature": 0
+    },
+    "under10/pf": {
+      "sites": 3,
+      "mature": 1
+    },
+    "under10/ru": {
+      "sites": 3,
+      "mature": 0
+    }
+  },
+  "discrepant_sites": [
+    "A3",
+    "C4"
+  ],
+  "sites": [
+    {
+      "site": "A1",
+      "closure_year": 1995,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "df"
+      ],
+      "mature": true
+    },
+    {
+      "site": "A2",
+      "closure_year": 1993,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "df"
+      ],
+      "mature": true
+    },
+    {
+      "site": "A3",
+      "closure_year": 1999,
+      "age_by_year": "under10",
+      "author_class": "over10",
+      "surroundings": [
+        "df"
+      ],
+      "mature": true
+    },
+    {
+      "site": "B1",
+      "closure_year": 1993,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "pf"
+      ],
+      "mature": true
+    },
+    {
+      "site": "B2",
+      "closure_year": 1990,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "pf"
+      ],
+      "mature": true
+    },
+    {
+      "site": "B3",
+      "closure_year": 1994,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "pf"
+      ],
+      "mature": true
+    },
+    {
+      "site": "C1",
+      "closure_year": 1995,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "C2",
+      "closure_year": 1993,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "C3",
+      "closure_year": 1993,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "C4",
+      "closure_year": 1999,
+      "age_by_year": "under10",
+      "author_class": "over10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": true
+    },
+    {
+      "site": "C5",
+      "closure_year": 1995,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "D1",
+      "closure_year": 1993,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": true
+    },
+    {
+      "site": "D2",
+      "closure_year": 1994,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "D3",
+      "closure_year": 1985,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": true
+    },
+    {
+      "site": "D4",
+      "closure_year": 1995,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "gr",
+        "ru"
+      ],
+      "mature": true
+    },
+    {
+      "site": "D5",
+      "closure_year": 1982,
+      "age_by_year": "over10",
+      "author_class": "over10",
+      "surroundings": [
+        "gr",
+        "ru"
+      ],
+      "mature": true
+    },
+    {
+      "site": "E1",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "df"
+      ],
+      "mature": true
+    },
+    {
+      "site": "E2",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "df"
+      ],
+      "mature": false
+    },
+    {
+      "site": "E3",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "df"
+      ],
+      "mature": false
+    },
+    {
+      "site": "F1",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "pf"
+      ],
+      "mature": false
+    },
+    {
+      "site": "F2",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "pf"
+      ],
+      "mature": true
+    },
+    {
+      "site": "F3",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "pf"
+      ],
+      "mature": false
+    },
+    {
+      "site": "G1",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "G2",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "G3",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "G4",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "H1",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "H2",
+      "closure_year": 2005,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "H3",
+      "closure_year": 2005,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "H4",
+      "closure_year": 2000,
+      "age_by_year": "under10",
+      "author_class": "under10",
+      "surroundings": [
+        "gr",
+        "pf"
+      ],
+      "mature": false
+    },
+    {
+      "site": "J1",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "J2",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "J3",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "J4",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "J5",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "K1",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "K2",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "K3",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "K4",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "ru"
+      ],
+      "mature": false
+    },
+    {
+      "site": "K5",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "gr"
+      ],
+      "mature": false
+    },
+    {
+      "site": "K6",
+      "closure_year": null,
+      "age_by_year": "active",
+      "author_class": "active",
+      "surroundings": [
+        "pf"
+      ],
+      "mature": false
+    }
+  ]
+}

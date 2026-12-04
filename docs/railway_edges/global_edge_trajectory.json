@@ -1,0 +1,1780 @@
+[
+  {
+    "source": "ES_cont",
+    "edge": [
+      [
+        83,
+        59
+      ],
+      [
+        84,
+        59
+      ]
+    ],
+    "year": 2021,
+    "lag": 1,
+    "sampled": 568,
+    "valid": 566,
+    "valid_km": 560.317557608328,
+    "baseline_contrast": 101,
+    "edge_km": 100.296264217777,
+    "retained": 96,
+    "retained_km": 95.35592033138445,
+    "open_in_forest": 13
+  },
+  {
+    "source": "ES_end",
+    "edge": [
+      [
+        85,
+        60
+      ],
+      [
+        86,
+        60
+      ]
+    ],
+    "year": 2021,
+    "lag": 1,
+    "sampled": 114,
+    "valid": 114,
+    "valid_km": 113.45224760276078,
+    "baseline_contrast": 23,
+    "edge_km": 22.88948855143415,
+    "retained": 23,
+    "retained_km": 22.88948855143415,
+    "open_in_forest": 6
+  },
+  {
+    "source": "JP_cont",
+    "edge": [
+      [
+        150,
+        57
+      ],
+      [
+        151,
+        57
+      ]
+    ],
+    "year": 2018,
+    "lag": 1,
+    "sampled": 3,
+    "valid": 3,
+    "valid_km": 2.9639168441220227
+  },
+  {
+    "source": "JP_end",
+    "edge": [
+      [
+        150,
+        57
+      ],
+      [
+        151,
+        57
+      ]
+    ],
+    "year": 2018,
+    "lag": 1,
+    "sampled": 86,
+    "valid": 62,
+    "valid_km": 61.56001853485901,
+    "baseline_contrast": 2,
+    "edge_km": 1.9858070495115827,
+    "retained": 1,
+    "retained_km": 0.9929035247557914,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        28,
+        63
+      ],
+      [
+        28,
+        64
+      ]
+    ],
+    "year": 2021,
+    "lag": 1,
+    "sampled": 1,
+    "valid": 1,
+    "valid_km": 0.3279592354399666,
+    "baseline_contrast": 1,
+    "edge_km": 0.3279592354399666,
+    "retained": 1,
+    "retained_km": 0.3279592354399666
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        38,
+        49
+      ],
+      [
+        39,
+        49
+      ]
+    ],
+    "year": 2014,
+    "lag": 1,
+    "sampled": 6,
+    "valid": 6,
+    "valid_km": 5.034980107717034
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        38,
+        49
+      ],
+      [
+        39,
+        49
+      ]
+    ],
+    "year": 2014,
+    "lag": 5,
+    "sampled": 6,
+    "valid": 6,
+    "valid_km": 5.034980107717034
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        38,
+        49
+      ],
+      [
+        39,
+        49
+      ]
+    ],
+    "year": 2015,
+    "lag": 1,
+    "sampled": 104,
+    "valid": 104,
+    "valid_km": 103.60965776691569,
+    "baseline_contrast": 14,
+    "edge_km": 13.947453930161693,
+    "retained": 12,
+    "retained_km": 11.954960511567165,
+    "converged": 2,
+    "converged_km": 1.9924934185945276,
+    "open_in_forest": 1,
+    "closed_to_forest": 1
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        38,
+        49
+      ],
+      [
+        39,
+        49
+      ]
+    ],
+    "year": 2015,
+    "lag": 5,
+    "sampled": 104,
+    "valid": 104,
+    "valid_km": 103.60965776691569,
+    "baseline_contrast": 14,
+    "edge_km": 13.947453930161693,
+    "converged": 1,
+    "converged_km": 0.9962467092972638,
+    "retained": 10,
+    "retained_km": 9.962467092972638,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        39,
+        58
+      ],
+      [
+        40,
+        58
+      ]
+    ],
+    "year": 2011,
+    "lag": 1,
+    "sampled": 37,
+    "valid": 35,
+    "valid_km": 34.96880500033487,
+    "baseline_contrast": 6,
+    "edge_km": 5.994652285771688,
+    "retained": 5,
+    "retained_km": 4.995543571476407
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        39,
+        58
+      ],
+      [
+        40,
+        58
+      ]
+    ],
+    "year": 2011,
+    "lag": 5,
+    "sampled": 37,
+    "valid": 35,
+    "valid_km": 34.96880500033487,
+    "baseline_contrast": 6,
+    "edge_km": 5.994652285771688,
+    "retained": 6,
+    "retained_km": 5.994652285771688
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        40,
+        63
+      ],
+      [
+        40,
+        64
+      ]
+    ],
+    "year": 2014,
+    "lag": 1,
+    "sampled": 108,
+    "valid": 106,
+    "valid_km": 105.73354355585664,
+    "baseline_contrast": 24,
+    "edge_km": 23.93967023906191,
+    "retained": 23,
+    "retained_km": 22.942183979101,
+    "open_in_forest": 4
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        40,
+        63
+      ],
+      [
+        40,
+        64
+      ]
+    ],
+    "year": 2014,
+    "lag": 5,
+    "sampled": 108,
+    "valid": 106,
+    "valid_km": 105.73354355585664,
+    "baseline_contrast": 24,
+    "edge_km": 23.93967023906191,
+    "retained": 22,
+    "retained_km": 21.944697719140088,
+    "open_in_forest": 4
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        42,
+        46
+      ],
+      [
+        43,
+        46
+      ]
+    ],
+    "year": 2011,
+    "lag": 1,
+    "sampled": 82,
+    "valid": 82,
+    "valid_km": 81.73323040039945,
+    "baseline_contrast": 11,
+    "edge_km": 10.964213834199926,
+    "retained": 11,
+    "retained_km": 10.964213834199926,
+    "open_in_forest": 4
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        42,
+        46
+      ],
+      [
+        43,
+        46
+      ]
+    ],
+    "year": 2011,
+    "lag": 5,
+    "sampled": 82,
+    "valid": 82,
+    "valid_km": 81.73323040039945,
+    "baseline_contrast": 11,
+    "edge_km": 10.964213834199926,
+    "retained": 6,
+    "retained_km": 5.9804802731999605,
+    "open_in_forest": 4
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        57,
+        17
+      ],
+      [
+        58,
+        17
+      ]
+    ],
+    "year": 2016,
+    "lag": 1,
+    "sampled": 67,
+    "valid": 67,
+    "valid_km": 66.72775316172327,
+    "baseline_contrast": 17,
+    "edge_km": 16.930922444019316,
+    "retained": 17,
+    "retained_km": 16.930922444019316
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        57,
+        17
+      ],
+      [
+        58,
+        17
+      ]
+    ],
+    "year": 2016,
+    "lag": 5,
+    "sampled": 67,
+    "valid": 67,
+    "valid_km": 66.72775316172327,
+    "baseline_contrast": 17,
+    "edge_km": 16.930922444019316,
+    "retained": 17,
+    "retained_km": 16.930922444019316
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        58,
+        16
+      ],
+      [
+        59,
+        16
+      ]
+    ],
+    "year": 2017,
+    "lag": 1,
+    "sampled": 8,
+    "valid": 8,
+    "valid_km": 6.557043774942691
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        58,
+        16
+      ],
+      [
+        59,
+        16
+      ]
+    ],
+    "year": 2017,
+    "lag": 5,
+    "sampled": 8,
+    "valid": 8,
+    "valid_km": 6.557043774942691
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        85,
+        61
+      ],
+      [
+        86,
+        61
+      ]
+    ],
+    "year": 2015,
+    "lag": 1,
+    "sampled": 15,
+    "valid": 15,
+    "valid_km": 14.372841446508932,
+    "baseline_contrast": 1,
+    "edge_km": 0.958189429767262,
+    "retained": 1,
+    "retained_km": 0.958189429767262
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        85,
+        61
+      ],
+      [
+        86,
+        61
+      ]
+    ],
+    "year": 2015,
+    "lag": 5,
+    "sampled": 15,
+    "valid": 15,
+    "valid_km": 14.372841446508932,
+    "baseline_contrast": 1,
+    "edge_km": 0.958189429767262,
+    "retained": 1,
+    "retained_km": 0.958189429767262
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        88,
+        63
+      ],
+      [
+        89,
+        63
+      ]
+    ],
+    "year": 2018,
+    "lag": 1,
+    "sampled": 5,
+    "valid": 5,
+    "valid_km": 4.742318503953438
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        88,
+        65
+      ],
+      [
+        89,
+        65
+      ]
+    ],
+    "year": 2017,
+    "lag": 1,
+    "sampled": 12,
+    "valid": 6,
+    "valid_km": 5.822271272968566,
+    "baseline_contrast": 2,
+    "edge_km": 1.9407570909895222,
+    "retained": 1,
+    "retained_km": 0.9703785454947611
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        88,
+        65
+      ],
+      [
+        89,
+        65
+      ]
+    ],
+    "year": 2017,
+    "lag": 5,
+    "sampled": 12,
+    "valid": 6,
+    "valid_km": 5.822271272968566,
+    "baseline_contrast": 2,
+    "edge_km": 1.9407570909895222,
+    "retained": 1,
+    "retained_km": 0.9703785454947611
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        89,
+        65
+      ],
+      [
+        90,
+        65
+      ]
+    ],
+    "year": 2010,
+    "lag": 1,
+    "sampled": 13,
+    "valid": 13,
+    "valid_km": 12.320701893388808
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        89,
+        65
+      ],
+      [
+        90,
+        65
+      ]
+    ],
+    "year": 2010,
+    "lag": 5,
+    "sampled": 13,
+    "valid": 13,
+    "valid_km": 12.320701893388808
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        90,
+        63
+      ],
+      [
+        91,
+        63
+      ]
+    ],
+    "year": 2012,
+    "lag": 1,
+    "sampled": 34,
+    "valid": 34,
+    "valid_km": 33.94852841172775,
+    "baseline_contrast": 1,
+    "edge_km": 0.9984861297566977,
+    "retained": 1,
+    "retained_km": 0.9984861297566977
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        90,
+        63
+      ],
+      [
+        91,
+        63
+      ]
+    ],
+    "year": 2012,
+    "lag": 5,
+    "sampled": 34,
+    "valid": 34,
+    "valid_km": 33.94852841172775,
+    "baseline_contrast": 1,
+    "edge_km": 0.9984861297566977,
+    "retained": 1,
+    "retained_km": 0.9984861297566977
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        91,
+        64
+      ],
+      [
+        91,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 1,
+    "sampled": 24,
+    "valid": 24,
+    "valid_km": 23.381656339771187
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        91,
+        64
+      ],
+      [
+        91,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 5,
+    "sampled": 24,
+    "valid": 24,
+    "valid_km": 23.381656339771187
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        92,
+        65
+      ],
+      [
+        92,
+        66
+      ]
+    ],
+    "year": 2017,
+    "lag": 1,
+    "sampled": 16,
+    "valid": 16,
+    "valid_km": 15.90898193561321,
+    "baseline_contrast": 2,
+    "edge_km": 1.9886227419516507,
+    "retained": 2,
+    "retained_km": 1.9886227419516507
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        92,
+        65
+      ],
+      [
+        92,
+        66
+      ]
+    ],
+    "year": 2017,
+    "lag": 5,
+    "sampled": 16,
+    "valid": 16,
+    "valid_km": 15.90898193561321,
+    "baseline_contrast": 2,
+    "edge_km": 1.9886227419516507,
+    "retained": 2,
+    "retained_km": 1.9886227419516507
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        92,
+        66
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2013,
+    "lag": 1,
+    "sampled": 27,
+    "valid": 27,
+    "valid_km": 26.450873693208163,
+    "baseline_contrast": 1,
+    "edge_km": 0.9796619886373393,
+    "retained": 1,
+    "retained_km": 0.9796619886373393
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        92,
+        66
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2013,
+    "lag": 5,
+    "sampled": 27,
+    "valid": 27,
+    "valid_km": 26.450873693208163,
+    "baseline_contrast": 1,
+    "edge_km": 0.9796619886373393,
+    "retained": 1,
+    "retained_km": 0.9796619886373393
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        93,
+        63
+      ],
+      [
+        94,
+        63
+      ]
+    ],
+    "year": 2017,
+    "lag": 1,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 0.5576410966599312
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        93,
+        63
+      ],
+      [
+        94,
+        63
+      ]
+    ],
+    "year": 2017,
+    "lag": 5,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 0.5576410966599312
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2011,
+    "lag": 1,
+    "sampled": 8,
+    "valid": 8,
+    "valid_km": 7.758763439325334
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2011,
+    "lag": 5,
+    "sampled": 8,
+    "valid": 8,
+    "valid_km": 7.758763439325334
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        94,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 1,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 3.6377892532775475
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        94,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 5,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 3.6377892532775475
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        94,
+        63
+      ],
+      [
+        94,
+        64
+      ]
+    ],
+    "year": 2010,
+    "lag": 1,
+    "sampled": 1,
+    "valid": 1,
+    "valid_km": 0.35673810499504127
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        94,
+        63
+      ],
+      [
+        94,
+        64
+      ]
+    ],
+    "year": 2010,
+    "lag": 5,
+    "sampled": 1,
+    "valid": 1,
+    "valid_km": 0.35673810499504127
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        94,
+        64
+      ],
+      [
+        95,
+        64
+      ]
+    ],
+    "year": 2015,
+    "lag": 1,
+    "sampled": 22,
+    "valid": 22,
+    "valid_km": 21.343123868292373,
+    "baseline_contrast": 2,
+    "edge_km": 1.9402839880265805,
+    "retained": 2,
+    "retained_km": 1.9402839880265805
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        94,
+        64
+      ],
+      [
+        95,
+        64
+      ]
+    ],
+    "year": 2015,
+    "lag": 5,
+    "sampled": 22,
+    "valid": 22,
+    "valid_km": 21.343123868292373,
+    "baseline_contrast": 2,
+    "edge_km": 1.9402839880265805,
+    "retained": 2,
+    "retained_km": 1.9402839880265805
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        94,
+        65
+      ],
+      [
+        95,
+        65
+      ]
+    ],
+    "year": 2014,
+    "lag": 1,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 3.2195283565322743
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        94,
+        65
+      ],
+      [
+        95,
+        65
+      ]
+    ],
+    "year": 2014,
+    "lag": 5,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 3.2195283565322743
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        95,
+        65
+      ],
+      [
+        96,
+        65
+      ]
+    ],
+    "year": 2015,
+    "lag": 1,
+    "sampled": 10,
+    "valid": 10,
+    "valid_km": 9.315327549385584,
+    "baseline_contrast": 1,
+    "edge_km": 0.9315327549385581,
+    "retained": 1,
+    "retained_km": 0.9315327549385581
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        95,
+        65
+      ],
+      [
+        96,
+        65
+      ]
+    ],
+    "year": 2015,
+    "lag": 5,
+    "sampled": 10,
+    "valid": 10,
+    "valid_km": 9.315327549385584,
+    "baseline_contrast": 1,
+    "edge_km": 0.9315327549385581,
+    "retained": 1,
+    "retained_km": 0.9315327549385581
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        102,
+        68
+      ],
+      [
+        103,
+        68
+      ]
+    ],
+    "year": 2011,
+    "lag": 1,
+    "sampled": 53,
+    "valid": 53,
+    "valid_km": 52.0867844899302,
+    "baseline_contrast": 3,
+    "edge_km": 2.948308556033787,
+    "retained": 3,
+    "retained_km": 2.948308556033787,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        102,
+        68
+      ],
+      [
+        103,
+        68
+      ]
+    ],
+    "year": 2011,
+    "lag": 5,
+    "sampled": 53,
+    "valid": 53,
+    "valid_km": 52.0867844899302,
+    "baseline_contrast": 3,
+    "edge_km": 2.948308556033787,
+    "retained": 3,
+    "retained_km": 2.948308556033787,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        104,
+        66
+      ],
+      [
+        105,
+        66
+      ]
+    ],
+    "year": 2015,
+    "lag": 1,
+    "sampled": 11,
+    "valid": 11,
+    "valid_km": 10.767574899100891
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        104,
+        66
+      ],
+      [
+        105,
+        66
+      ]
+    ],
+    "year": 2015,
+    "lag": 5,
+    "sampled": 11,
+    "valid": 11,
+    "valid_km": 10.767574899100891
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        108,
+        60
+      ],
+      [
+        108,
+        61
+      ]
+    ],
+    "year": 2012,
+    "lag": 1,
+    "sampled": 68,
+    "valid": 68,
+    "valid_km": 67.41762259763416,
+    "baseline_contrast": 18,
+    "edge_km": 17.84584127584435,
+    "retained": 18,
+    "retained_km": 17.84584127584435,
+    "open_in_forest": 10
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        108,
+        60
+      ],
+      [
+        108,
+        61
+      ]
+    ],
+    "year": 2012,
+    "lag": 5,
+    "sampled": 68,
+    "valid": 68,
+    "valid_km": 67.41762259763416,
+    "baseline_contrast": 18,
+    "edge_km": 17.84584127584435,
+    "retained": 16,
+    "retained_km": 15.862970022972753,
+    "open_in_forest": 10
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        135,
+        40
+      ],
+      [
+        135,
+        41
+      ]
+    ],
+    "year": 2014,
+    "lag": 1,
+    "sampled": 41,
+    "valid": 41,
+    "valid_km": 40.849038538991614,
+    "baseline_contrast": 10,
+    "edge_km": 9.96318013146137,
+    "retained": 9,
+    "retained_km": 8.966862118315232,
+    "converged": 1,
+    "converged_km": 0.9963180131461367
+  },
+  {
+    "source": "OHM",
+    "edge": [
+      [
+        135,
+        40
+      ],
+      [
+        135,
+        41
+      ]
+    ],
+    "year": 2014,
+    "lag": 5,
+    "sampled": 41,
+    "valid": 41,
+    "valid_km": 40.849038538991614,
+    "baseline_contrast": 10,
+    "edge_km": 9.96318013146137,
+    "retained": 9,
+    "retained_km": 8.966862118315232,
+    "converged": 1,
+    "converged_km": 0.9963180131461367
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        40,
+        63
+      ],
+      [
+        40,
+        64
+      ]
+    ],
+    "year": 2014,
+    "lag": 1,
+    "sampled": 166,
+    "valid": 153,
+    "valid_km": 152.98143023364202,
+    "baseline_contrast": 32,
+    "edge_km": 31.99611612729766,
+    "retained": 30,
+    "retained_km": 29.996358869341556,
+    "open_in_forest": 3
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        40,
+        63
+      ],
+      [
+        40,
+        64
+      ]
+    ],
+    "year": 2014,
+    "lag": 5,
+    "sampled": 166,
+    "valid": 153,
+    "valid_km": 152.98143023364202,
+    "baseline_contrast": 32,
+    "edge_km": 31.99611612729766,
+    "retained": 27,
+    "retained_km": 26.996722982407398,
+    "open_in_forest": 3,
+    "converged": 2,
+    "converged_km": 1.999757257956103
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        88,
+        65
+      ],
+      [
+        89,
+        65
+      ]
+    ],
+    "year": 2017,
+    "lag": 1,
+    "sampled": 9,
+    "valid": 3,
+    "valid_km": 2.9028525605566258
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        88,
+        65
+      ],
+      [
+        89,
+        65
+      ]
+    ],
+    "year": 2017,
+    "lag": 5,
+    "sampled": 9,
+    "valid": 3,
+    "valid_km": 2.9028525605566258
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        89,
+        65
+      ],
+      [
+        90,
+        65
+      ]
+    ],
+    "year": 2010,
+    "lag": 1,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 3.7721832508650786
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        89,
+        65
+      ],
+      [
+        90,
+        65
+      ]
+    ],
+    "year": 2010,
+    "lag": 5,
+    "sampled": 4,
+    "valid": 4,
+    "valid_km": 3.7721832508650786
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        90,
+        63
+      ],
+      [
+        91,
+        63
+      ]
+    ],
+    "year": 2012,
+    "lag": 1,
+    "sampled": 5,
+    "valid": 5,
+    "valid_km": 4.81897520064723,
+    "baseline_contrast": 3,
+    "edge_km": 2.8913851203883385,
+    "retained": 3,
+    "retained_km": 2.8913851203883385
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        90,
+        63
+      ],
+      [
+        91,
+        63
+      ]
+    ],
+    "year": 2012,
+    "lag": 5,
+    "sampled": 5,
+    "valid": 5,
+    "valid_km": 4.81897520064723,
+    "baseline_contrast": 3,
+    "edge_km": 2.8913851203883385,
+    "retained": 3,
+    "retained_km": 2.8913851203883385
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        91,
+        64
+      ],
+      [
+        91,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 1,
+    "sampled": 42,
+    "valid": 42,
+    "valid_km": 41.41855918118012,
+    "baseline_contrast": 2,
+    "edge_km": 1.9723123419609594,
+    "retained": 2,
+    "retained_km": 1.9723123419609594
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        91,
+        64
+      ],
+      [
+        91,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 5,
+    "sampled": 42,
+    "valid": 42,
+    "valid_km": 41.41855918118012,
+    "baseline_contrast": 2,
+    "edge_km": 1.9723123419609594,
+    "retained": 2,
+    "retained_km": 1.9723123419609594
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        92,
+        66
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2013,
+    "lag": 1,
+    "sampled": 70,
+    "valid": 69,
+    "valid_km": 68.26593292470474,
+    "baseline_contrast": 7,
+    "edge_km": 6.9255294271439505,
+    "retained": 7,
+    "retained_km": 6.9255294271439505,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        92,
+        66
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2013,
+    "lag": 5,
+    "sampled": 70,
+    "valid": 69,
+    "valid_km": 68.26593292470474,
+    "baseline_contrast": 7,
+    "edge_km": 6.9255294271439505,
+    "retained": 7,
+    "retained_km": 6.9255294271439505,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        93,
+        63
+      ],
+      [
+        94,
+        63
+      ]
+    ],
+    "year": 2017,
+    "lag": 1,
+    "sampled": 22,
+    "valid": 22,
+    "valid_km": 21.830146328107237,
+    "baseline_contrast": 2,
+    "edge_km": 1.9845587571006584,
+    "retained": 2,
+    "retained_km": 1.9845587571006584
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        93,
+        63
+      ],
+      [
+        94,
+        63
+      ]
+    ],
+    "year": 2017,
+    "lag": 5,
+    "sampled": 22,
+    "valid": 22,
+    "valid_km": 21.830146328107237,
+    "baseline_contrast": 2,
+    "edge_km": 1.9845587571006584,
+    "retained": 2,
+    "retained_km": 1.9845587571006584
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2011,
+    "lag": 1,
+    "sampled": 5,
+    "valid": 5,
+    "valid_km": 4.69350206126501
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        93,
+        66
+      ]
+    ],
+    "year": 2011,
+    "lag": 5,
+    "sampled": 5,
+    "valid": 5,
+    "valid_km": 4.69350206126501
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        94,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 1,
+    "sampled": 61,
+    "valid": 59,
+    "valid_km": 58.450417966511296,
+    "baseline_contrast": 14,
+    "edge_km": 13.869590703917956,
+    "retained": 14,
+    "retained_km": 13.869590703917956
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        93,
+        65
+      ],
+      [
+        94,
+        65
+      ]
+    ],
+    "year": 2016,
+    "lag": 5,
+    "sampled": 61,
+    "valid": 59,
+    "valid_km": 58.450417966511296,
+    "baseline_contrast": 14,
+    "edge_km": 13.869590703917956,
+    "retained": 12,
+    "retained_km": 11.888220603358247,
+    "converged": 1,
+    "converged_km": 0.9906850502798537
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        94,
+        63
+      ],
+      [
+        94,
+        64
+      ]
+    ],
+    "year": 2010,
+    "lag": 1,
+    "sampled": 2,
+    "valid": 2,
+    "valid_km": 1.6398252073444752,
+    "baseline_contrast": 1,
+    "edge_km": 0.8199126036722376,
+    "retained": 1,
+    "retained_km": 0.8199126036722376,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        94,
+        63
+      ],
+      [
+        94,
+        64
+      ]
+    ],
+    "year": 2010,
+    "lag": 5,
+    "sampled": 2,
+    "valid": 2,
+    "valid_km": 1.6398252073444752,
+    "baseline_contrast": 1,
+    "edge_km": 0.8199126036722376,
+    "retained": 1,
+    "retained_km": 0.8199126036722376,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        94,
+        64
+      ],
+      [
+        95,
+        64
+      ]
+    ],
+    "year": 2015,
+    "lag": 1,
+    "sampled": 9,
+    "valid": 9,
+    "valid_km": 8.713609047582326,
+    "baseline_contrast": 1,
+    "edge_km": 0.9681787830647028,
+    "retained": 1,
+    "retained_km": 0.9681787830647028
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        94,
+        64
+      ],
+      [
+        95,
+        64
+      ]
+    ],
+    "year": 2015,
+    "lag": 5,
+    "sampled": 9,
+    "valid": 9,
+    "valid_km": 8.713609047582326,
+    "baseline_contrast": 1,
+    "edge_km": 0.9681787830647028,
+    "retained": 1,
+    "retained_km": 0.9681787830647028
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        94,
+        65
+      ],
+      [
+        95,
+        65
+      ]
+    ],
+    "year": 2014,
+    "lag": 1,
+    "sampled": 48,
+    "valid": 48,
+    "valid_km": 47.83649945704472,
+    "baseline_contrast": 11,
+    "edge_km": 10.96253112557274,
+    "converged": 1,
+    "converged_km": 0.996593738688431,
+    "retained": 10,
+    "retained_km": 9.96593738688431,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        94,
+        65
+      ],
+      [
+        95,
+        65
+      ]
+    ],
+    "year": 2014,
+    "lag": 5,
+    "sampled": 48,
+    "valid": 48,
+    "valid_km": 47.83649945704472,
+    "baseline_contrast": 11,
+    "edge_km": 10.96253112557274,
+    "converged": 1,
+    "converged_km": 0.996593738688431,
+    "retained": 6,
+    "retained_km": 5.979562432130586,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        95,
+        65
+      ],
+      [
+        96,
+        65
+      ]
+    ],
+    "year": 2015,
+    "lag": 1,
+    "sampled": 13,
+    "valid": 13,
+    "valid_km": 12.744460584434188,
+    "baseline_contrast": 3,
+    "edge_km": 2.9410293656386584,
+    "retained": 3,
+    "retained_km": 2.9410293656386584,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        95,
+        65
+      ],
+      [
+        96,
+        65
+      ]
+    ],
+    "year": 2015,
+    "lag": 5,
+    "sampled": 13,
+    "valid": 13,
+    "valid_km": 12.744460584434188,
+    "baseline_contrast": 3,
+    "edge_km": 2.9410293656386584,
+    "retained": 2,
+    "retained_km": 1.9606862437591057,
+    "open_in_forest": 1
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        102,
+        68
+      ],
+      [
+        103,
+        68
+      ]
+    ],
+    "year": 2011,
+    "lag": 1,
+    "sampled": 187,
+    "valid": 186,
+    "valid_km": 185.68051844178981,
+    "baseline_contrast": 15,
+    "edge_km": 14.974235358208839,
+    "retained": 14,
+    "retained_km": 13.975953000994917,
+    "open_in_forest": 2
+  },
+  {
+    "source": "OHM_cont",
+    "edge": [
+      [
+        102,
+        68
+      ],
+      [
+        103,
+        68
+      ]
+    ],
+    "year": 2011,
+    "lag": 5,
+    "sampled": 187,
+    "valid": 186,
+    "valid_km": 185.68051844178981,
+    "baseline_contrast": 15,
+    "edge_km": 14.974235358208839,
+    "retained": 14,
+    "retained_km": 13.975953000994917,
+    "open_in_forest": 2
+  }
+]

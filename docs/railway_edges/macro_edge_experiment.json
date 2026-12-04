@@ -1,0 +1,1191 @@
+{
+  "0.5": {
+    "pairs": 8,
+    "blocks": 6,
+    "continents": {
+      "North America": 5,
+      "Europe": 1,
+      "Africa": 2
+    },
+    "rows": [
+      {
+        "pair": [
+          [
+            43,
+            62
+          ],
+          [
+            44,
+            62
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -9,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.6170731707317073,
+        "avoid": 0.6875
+      },
+      {
+        "pair": [
+          [
+            44,
+            62
+          ],
+          [
+            45,
+            62
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -9,
+          5
+        ],
+        "active": 0.0,
+        "inactive": 0.0,
+        "prefer": 0.5887445887445888,
+        "avoid": 0.6696428571428572
+      },
+      {
+        "pair": [
+          [
+            48,
+            58
+          ],
+          [
+            49,
+            58
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -8,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.7424165824064712,
+        "avoid": 0.6190476190476191
+      },
+      {
+        "pair": [
+          [
+            48,
+            62
+          ],
+          [
+            49,
+            62
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -8,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.6990566037735848,
+        "avoid": 0.75
+      },
+      {
+        "pair": [
+          [
+            49,
+            58
+          ],
+          [
+            49,
+            59
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -8,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.681159420289855,
+        "avoid": 0.75
+      },
+      {
+        "pair": [
+          [
+            89,
+            62
+          ],
+          [
+            90,
+            62
+          ]
+        ],
+        "continent": "Europe",
+        "block": [
+          0,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.7524410774410775,
+        "avoid": 0.6696428571428572
+      },
+      {
+        "pair": [
+          [
+            100,
+            22
+          ],
+          [
+            101,
+            22
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -3
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.19323308270676692,
+        "avoid": 0.20845410628019323
+      },
+      {
+        "pair": [
+          [
+            102,
+            22
+          ],
+          [
+            102,
+            23
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          3,
+          -3
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.37606837606837606,
+        "avoid": 0.24308300395256918
+      }
+    ]
+  },
+  "0.25": {
+    "pairs": 33,
+    "blocks": 13,
+    "continents": {
+      "North America": 19,
+      "Europe": 4,
+      "Africa": 9,
+      "Oceania": 1
+    },
+    "rows": [
+      {
+        "pair": [
+          [
+            27,
+            61
+          ],
+          [
+            28,
+            61
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.6386100386100386,
+        "avoid": 0.42307692307692313
+      },
+      {
+        "pair": [
+          [
+            28,
+            58
+          ],
+          [
+            29,
+            58
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.4983974358974359,
+        "avoid": 0.21875
+      },
+      {
+        "pair": [
+          [
+            28,
+            58
+          ],
+          [
+            28,
+            59
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.7075862068965517,
+        "avoid": 0.5
+      },
+      {
+        "pair": [
+          [
+            28,
+            59
+          ],
+          [
+            29,
+            59
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.5634920634920635,
+        "avoid": 0.475
+      },
+      {
+        "pair": [
+          [
+            28,
+            59
+          ],
+          [
+            28,
+            60
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.5857142857142856,
+        "avoid": 0.4411764705882353
+      },
+      {
+        "pair": [
+          [
+            28,
+            60
+          ],
+          [
+            29,
+            60
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.400853889943074,
+        "avoid": 0.5085470085470085
+      },
+      {
+        "pair": [
+          [
+            28,
+            60
+          ],
+          [
+            28,
+            61
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.6810661764705883,
+        "avoid": 0.465034965034965
+      },
+      {
+        "pair": [
+          [
+            28,
+            62
+          ],
+          [
+            28,
+            63
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.7170542635658914,
+        "avoid": 0.5454545454545454
+      },
+      {
+        "pair": [
+          [
+            28,
+            63
+          ],
+          [
+            28,
+            64
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.7099907493061979,
+        "avoid": 0.4810606060606061
+      },
+      {
+        "pair": [
+          [
+            28,
+            64
+          ],
+          [
+            29,
+            64
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.7700845665961945,
+        "avoid": 0.7083333333333333
+      },
+      {
+        "pair": [
+          [
+            29,
+            58
+          ],
+          [
+            29,
+            59
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.5125,
+        "avoid": 0.4182692307692308
+      },
+      {
+        "pair": [
+          [
+            29,
+            59
+          ],
+          [
+            29,
+            60
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.3861111111111111,
+        "avoid": 0.3708791208791209
+      },
+      {
+        "pair": [
+          [
+            29,
+            64
+          ],
+          [
+            30,
+            64
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -12,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.7837209302325582,
+        "avoid": 0.4722222222222222
+      },
+      {
+        "pair": [
+          [
+            35,
+            60
+          ],
+          [
+            36,
+            60
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -11,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.42103424178895876,
+        "avoid": 0.17857142857142855
+      },
+      {
+        "pair": [
+          [
+            43,
+            62
+          ],
+          [
+            44,
+            62
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -9,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.6170731707317073,
+        "avoid": 0.6875
+      },
+      {
+        "pair": [
+          [
+            44,
+            62
+          ],
+          [
+            45,
+            62
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -9,
+          5
+        ],
+        "active": 0.0,
+        "inactive": 0.0,
+        "prefer": 0.5887445887445888,
+        "avoid": 0.6696428571428572
+      },
+      {
+        "pair": [
+          [
+            48,
+            58
+          ],
+          [
+            49,
+            58
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -8,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.7424165824064712,
+        "avoid": 0.6190476190476191
+      },
+      {
+        "pair": [
+          [
+            48,
+            62
+          ],
+          [
+            49,
+            62
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -8,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.6990566037735848,
+        "avoid": 0.75
+      },
+      {
+        "pair": [
+          [
+            49,
+            58
+          ],
+          [
+            49,
+            59
+          ]
+        ],
+        "continent": "North America",
+        "block": [
+          -8,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.681159420289855,
+        "avoid": 0.75
+      },
+      {
+        "pair": [
+          [
+            84,
+            59
+          ],
+          [
+            85,
+            59
+          ]
+        ],
+        "continent": "Europe",
+        "block": [
+          -1,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.3928944618599791,
+        "avoid": 0.6904761904761905
+      },
+      {
+        "pair": [
+          [
+            85,
+            59
+          ],
+          [
+            86,
+            59
+          ]
+        ],
+        "continent": "Europe",
+        "block": [
+          -1,
+          4
+        ],
+        "active": 0.0,
+        "inactive": 1.0,
+        "prefer": 0.3378787878787879,
+        "avoid": 0.7916666666666667
+      },
+      {
+        "pair": [
+          [
+            85,
+            59
+          ],
+          [
+            85,
+            60
+          ]
+        ],
+        "continent": "Europe",
+        "block": [
+          -1,
+          4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.5725480283114257,
+        "avoid": 0.6428571428571428
+      },
+      {
+        "pair": [
+          [
+            89,
+            62
+          ],
+          [
+            90,
+            62
+          ]
+        ],
+        "continent": "Europe",
+        "block": [
+          0,
+          5
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.7524410774410775,
+        "avoid": 0.6696428571428572
+      },
+      {
+        "pair": [
+          [
+            100,
+            20
+          ],
+          [
+            101,
+            20
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.4810606060606061,
+        "avoid": 0.23076923076923075
+      },
+      {
+        "pair": [
+          [
+            100,
+            20
+          ],
+          [
+            100,
+            21
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.5384615384615384,
+        "avoid": 0.4181313598519889
+      },
+      {
+        "pair": [
+          [
+            100,
+            21
+          ],
+          [
+            101,
+            21
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.28801843317972353,
+        "avoid": 0.4383712399119589
+      },
+      {
+        "pair": [
+          [
+            100,
+            22
+          ],
+          [
+            101,
+            22
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -3
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.19323308270676692,
+        "avoid": 0.20845410628019323
+      },
+      {
+        "pair": [
+          [
+            101,
+            18
+          ],
+          [
+            101,
+            19
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.34180035650623886,
+        "avoid": 0.3073099415204678
+      },
+      {
+        "pair": [
+          [
+            101,
+            19
+          ],
+          [
+            101,
+            20
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.37468671679197996,
+        "avoid": 0.2
+      },
+      {
+        "pair": [
+          [
+            101,
+            20
+          ],
+          [
+            101,
+            21
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          2,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.21666666666666667,
+        "avoid": 0.16936572199730093
+      },
+      {
+        "pair": [
+          [
+            102,
+            20
+          ],
+          [
+            102,
+            21
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          3,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.33551198257080606,
+        "avoid": 0.3503703703703704
+      },
+      {
+        "pair": [
+          [
+            102,
+            22
+          ],
+          [
+            102,
+            23
+          ]
+        ],
+        "continent": "Africa",
+        "block": [
+          3,
+          -3
+        ],
+        "active": 1.0,
+        "inactive": 0.0,
+        "prefer": 0.37606837606837606,
+        "avoid": 0.24308300395256918
+      },
+      {
+        "pair": [
+          [
+            160,
+            19
+          ],
+          [
+            160,
+            20
+          ]
+        ],
+        "continent": "Oceania",
+        "block": [
+          14,
+          -4
+        ],
+        "active": 1.0,
+        "inactive": 1.0,
+        "prefer": 0.8910714285714285,
+        "avoid": 0.7276785714285714
+      }
+    ]
+  },
+  "native_200km": [
+    {
+      "land": 0.8,
+      "coverage": 0.5,
+      "fit": {
+        "n_pairs": 4,
+        "n_blocks": 3,
+        "n_active_cross": 4,
+        "n_inactive_cross": 3,
+        "status": "insufficient support or rank"
+      }
+    },
+    {
+      "land": 0.8,
+      "coverage": 0.25,
+      "fit": {
+        "n_pairs": 26,
+        "n_blocks": 11,
+        "n_active_cross": 25,
+        "n_inactive_cross": 15,
+        "status": "insufficient support or rank"
+      }
+    },
+    {
+      "land": 0.5,
+      "coverage": 0.5,
+      "fit": {
+        "n_pairs": 8,
+        "n_blocks": 6,
+        "n_active_cross": 7,
+        "n_inactive_cross": 6,
+        "status": "insufficient support or rank"
+      }
+    },
+    {
+      "land": 0.5,
+      "coverage": 0.25,
+      "fit": {
+        "n_pairs": 34,
+        "n_blocks": 14,
+        "n_active_cross": 31,
+        "n_inactive_cross": 21,
+        "status": "insufficient support or rank"
+      }
+    }
+  ],
+  "cell_composition": {
+    "n_common_cells": 384,
+    "years": {
+      "2023": {
+        "n_cells": 384,
+        "n_blocks": 58,
+        "n_varying_blocks": {
+          "log_active_normal": 58,
+          "log_inactive_normal": 56,
+          "log_implied_total_land_road_km": 58
+        },
+        "continents": {
+          "North America": 174,
+          "South America": 22,
+          "Europe": 113,
+          "Africa": 12,
+          "Asia": 58,
+          "Oceania": 5
+        },
+        "status": "estimated",
+        "effects": {
+          "active": {
+            "estimate": 0.0040656281198904794,
+            "interval95_approx": [
+              -4.360813416898028e-05,
+              0.00817486437394994
+            ],
+            "n_blocks": 58
+          },
+          "inactive": {
+            "estimate": -0.005433437800713921,
+            "interval95_approx": [
+              -0.0093686907234125,
+              -0.0014981848780153406
+            ],
+            "n_blocks": 58
+          },
+          "road": {
+            "estimate": 0.016449166757035796,
+            "interval95_approx": [
+              0.0006280700614474145,
+              0.03227026345262418
+            ],
+            "n_blocks": 58
+          },
+          "active_minus_inactive": {
+            "estimate": 0.0094990659206044,
+            "interval95_approx": [
+              0.0033137860769004842,
+              0.015684345764308313
+            ],
+            "n_blocks": 58
+          },
+          "active_minus_road": {
+            "estimate": -0.012383538637145317,
+            "interval95_approx": [
+              -0.027182364402192856,
+              0.002415287127902224
+            ],
+            "n_blocks": 58
+          },
+          "inactive_minus_road": {
+            "estimate": -0.021882604557749718,
+            "interval95_approx": [
+              -0.03856766333052168,
+              -0.005197545784977754
+            ],
+            "n_blocks": 58
+          }
+        }
+      },
+      "2024": {
+        "n_cells": 384,
+        "n_blocks": 58,
+        "n_varying_blocks": {
+          "log_active_normal": 58,
+          "log_inactive_normal": 56,
+          "log_implied_total_land_road_km": 58
+        },
+        "continents": {
+          "North America": 174,
+          "South America": 22,
+          "Europe": 113,
+          "Africa": 12,
+          "Asia": 58,
+          "Oceania": 5
+        },
+        "status": "estimated",
+        "effects": {
+          "active": {
+            "estimate": -0.00025636939239874707,
+            "interval95_approx": [
+              -0.0051128427796337745,
+              0.00460010399483628
+            ],
+            "n_blocks": 58
+          },
+          "inactive": {
+            "estimate": -0.00283231386373205,
+            "interval95_approx": [
+              -0.007031556281925074,
+              0.0013669285544609744
+            ],
+            "n_blocks": 58
+          },
+          "road": {
+            "estimate": 0.004355010445915726,
+            "interval95_approx": [
+              -0.013141025880766983,
+              0.021851046772598436
+            ],
+            "n_blocks": 58
+          },
+          "active_minus_inactive": {
+            "estimate": 0.002575944471333303,
+            "interval95_approx": [
+              -0.0052011501325541065,
+              0.010353039075220713
+            ],
+            "n_blocks": 58
+          },
+          "active_minus_road": {
+            "estimate": -0.004611379838314473,
+            "interval95_approx": [
+              -0.021571551054917853,
+              0.012348791378288908
+            ],
+            "n_blocks": 58
+          },
+          "inactive_minus_road": {
+            "estimate": -0.0071873243096477754,
+            "interval95_approx": [
+              -0.024638110461469978,
+              0.010263461842174429
+            ],
+            "n_blocks": 58
+          }
+        }
+      },
+      "2025": {
+        "n_cells": 384,
+        "n_blocks": 58,
+        "n_varying_blocks": {
+          "log_active_normal": 58,
+          "log_inactive_normal": 56,
+          "log_implied_total_land_road_km": 58
+        },
+        "continents": {
+          "North America": 174,
+          "South America": 22,
+          "Europe": 113,
+          "Africa": 12,
+          "Asia": 58,
+          "Oceania": 5
+        },
+        "status": "estimated",
+        "effects": {
+          "active": {
+            "estimate": 0.001109047919910226,
+            "interval95_approx": [
+              -0.0018914684586106851,
+              0.004109564298431137
+            ],
+            "n_blocks": 58
+          },
+          "inactive": {
+            "estimate": -0.002454200048290877,
+            "interval95_approx": [
+              -0.006483541054916482,
+              0.001575140958334728
+            ],
+            "n_blocks": 58
+          },
+          "road": {
+            "estimate": -0.004594951895037114,
+            "interval95_approx": [
+              -0.01973733169444139,
+              0.01054742790436716
+            ],
+            "n_blocks": 58
+          },
+          "active_minus_inactive": {
+            "estimate": 0.003563247968201103,
+            "interval95_approx": [
+              -0.001897459775768262,
+              0.009023955712170469
+            ],
+            "n_blocks": 58
+          },
+          "active_minus_road": {
+            "estimate": 0.00570399981494734,
+            "interval95_approx": [
+              -0.010444434518672756,
+              0.021852434148567437
+            ],
+            "n_blocks": 58
+          },
+          "inactive_minus_road": {
+            "estimate": 0.0021407518467462367,
+            "interval95_approx": [
+              -0.014472633678655202,
+              0.018754137372147674
+            ],
+            "n_blocks": 58
+          }
+        }
+      }
+    },
+    "earlier_mean": {
+      "active": {
+        "estimate": 0.0019046293637458662,
+        "interval95_approx": [
+          -0.0019256343869956327,
+          0.005734893114487365
+        ],
+        "n_blocks": 58
+      },
+      "inactive": {
+        "estimate": -0.004132875832222985,
+        "interval95_approx": [
+          -0.007680176535530878,
+          -0.0005855751289150926
+        ],
+        "n_blocks": 58
+      },
+      "road": {
+        "estimate": 0.010402088601475762,
+        "interval95_approx": [
+          -0.002546204012468028,
+          0.023350381215419554
+        ],
+        "n_blocks": 58
+      },
+      "active_minus_inactive": {
+        "estimate": 0.006037505195968851,
+        "interval95_approx": [
+          -7.215763143003824e-05,
+          0.01214716802336774
+        ],
+        "n_blocks": 58
+      },
+      "active_minus_road": {
+        "estimate": -0.008497459237729895,
+        "interval95_approx": [
+          -0.021298155462128245,
+          0.0043032369866684555
+        ],
+        "n_blocks": 58
+      },
+      "inactive_minus_road": {
+        "estimate": -0.014534964433698746,
+        "interval95_approx": [
+          -0.027824949217385035,
+          -0.0012449796500124573
+        ],
+        "n_blocks": 58
+      }
+    }
+  }
+}

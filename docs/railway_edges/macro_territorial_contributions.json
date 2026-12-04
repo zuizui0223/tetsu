@@ -1,0 +1,1066 @@
+{
+  "annual": {
+    "total": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.019336124888719875,
+      "ci95": [
+        -0.0006448463343755387,
+        0.03931709611181529
+      ]
+    },
+    "strong": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.010725207666793274,
+      "ci95": [
+        0.001722447198209619,
+        0.01972796813537693
+      ]
+    },
+    "other": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.008610917221926601,
+      "ci95": [
+        -0.008521204604106304,
+        0.025743039047959507
+      ]
+    },
+    "difference": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.0021142904448666674,
+      "ci95": [
+        -0.0165907724423648,
+        0.02081935333209814
+      ]
+    }
+  },
+  "annual_leave_continent_out": {
+    "Africa": {
+      "total": {
+        "boundaries": 501,
+        "blocks": 65,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.02014938588049069,
+        "ci95": [
+          -0.0006441298450960975,
+          0.04094290160607748
+        ]
+      },
+      "strong": {
+        "boundaries": 501,
+        "blocks": 65,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.010327338328604293,
+        "ci95": [
+          0.0007403334367506384,
+          0.019914343220457948
+        ]
+      },
+      "other": {
+        "boundaries": 501,
+        "blocks": 65,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.009822047551886398,
+        "ci95": [
+          -0.007484171633919574,
+          0.02712826673769237
+        ]
+      },
+      "difference": {
+        "boundaries": 501,
+        "blocks": 65,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.0005052907767178986,
+        "ci95": [
+          -0.018215325515940427,
+          0.019225907069376227
+        ]
+      }
+    },
+    "Asia": {
+      "total": {
+        "boundaries": 496,
+        "blocks": 56,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.020972280118692906,
+        "ci95": [
+          0.0014961916762504211,
+          0.04044836856113539
+        ]
+      },
+      "strong": {
+        "boundaries": 496,
+        "blocks": 56,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.013360991728916003,
+        "ci95": [
+          0.004337651681898137,
+          0.02238433177593387
+        ]
+      },
+      "other": {
+        "boundaries": 496,
+        "blocks": 56,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.0076112883897769,
+        "ci95": [
+          -0.009162133115804754,
+          0.024384709895358552
+        ]
+      },
+      "difference": {
+        "boundaries": 496,
+        "blocks": 56,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.005749703339139095,
+        "ci95": [
+          -0.012857248270359152,
+          0.02435665494863734
+        ]
+      }
+    },
+    "Europe": {
+      "total": {
+        "boundaries": 427,
+        "blocks": 58,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 25,
+        "status": "estimated",
+        "estimate": 0.020497692877404508,
+        "ci95": [
+          -0.00172757502387582,
+          0.042722960778684836
+        ]
+      },
+      "strong": {
+        "boundaries": 427,
+        "blocks": 58,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 25,
+        "status": "estimated",
+        "estimate": 0.011983806939727025,
+        "ci95": [
+          0.0022631679429126524,
+          0.021704445936541396
+        ]
+      },
+      "other": {
+        "boundaries": 427,
+        "blocks": 58,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 25,
+        "status": "estimated",
+        "estimate": 0.008513885937677483,
+        "ci95": [
+          -0.011570487929386173,
+          0.02859825980474114
+        ]
+      },
+      "difference": {
+        "boundaries": 427,
+        "blocks": 58,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 25,
+        "status": "estimated",
+        "estimate": 0.0034699210020495332,
+        "ci95": [
+          -0.018930598165886603,
+          0.025870440169985666
+        ]
+      }
+    },
+    "North America": {
+      "total": {
+        "boundaries": 273,
+        "blocks": 53,
+        "continents": {
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.02512320839414519,
+        "ci95": [
+          0.002366236078343187,
+          0.04788018070994719
+        ]
+      },
+      "strong": {
+        "boundaries": 273,
+        "blocks": 53,
+        "continents": {
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.007590483323904618,
+        "ci95": [
+          -0.002514605740466461,
+          0.017695572388275696
+        ]
+      },
+      "other": {
+        "boundaries": 273,
+        "blocks": 53,
+        "continents": {
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.017532725070240576,
+        "ci95": [
+          0.0003921408025699645,
+          0.034673309337911185
+        ]
+      },
+      "difference": {
+        "boundaries": 273,
+        "blocks": 53,
+        "continents": {
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.00994224174633596,
+        "ci95": [
+          -0.026493529282047488,
+          0.006609045789375569
+        ]
+      }
+    },
+    "Oceania": {
+      "total": {
+        "boundaries": 506,
+        "blocks": 66,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.017433525996302376,
+        "ci95": [
+          -0.003985393472869112,
+          0.03885244546547387
+        ]
+      },
+      "strong": {
+        "boundaries": 506,
+        "blocks": 66,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.009565427102120857,
+        "ci95": [
+          0.0010450470981280512,
+          0.018085807106113662
+        ]
+      },
+      "other": {
+        "boundaries": 506,
+        "blocks": 66,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.007868098894181517,
+        "ci95": [
+          -0.010530779006973367,
+          0.026266976795336402
+        ]
+      },
+      "difference": {
+        "boundaries": 506,
+        "blocks": 66,
+        "continents": {
+          "North America": 264,
+          "South America": 55,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41
+        },
+        "active_varying_blocks": 26,
+        "status": "estimated",
+        "estimate": 0.0016973282079393408,
+        "ci95": [
+          -0.017367326408424387,
+          0.02076198282430307
+        ]
+      }
+    },
+    "South America": {
+      "total": {
+        "boundaries": 482,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 23,
+        "status": "estimated",
+        "estimate": 0.015975645001159666,
+        "ci95": [
+          -0.008134714553633907,
+          0.040086004555953236
+        ]
+      },
+      "strong": {
+        "boundaries": 482,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 23,
+        "status": "estimated",
+        "estimate": 0.012212845339704622,
+        "ci95": [
+          0.00047142769582556206,
+          0.023954262983583684
+        ]
+      },
+      "other": {
+        "boundaries": 482,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 23,
+        "status": "estimated",
+        "estimate": 0.0037627996614550564,
+        "ci95": [
+          -0.016686368318074588,
+          0.024211967640984697
+        ]
+      },
+      "difference": {
+        "boundaries": 482,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "Europe": 110,
+          "Africa": 36,
+          "Asia": 41,
+          "Oceania": 31
+        },
+        "active_varying_blocks": 23,
+        "status": "estimated",
+        "estimate": 0.008450045678249566,
+        "ci95": [
+          -0.014587950780310019,
+          0.03148804213680915
+        ]
+      }
+    }
+  },
+  "spring_minus_autumn": {
+    "total": {
+      "boundaries": 390,
+      "blocks": 45,
+      "continents": {
+        "North America": 221,
+        "South America": 22,
+        "Europe": 95,
+        "Africa": 12,
+        "Asia": 13,
+        "Oceania": 27
+      },
+      "active_varying_blocks": 19,
+      "status": "exploratory: fewer than 20 active-varying blocks",
+      "estimate": 0.007024840578851126,
+      "ci95": [
+        -0.025147775517325423,
+        0.03919745667502767
+      ]
+    },
+    "strong": {
+      "boundaries": 390,
+      "blocks": 45,
+      "continents": {
+        "North America": 221,
+        "South America": 22,
+        "Europe": 95,
+        "Africa": 12,
+        "Asia": 13,
+        "Oceania": 27
+      },
+      "active_varying_blocks": 19,
+      "status": "exploratory: fewer than 20 active-varying blocks",
+      "estimate": -0.004727929846360094,
+      "ci95": [
+        -0.022649874404436866,
+        0.01319401471171668
+      ]
+    },
+    "other": {
+      "boundaries": 390,
+      "blocks": 45,
+      "continents": {
+        "North America": 221,
+        "South America": 22,
+        "Europe": 95,
+        "Africa": 12,
+        "Asia": 13,
+        "Oceania": 27
+      },
+      "active_varying_blocks": 19,
+      "status": "exploratory: fewer than 20 active-varying blocks",
+      "estimate": 0.011752770425211228,
+      "ci95": [
+        -0.013229130912391586,
+        0.036734671762814045
+      ]
+    },
+    "difference": {
+      "boundaries": 390,
+      "blocks": 45,
+      "continents": {
+        "North America": 221,
+        "South America": 22,
+        "Europe": 95,
+        "Africa": 12,
+        "Asia": 13,
+        "Oceania": 27
+      },
+      "active_varying_blocks": 19,
+      "status": "exploratory: fewer than 20 active-varying blocks",
+      "estimate": -0.016480700271571325,
+      "ci95": [
+        -0.045729730270821556,
+        0.012768329727678902
+      ]
+    }
+  },
+  "openness": {
+    "boundaries": 537,
+    "blocks": 72,
+    "continents": {
+      "North America": 264,
+      "South America": 55,
+      "Europe": 110,
+      "Africa": 36,
+      "Asia": 41,
+      "Oceania": 31
+    },
+    "active_varying_blocks": 29,
+    "status": "estimated",
+    "estimate": 0.004265434353276271,
+    "ci95": [
+      -0.004227050847874132,
+      0.012757919554426674
+    ]
+  },
+  "north_american_predator_proxy": {
+    "taxa": [
+      "Accipiter striatus",
+      "Aegolius acadicus",
+      "Aegolius funereus",
+      "Aquila chrysaetos",
+      "Asio flammeus",
+      "Asio otus",
+      "Athene cunicularia",
+      "Bubo scandiacus",
+      "Bubo virginianus",
+      "Buteo albonotatus",
+      "Buteo brachyurus",
+      "Buteo jamaicensis",
+      "Buteo lagopus",
+      "Buteo lineatus",
+      "Buteo plagiatus",
+      "Buteo platypterus",
+      "Buteo regalis",
+      "Buteo swainsoni",
+      "Buteogallus anthracinus",
+      "Circus hudsonius",
+      "Elanoides forficatus",
+      "Elanus leucurus",
+      "Falco columbarius",
+      "Falco femoralis",
+      "Falco mexicanus",
+      "Falco peregrinus",
+      "Falco rusticolus",
+      "Falco sparverius",
+      "Falco tinnunculus",
+      "Geranoaetus albicaudatus",
+      "Geranoaetus melanoleucus",
+      "Geranoaetus polyosoma",
+      "Glaucidium brasilianum",
+      "Glaucidium gnoma",
+      "Haliaeetus albicilla",
+      "Haliaeetus leucocephalus",
+      "Megascops asio",
+      "Megascops kennicottii",
+      "Megascops trichopsis",
+      "Parabuteo unicinctus",
+      "Strix nebulosa",
+      "Strix occidentalis",
+      "Strix varia",
+      "Surnia ulula",
+      "Tyto alba"
+    ],
+    "metric": {
+      "boundaries": 264,
+      "blocks": 19,
+      "continents": {
+        "North America": 264
+      },
+      "status": "insufficient support"
+    },
+    "leave_continent_out": {},
+    "proxy_range": [
+      0.09954412243568869,
+      0.3555182699478001
+    ]
+  },
+  "global_vertebrate_eating_raptor_proxy": {
+    "taxa": [
+      "Accipiter madagascariensis",
+      "Accipiter nisus",
+      "Accipiter ovampensis",
+      "Accipiter poliogaster",
+      "Accipiter rufiventris",
+      "Accipiter striatus",
+      "Aegolius acadicus",
+      "Aegolius funereus",
+      "Aegolius harrisii",
+      "Aegolius ridgwayi",
+      "Aquila adalberti",
+      "Aquila africana",
+      "Aquila audax",
+      "Aquila chrysaetos",
+      "Aquila fasciata",
+      "Aquila gurneyi",
+      "Aquila heliaca",
+      "Aquila nipalensis",
+      "Aquila rapax",
+      "Aquila spilogaster",
+      "Aquila verreauxii",
+      "Asio abyssinicus",
+      "Asio capensis",
+      "Asio clamator",
+      "Asio flammeus",
+      "Asio madagascariensis",
+      "Asio otus",
+      "Asio stygius",
+      "Athene blewitti",
+      "Athene cunicularia",
+      "Aviceda cuculoides",
+      "Aviceda madagascariensis",
+      "Bubo africanus",
+      "Bubo ascalaphus",
+      "Bubo bengalensis",
+      "Bubo bubo",
+      "Bubo capensis",
+      "Bubo cinerascens",
+      "Bubo magellanicus",
+      "Bubo scandiacus",
+      "Bubo virginianus",
+      "Butastur indicus",
+      "Butastur liventer",
+      "Butastur teesa",
+      "Buteo albigula",
+      "Buteo albonotatus",
+      "Buteo augur",
+      "Buteo auguralis",
+      "Buteo brachypterus",
+      "Buteo brachyurus",
+      "Buteo buteo",
+      "Buteo galapagoensis",
+      "Buteo hemilasius",
+      "Buteo jamaicensis",
+      "Buteo japonicus",
+      "Buteo lagopus",
+      "Buteo lineatus",
+      "Buteo nitidus",
+      "Buteo oreophilus",
+      "Buteo plagiatus",
+      "Buteo platypterus",
+      "Buteo refectus",
+      "Buteo regalis",
+      "Buteo ridgwayi",
+      "Buteo rufinus",
+      "Buteo rufofuscus",
+      "Buteo socotraensis",
+      "Buteo solitarius",
+      "Buteo swainsoni",
+      "Buteo trizonatus",
+      "Buteo ventralis",
+      "Buteogallus coronatus",
+      "Buteogallus lacernulatus",
+      "Buteogallus meridionalis",
+      "Buteogallus schistaceus",
+      "Buteogallus solitarius",
+      "Buteogallus urubitinga",
+      "Circaetus beaudouini",
+      "Circaetus cinerascens",
+      "Circaetus cinereus",
+      "Circaetus fasciolatus",
+      "Circaetus gallicus",
+      "Circaetus pectoralis",
+      "Circus aeruginosus",
+      "Circus approximans",
+      "Circus assimilis",
+      "Circus buffoni",
+      "Circus cinereus",
+      "Circus cyaneus",
+      "Circus hudsonius",
+      "Circus macrosceles",
+      "Circus macrourus",
+      "Circus maillardi",
+      "Circus maurus",
+      "Circus melanoleucos",
+      "Circus pygargus",
+      "Circus ranivorus",
+      "Circus spilonotus",
+      "Circus spilothorax",
+      "Clanga clanga",
+      "Clanga hastata",
+      "Clanga pomarina",
+      "Cryptoleucopteryx plumbea",
+      "Elanus axillaris",
+      "Elanus caeruleus",
+      "Elanus leucurus",
+      "Elanus scriptus",
+      "Erythrotriorchis buergersi",
+      "Erythrotriorchis radiatus",
+      "Eutriorchis astur",
+      "Falco alopex",
+      "Falco araeus",
+      "Falco ardosiaceus",
+      "Falco berigora",
+      "Falco biarmicus",
+      "Falco cherrug",
+      "Falco chicquera",
+      "Falco columbarius",
+      "Falco concolor",
+      "Falco deiroleucus",
+      "Falco dickinsoni",
+      "Falco fasciinucha",
+      "Falco femoralis",
+      "Falco hypoleucos",
+      "Falco jugger",
+      "Falco longipennis",
+      "Falco mexicanus",
+      "Falco moluccensis",
+      "Falco novaeseelandiae",
+      "Falco peregrinus",
+      "Falco punctatus",
+      "Falco rufigularis",
+      "Falco rusticolus",
+      "Falco severus",
+      "Falco subniger",
+      "Falco tinnunculus",
+      "Falco zoniventris",
+      "Gampsonyx swainsonii",
+      "Geranoaetus albicaudatus",
+      "Geranoaetus melanoleucus",
+      "Geranoaetus polyosoma",
+      "Geranospiza caerulescens",
+      "Glaucidium jardinii",
+      "Glaucidium nana",
+      "Glaucidium palmarum",
+      "Glaucidium parkeri",
+      "Glaucidium passerinum",
+      "Hamirostra melanosternon",
+      "Harpia harpyja",
+      "Harpyopsis novaeguineae",
+      "Herpetotheres cachinnans",
+      "Hieraaetus ayresii",
+      "Hieraaetus morphnoides",
+      "Hieraaetus pennatus",
+      "Hieraaetus wahlbergi",
+      "Hieraaetus weiskei",
+      "Ictinaetus malaiensis",
+      "Leucopternis kuhli",
+      "Leucopternis melanops",
+      "Leucopternis semiplumbeus",
+      "Lophaetus occipitalis",
+      "Lophoictinia isura",
+      "Lophotriorchis kienerii",
+      "Macheiramphus alcinus",
+      "Megatriorchis doriae",
+      "Melierax canorus",
+      "Melierax metabates",
+      "Melierax poliopterus",
+      "Micrastur buckleyi",
+      "Micrastur gilvicollis",
+      "Micrastur mirandollei",
+      "Micrastur ruficollis",
+      "Micrastur semitorquatus",
+      "Micronisus gabar",
+      "Morphnarchus princeps",
+      "Morphnus guianensis",
+      "Ninox connivens",
+      "Ninox rufa",
+      "Ninox strenua",
+      "Nisaetus alboniger",
+      "Nisaetus bartelsi",
+      "Nisaetus cirrhatus",
+      "Nisaetus floris",
+      "Nisaetus lanceolatus",
+      "Nisaetus nanus",
+      "Nisaetus nipalensis",
+      "Nisaetus philippensis",
+      "Nisaetus pinskeri",
+      "Otus gurneyi",
+      "Parabuteo leucorrhous",
+      "Parabuteo unicinctus",
+      "Phodilus assimilis",
+      "Phodilus badius",
+      "Pithecophaga jefferyi",
+      "Polemaetus bellicosus",
+      "Polihierax semitorquatus",
+      "Polyboroides radiatus",
+      "Polyboroides typus",
+      "Pseudastur albicollis",
+      "Pseudastur occidentalis",
+      "Pseudastur polionotus",
+      "Ptilopsis leucotis",
+      "Pulsatrix koeniswaldiana",
+      "Pulsatrix melanota",
+      "Pulsatrix perspicillata",
+      "Rupornis magnirostris",
+      "Spilornis cheela",
+      "Spilornis elgini",
+      "Spilornis holospilus",
+      "Spilornis kinabaluensis",
+      "Spilornis klossi",
+      "Spilornis rufipectus",
+      "Spizaetus isidori",
+      "Spizaetus melanoleucus",
+      "Spizaetus ornatus",
+      "Spizaetus tyrannus",
+      "Spiziapteryx circumcincta",
+      "Stephanoaetus coronatus",
+      "Strix aluco",
+      "Strix butleri",
+      "Strix chacoensis",
+      "Strix fulvescens",
+      "Strix hadorami",
+      "Strix hylophila",
+      "Strix leptogrammica",
+      "Strix nebulosa",
+      "Strix nivicolum",
+      "Strix occidentalis",
+      "Strix ocellata",
+      "Strix rufipes",
+      "Strix seloputo",
+      "Strix uralensis",
+      "Strix varia",
+      "Surnia ulula",
+      "Tyto alba",
+      "Tyto aurantia",
+      "Tyto capensis",
+      "Tyto glaucops",
+      "Tyto inexspectata",
+      "Tyto longimembris",
+      "Tyto novaehollandiae",
+      "Tyto soumagnei",
+      "Tyto tenebricosa",
+      "Urotriorchis macrourus"
+    ],
+    "metric": {
+      "boundaries": 473,
+      "blocks": 62,
+      "continents": {
+        "North America": 264,
+        "South America": 27,
+        "Europe": 108,
+        "Africa": 21,
+        "Asia": 26,
+        "Oceania": 27
+      },
+      "active_varying_blocks": 21,
+      "status": "estimated",
+      "estimate": -0.01749794600088119,
+      "ci95": [
+        -0.03736536300082859,
+        0.0023694709990662102
+      ]
+    },
+    "leave_continent_out": {
+      "Africa": {
+        "boundaries": 452,
+        "blocks": 57,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.018720596246362478,
+        "ci95": [
+          -0.04946806160486409,
+          0.012026869112139134
+        ]
+      },
+      "Asia": {
+        "boundaries": 447,
+        "blocks": 51,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.008957686864771205,
+        "ci95": [
+          -0.02765313129621458,
+          0.00973775756667217
+        ]
+      },
+      "Europe": {
+        "boundaries": 365,
+        "blocks": 48,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 17,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.014797465899440447,
+        "ci95": [
+          -0.039337364013145096,
+          0.009742432214264204
+        ]
+      },
+      "North America": {
+        "boundaries": 209,
+        "blocks": 43,
+        "continents": {
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 11,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.026107961905432787,
+        "ci95": [
+          -0.046174831441662206,
+          -0.006041092369203367
+        ]
+      },
+      "Oceania": {
+        "boundaries": 446,
+        "blocks": 56,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.015417054638757293,
+        "ci95": [
+          -0.03687740827834336,
+          0.006043299000828773
+        ]
+      },
+      "South America": {
+        "boundaries": 446,
+        "blocks": 55,
+        "continents": {
+          "North America": 264,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.026213855693686058,
+        "ci95": [
+          -0.04498680286991233,
+          -0.007440908517459783
+        ]
+      }
+    },
+    "proxy_range": [
+      0.04672557172557172,
+      0.46736596736596736
+    ]
+  }
+}

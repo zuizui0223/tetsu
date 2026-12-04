@@ -1,0 +1,345 @@
+{
+  "prepared_utc": "2026-12-02",
+  "avonet_sha256": "a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe",
+  "events": {
+    "Oostende_and_comparators": {
+      "before": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "2.8668,3.3027",
+          "decimalLatitude": "51.0529,51.3572",
+          "eventDate": "2021-10-16,2021-10-24",
+          "limit": 300
+        },
+        "rectangle_count": 509,
+        "within_metres": {
+          "250": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          },
+          "5000": {
+            "records": 388,
+            "species": {
+              "Larus argentatus": {
+                "records": 172,
+                "HWI": 53.4
+              },
+              "Larus fuscus": {
+                "records": 216,
+                "HWI": 57.4
+              }
+            },
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {
+              "6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4": 129,
+              "39ca385b-6f25-402c-aa92-a76c89ecda0a": 259
+            }
+          }
+        }
+      },
+      "works": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "2.8668,3.3027",
+          "decimalLatitude": "51.0529,51.3572",
+          "eventDate": "2021-10-30,2021-11-07",
+          "limit": 300
+        },
+        "rectangle_count": 411,
+        "within_metres": {
+          "250": {
+            "records": 1,
+            "species": {
+              "Larus argentatus": {
+                "records": 1,
+                "HWI": 53.4
+              }
+            },
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {
+              "6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4": 1
+            }
+          },
+          "5000": {
+            "records": 372,
+            "species": {
+              "Larus argentatus": {
+                "records": 178,
+                "HWI": 53.4
+              },
+              "Larus fuscus": {
+                "records": 194,
+                "HWI": 57.4
+              }
+            },
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {
+              "6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4": 177,
+              "39ca385b-6f25-402c-aa92-a76c89ecda0a": 195
+            }
+          }
+        }
+      },
+      "after": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "2.8668,3.3027",
+          "decimalLatitude": "51.0529,51.3572",
+          "eventDate": "2021-11-13,2021-11-21",
+          "limit": 300
+        },
+        "rectangle_count": 326,
+        "within_metres": {
+          "250": {
+            "records": 3,
+            "species": {
+              "Larus argentatus": {
+                "records": 2,
+                "HWI": 53.4
+              },
+              "Larus fuscus": {
+                "records": 1,
+                "HWI": 57.4
+              }
+            },
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {
+              "6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4": 2,
+              "39ca385b-6f25-402c-aa92-a76c89ecda0a": 1
+            }
+          },
+          "5000": {
+            "records": 279,
+            "species": {
+              "Larus argentatus": {
+                "records": 168,
+                "HWI": 53.4
+              },
+              "Larus fuscus": {
+                "records": 111,
+                "HWI": 57.4
+              }
+            },
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {
+              "6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4": 168,
+              "39ca385b-6f25-402c-aa92-a76c89ecda0a": 111
+            }
+          }
+        }
+      }
+    },
+    "ES_stop": {
+      "before": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "-2.1951,-1.1435",
+          "decimalLatitude": "39.5261,40.1124",
+          "eventDate": "2020-01-08,2021-01-07",
+          "limit": 300
+        },
+        "rectangle_count": 35,
+        "within_metres": {
+          "250": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          },
+          "5000": {
+            "records": 8,
+            "species": {
+              "Circus aeruginosus": {
+                "records": 1,
+                "HWI": 45.6
+              },
+              "Circus pygargus": {
+                "records": 6,
+                "HWI": 52.0
+              },
+              "Larus fuscus": {
+                "records": 1,
+                "HWI": 57.4
+              }
+            },
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {
+              "e347ea47-db3f-4c47-8771-ea562330382c": 1,
+              "e2fb42ca-e408-4aa2-a7bd-a9bb4ddcc83a": 6,
+              "355b8ff9-7bd9-49c3-92af-f6741b8bd0cb": 1
+            }
+          }
+        }
+      },
+      "after": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "-2.1951,-1.1435",
+          "decimalLatitude": "39.5261,40.1124",
+          "eventDate": "2021-01-08,2022-01-07",
+          "limit": 300
+        },
+        "rectangle_count": 16,
+        "within_metres": {
+          "250": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          },
+          "5000": {
+            "records": 1,
+            "species": {
+              "Circus pygargus": {
+                "records": 1,
+                "HWI": 52.0
+              }
+            },
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {
+              "e2fb42ca-e408-4aa2-a7bd-a9bb4ddcc83a": 1
+            }
+          }
+        }
+      }
+    },
+    "SK_stop": {
+      "before": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "132.1684,132.9107",
+          "decimalLatitude": "34.7571,35.1176",
+          "eventDate": "2017-04-01,2018-03-31",
+          "limit": 300
+        },
+        "rectangle_count": 0,
+        "within_metres": {
+          "250": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          },
+          "5000": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          }
+        }
+      },
+      "after": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "132.1684,132.9107",
+          "decimalLatitude": "34.7571,35.1176",
+          "eventDate": "2018-04-01,2019-03-31",
+          "limit": 300
+        },
+        "rectangle_count": 0,
+        "within_metres": {
+          "250": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          },
+          "5000": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          }
+        }
+      }
+    },
+    "JP_stop": {
+      "before": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "141.9018,142.1012",
+          "decimalLatitude": "42.8949,43.0957",
+          "eventDate": "2018-04-01,2019-03-31",
+          "limit": 300
+        },
+        "rectangle_count": 0,
+        "within_metres": {
+          "250": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          },
+          "5000": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          }
+        }
+      },
+      "after": {
+        "query": {
+          "basisOfRecord": "MACHINE_OBSERVATION",
+          "taxonKey": 212,
+          "hasCoordinate": "true",
+          "decimalLongitude": "141.9018,142.1012",
+          "decimalLatitude": "42.8949,43.0957",
+          "eventDate": "2019-04-01,2020-03-31",
+          "limit": 300
+        },
+        "rectangle_count": 0,
+        "within_metres": {
+          "250": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          },
+          "5000": {
+            "records": 0,
+            "species": {},
+            "low_HWI_records": 0,
+            "unmatched_records": 0,
+            "datasets": {}
+          }
+        }
+      }
+    }
+  }
+}

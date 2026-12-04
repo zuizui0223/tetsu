@@ -1,0 +1,273 @@
+{
+  "archive_ids_zip_sha256": {
+    "stb_equal_window_turnover.json": [
+      15469395969,
+      "8c84db469196dfafd62adedd6c7a22d63e1b224f6332a9164d04639453eb9d77"
+    ],
+    "stb_composition_recovery.json": [
+      15465583439,
+      "4380b088f308c20505d8491848c873431318f5bbbe40d301d920579aeeaa0451"
+    ],
+    "stb_glcfcs30d.json": [
+      15176922937,
+      "01b4deb66a8b0ef06350da17ea0fec575a708bb2f3d4511eb728b42546d59163"
+    ]
+  },
+  "pathways": {
+    "abandoned": {
+      "dockets": 89,
+      "blocks": 59,
+      "near_minus_background": {
+        "net_pre_excess": {
+          "estimate": 0.01869321458265051,
+          "interval95": [
+            0.008194990904248462,
+            0.02919143826105256
+          ]
+        },
+        "net_post_excess": {
+          "estimate": 0.006666229925988572,
+          "interval95": [
+            -0.0019509134344588728,
+            0.015283373286436017
+          ]
+        },
+        "net_change_in_excess": {
+          "estimate": -0.01202698465666193,
+          "interval95": [
+            -0.024013389003740865,
+            -4.058030958299652e-05
+          ]
+        },
+        "gross_pre_excess": {
+          "estimate": 0.009715972328738182,
+          "interval95": [
+            -0.002247872339063905,
+            0.02167981699654027
+          ]
+        },
+        "gross_post_excess": {
+          "estimate": -0.0003668062867757506,
+          "interval95": [
+            -0.011327260537974611,
+            0.010593647964423109
+          ]
+        },
+        "gross_change_in_excess": {
+          "estimate": -0.010082778615513934,
+          "interval95": [
+            -0.022952809976716275,
+            0.002787252745688409
+          ]
+        }
+      },
+      "convergence": {
+        "baseline_distance": {
+          "n_groups": 89,
+          "n_blocks": 59,
+          "status": "estimated",
+          "estimate": 0.25952440752860134,
+          "interval95": [
+            0.2308379632416322,
+            0.2882108518155705
+          ],
+          "block_signs": [
+            59,
+            0,
+            0
+          ]
+        },
+        "last_distance": {
+          "n_groups": 89,
+          "n_blocks": 59,
+          "status": "estimated",
+          "estimate": 0.26220662351994045,
+          "interval95": [
+            0.23455393730978744,
+            0.2898593097300935
+          ],
+          "block_signs": [
+            59,
+            0,
+            0
+          ]
+        },
+        "total_span_minus_pre": {
+          "n_groups": 89,
+          "n_blocks": 59,
+          "status": "estimated",
+          "estimate": 0.0007788751767188467,
+          "interval95": [
+            -0.007666132933150232,
+            0.009223883286587926
+          ],
+          "block_signs": [
+            33,
+            26,
+            0
+          ]
+        },
+        "near_component_span_minus_pre": {
+          "n_groups": 89,
+          "n_blocks": 59,
+          "status": "estimated",
+          "estimate": 0.0020238137229785613,
+          "interval95": [
+            -0.004781094170344041,
+            0.008828721616301162
+          ],
+          "block_signs": [
+            33,
+            23,
+            3
+          ]
+        },
+        "background_component_span_minus_pre": {
+          "n_groups": 89,
+          "n_blocks": 59,
+          "status": "estimated",
+          "estimate": -0.0012449385462597136,
+          "interval95": [
+            -0.006651623620106463,
+            0.004161746527587036
+          ],
+          "block_signs": [
+            28,
+            31,
+            0
+          ]
+        }
+      }
+    },
+    "railbanked": {
+      "dockets": 45,
+      "blocks": 38,
+      "near_minus_background": {
+        "net_pre_excess": {
+          "estimate": 0.0032050387918901215,
+          "interval95": [
+            -0.008184287110579362,
+            0.014594364694359605
+          ]
+        },
+        "net_post_excess": {
+          "estimate": 0.01354732610359491,
+          "interval95": [
+            0.003003037727209886,
+            0.024091614479979935
+          ]
+        },
+        "net_change_in_excess": {
+          "estimate": 0.010342287311704789,
+          "interval95": [
+            -0.0026494602310793234,
+            0.0233340348544889
+          ]
+        },
+        "gross_pre_excess": {
+          "estimate": -0.005497021861140215,
+          "interval95": [
+            -0.019188489517117564,
+            0.008194445794837135
+          ]
+        },
+        "gross_post_excess": {
+          "estimate": 0.002324179136979278,
+          "interval95": [
+            -0.008989797713867095,
+            0.01363815598782565
+          ]
+        },
+        "gross_change_in_excess": {
+          "estimate": 0.007821200998119492,
+          "interval95": [
+            -0.005832565618365286,
+            0.021474967614604268
+          ]
+        }
+      },
+      "convergence": {
+        "baseline_distance": {
+          "n_groups": 45,
+          "n_blocks": 38,
+          "status": "estimated",
+          "estimate": 0.2889469218138394,
+          "interval95": [
+            0.24860469640394472,
+            0.3292891472237341
+          ],
+          "block_signs": [
+            38,
+            0,
+            0
+          ]
+        },
+        "last_distance": {
+          "n_groups": 45,
+          "n_blocks": 38,
+          "status": "estimated",
+          "estimate": 0.2925187759430865,
+          "interval95": [
+            0.2526912707131171,
+            0.3323462811730559
+          ],
+          "block_signs": [
+            38,
+            0,
+            0
+          ]
+        },
+        "total_span_minus_pre": {
+          "n_groups": 45,
+          "n_blocks": 38,
+          "status": "estimated",
+          "estimate": -0.008224750975918498,
+          "interval95": [
+            -0.019485765235800888,
+            0.003036263283963893
+          ],
+          "block_signs": [
+            13,
+            25,
+            0
+          ]
+        },
+        "near_component_span_minus_pre": {
+          "n_groups": 45,
+          "n_blocks": 38,
+          "status": "estimated",
+          "estimate": -0.005977582613760631,
+          "interval95": [
+            -0.014738668324488304,
+            0.0027835030969670417
+          ],
+          "block_signs": [
+            15,
+            21,
+            2
+          ]
+        },
+        "background_component_span_minus_pre": {
+          "n_groups": 45,
+          "n_blocks": 38,
+          "status": "estimated",
+          "estimate": -0.0022471683621578657,
+          "interval95": [
+            -0.010253766609718001,
+            0.0057594298854022705
+          ],
+          "block_signs": [
+            15,
+            23,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "previous_pathway_match": {
+    "n_pairs": 6,
+    "n_blocks": 5,
+    "status": "insufficient matching overlap"
+  }
+}

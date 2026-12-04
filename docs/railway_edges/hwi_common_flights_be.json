@@ -1,0 +1,120 @@
+{
+  "grid_boundaries": {
+    "active": [],
+    "former": []
+  },
+  "species": {
+    "HG_OOSTENDE": {
+      "raw_fixes": 2664936,
+      "boundary_passages": {
+        "active": {
+          "steps": 0,
+          "birds": 0,
+          "boundaries": 0
+        },
+        "former": {
+          "steps": 0,
+          "birds": 0,
+          "boundaries": 0
+        }
+      },
+      "alignment": {
+        "paired": {
+          "bird_quarters": 10,
+          "birds": 7,
+          "estimate": 0.13708480753720156,
+          "individual_bootstrap95": [
+            -0.2150624167662166,
+            0.4775661012153333
+          ],
+          "positive_birds": 5
+        },
+        "by_route": {
+          "active": {
+            "excess": 0.14634389887684657,
+            "positive_birds": 6
+          },
+          "former": {
+            "excess": 0.009259091339645044,
+            "positive_birds": 4
+          }
+        }
+      },
+      "crossing": {
+        "paired": {
+          "bird_quarters": 10,
+          "birds": 7,
+          "estimate": -0.14641590552304837,
+          "individual_bootstrap95": [
+            -0.49460936385043525,
+            0.22309143237714663
+          ],
+          "positive_birds": 2
+        },
+        "by_route": {
+          "active": {
+            "excess": -0.1508156724228153,
+            "positive_birds": 2
+          },
+          "former": {
+            "excess": -0.0043997668997668915,
+            "positive_birds": 4
+          }
+        }
+      }
+    },
+    "LBBG_ZEEBRUGGE": {
+      "raw_fixes": 1228965,
+      "boundary_passages": {
+        "active": {
+          "steps": 0,
+          "birds": 0,
+          "boundaries": 0
+        },
+        "former": {
+          "steps": 0,
+          "birds": 0,
+          "boundaries": 0
+        }
+      },
+      "alignment": {
+        "paired": {
+          "bird_quarters": 1,
+          "birds": 1,
+          "estimate": 0.6941640351160223,
+          "individual_bootstrap95": null,
+          "positive_birds": 1
+        },
+        "by_route": {
+          "active": {
+            "excess": 0.17225256890172397,
+            "positive_birds": 1
+          },
+          "former": {
+            "excess": -0.5219114662142983,
+            "positive_birds": 0
+          }
+        }
+      },
+      "crossing": {
+        "paired": {
+          "bird_quarters": 1,
+          "birds": 1,
+          "estimate": 0.43333333333333324,
+          "individual_bootstrap95": null,
+          "positive_birds": 1
+        },
+        "by_route": {
+          "active": {
+            "excess": 0.5166666666666666,
+            "positive_birds": 1
+          },
+          "former": {
+            "excess": 0.08333333333333337,
+            "positive_birds": 1
+          }
+        }
+      }
+    }
+  }
+}
