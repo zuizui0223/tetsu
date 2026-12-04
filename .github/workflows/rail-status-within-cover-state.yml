@@ -1,0 +1,31 @@
+name: Rail status within observed cover states
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/analyze_rail_status_within_cover_state.py', '.github/workflows/rail-status-within-cover-state.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  within-state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'threadpoolctl>=3,<4'
+      - name: Retrieve exact original samples
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15472293168/zip > sample.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15775212019/zip > circles.zip
+      - run: python -u scripts/analyze_rail_status_within_cover_state.py --sample sample.zip --circles circles.zip --out results/rail_status_within_cover_state.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rail-status-within-cover-state
+          path: results/rail_status_within_cover_state.json
+          if-no-files-found: error
