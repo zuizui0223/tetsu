@@ -1,0 +1,596 @@
+{
+  "run_id": 47253369422,
+  "job_id": 144774462718,
+  "commit": "38b95708c31e6065c01f3dd990679c2c1a907ca5",
+  "replay": {
+    "replayed_status_measurements": 823,
+    "support": {
+      "complete_boundaries": 532,
+      "blocks": 72,
+      "active_varying_blocks": 27,
+      "complete_positive_crossing": {
+        "active_normal": 471,
+        "inactive_normal": 352
+      },
+      "positive_crossing": {
+        "active_normal": 473,
+        "inactive_normal": 355
+      }
+    },
+    "source_tiles": 275
+  },
+  "result": {
+    "global_photo": {
+      "original_rich": {
+        "support": {
+          "pairs": 532,
+          "blocks": 72,
+          "informative_blocks": 51,
+          "varying_crossing_blocks": [
+            27,
+            37
+          ]
+        },
+        "state_support": {
+          "active_normal": {
+            "built": {
+              "nonzero": 241,
+              "pure": 53,
+              "varying_blocks": 45,
+              "mean": 0.3184713375796178
+            },
+            "natural_open": {
+              "nonzero": 156,
+              "pure": 50,
+              "varying_blocks": 32,
+              "mean": 0.19886765746638357
+            },
+            "tree": {
+              "nonzero": 275,
+              "pure": 104,
+              "varying_blocks": 43,
+              "mean": 0.3956121726822364
+            },
+            "other": {
+              "nonzero": 86,
+              "pure": 10,
+              "varying_blocks": 30,
+              "mean": 0.0870488322717622
+            }
+          },
+          "inactive_normal": {
+            "built": {
+              "nonzero": 48,
+              "pure": 11,
+              "varying_blocks": 18,
+              "mean": 0.07812499999999999
+            },
+            "natural_open": {
+              "nonzero": 179,
+              "pure": 99,
+              "varying_blocks": 34,
+              "mean": 0.3811553030303031
+            },
+            "tree": {
+              "nonzero": 210,
+              "pure": 93,
+              "varying_blocks": 36,
+              "mean": 0.4299242424242424
+            },
+            "other": {
+              "nonzero": 68,
+              "pure": 14,
+              "varying_blocks": 23,
+              "mean": 0.11079545454545454
+            }
+          }
+        },
+        "supported_pure_states": [
+          "built",
+          "natural_open",
+          "tree",
+          "other"
+        ],
+        "common_composition": {
+          "built": 0.10284291890475564,
+          "natural_open": 0.2617872687308033,
+          "tree": 0.5207796555890359,
+          "other": 0.11459015677540502
+        },
+        "estimable_deletions": 51,
+        "estimates": {
+          "difference_baseline": [
+            0.03511550841350692,
+            -0.011143064077218476,
+            0.08137408090423232
+          ],
+          "difference_standardized": [
+            0.03529747432497801,
+            -0.016419651193710902,
+            0.08701459984366693
+          ],
+          "difference_standardized_minus_baseline": [
+            0.00018196591147109226,
+            -0.014529263482214573,
+            0.014893195305156757
+          ],
+          "difference_status_contrast_built": [
+            0.006067045073636448,
+            -0.07915302844094944,
+            0.09128711858822235
+          ],
+          "difference_status_contrast_natural_open": [
+            0.03221280792849304,
+            -0.0205480998476512,
+            0.08497371570463728
+          ],
+          "difference_status_contrast_tree": [
+            0.04459984822250315,
+            -0.007102227027345767,
+            0.09630192347235207
+          ],
+          "difference_status_contrast_other": [
+            0.026301780038552016,
+            -0.041566471421404405,
+            0.09417003149850844
+          ],
+          "difference_built_minus_natural_open": [
+            -0.026145762854856595,
+            -0.09372302889552168,
+            0.0414315031858085
+          ],
+          "difference_built_minus_tree": [
+            -0.0385328031488667,
+            -0.09755854523004034,
+            0.020492938932306935
+          ],
+          "difference_built_minus_other": [
+            -0.02023473496491557,
+            -0.07573540898298406,
+            0.03526593905315292
+          ],
+          "difference_natural_open_minus_tree": [
+            -0.01238704029401011,
+            -0.04686067099471248,
+            0.02208659040669226
+          ],
+          "difference_natural_open_minus_other": [
+            0.005911027889941026,
+            -0.04536585973352186,
+            0.05718791551340391
+          ],
+          "difference_tree_minus_other": [
+            0.018298068183951136,
+            -0.02911232833960647,
+            0.06570846470750874
+          ]
+        }
+      },
+      "compact": {
+        "support": {
+          "pairs": 532,
+          "blocks": 72,
+          "informative_blocks": 51,
+          "varying_crossing_blocks": [
+            27,
+            37
+          ]
+        },
+        "state_support": {
+          "active_normal": {
+            "built": {
+              "nonzero": 241,
+              "pure": 53,
+              "varying_blocks": 45,
+              "mean": 0.3184713375796178
+            },
+            "natural_open": {
+              "nonzero": 156,
+              "pure": 50,
+              "varying_blocks": 32,
+              "mean": 0.19886765746638357
+            },
+            "tree": {
+              "nonzero": 275,
+              "pure": 104,
+              "varying_blocks": 43,
+              "mean": 0.3956121726822364
+            },
+            "other": {
+              "nonzero": 86,
+              "pure": 10,
+              "varying_blocks": 30,
+              "mean": 0.0870488322717622
+            }
+          },
+          "inactive_normal": {
+            "built": {
+              "nonzero": 48,
+              "pure": 11,
+              "varying_blocks": 18,
+              "mean": 0.07812499999999999
+            },
+            "natural_open": {
+              "nonzero": 179,
+              "pure": 99,
+              "varying_blocks": 34,
+              "mean": 0.3811553030303031
+            },
+            "tree": {
+              "nonzero": 210,
+              "pure": 93,
+              "varying_blocks": 36,
+              "mean": 0.4299242424242424
+            },
+            "other": {
+              "nonzero": 68,
+              "pure": 14,
+              "varying_blocks": 23,
+              "mean": 0.11079545454545454
+            }
+          }
+        },
+        "supported_pure_states": [
+          "built",
+          "natural_open",
+          "tree",
+          "other"
+        ],
+        "common_composition": {
+          "built": 0.10284291890475564,
+          "natural_open": 0.2617872687308033,
+          "tree": 0.5207796555890359,
+          "other": 0.11459015677540502
+        },
+        "estimable_deletions": 51,
+        "estimates": {
+          "difference_baseline": [
+            0.04139631986684862,
+            -0.029500633411104468,
+            0.11229327314480171
+          ],
+          "difference_standardized": [
+            0.03967675627311769,
+            -0.034295859742526344,
+            0.11364937228876172
+          ],
+          "difference_standardized_minus_baseline": [
+            -0.0017195635937309328,
+            -0.021962018399933045,
+            0.01852289121247118
+          ],
+          "difference_status_contrast_built": [
+            -0.0065016214051189375,
+            -0.13780507387338126,
+            0.1248018310631434
+          ],
+          "difference_status_contrast_natural_open": [
+            0.03814787401915091,
+            -0.0383989597354139,
+            0.11469470777371571
+          ],
+          "difference_status_contrast_tree": [
+            0.052921433369069786,
+            -0.019834236539781815,
+            0.1256771032779214
+          ],
+          "difference_status_contrast_other": [
+            0.024420670013882144,
+            -0.07441974252956396,
+            0.12326108255732823
+          ],
+          "difference_built_minus_natural_open": [
+            -0.044649495424269846,
+            -0.14376046658479216,
+            0.05446147573625248
+          ],
+          "difference_built_minus_tree": [
+            -0.05942305477418872,
+            -0.16734082269152628,
+            0.04849471314314883
+          ],
+          "difference_built_minus_other": [
+            -0.03092229141900108,
+            -0.11893202470116196,
+            0.05708744186315979
+          ],
+          "difference_natural_open_minus_tree": [
+            -0.014773559349918877,
+            -0.06485110983384498,
+            0.035303991134007236
+          ],
+          "difference_natural_open_minus_other": [
+            0.013727204005268764,
+            -0.04855875121930261,
+            0.07601315922984014
+          ],
+          "difference_tree_minus_other": [
+            0.02850076335518764,
+            -0.03919051821728414,
+            0.09619204492765943
+          ]
+        }
+      }
+    },
+    "north_photo": {
+      "original_rich": {
+        "support": {
+          "pairs": 182,
+          "blocks": 15,
+          "informative_blocks": 15,
+          "varying_crossing_blocks": [
+            7,
+            11
+          ]
+        },
+        "state_support": {
+          "active_normal": {
+            "built": {
+              "nonzero": 94,
+              "pure": 16,
+              "varying_blocks": 14,
+              "mean": 0.32177263969171477
+            },
+            "natural_open": {
+              "nonzero": 44,
+              "pure": 6,
+              "varying_blocks": 12,
+              "mean": 0.12427745664739882
+            },
+            "tree": {
+              "nonzero": 119,
+              "pure": 47,
+              "varying_blocks": 12,
+              "mean": 0.4759152215799614
+            },
+            "other": {
+              "nonzero": 33,
+              "pure": 1,
+              "varying_blocks": 10,
+              "mean": 0.07803468208092487
+            }
+          },
+          "inactive_normal": {
+            "built": {
+              "nonzero": 16,
+              "pure": 0,
+              "varying_blocks": 6,
+              "mean": 0.04194260485651213
+            },
+            "natural_open": {
+              "nonzero": 68,
+              "pure": 34,
+              "varying_blocks": 13,
+              "mean": 0.3211920529801324
+            },
+            "tree": {
+              "nonzero": 104,
+              "pure": 48,
+              "varying_blocks": 12,
+              "mean": 0.5
+            },
+            "other": {
+              "nonzero": 37,
+              "pure": 6,
+              "varying_blocks": 11,
+              "mean": 0.13686534216335544
+            }
+          }
+        },
+        "supported_pure_states": [
+          "tree"
+        ],
+        "status": "insufficient state and geography support"
+      },
+      "compact": {
+        "support": {
+          "pairs": 182,
+          "blocks": 15,
+          "informative_blocks": 15,
+          "varying_crossing_blocks": [
+            7,
+            11
+          ]
+        },
+        "state_support": {
+          "active_normal": {
+            "built": {
+              "nonzero": 94,
+              "pure": 16,
+              "varying_blocks": 14,
+              "mean": 0.32177263969171477
+            },
+            "natural_open": {
+              "nonzero": 44,
+              "pure": 6,
+              "varying_blocks": 12,
+              "mean": 0.12427745664739882
+            },
+            "tree": {
+              "nonzero": 119,
+              "pure": 47,
+              "varying_blocks": 12,
+              "mean": 0.4759152215799614
+            },
+            "other": {
+              "nonzero": 33,
+              "pure": 1,
+              "varying_blocks": 10,
+              "mean": 0.07803468208092487
+            }
+          },
+          "inactive_normal": {
+            "built": {
+              "nonzero": 16,
+              "pure": 0,
+              "varying_blocks": 6,
+              "mean": 0.04194260485651213
+            },
+            "natural_open": {
+              "nonzero": 68,
+              "pure": 34,
+              "varying_blocks": 13,
+              "mean": 0.3211920529801324
+            },
+            "tree": {
+              "nonzero": 104,
+              "pure": 48,
+              "varying_blocks": 12,
+              "mean": 0.5
+            },
+            "other": {
+              "nonzero": 37,
+              "pure": 6,
+              "varying_blocks": 11,
+              "mean": 0.13686534216335544
+            }
+          }
+        },
+        "supported_pure_states": [
+          "tree"
+        ],
+        "status": "insufficient state and geography support"
+      }
+    },
+    "north_bbs": {
+      "original_rich": {
+        "support": {
+          "pairs": 182,
+          "blocks": 15,
+          "informative_blocks": 15,
+          "varying_crossing_blocks": [
+            7,
+            11
+          ]
+        },
+        "state_support": {
+          "active_normal": {
+            "built": {
+              "nonzero": 94,
+              "pure": 16,
+              "varying_blocks": 14,
+              "mean": 0.32177263969171477
+            },
+            "natural_open": {
+              "nonzero": 44,
+              "pure": 6,
+              "varying_blocks": 12,
+              "mean": 0.12427745664739882
+            },
+            "tree": {
+              "nonzero": 119,
+              "pure": 47,
+              "varying_blocks": 12,
+              "mean": 0.4759152215799614
+            },
+            "other": {
+              "nonzero": 33,
+              "pure": 1,
+              "varying_blocks": 10,
+              "mean": 0.07803468208092487
+            }
+          },
+          "inactive_normal": {
+            "built": {
+              "nonzero": 16,
+              "pure": 0,
+              "varying_blocks": 6,
+              "mean": 0.04194260485651213
+            },
+            "natural_open": {
+              "nonzero": 68,
+              "pure": 34,
+              "varying_blocks": 13,
+              "mean": 0.3211920529801324
+            },
+            "tree": {
+              "nonzero": 104,
+              "pure": 48,
+              "varying_blocks": 12,
+              "mean": 0.5
+            },
+            "other": {
+              "nonzero": 37,
+              "pure": 6,
+              "varying_blocks": 11,
+              "mean": 0.13686534216335544
+            }
+          }
+        },
+        "supported_pure_states": [
+          "tree"
+        ],
+        "status": "insufficient state and geography support"
+      },
+      "compact": {
+        "support": {
+          "pairs": 182,
+          "blocks": 15,
+          "informative_blocks": 15,
+          "varying_crossing_blocks": [
+            7,
+            11
+          ]
+        },
+        "state_support": {
+          "active_normal": {
+            "built": {
+              "nonzero": 94,
+              "pure": 16,
+              "varying_blocks": 14,
+              "mean": 0.32177263969171477
+            },
+            "natural_open": {
+              "nonzero": 44,
+              "pure": 6,
+              "varying_blocks": 12,
+              "mean": 0.12427745664739882
+            },
+            "tree": {
+              "nonzero": 119,
+              "pure": 47,
+              "varying_blocks": 12,
+              "mean": 0.4759152215799614
+            },
+            "other": {
+              "nonzero": 33,
+              "pure": 1,
+              "varying_blocks": 10,
+              "mean": 0.07803468208092487
+            }
+          },
+          "inactive_normal": {
+            "built": {
+              "nonzero": 16,
+              "pure": 0,
+              "varying_blocks": 6,
+              "mean": 0.04194260485651213
+            },
+            "natural_open": {
+              "nonzero": 68,
+              "pure": 34,
+              "varying_blocks": 13,
+              "mean": 0.3211920529801324
+            },
+            "tree": {
+              "nonzero": 104,
+              "pure": 48,
+              "varying_blocks": 12,
+              "mean": 0.5
+            },
+            "other": {
+              "nonzero": 37,
+              "pure": 6,
+              "varying_blocks": 11,
+              "mean": 0.13686534216335544
+            }
+          }
+        },
+        "supported_pure_states": [
+          "tree"
+        ],
+        "status": "insufficient state and geography support"
+      }
+    }
+  }
+}
