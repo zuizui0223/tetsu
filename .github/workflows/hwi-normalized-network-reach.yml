@@ -1,0 +1,50 @@
+name: HWI normalized network reach
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/analyze_hwi_network_normalized_reach.py', '.github/workflows/hwi-normalized-network-reach.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  network:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/checkout@v4
+        with:
+          ref: c7e64e9b19f7266d79308163da300072c9a37cd6
+          path: frozen-crossing
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'threadpoolctl>=3,<4' requests pyproj shapely rasterio pyarrow boto3 openpyxl netCDF4
+      - name: Download exact frozen frame, verified network reach and status length archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15250694676/zip > reach.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/14995719075/zip > status.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  frame.zip' | sha256sum -c -
+          echo '2cfa675e1a5038d369210ff7d12563e09ddfa0f471394e16c73e9e28cc908f98  reach.zip' | sha256sum -c -
+          echo '7338892461cac193d17460cdefd905de007c63384d49d16ce832c55f3631c3c0  status.zip' | sha256sum -c -
+      - name: Estimate reach and normalized reach, with held-out prediction
+        env:
+          PYTHONPATH: frozen-helpers/scripts:frozen-crossing/scripts
+        run: python -u scripts/analyze_hwi_network_normalized_reach.py --frame frame.zip --reach reach.zip --status status.zip --out results/hwi_network_normalized_reach.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-normalized-network-reach
+          path: results/hwi_network_normalized_reach.json
+          if-no-files-found: error
