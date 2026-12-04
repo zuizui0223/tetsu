@@ -1,0 +1,110 @@
+{
+  "run_id": 47323590243,
+  "job_id": 145008948305,
+  "source": "stoc",
+  "source_sha256": "85ede3c89c94a6cda93b86517480d2b98fd8eb796f5e8b9f881993b62023bbf4",
+  "avonet_md5": "1445afdcfb6df784010c2ca034544bc8",
+  "method": "Full archive eligible cells; same expected Jaccard from two distinct units and HWI threshold 21 as BBS. All within original 1000km equal-area blocks pairs <=600km; fixed years, endpoint FE and geographic azimuth plus distance-by-azimuth; equal block weight, cluster scores and t interval with informative-block df. Minimum 100 pairs and 8 informative blocks. Old incidence cells replay exactly; new_blocks excludes every block touched by the previous European capsule, not by the global photo panel. No railway exposure in this analysis; historical atlas not a contemporary survey. Independent sources, different unit area/era; not causal dispersal.",
+  "old_cell_year_rows_replayed": 33,
+  "old_blocks_excluded": 1,
+  "source_audit": {
+    "units": 2010,
+    "cells": 15,
+    "unit_year_species": 95068,
+    "matched_unit_year_species": 91355,
+    "species": 204,
+    "matched_species": 190,
+    "unmatched_species": [
+      "Anas clypeata",
+      "Anas strepera",
+      "Apus melba",
+      "Carduelis cannabina",
+      "Carduelis chloris",
+      "Carduelis spinus",
+      "Chroicocephalus ridibundus",
+      "Dendrocopos medius",
+      "Dendrocopos minor",
+      "Ichthyaetus melanocephalus",
+      "Luscinia svecica",
+      "Parus montanus",
+      "Saxicola rubicola",
+      "Serinus citrinella"
+    ],
+    "native_year_counts": {
+      "2001": 34119,
+      "2002": 123610,
+      "2003": 160774,
+      "2004": 189201,
+      "2005": 201803,
+      "2006": 200432,
+      "2007": 207659,
+      "2008": 243971,
+      "2009": 235107,
+      "2010": 241308,
+      "2011": 233520,
+      "2012": 233954,
+      "2013": 221172,
+      "2014": 204495,
+      "2015": 180646,
+      "2016": 172752,
+      "2017": 194776,
+      "2018": 199762,
+      "2019": 209651,
+      "2020": 130860,
+      "2021": 264853
+    },
+    "years": [
+      2019,
+      2020,
+      2021
+    ],
+    "coordinates_spring_candidates": 13296
+  },
+  "results": {
+    "all": {
+      "eligible_cells": 15,
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "pairs": 57,
+      "blocks": 2,
+      "used_cells": 14,
+      "block_sizes": [
+        54,
+        3
+      ],
+      "distance_km_quantiles": [
+        152.7613351064216,
+        256.07981615054763,
+        305.49450409369723,
+        501.8246867235142,
+        594.3808510043003
+      ],
+      "status": "insufficient pairs or independent spatial blocks"
+    },
+    "new_blocks": {
+      "eligible_cells": 4,
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "pairs": 3,
+      "blocks": 1,
+      "used_cells": 3,
+      "block_sizes": [
+        3
+      ],
+      "distance_km_quantiles": [
+        245.7448705729672,
+        250.9123433617574,
+        256.07981615054763,
+        378.9522514370309,
+        501.8246867235142
+      ],
+      "status": "insufficient pairs or independent spatial blocks"
+    }
+  }
+}
