@@ -1,0 +1,12 @@
+# Replaying the 2026-12-04 GPS screen
+
+Run the scripts from the project workspace containing work/, with the script directory supplied explicitly. The archived raw data are local and the source inventories contain public download links. Use a separate workspace for a clean replay.
+
+1. Run prepare_metadata.py in the new workspace and run replay_archives.py with work/world_bird_gps/raw as its destination. A second invocation with --verify-only validates all checksums. After all transfers finish, write an empty JSON list to work/world_bird_gps/retry_finished.json. This is the end-of-download signal for clean.py.
+2. Run clean.py. It checks the event sensor, source flags, coordinates, date, species and individual, then writes per-file logs and Parquet tables.
+3. For the independently published supplements, download the two .RData step files from Figshare 25857385 to work/world_bird_gps/cameroon/. Run extract_cameroon.R followed by cameroon_positions.py. Fetch rsos190397_si_001.csv from Figshare 9601265 to work/world_bird_gps/9601265/ and run weka.py. Create an empty work/world_bird_gps/zoatrack directory and run zoatrack.py. Supplement files are identified by publisher DOI in README.md.
+4. Obtain AVONET supplementary workbook 1 (Tobias et al., 2022; DOI 10.1111/ele.13898) as work/bbs_replication/avonet_official.xlsx. Run traits.py and taxon_checks.py. Put the Natural Earth 1:110m Admin 0 Countries shapefile ZIP at work/world_bird_gps/countries.zip for the continental coverage audit.
+5. Restore the 16 original Overture rail shards with get_rails.py (GitHub Actions run 45342573085, authenticated gh CLI). Keep a local copy of these dated artifacts. Create work/world_bird_gps/tile_rail/ and run rails.py, then annotate.py. It is safe to run the workers again after the source list is complete.
+6. Run summarize.py, then low_sources.py and axis.py. The source and low-HWI scripts use work/tetsu/docs/railway_edges/global_gps for aggregate outputs. axis.py includes the conservative cross-study exact-track overlap calculation in low_overlap.py. It substitutes neither a movement model nor a historical operating-status assignment for the geometric comparison. Do not merge overlapping GBIF/Movebank streams on occurrence count alone.
+
+Python dependencies include pandas, NumPy, PyArrow, DuckDB, GeoPandas, Shapely 2.1+, pyproj, openpyxl, requests and Beautiful Soup. The Cameroon extraction uses R. Geographic coordinates and raw animal IDs do not need to be redistributed to reproduce the published aggregate tables.
