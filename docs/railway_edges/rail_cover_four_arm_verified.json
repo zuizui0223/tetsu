@@ -1,0 +1,18 @@
+{
+  "run_id": 47253548422,
+  "job_id": 144775055078,
+  "method": "Within each common 1000km block compare active-minus-inactive among tree and open centre states, then tree-minus-open; weighted by smallest count across all four arms. Same fixed circles; all radii and two endpoints specified before analysis. Minimum 10 common blocks and 20 four-arm equivalents; not causal or independent replication.",
+  "shared_four_arm_blocks": 7,
+  "overlap_equivalents": 11,
+  "state_counts": [
+    [
+      65,
+      109
+    ],
+    [
+      81,
+      106
+    ]
+  ],
+  "status": "insufficient common four-arm geographic support"
+}
