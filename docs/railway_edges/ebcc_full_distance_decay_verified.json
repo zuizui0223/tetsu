@@ -1,0 +1,352 @@
+{
+  "run_id": 47323590243,
+  "job_id": 145008947989,
+  "source": "ebcc",
+  "source_sha256": "8b0ed734f23c16660ecba95aad8233e5d7bf89dab5a260cadef90430fce35d5b",
+  "avonet_md5": "1445afdcfb6df784010c2ca034544bc8",
+  "method": "Full archive eligible cells; same expected Jaccard from two distinct units and HWI threshold 21 as BBS. All within original 1000km equal-area blocks pairs <=600km; fixed years, endpoint FE and geographic azimuth plus distance-by-azimuth; equal block weight, cluster scores and t interval with informative-block df. Minimum 100 pairs and 8 informative blocks. Old incidence cells replay exactly; new_blocks excludes every block touched by the previous European capsule, not by the global photo panel. No railway exposure in this analysis; historical atlas not a contemporary survey. Independent sources, different unit area/era; not causal dispersal.",
+  "old_cell_year_rows_replayed": 56,
+  "old_blocks_excluded": 7,
+  "source_audit": {
+    "units": 1300,
+    "cells": 234,
+    "unit_year_species": 158326,
+    "matched_unit_year_species": 137947,
+    "species": 451,
+    "matched_species": 381,
+    "unmatched_species": [
+      "Alopochen aegyptiacus",
+      "Anas clypeata",
+      "Anas querquedula",
+      "Anser fabalis ssp",
+      "Anthus spinoletta ssp",
+      "Apus melba",
+      "Aquila clanga",
+      "Aquila nipalenis",
+      "Aquila pomarina",
+      "Branta bernicla ssp",
+      "Branta canadensis ssp",
+      "Calandrella rufescens",
+      "Carduelis cannabina",
+      "Carduelis flammea ssp",
+      "Carduelis flavirostris",
+      "Carduelis hornemanni",
+      "Carduelis spinus",
+      "Casmerodius albus",
+      "Charadrius morinellus",
+      "Chlidonias hybridus",
+      "Corvus corone ssp",
+      "Cyanopica cyana",
+      "Delichon urbica",
+      "Dendrocopos medius",
+      "Dendrocopos minor",
+      "Hieraaetus fasciatus",
+      "Hippolais caligatus",
+      "Hippolais pallida",
+      "Hirundo daurica",
+      "Lagopus mutus",
+      "Larus graellsii",
+      "Larus minutus",
+      "Limicola falcinellus",
+      "Luscinia calliope",
+      "Luscinia svecica",
+      "Microcarbo pygmeus",
+      "Miliaria calandra",
+      "Motacilla alba ssp",
+      "Motacilla flava ssp",
+      "Nyctea scandiaca",
+      "Oceanodroma castro",
+      "Parus ater",
+      "Parus caeruleus",
+      "Parus cinctus",
+      "Parus cristatus",
+      "Parus cyanus",
+      "Parus lugubris",
+      "Parus montanus",
+      "Parus palustris",
+      "Passer x italiae",
+      "Phalaropus fulicaria",
+      "Philomachus pugnax",
+      "Phylloscopus lorenzii",
+      "Picoides leucotos",
+      "Picoides syriacus",
+      "Porzana parva",
+      "Porzana pusilla",
+      "Psittacula krameri",
+      "Regulus ignicapillus",
+      "Saxicola torquata",
+      "Serinus citrinella",
+      "Stercorarius skua",
+      "Sterna albifrons",
+      "Sterna caspia",
+      "Sterna sandvicensis",
+      "Stictocarbo aristotelis",
+      "Sturnus roseus",
+      "Sylvia rueppelli",
+      "Tetrao mlokosiewiczi",
+      "Tetrao tetrix"
+    ],
+    "source_rows": 1339711,
+    "unique_50km_centers": 3921,
+    "years": "1972-1995",
+    "native_status": {
+      "absent": 983396,
+      "confirmed breeding": 272682,
+      "probable breeding": 48533,
+      "possible breeding": 31631,
+      "unclear breeding certaint": 3453,
+      "breeding in region": 12,
+      "present": 4
+    },
+    "native_effort": {
+      "good coverage": 1297400,
+      "incomplete coverage": 41200,
+      "poor coverage": 1038,
+      "no coverage": 73
+    }
+  },
+  "results": {
+    "all": {
+      "eligible_cells": 209,
+      "years": [
+        0
+      ],
+      "pairs": 1073,
+      "blocks": 17,
+      "used_cells": 207,
+      "block_sizes": [
+        184,
+        172,
+        120,
+        107,
+        102,
+        91,
+        76,
+        70,
+        60,
+        33,
+        22,
+        15,
+        6,
+        6,
+        5,
+        3,
+        1
+      ],
+      "distance_km_quantiles": [
+        78.78992565614223,
+        283.0484412694997,
+        371.9719232522957,
+        497.59945297902794,
+        594.6072534687395
+      ],
+      "effects": {
+        "low": {
+          "estimate": -0.06114305040408266,
+          "interval95": [
+            -0.08232159503740984,
+            -0.039964505770755485
+          ],
+          "annual": [
+            -0.06114305040408266
+          ],
+          "annual_covariance": [
+            [
+              0.00011675623510668243
+            ]
+          ],
+          "se": 0.010805379914962844,
+          "t_interval95": [
+            -0.08431828540358938,
+            -0.037967815404575944
+          ],
+          "information": [
+            [
+              15,
+              10.988731346822838
+            ]
+          ]
+        },
+        "high": {
+          "estimate": -0.06145486796960281,
+          "interval95": [
+            -0.07122999736291268,
+            -0.05167973857629295
+          ],
+          "annual": [
+            -0.06145486796960281
+          ],
+          "annual_covariance": [
+            [
+              0.000024873270162419448
+            ]
+          ],
+          "se": 0.0049873109149540145,
+          "t_interval95": [
+            -0.07215158602850334,
+            -0.05075814991070228
+          ],
+          "information": [
+            [
+              15,
+              10.988731346822838
+            ]
+          ]
+        },
+        "difference": {
+          "estimate": 0.00031181756552014654,
+          "interval95": [
+            -0.0191064024494869,
+            0.019730037580527195
+          ],
+          "annual": [
+            0.00031181756552014654
+          ],
+          "annual_covariance": [
+            [
+              0.00009815370380862671
+            ]
+          ],
+          "se": 0.009907255109697474,
+          "t_interval95": [
+            -0.020937131307564635,
+            0.02156076643860493
+          ],
+          "information": [
+            [
+              15,
+              10.988731346822838
+            ]
+          ],
+          "delete_block": {
+            "estimable": 17,
+            "negative": 10,
+            "range": [
+              -0.0026350584186639447,
+              0.00956788127487816
+            ]
+          }
+        }
+      },
+      "status": "estimated where supported"
+    },
+    "new_blocks": {
+      "eligible_cells": 106,
+      "years": [
+        0
+      ],
+      "pairs": 430,
+      "blocks": 11,
+      "used_cells": 105,
+      "block_sizes": [
+        107,
+        91,
+        76,
+        70,
+        33,
+        22,
+        15,
+        6,
+        6,
+        3,
+        1
+      ],
+      "distance_km_quantiles": [
+        78.78992565614223,
+        256.6097027370202,
+        371.97192325229537,
+        451.7773550417015,
+        594.6072534687395
+      ],
+      "effects": {
+        "low": {
+          "estimate": -0.07102546781369092,
+          "interval95": [
+            -0.10506107995597405,
+            -0.036989855671407786
+          ],
+          "annual": [
+            -0.07102546781369092
+          ],
+          "annual_covariance": [
+            [
+              0.00030154698404308907
+            ]
+          ],
+          "se": 0.01736510823585874,
+          "t_interval95": [
+            -0.11106947921384908,
+            -0.030981456413532747
+          ],
+          "information": [
+            [
+              9,
+              5.223705094195293
+            ]
+          ]
+        },
+        "high": {
+          "estimate": -0.06293897342671155,
+          "interval95": [
+            -0.08030122556755678,
+            -0.04557672128586632
+          ],
+          "annual": [
+            -0.06293897342671155
+          ],
+          "annual_covariance": [
+            [
+              0.00007846933553787088
+            ]
+          ],
+          "se": 0.008858291908594506,
+          "t_interval95": [
+            -0.08336623119877609,
+            -0.042511715654647016
+          ],
+          "information": [
+            [
+              9,
+              5.223705094195293
+            ]
+          ]
+        },
+        "difference": {
+          "estimate": -0.00808649438697939,
+          "interval95": [
+            -0.04361487183387958,
+            0.027441883059920798
+          ],
+          "annual": [
+            -0.00808649438697939
+          ],
+          "annual_covariance": [
+            [
+              0.0003285780935051557
+            ]
+          ],
+          "se": 0.018126723187193976,
+          "t_interval95": [
+            -0.04988679301434994,
+            0.03371380424039115
+          ],
+          "information": [
+            [
+              9,
+              5.223705094195293
+            ]
+          ],
+          "delete_block": {
+            "estimable": 11,
+            "negative": 10,
+            "range": [
+              -0.019209377714069668,
+              0.014231838697535302
+            ]
+          }
+        }
+      },
+      "status": "estimated where supported"
+    }
+  }
+}
