@@ -1,0 +1,309 @@
+{
+  "run_id": 47252522909,
+  "job_id": 144771581153,
+  "method": "Within each observed 2021 centre-cover state, compare paired local rail-minus-control excess between mapped statuses on shared 1000-km spatial blocks, weighting by smaller sample count, bootstrap 4999 paired blocks. Exploratory; not causal and no actual train cessation chronology. No relaxed support gates.",
+  "results": {
+    "built": {
+      "sites": [
+        77,
+        21
+      ],
+      "shared_blocks": 7,
+      "overlap_equivalents": 9,
+      "status": "insufficient geographic overlap within physical state"
+    },
+    "natural_open": {
+      "sites": [
+        65,
+        109
+      ],
+      "shared_blocks": 19,
+      "overlap_equivalents": 26,
+      "contrasts": {
+        "100": {
+          "forest_fraction": {
+            "value": 0.015981800245612608,
+            "interval95": [
+              -0.062241047778573304,
+              0.09303145356274974
+            ]
+          },
+          "built_fraction": {
+            "value": -0.055421362060860395,
+            "interval95": [
+              -0.13315917011355685,
+              0.018962590547488414
+            ]
+          },
+          "edge_all": {
+            "value": 1.3988388137728462,
+            "interval95": [
+              -1.9529864689745342,
+              5.239013271393238
+            ]
+          },
+          "edge_natural": {
+            "value": 2.010505094295206,
+            "interval95": [
+              0.2405413649709729,
+              3.844753625015696
+            ]
+          },
+          "edge_crop_built": {
+            "value": -0.6203601183301213,
+            "interval95": [
+              -2.9337729278152174,
+              2.0044319386418903
+            ]
+          },
+          "edge_excess": {
+            "value": -5.747204673458214,
+            "interval95": [
+              -14.77694473343401,
+              2.9707941705108594
+            ]
+          }
+        },
+        "500": {
+          "forest_fraction": {
+            "value": 0.048372871270975906,
+            "interval95": [
+              0.010055116786939957,
+              0.09301575487775418
+            ]
+          },
+          "built_fraction": {
+            "value": -0.039342447609055885,
+            "interval95": [
+              -0.09357806274980933,
+              0.0035351400808562063
+            ]
+          },
+          "edge_all": {
+            "value": 1.5088982137105709,
+            "interval95": [
+              -0.08571725112991503,
+              3.202937071421301
+            ]
+          },
+          "edge_natural": {
+            "value": 1.1709850534436546,
+            "interval95": [
+              0.4906689991310293,
+              1.9499954662648498
+            ]
+          },
+          "edge_crop_built": {
+            "value": 0.29685902165181766,
+            "interval95": [
+              -0.9941889205844406,
+              1.5403393719739105
+            ]
+          },
+          "edge_excess": {
+            "value": -15.013811611103016,
+            "interval95": [
+              -22.7947327424058,
+              -7.488914550168693
+            ]
+          }
+        },
+        "1000": {
+          "forest_fraction": {
+            "value": 0.005610115894351591,
+            "interval95": [
+              -0.027578412163720107,
+              0.03771642065589516
+            ]
+          },
+          "built_fraction": {
+            "value": -0.027770395445540327,
+            "interval95": [
+              -0.07874973686192384,
+              0.019579842860136133
+            ]
+          },
+          "edge_all": {
+            "value": 0.9191598227432927,
+            "interval95": [
+              -0.5630301442448479,
+              2.3584039763185145
+            ]
+          },
+          "edge_natural": {
+            "value": 0.530173644376468,
+            "interval95": [
+              -0.2447498031681218,
+              1.3120178293967228
+            ]
+          },
+          "edge_crop_built": {
+            "value": 0.37418059699388767,
+            "interval95": [
+              -0.5232315372295945,
+              1.2249985945741986
+            ]
+          },
+          "edge_excess": {
+            "value": -6.522388849271921,
+            "interval95": [
+              -12.487103074597727,
+              -0.5308206932201156
+            ]
+          }
+        }
+      }
+    },
+    "tree": {
+      "sites": [
+        81,
+        106
+      ],
+      "shared_blocks": 22,
+      "overlap_equivalents": 43,
+      "contrasts": {
+        "100": {
+          "forest_fraction": {
+            "value": 0.028067817658056958,
+            "interval95": [
+              -0.08916797883048291,
+              0.1536093890321045
+            ]
+          },
+          "built_fraction": {
+            "value": 0.04185276800161451,
+            "interval95": [
+              0.0021031817463571297,
+              0.08187293653076885
+            ]
+          },
+          "edge_all": {
+            "value": 2.109808676963523,
+            "interval95": [
+              -2.172885294843366,
+              6.161726566567901
+            ]
+          },
+          "edge_natural": {
+            "value": -2.5773047044361035,
+            "interval95": [
+              -5.384804890592,
+              0.21021814364271843
+            ]
+          },
+          "edge_crop_built": {
+            "value": 4.212429837095828,
+            "interval95": [
+              1.3526627839449927,
+              6.91022135924677
+            ]
+          },
+          "edge_excess": {
+            "value": 4.436368643872337,
+            "interval95": [
+              -6.589471920579871,
+              14.588618141527732
+            ]
+          }
+        },
+        "500": {
+          "forest_fraction": {
+            "value": 0.0022046429173992106,
+            "interval95": [
+              -0.06152325890197748,
+              0.07305686862501404
+            ]
+          },
+          "built_fraction": {
+            "value": 0.045240646872842336,
+            "interval95": [
+              0.0033838449196488844,
+              0.10216698740842813
+            ]
+          },
+          "edge_all": {
+            "value": 2.094123071304432,
+            "interval95": [
+              -0.3805043085060172,
+              4.400737403125561
+            ]
+          },
+          "edge_natural": {
+            "value": -0.23592185720398867,
+            "interval95": [
+              -1.6424229011091245,
+              0.9052216917063652
+            ]
+          },
+          "edge_crop_built": {
+            "value": 2.2179151923247167,
+            "interval95": [
+              0.4090594771683461,
+              4.042210443248875
+            ]
+          },
+          "edge_excess": {
+            "value": -6.9363950232667815,
+            "interval95": [
+              -16.42743845220616,
+              3.458834064552871
+            ]
+          }
+        },
+        "1000": {
+          "forest_fraction": {
+            "value": -0.01870493613034199,
+            "interval95": [
+              -0.06228436896288809,
+              0.03540081447989649
+            ]
+          },
+          "built_fraction": {
+            "value": 0.03891561939895408,
+            "interval95": [
+              0.001271275515623625,
+              0.09921332370068471
+            ]
+          },
+          "edge_all": {
+            "value": 1.7914436746494458,
+            "interval95": [
+              -0.08538456168339185,
+              3.76689379956487
+            ]
+          },
+          "edge_natural": {
+            "value": 0.07909667370069302,
+            "interval95": [
+              -0.9824443029451427,
+              0.9740874909302921
+            ]
+          },
+          "edge_crop_built": {
+            "value": 1.6050427277920825,
+            "interval95": [
+              0.25846861861433856,
+              3.4123717230906503
+            ]
+          },
+          "edge_excess": {
+            "value": -11.160763617887897,
+            "interval95": [
+              -21.174793423118192,
+              -0.9920641875072768
+            ]
+          }
+        }
+      }
+    },
+    "other": {
+      "sites": [
+        18,
+        47
+      ],
+      "shared_blocks": 5,
+      "overlap_equivalents": 5,
+      "status": "insufficient geographic overlap within physical state"
+    }
+  }
+}
