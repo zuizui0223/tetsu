@@ -1,0 +1,43 @@
+name: HWI centre-state annual bridge
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/analyze_hwi_centre_state_annual_bridge.py', '.github/workflows/hwi-centre-state-annual-bridge.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'threadpoolctl>=3,<4' requests pyproj shapely rasterio pyarrow boto3 openpyxl netCDF4
+      - name: Download immutable original frame and verified centre states
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15803836235/zip > states.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  frame.zip' | sha256sum -c -
+          echo 'b35b840d28622c0c3e4c0104d69614647c6cdc5c92dfe1edacc79f4beda4084e  states.zip' | sha256sum -c -
+      - name: Replay and bridge original annual model
+        env:
+          PYTHONPATH: frozen-helpers/scripts
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python -u scripts/analyze_hwi_centre_state_annual_bridge.py --frame frame.zip --states states.zip --out results/hwi_centre_state_annual_bridge.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-centre-state-annual-bridge
+          path: results/hwi_centre_state_annual_bridge.json
+          if-no-files-found: error
