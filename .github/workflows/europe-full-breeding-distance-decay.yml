@@ -1,0 +1,51 @@
+name: Full European breeding distance-decay replication
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/analyze_europe_full_breeding_distance_decay.py', '.github/workflows/europe-full-breeding-distance-decay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  european:
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [ebcc, stoc]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 515d2c3ef5c02992908260166d85d74e3da9c054
+          path: frozen-europe
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pandas>=2,<3' 'threadpoolctl>=3,<4' 'pyproj>=3.6,<4' requests shapely rasterio pyarrow boto3 openpyxl netCDF4
+      - name: Retrieve the original independent bird survey and AVONET
+        run: |
+          set -euo pipefail
+          if [ "${{ matrix.source }}" = ebcc ]; then
+            curl -LfsS --retry 3 --max-time 1200 https://orphans.gbif.org/NL/c779b049-28f3-4daf-bbf4-0a40830819b6.137.zip -o survey.zip
+          else
+            curl -LfsS --retry 3 --max-time 1200 https://apt-inpn.gbif.fr/dataset/75444185-2A1C-4086-E053-2614A8C05C76 -o survey.zip
+          fi
+          curl -LfsS --retry 3 --max-time 300 https://ndownloader.figshare.com/files/34480856 -o avonet.xlsx
+      - name: Replay original incidences, expand to full survey, estimate distance decay
+        run: |
+          PYTHONPATH=frozen-europe/scripts:frozen-helpers/scripts python -u scripts/analyze_europe_full_breeding_distance_decay.py --source ${{ matrix.source }} --archive survey.zip --avonet avonet.xlsx --previous frozen-europe/docs/railway_edges/european_breeding_incidences.json.gz --out results/${{ matrix.source }}_distance_decay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: europe-full-distance-decay-${{ matrix.source }}
+          path: results/
+          if-no-files-found: error
