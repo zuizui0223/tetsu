@@ -1,0 +1,83 @@
+name: Global rail axial orientation and BBS directional decay
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/aggregate_hwi_rail_axial_orientation.py', 'scripts/analyze_hwi_rail_axial_orientation.py', '.github/workflows/hwi-rail-axial-orientation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bbs-distance-baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pandas>=2,<3' 'threadpoolctl>=3,<4' 'pyproj>=3.6,<4' requests shapely rasterio pyarrow boto3 openpyxl netCDF4
+      - run: PYTHONPATH=frozen-helpers/scripts python -u scripts/analyze_hwi_rail_axial_orientation.py --baseline-only --out results/bbs_distance_baseline.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bbs-distance-baseline
+          path: results/bbs_distance_baseline.json
+          if-no-files-found: error
+  orientation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pandas>=2,<3' 'threadpoolctl>=3,<4' 'pyproj>=3.6,<4' requests shapely rasterio pyarrow boto3 openpyxl netCDF4
+      - name: Download frozen frame and verified status lengths
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p source/rs
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/rs/frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/14995719075/zip > source/rs/status.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/rs/frame.zip' | sha256sum -c -
+          echo '7338892461cac193d17460cdefd905de007c63384d49d16ce832c55f3631c3c0  source/rs/status.zip' | sha256sum -c -
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/geometry
+          merge-multiple: true
+      - name: Reconstruct original cell lengths and axial orientation
+        run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/aggregate_hwi_rail_axial_orientation.py --frame source/rs/frame.zip --status source/rs/status.zip --rail-dir source/rs/geometry --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --out results/rail_axial_orientation.json
+      - name: Fixed-lag global and multi-distance BBS models
+        run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/analyze_hwi_rail_axial_orientation.py --frame source/rs/frame.zip --orientation results/rail_axial_orientation.json --out results/hwi_rail_axial_models.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hwi-rail-axial-models
+          path: results/*.json
+          if-no-files-found: warn
