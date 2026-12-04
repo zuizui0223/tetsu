@@ -91,7 +91,7 @@ def run(frame,reach,status,out):
             by=defaultdict(list)
             for r in a:
                 if r["cross_"+c]:by[(r["continent"],r["block"])].append(r[k])
-            qa[label][c]={"positive_edges":sum(map(len,by.values())),"within_positive_varying_blocks":sum(max(v)-min(v)>1e-8 for v in by.values())}
+            qa[label][c]={"positive_edges":sum(map(len,by.values())),"within_positive_varying_blocks":int(sum(max(v)-min(v)>1e-8 for v in by.values()))}
             for y in YEARS:
                 for r in raw[y]:r[k]=(r[k]-q[1])/iqr if r["cross_"+c] else 0.
     counts={c:sum(r["cross_"+c]>0 for r in a) for c in CATS}
