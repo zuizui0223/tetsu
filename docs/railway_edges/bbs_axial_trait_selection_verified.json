@@ -1,0 +1,259 @@
+{
+  "run_id": 47319222006,
+  "job_id": 144994067282,
+  "method": "Posthoc selection audit, same fixed BBS 699 pairs and verified environment-adjusted endpoint FE. Separate 33-pair exclusion from restricting to territoriality-matched species. Species contributions fixed-denominator linear accounting (not leave-species-out). Refits after 999 random removals preserving number removed per block, then block by fixed distance thirds; descriptive comparison, not a formal missingness null. No new movement or causal claim.",
+  "all_699": {
+    "estimate": 0.07199465157749563,
+    "interval95": [
+      -0.09009510149602734,
+      0.2340844046510186
+    ],
+    "annual": [
+      0.11368574694738018,
+      -0.015641336476185236,
+      0.11793954426129195
+    ],
+    "annual_covariance": [
+      [
+        0.011027971797746722,
+        0.0014109167917419807,
+        0.0036590179383110474
+      ],
+      [
+        0.0014109167917419805,
+        0.012517708403123218,
+        0.00751398172418335
+      ],
+      [
+        0.003659017938311048,
+        0.00751398172418335,
+        0.012838390384753732
+      ]
+    ],
+    "se": 0.08269885360894029
+  },
+  "all_666": {
+    "estimate": -0.035769683124929376,
+    "interval95": [
+      -0.2552954008891061,
+      0.1837560346392474
+    ],
+    "annual": [
+      0.049327764327322283,
+      -0.12298504773536822,
+      -0.03365176596674219
+    ],
+    "annual_covariance": [
+      [
+        0.011156642831113558,
+        0.004736093853944405,
+        0.00856124606784635
+      ],
+      [
+        0.004736093853944405,
+        0.019862358060119358,
+        0.016127338563388046
+      ],
+      [
+        0.00856124606784635,
+        0.016127338563388046,
+        0.023033523343868892
+      ]
+    ],
+    "se": 0.1120029172266208
+  },
+  "matched_666": {
+    "estimate": -0.023143708794856915,
+    "interval95": [
+      -0.2432403616825615,
+      0.19695294409284766
+    ],
+    "annual": [
+      0.027322365423051418,
+      -0.08986789943932104,
+      -0.006885592368301118
+    ],
+    "annual_covariance": [
+      [
+        0.012248817512949149,
+        0.0035579637957189898,
+        0.008406315451176991
+      ],
+      [
+        0.0035579637957189893,
+        0.02102789707028648,
+        0.017093910652332997
+      ],
+      [
+        0.008406315451176991,
+        0.017093910652333,
+        0.022096813341998724
+      ]
+    ],
+    "se": 0.11229421065699213
+  },
+  "paired_taxon_change": {
+    "estimate": 0.01262597433007267,
+    "interval95": [
+      -0.026123638793787943,
+      0.05137558745393328
+    ],
+    "annual": [
+      -0.022005398904270876,
+      0.033117148296047484,
+      0.026766173598441405
+    ],
+    "annual_covariance": [
+      [
+        0.00047317235620238806,
+        0.00024031076249010557,
+        0.00028733335852302634
+      ],
+      [
+        0.00024031076249010557,
+        0.0012910131240991603,
+        0.00011781027134875274
+      ],
+      [
+        0.00028733335852302634,
+        0.00011781027134875272,
+        0.00046265684264852467
+      ]
+    ],
+    "se": 0.019770210777479903
+  },
+  "geographic_selection_change": -0.107764334702425,
+  "removed_pair_fixed_weight_contribution": -0.10527940277607792,
+  "retained_pair_reweighting_contribution": -0.002484931926347072,
+  "selection_support": {
+    "removed": 33,
+    "affected_blocks": 4,
+    "blocks_removed_counts": [
+      11,
+      8,
+      7,
+      7
+    ],
+    "cells_without_remaining_pairs": 4,
+    "cells_with_reduced_degree": 37,
+    "removed_km_quantiles": [
+      152.76133510642183,
+      299.9376791363394,
+      501.8246867235142,
+      533.8018193835217,
+      594.6072534687391
+    ],
+    "retained_km_quantiles": [
+      145.34264673452265,
+      248.3286069673623,
+      364.4729623501178,
+      467.08569911613324,
+      597.6717713682003
+    ],
+    "removed_abs_linear_weight_fraction": 0.07946827665675252
+  },
+  "random_deletion": {
+    "block": {
+      "estimable": 999,
+      "central95": [
+        -0.012686213173695003,
+        0.07140821546784616,
+        0.1506159833293976
+      ],
+      "negative": 49,
+      "at_or_below_actual_restricted": 5
+    },
+    "block_distance": {
+      "estimable": 999,
+      "central95": [
+        -0.022602059115616226,
+        0.05821264770102209,
+        0.13796055730961193
+      ],
+      "negative": 92,
+      "at_or_below_actual_restricted": 11
+    }
+  },
+  "top_geographic_change_contributions": [
+    {
+      "species": "Spizella pallida",
+      "all_699": -0.0067681256225859306,
+      "all_666": -0.028455237511697748,
+      "matched_666": -0.027059769970710378,
+      "geographic_change": -0.021687111889111817,
+      "taxon_change": 0.0013954675409873704
+    },
+    {
+      "species": "Mimus polyglottos",
+      "all_699": -0.005517734264052788,
+      "all_666": -0.018672514146138918,
+      "matched_666": -0.020252437173468568,
+      "geographic_change": -0.01315477988208613,
+      "taxon_change": -0.0015799230273296494
+    },
+    {
+      "species": "Zonotrichia albicollis",
+      "all_699": 0.015334782474671585,
+      "all_666": 0.028380812790195,
+      "matched_666": 0.03345465398811104,
+      "geographic_change": 0.013046030315523417,
+      "taxon_change": 0.005073841197916037
+    },
+    {
+      "species": "Melospiza melodia",
+      "all_699": -0.009400682358466276,
+      "all_666": -0.021969924478422383,
+      "matched_666": -0.021588055537937773,
+      "geographic_change": -0.012569242119956107,
+      "taxon_change": 0.0003818689404846108
+    },
+    {
+      "species": "Troglodytes hiemalis",
+      "all_699": -0.01013635065580682,
+      "all_666": 0.002409921015683907,
+      "matched_666": 0,
+      "geographic_change": 0.012546271671490725,
+      "taxon_change": -0.002409921015683907
+    },
+    {
+      "species": "Cardinalis cardinalis",
+      "all_699": -0.0030715609567766324,
+      "all_666": 0.00850646500007516,
+      "matched_666": 0.008204359114863464,
+      "geographic_change": 0.011578025956851793,
+      "taxon_change": -0.00030210588521169604
+    },
+    {
+      "species": "Troglodytes aedon",
+      "all_699": -0.011388234055150435,
+      "all_666": -0.021064671095723048,
+      "matched_666": -0.0177632671614213,
+      "geographic_change": -0.009676437040572613,
+      "taxon_change": 0.0033014039343017484
+    },
+    {
+      "species": "Baeolophus bicolor",
+      "all_699": -0.005925260104249531,
+      "all_666": -0.014295533810328574,
+      "matched_666": -0.015089476457403092,
+      "geographic_change": -0.008370273706079043,
+      "taxon_change": -0.0007939426470745178
+    },
+    {
+      "species": "Pipilo maculatus",
+      "all_699": -0.0036340840397698524,
+      "all_666": 0.00281019174381086,
+      "matched_666": 0.003269347265697978,
+      "geographic_change": 0.006444275783580713,
+      "taxon_change": 0.0004591555218871179
+    },
+    {
+      "species": "Peucaea cassinii",
+      "all_699": 0.01723211451019647,
+      "all_666": 0.011005187189402098,
+      "matched_666": 0,
+      "geographic_change": -0.006226927320794374,
+      "taxon_change": -0.011005187189402098
+    }
+  ]
+}
