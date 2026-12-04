@@ -1,0 +1,83 @@
+name: Replay HWI crossing centre cover states
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths:
+      - 'scripts/replay_hwi_crossing_centre_states.py'
+      - 'scripts/analyze_hwi_crossing_centre_states.py'
+      - '.github/workflows/hwi-crossing-centre-states.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: hwi-crossing-centre-states
+  cancel-in-progress: false
+jobs:
+  measurement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/checkout@v4
+        with:
+          ref: c7e64e9b19f7266d79308163da300072c9a37cd6
+          path: frozen-crossing
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'pyarrow>=18,<25' 'netCDF4>=1.6,<2' 'pandas>=2,<3' 'threadpoolctl>=3,<4' requests
+      - name: Download exact original geometry and frame ZIPs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source/rs
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/rs/frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15469283682/zip > source/rs/old_geometry.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15480268908/zip > source/rs/previous_measurement.zip
+          echo '91e0cc684b16f6cfa23a8fc31ea1ef5845fed44e748fc06c84e316e740849c18  source/rs/previous_measurement.zip' | sha256sum -c -
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/rs/frame.zip' | sha256sum -c -
+          echo '3bce84ef5a7f7889e2fcc21ea6eec68033f16aafcbcca828a4c73759e5c1a911  source/rs/old_geometry.zip' | sha256sum -c -
+          python -c 'import zipfile,pathlib; p=pathlib.Path("source/rs"); pairs=[("frame.zip","frozen_hwi_537_frame.json"),("old_geometry.zip","hwi_crossing_edge_geometry.json")]; [(p / name).write_bytes(zipfile.ZipFile(p / archive).read(next(n for n in zipfile.ZipFile(p / archive).namelist() if n.rsplit("/",1)[-1]==name))) for archive,name in pairs]'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-railstatus-direct-boundary-crossings
+          run-id: 45568209801
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/edges
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/rs/rail_geometry
+          merge-multiple: true
+      - run: |
+          PYTHONPATH=frozen-crossing/scripts:frozen-helpers/scripts python -u scripts/replay_hwi_crossing_centre_states.py \
+            --rail-dir source/rs/rail_geometry \
+            --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json \
+            --frame source/rs/frozen_hwi_537_frame.json \
+            --crossings source/rs/edges/direct_boundary_crossings.json \
+            --old-geometry source/rs/hwi_crossing_edge_geometry.json \
+            --previous source/rs/previous_measurement.zip \
+            --out results/railstatus/hwi_crossing_centre_states.json
+      - name: Standardize status contrasts over common cover states
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          PYTHONPATH=frozen-crossing/scripts:frozen-helpers/scripts python -u scripts/analyze_hwi_crossing_centre_states.py --frame source/rs/frame.zip --measurement results/railstatus/hwi_crossing_centre_states.json --out results/railstatus/hwi_crossing_state_model.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-crossing-centre-states
+          path: results/railstatus/*.json
+          if-no-files-found: error
