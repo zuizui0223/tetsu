@@ -27,16 +27,18 @@ def parts(g):
         for q in g.geoms:yield from parts(q)
 def tensor(g):
     xy=np.asarray(g.coords)
-    a,_,m=G.inv(xy[:-1,0],xy[:-1,1],xy[1:,0],xy[1:,1])
-    z=np.deg2rad(2*a)
+    a,b,m=G.inv(xy[:-1,0],xy[:-1,1],xy[1:,0],xy[1:,1])
+    z,w=np.deg2rad(2*a),np.deg2rad(2*b)
     m=np.abs(m)
-    return np.array([m.sum(),np.dot(m,np.cos(z)),np.dot(m,np.sin(z))])
+    return np.array([m.sum(),np.dot(m,(np.cos(z)+np.cos(w))/2),np.dot(m,(np.sin(z)+np.sin(w))/2)])
 def selftest():
     from shapely.geometry import LineString
     n=tensor(LineString([(0,0),(0,1)]));e=tensor(LineString([(0,0),(1,0)]))
     assert abs(n[1]/n[0]-1)<1e-10 and abs(e[1]/e[0]+1)<1e-10
     r=tensor(LineString([(0,1),(0,0)]))
     np.testing.assert_allclose(n,r,atol=1e-8)
+    a=[(4,55),(5,55),(5.1,55.1)]
+    np.testing.assert_allclose(tensor(LineString(a)),tensor(LineString(a[::-1])),atol=1e-7)
     print("Axial orientation synthetic tests passed",flush=True)
 def run(frame,status,rail_dir,census,out):
     selftest()
@@ -102,7 +104,7 @@ def run(frame,status,rail_dir,census,out):
     ans={"version":"hwi-rail-cell-axial-v1","frame_sha256":FRAME_SHA,"status_sha256":STATUS_SHA,
          "source_release":SOURCE_RELEASE,"cells":len(rows),"maximum_km_replay_error":max(errors),
          "qa":dict(qa),"rows":rows,
-         "method":"Per original clipped 100km tile, length-weighted cos/sin of twice local geodesic segment azimuth; aggregated to 200km. Includes all mapped conventional status segments, not actual usable corridors. Axial orientation, no raw coordinates exported."}
+         "method":"Per original clipped 100km tile, length-weighted cos/sin of twice local geodesic segment endpoint azimuths averaged symmetrically; aggregated to 200km. Includes all mapped conventional status segments, not actual usable corridors. Axial orientation, no raw coordinates exported."}
     out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(ans,indent=2,allow_nan=False))
     print("AXIAL_REPLAY "+json.dumps({k:v for k,v in ans.items() if k!="rows"}),flush=True)
 if __name__=="__main__":
