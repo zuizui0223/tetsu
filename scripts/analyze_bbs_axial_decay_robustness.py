@@ -17,7 +17,7 @@ ENV=("bio1","tree_consensus_fullcell","log_road_density")
 DA=tuple("dist_align_"+c for c in CATS)
 QUAD=tuple("quad_"+c for c in CATS)
 DQ=tuple("dist_"+k for k in QUAD)
-MOD=tuple("dist_"+k+"_"+c for k in ("coh","avail","log_km") for c in CATS)
+MOD=tuple("dist_"+k+"_"+c for k in ("coh","avail","log_km") for c in CATS if (k,c)!=("avail","active_normal"))
 ENV_DIFF=tuple("gap_"+k for k in ENV)
 ENV_MOD=tuple("dist_"+k for k in ENV_DIFF)
 
@@ -140,15 +140,17 @@ def run(frame,axial,out):
     rows=augment(bbs_rows(lookup),lookup,env)
     assert len(rows)==699*3
     sub=[r for r in rows if r["env_complete"]]
+    assert all(r["avail_active_normal"]==1 for r in rows)
     base=DIST+ALIGN+DA
-    models={"original":(rows,base),"coherence_and_quantity":(rows,base+MOD),
-            "quadrature":(rows,base+MOD+QUAD+DQ)}
+    mod=MOD if len({r["avail_inactive_normal"] for r in rows})>1 else tuple(k for k in MOD if k!="dist_avail_inactive_normal")
+    models={"original":(rows,base),"coherence_and_quantity":(rows,base+mod),
+            "quadrature":(rows,base+mod+QUAD+DQ)}
     if len(sub)>=300*3 and len({r["block"] for r in sub})>=10:
-        models.update(environment_common_baseline=(sub,base+MOD),
-                      environment_adjusted=(sub,base+MOD+ENV_DIFF+ENV_MOD),
-                      environment_and_quadrature=(sub,base+MOD+ENV_DIFF+ENV_MOD+QUAD+DQ))
+        models.update(environment_common_baseline=(sub,base+mod),
+                      environment_adjusted=(sub,base+mod+ENV_DIFF+ENV_MOD),
+                      environment_and_quadrature=(sub,base+mod+ENV_DIFF+ENV_MOD+QUAD+DQ))
     ans={"method":"Same 156 BBS cells, 699 pairs within 600km; original exact endpoint FE replay. Add distance interactions with mapped rail amount/coherence/availability, then exact pair environmental gaps and gap-by-distance on a fixed common subset; 45-degree quadrature sensitivity. Reconstruct endpoint context from original means/gaps, retain only uniquely determined pair gaps. Annual cluster-score interval plus small-block t and deletion diagnostic; no causal or movement inference. Posthoc.",
-        "environment_reconstruction":audit,"all_pairs":699,"environment_complete_pairs":len(sub)//3,
+        "environment_reconstruction":audit,"distance_nuisance_terms":list(mod),"all_pairs":699,"environment_complete_pairs":len(sub)//3,
         "environment_complete_blocks":len({r["block"] for r in sub}),"results":{}}
     for name,(rr,fields) in models.items():
         ans["results"][name]={"pairs":len(rr)//3,"blocks":len({r["block"] for r in rr}),
