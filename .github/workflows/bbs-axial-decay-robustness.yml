@@ -1,0 +1,42 @@
+name: BBS axial decay robustness
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/analyze_bbs_axial_decay_robustness.py', '.github/workflows/bbs-axial-decay-robustness.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  robustness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pandas>=2,<3' 'threadpoolctl>=3,<4' 'pyproj>=3.6,<4' requests shapely rasterio pyarrow boto3 openpyxl netCDF4
+      - name: Acquire immutable frame and axial geometry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15812817633/zip > axial.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  frame.zip' | sha256sum -c -
+          echo 'f0390036b3d431dbb2a2d80f610b0a26404a3d59de8be584d3c7511cd185c60a  axial.zip' | sha256sum -c -
+      - name: Replay and test alternative distance gradients
+        run: PYTHONPATH=frozen-helpers/scripts python -u scripts/analyze_bbs_axial_decay_robustness.py --frame frame.zip --axial axial.zip --out results/bbs_axial_decay_robustness.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bbs-axial-decay-robustness
+          path: results/bbs_axial_decay_robustness.json
+          if-no-files-found: error
