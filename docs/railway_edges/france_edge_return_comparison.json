@@ -1,0 +1,61 @@
+{
+  "support": {
+    "active": {
+      "eligible": 1004,
+      "revisited": 269
+    },
+    "forest_edge": {
+      "eligible": 109,
+      "revisited": 39
+    }
+  },
+  "active": {
+    "cells": 11,
+    "delta": 0.21160530462730975,
+    "ci95": [
+      0.005033232366151524,
+      0.418177376888468
+    ],
+    "same": 0.6316503632544019,
+    "other": 0.4200450586270922,
+    "site_species": 340
+  },
+  "forest_edge": {
+    "cells": 11,
+    "delta": 0.06346898790027071,
+    "ci95": [
+      -0.048568997032670785,
+      0.1755069728332122
+    ],
+    "same": 0.6385165424605458,
+    "other": 0.575047554560275,
+    "site_species": 114
+  },
+  "common_blocks": {
+    "cells": 9,
+    "delta": 0.1001302709636043,
+    "ci95": [
+      -0.14512849450899895,
+      0.34538903643620755
+    ],
+    "blocks": 30
+  },
+  "matched": {
+    "records": 1,
+    "cells": 1,
+    "delta": 0.0,
+    "ci95": null,
+    "pairs": [
+      {
+        "cell": "[89, 63]",
+        "year": 2020,
+        "species": "Parus major",
+        "rail_focal": "b9fe3314a21303b",
+        "forest_focal": "0e23518402849bc",
+        "rail_peer": "db6f45f0cec5b4d",
+        "forest_peer": "8ea1eadc986ce49",
+        "delta": 0
+      }
+    ]
+  }
+}
