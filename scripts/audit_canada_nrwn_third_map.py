@@ -19,6 +19,7 @@ from audit_canada_modern_rail_support import historical,modern,select,summarize,
 from audit_canada_abandonment_geometry import retrieve,read
 from analyze_canada_abandonment_glcfcs30d import prior,equal,check_source_document
 
+EXPECTED_FEDERAL=('ab','bc','mb','nb','nl','ns','nt','on','qc','sk','yt')
 PILOTS={'on':'https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/ORWNTRK.zip',
         'nb':'https://gnb.socrata.com/api/geospatial/v8y5-3vbg?method=export&format=Shapefile'}
 def province(u):
@@ -86,6 +87,7 @@ def intake():
     try:inv=discover()
     except Exception as e:inv={'status':'blocked','reason':str(e)[:200]}
     chosen,by=packages(inv);sources={};geoms=[]
+    if inv.get('status')=='shapefile_inventory_found' and tuple(sorted(chosen))!=EXPECTED_FEDERAL:raise ValueError('Published eleven-package English inventory changed or ambiguous')
     for p,u in sorted(chosen.items()):
         try:
             raw,rc=fetch(u,100_000_000);g,qa=parse(raw,p,'federal')
@@ -101,7 +103,7 @@ def intake():
             except Exception as e:sources[p]={'status':'blocked','url':u,'reason':str(e)[:300]}
     return geoms,{'directory_status':inv.get('status'),'zip_links':inv.get('all_zip_links',[]),'province_inventory':by,'chosen_federal':chosen,'sources':sources,
                   'retrieved_provinces':sorted(k for k,v in sources.items() if v['status']=='retrieved'),
-                  'all_13_federal_packages_retrieved':all(sources.get(k,{}).get('status')=='retrieved' and sources[k].get('mode')=='federal' for k in PROVINCES)}
+                  'expected_federal_packages':list(EXPECTED_FEDERAL),'not_listed_provinces':['pe','nu'],'all_11_listed_federal_packages_retrieved':all(sources.get(k,{}).get('status')=='retrieved' and sources[k].get('mode')=='federal' for k in EXPECTED_FEDERAL)}
 
 def compare_points(pts,official,by,kind,groups=None):
     nt=STRtree(official);og=by[kind];ot=STRtree(og)
