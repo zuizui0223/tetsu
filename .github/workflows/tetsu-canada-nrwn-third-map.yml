@@ -1,0 +1,51 @@
+name: NRWN official third-map historical railway concordance
+on:
+  push:
+    branches: [research/tetsu-joint-species-20261129]
+    paths:
+      - .github/workflows/tetsu-canada-nrwn-third-map.yml
+      - scripts/audit_canada_nrwn_third_map.py
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: a61b35ea5d81fb62b34c8f5ad66e78064ebd8812
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pyshp==2.3.1' 'pyarrow>=18,<25' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/rail
+          merge-multiple: true
+      - name: Retrieve and authenticate previous Canadian geometry support ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source/canada
+          gh api repos/${{ github.repository }}/actions/artifacts/15772768850/zip > source/canada/prior.zip
+          echo '148692184533f26aeb0932134b4f8b60cb801d207b3ea570f4118c956d0aa990  source/canada/prior.zip' | sha256sum --check
+      - run: python -u scripts/audit_canada_nrwn_third_map.py --helpers frozen-helpers/scripts --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --prior source/canada/prior.zip --out results/canada_nrwn_third_map.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-canada-nrwn-third-map
+          path: results/canada_nrwn_third_map.json
+          if-no-files-found: error
