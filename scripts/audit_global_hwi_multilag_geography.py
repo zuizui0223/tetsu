@@ -46,7 +46,14 @@ def difference_fit(a,b):
     ix={k:i for i,k in enumerate(kk)}
     z[:,[ix[k] for k in ka]]+=sa
     z[:,[ix[k] for k in kb]]-=sb
-    q=summ(va-vb,z,kk)
+    if not (set(ka)&set(kb)):
+        # Preserve each independent sample's own finite-block correction.
+        cov=np.array(summ(va,sa,ka)["annual_covariance"])+np.array(summ(vb,sb,kb)["annual_covariance"])
+        v=float((va-vb).mean());se=float(np.sqrt(cov.sum())/len(YEARS))
+        q={"estimate":v,"se":se,"annual":(va-vb).tolist(),"annual_covariance":cov.tolist(),"interval95":[v-1.96*se,v+1.96*se]}
+    else:
+        assert ka==kb
+        q=summ(va-vb,z,kk)
     n=min(min(v[0] for v in ia),min(v[0] for v in ib))
     h=t.ppf(.975,n-1)*q["se"]
     return dict(q,t_interval95=[q["estimate"]-h,q["estimate"]+h],
@@ -138,8 +145,8 @@ def run(frame,multilag,guild,annual,split,effort,out):
        "matched_bbs_photo":{k:sm(v) if k!="support" else v for k,v in ans["matched_bbs_photo"].items()}}
     q=[v for v in ans["block_omissions"].values() if "estimate" in v]
     z["block_omissions"]={"estimated":len(q),"total":len(ans["block_omissions"]),
-                          "positive":sum(v["estimate"]>0 for v in q),
-                          "interval_positive":sum(v["t_interval95"][0]>0 for v in q),
+                          "positive":int(sum(v["estimate"]>0 for v in q)),
+                          "interval_positive":int(sum(v["t_interval95"][0]>0 for v in q)),
                           "range":[min(v["estimate"] for v in q),max(v["estimate"] for v in q)] if q else None}
     print("GEOGRAPHIC_RESULT "+json.dumps(z,allow_nan=False),flush=True)
 if __name__=="__main__":
