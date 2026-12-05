@@ -1,0 +1,41 @@
+name: BBS multi-lag fixed-effect bridge
+on:
+  push:
+    branches: ['research/tetsu-hwi-habitat-mechanism-audit-20261204']
+    paths: ['scripts/audit_bbs_multilag_fixed_effect_bridge.py', '.github/workflows/bbs-multilag-fe-bridge.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pandas>=2,<3' 'threadpoolctl>=3,<4' 'pyproj>=3.6,<4' requests shapely rasterio pyarrow boto3 openpyxl netCDF4
+      - name: Retrieve exact prior joint model and frame
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15839553953/zip > bbs.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  frame.zip' | sha256sum -c -
+          echo '4b999f1d00dde43767992046065471a92a84c2bc8aaab4e7cd14b6527fdde37e  bbs.zip' | sha256sum -c -
+      - run: PYTHONPATH=frozen-helpers/scripts python -u scripts/audit_bbs_multilag_fixed_effect_bridge.py --frame frame.zip --prior bbs.zip --out results/bbs_multilag_fe_bridge.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bbs-multilag-fe-bridge
+          path: results/bbs_multilag_fe_bridge.json
+          if-no-files-found: error
