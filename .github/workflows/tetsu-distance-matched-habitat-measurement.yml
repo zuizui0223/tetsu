@@ -1,0 +1,54 @@
+name: Distance-matched railway habitat turnover measurement
+on:
+  push:
+    branches: [research/tetsu-joint-species-20261129]
+    paths:
+      - .github/workflows/tetsu-distance-matched-habitat-measurement.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'rasterio>=1.4,<2' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2'
+      - run: python scripts/audit_distance_matched_habitat_triplets.py --helpers frozen-helpers/scripts --selftest
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/rail
+          merge-multiple: true
+      - name: Authenticate original cell-first geometry and support
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source/frozen
+          gh api repos/${{ github.repository }}/actions/artifacts/15968717830/zip > source/frozen/old.zip
+          echo 'b3cda0cd9f1d284d224d5176852f44dd305cdb84a5d9b5dbace3da5424f17d4a  source/frozen/old.zip' | sha256sum --check
+          gh api repos/${{ github.repository }}/actions/artifacts/15978365065/zip > source/frozen/triplets.zip
+          echo '7af3733be387292b3590eb61a749dc979f1889a80100f23478d8a9c3dbdccb82  source/frozen/triplets.zip' | sha256sum --check
+          unzip -t source/frozen/triplets.zip
+      - run: python -u scripts/audit_distance_matched_habitat_triplets.py --helpers frozen-helpers/scripts --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json --cells data/railway_edges/macro369_cell_support.json --old-geometry source/frozen/old.zip --measure --expected-geometry source/frozen/triplets.zip --expected-sha 7af3733be387292b3590eb61a749dc979f1889a80100f23478d8a9c3dbdccb82 --out results/distance_matched_habitat_measurement.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-distance-matched-habitat-measurement
+          path: results/distance_matched_habitat_measurement.json
+          if-no-files-found: error
