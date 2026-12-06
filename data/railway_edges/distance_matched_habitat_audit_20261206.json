@@ -1,0 +1,194 @@
+{
+  "checks_passed": true,
+  "zip_sha256": {
+    "tetsu_distance_matched_habitat_geometry.zip": "7af3733be387292b3590eb61a749dc979f1889a80100f23478d8a9c3dbdccb82",
+    "tetsu_distance_matched_habitat_measurement.zip": "db7389b6b8d74645e0d7787f3f02b23d38ea2d0bb71aa9b5ac37a9849fafb576"
+  },
+  "candidate_cells": 369,
+  "selected_cells": 131,
+  "measured_site_attempts": 786,
+  "site_status_counts": {
+    "complete": 777,
+    "insufficient_nonrail_background": 9
+  },
+  "complete_triplets": 123,
+  "complete_triplet_sites": 738,
+  "complete_triplet_class_vectors": 1476,
+  "blocks": 24,
+  "continent_cells": {
+    "North America": 65,
+    "Europe": 56,
+    "Asia": 1,
+    "Oceania": 1
+  },
+  "continent_blocks": {
+    "Asia": 1,
+    "Europe": 12,
+    "North America": 10,
+    "Oceania": 1
+  },
+  "continent_estimator_weights": {
+    "Asia": 0.041666666666666664,
+    "Europe": 0.5,
+    "North America": 0.4166666666666667,
+    "Oceania": 0.041666666666666664
+  },
+  "failed_site_counts": {
+    "insufficient_nonrail_background": 9
+  },
+  "failures_by_role_status": {
+    "anchor|active|insufficient_nonrail_background": 2,
+    "anchor|inactive|insufficient_nonrail_background": 5,
+    "long|inactive|insufficient_nonrail_background": 2
+  },
+  "failed_sites": [
+    {
+      "cell_x": 32,
+      "cell_y": 61,
+      "continent": "North America",
+      "role": "anchor",
+      "side": "active",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.46198576553550724
+    },
+    {
+      "cell_x": 50,
+      "cell_y": 62,
+      "continent": "North America",
+      "role": "anchor",
+      "side": "inactive",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.42709276129919516
+    },
+    {
+      "cell_x": 93,
+      "cell_y": 63,
+      "continent": "Europe",
+      "role": "anchor",
+      "side": "inactive",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.4937392950942374
+    },
+    {
+      "cell_x": 94,
+      "cell_y": 65,
+      "continent": "Europe",
+      "role": "long",
+      "side": "inactive",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.4455230021051612
+    },
+    {
+      "cell_x": 94,
+      "cell_y": 68,
+      "continent": "Europe",
+      "role": "anchor",
+      "side": "inactive",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.39167394352649
+    },
+    {
+      "cell_x": 98,
+      "cell_y": 61,
+      "continent": "Europe",
+      "role": "anchor",
+      "side": "inactive",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.21507333998546002
+    },
+    {
+      "cell_x": 98,
+      "cell_y": 61,
+      "continent": "Europe",
+      "role": "long",
+      "side": "inactive",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.4611257773941551
+    },
+    {
+      "cell_x": 102,
+      "cell_y": 66,
+      "continent": "Europe",
+      "role": "anchor",
+      "side": "active",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.4605324027485732
+    },
+    {
+      "cell_x": 104,
+      "cell_y": 67,
+      "continent": "Europe",
+      "role": "anchor",
+      "side": "inactive",
+      "status": "insufficient_nonrail_background",
+      "background_area_fraction": 0.4693329166209603
+    }
+  ],
+  "valid_site_fraction_vectors": 1554,
+  "maximum_fraction_sum_error": 4.440892098500626e-16,
+  "minimum_valid_fraction": 1.0,
+  "minimum_background_area_fraction": 0.5280153921125893,
+  "minimum_zone_pixel_count": 283,
+  "tile_receipts": 114,
+  "multiplicity_family_size": 3,
+  "t_degrees_freedom": 23,
+  "t_critical": 2.582017198304117,
+  "compared_scalars": 23,
+  "maximum_scalar_discrepancy": 1.1102230246251565e-16,
+  "near_status_changes_over_distance": {
+    "active": -0.01623009195622188,
+    "inactive": 0.009806525023124513
+  },
+  "recomputed": {
+    "family95_three": {
+      "primary_adjusted_turnover_difference": {
+        "estimate": -0.01725092643077413,
+        "interval95": [
+          -0.11461381410523183,
+          0.08011196124368355
+        ],
+        "se": 0.03770807093709762
+      },
+      "near_turnover_difference": {
+        "estimate": -0.02603661697934631,
+        "interval95": [
+          -0.1312423151589211,
+          0.07916908120022846
+        ],
+        "se": 0.04074554509113047
+      },
+      "background_turnover_difference": {
+        "estimate": -0.008785690548572174,
+        "interval95": [
+          -0.1277754977287268,
+          0.11020411663158243
+        ],
+        "se": 0.046084049036663174
+      }
+    },
+    "descriptive_profile": {
+      "short|active|near": 0.4163207908616233,
+      "short|active|background": 0.404439084539759,
+      "short|inactive|near": 0.4477260757373233,
+      "short|inactive|background": 0.4156770895982444,
+      "long|active|near": 0.40009069890540144,
+      "long|active|background": 0.4283736083595622,
+      "long|inactive|near": 0.4575326007604478,
+      "long|inactive|background": 0.44839730396661964
+    },
+    "leave_one_block_out": {
+      "primary_adjusted_turnover_difference": [
+        -0.028445130490686373,
+        -0.0012593176940011237
+      ],
+      "near_turnover_difference": [
+        -0.046769966524583165,
+        -0.004880431885032977
+      ],
+      "background_turnover_difference": [
+        -0.02521998045010065,
+        0.011971384841060936
+      ]
+    }
+  }
+}
