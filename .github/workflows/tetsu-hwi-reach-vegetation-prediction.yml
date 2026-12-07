@@ -1,0 +1,47 @@
+name: HWI fixed reach and vegetation prediction
+on:
+  push:
+    branches: [research/tetsu-joint-species-20261129]
+    paths:
+      - scripts/analyze_hwi_reach_vegetation_prediction.py
+      - .github/workflows/tetsu-hwi-reach-vegetation-prediction.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prediction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: b0e62a8a821b7faf47a44f25e0acf52c3d79c520
+          path: archived-manuscript
+          sparse-checkout: docs/railway_edges/bbs_landscape_frame.json.gz
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m pip install 'numpy>=1.26,<3'
+      - name: Authenticate fixed inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15250694676/zip > source/reach.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16022585926/zip > source/measurement.zip
+          cp archived-manuscript/docs/railway_edges/bbs_landscape_frame.json.gz source/groups.json.gz
+      - run: python -u scripts/analyze_hwi_reach_vegetation_prediction.py --frame source/frame.zip --reach source/reach.zip --measurement source/measurement.zip --groups source/groups.json.gz --out results/hwi_reach_vegetation_prediction.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-hwi-reach-vegetation-prediction
+          path: |
+            results/hwi_reach_vegetation_prediction.json
+            source/groups.json.gz
+            scripts/analyze_hwi_reach_vegetation_prediction.py
+          if-no-files-found: error
