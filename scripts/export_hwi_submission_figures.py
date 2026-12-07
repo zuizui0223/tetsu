@@ -37,6 +37,7 @@ def main():
         ("hwi_directional_paper_fig2.svg", 2, manuscript),
         ("hwi_integrated_fig3.svg", 3, manuscript),
         ("hwi_integrated_fig4.svg", 4, manuscript),
+        ("hwi_mechanism_fig5.svg", 5, manuscript),
         ("hwi_integrated_fig2.svg", "S1", supplement),
     ]:
         src = DOCS / name

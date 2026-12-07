@@ -173,6 +173,12 @@ Across 193 boundaries, an interquartile increase in floristic similarity was ass
 
 The table evaluates specific observable implications, not mutually exclusive causal models or a formal test of all possible mechanisms. Complete support diagnostics and model definitions are retained in [Online Resource 1](railway_landscape_supplement_en.md#exploratory-mechanism-tests-and-evidence-hierarchy).
 
+Figure 5 visualizes the same-support curvature comparison, complete prediction grid and selected direct ecological contrasts without combining distinct estimands.
+
+![Competing mechanism tests with common-support comparisons and separate ecological scales](hwi_mechanism_fig5.svg)
+
+**Fig. 5** a, Active-minus-inactive curvature slopes for low HWI, high HWI and their difference before and after terrain and vegetation adjustment on identical 340 boundaries (63 blocks), per interquartile increase in summed absolute heading change (22.67°/km). b, Relative-HWI and low-HWI held-out MSE reductions on 529 boundaries under three validation schemes. R is mapped railway reach and C is vegetation configuration in boundary windows. Positive values indicate improvement; the C-versus-R row is descriptive. None of the four prespecified incremental criteria was met. c, Direct ecological contrasts with separate axes and units: territorial contributions, relative-HWI diet-specific interaction, known predator–prey links (main and exploratory later-year changes), and plant–bird excess correspondence conditioned on frequency and distribution centres. Whiskers are archived approximate 95% intervals without cross-test multiplicity correction. The positive later-year prey contrast is contrary to the predicted negative direction, not evidence of an inverse causal mechanism. Panels are not independent replications. [Numerical ledger](hwi_mechanism_fig5_values.json). Data-driven vector rendering prepared with ChatGPT (GPT-6.2); author validation pending.
+
 ## Discussion
 
 ### What recurs across years
