@@ -24,3 +24,7 @@ Discussion now develops competing predictions, biological implications and the s
 - Outstanding: raw observation reconstruction, historical subset replay, source rights and durable archives, supplementary exports S2–S4, author approval and submission-format package.
 
 [English manuscript](railway_landscape_manuscript_en.md) · [Japanese manuscript](railway_edges_manuscript_ja.md) · [Evidence map](evidence_integration_20261207.md)
+
+## Follow-up reviewer audit
+
+Both workflows on `0feb6e2` passed: [normal checks](https://github.com/zuizui0223/tetsu/actions/runs/47786290404) and [figure export](https://github.com/zuizui0223/tetsu/actions/runs/47786276882). The subsequent reviewer audit makes the selected nature of the HWI result and its geographic and trait-classification sensitivity explicit; it preserves the original estimates. [Reviewer audit](HWI_REVIEWER_CHALLENGE_AUDIT_20261207.md).
