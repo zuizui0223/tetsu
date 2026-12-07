@@ -1,0 +1,59 @@
+# HWI manuscript: reproducibility package and preservation plan | 2026-12-07
+
+Input revision [7d90f29](https://github.com/zuizui0223/tetsu/commit/7d90f293cf8df2a6f19953746a0eedfbb750414b). The [machine-readable source manifest](HWI_REPRODUCIBILITY_MANIFEST_20261207.json) records known exact identities and the current limits. This is a focused verification package for author review, not a released dataset or permission to redistribute it.
+
+## 1. Actual executed input
+
+The original successful [AVONET job 139083335268](https://github.com/zuizui0223/tetsu/actions/runs/45578805811/job/139083335268) reported BadZipFile when retrieving the original archive. The scanner then used the fixed [Pease & Gilbert (2025) AVONET derivative CSV](https://github.com/BrentPease1/alan/blob/34baf9b9241d3c2d55b92287412294cc128b0f72/data/traits/avonet.csv), SHA-256 `a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe`, Git blob `e210b459a740800551a6b4fa2f79c48f4ab98018`, 2,651,813 bytes. 11,009 rows, 9,872 matched taxa, median HWI 21.0, low/high 4,920/4,952. These values were read from the actual successful stdout record, not merely from source code. Cite [Tobias et al. 2022](https://doi.org/10.1111/ele.13898) and [Pease & Gilbert 2025](https://doi.org/10.1126/science.adv9472); the paper's [Zenodo deposit](https://doi.org/10.5281/zenodo.15635107) is a related archive, not a verified byte match to the executed Git commit. The prior BBS audit checked the 420 matched BBS species against the official workbook and found identical HWI groups; that is not global source equivalence.
+
+For iNaturalist, the original scanner identifies the 2026-10-27 monthly metadata snapshot from the root S3 objects, with the two fixed ETags, compressed lengths and SHA-256 values recorded in the manifest from the pinned scanner and v418 source replay. This is not the same artifact as a GBIF occurrence download. Root objects are updated monthly and older snapshot retention is limited ([metadata documentation](https://github.com/inaturalist/inaturalist-open-data/blob/main/Metadata/README.md)); exact current raw-source retrievability has not been tested. No 13.7-GB observations stream was retrieved in this editorial pass.
+
+## 2. Exact temporary inputs (metadata checked 2026-12-07)
+
+| Input | Original artifact | Expiry (UTC) | Bytes |
+|---|---|---|---:|
+| frozen_model_frame | [15469412617](https://github.com/zuizui0223/tetsu/actions/runs/46613959756/artifacts/15469412617) | 2027-03-01 | 748184 |
+| observer_half_guild_aggregates | [15006167870](https://github.com/zuizui0223/tetsu/actions/runs/45578805811/artifacts/15006167870) | 2027-02-23 | 1955365 |
+| executed_AVONET_source_audit | [15006407145](https://github.com/zuizui0223/tetsu/actions/runs/45578805811/artifacts/15006407145) | 2027-02-23 | 686 |
+| coarse_woody_AGB | [15014608778](https://github.com/zuizui0223/tetsu/actions/runs/45600821930/artifacts/15014608778) | 2027-02-23 | 1326131 |
+| rail_component_reach | [15250694676](https://github.com/zuizui0223/tetsu/actions/runs/46113948062/artifacts/15250694676) | 2027-02-26 | 36059 |
+| boundary_vegetation_measurements | [16022585926](https://github.com/zuizui0223/tetsu/actions/runs/47730499573/artifacts/16022585926) | 2027-03-07 | 140737 |
+
+All six were marked nonexpired. Original baseline/biomass replay checked the three essential input ZIPs and all 30 aggregate-result checks. The separate 529-boundary analysis checked the frame, reach and vegetation ZIPs and the committed group capsule. In this editorial pass the six artifact metadata digests were checked, not the ZIP bytes. The added verifier can check local ZIP length, SHA-256, CRC and required members. It does not extract files or fit models. The GitHub workflow checks the exact archives while available and uploads **only a verification receipt**. It does not extend their lifetime or create a permanent archive.
+
+## 3. Reproduction commands (run from repository root)
+
+First check the committed source/result/figure pins (Git blob IDs and, where available, SHA-256). Obtain the six ZIPs from the exact artifact links above and name them as in the manifest; keep the files in an authorized local directory, e.g. `../hwi_inputs`.
+
+```sh
+python scripts/verify_hwi_reproducibility_manifest.py
+python scripts/verify_hwi_reproducibility_manifest.py --archives ../hwi_inputs --out verification_receipt.json
+git worktree add --detach ../hwi_frozen_helpers f778fd07eff06a3b8fce5690688c3419276f2132
+python scripts/replay_archived_hwi_537_partition.py --self-test
+PYTHONPATH=../hwi_frozen_helpers/scripts python scripts/replay_archived_hwi_537_partition.py --frame ../hwi_inputs/frame.zip --guild ../hwi_inputs/guild.zip --out baseline_replay.json
+PYTHONPATH=../hwi_frozen_helpers/scripts python scripts/replay_archived_hwi_537_partition.py --frame ../hwi_inputs/frame.zip --guild ../hwi_inputs/guild.zip --agb ../hwi_inputs/agb.zip --out agb_replay.json
+python scripts/analyze_hwi_reach_vegetation_prediction.py --frame ../hwi_inputs/frame.zip --reach ../hwi_inputs/reach.zip --measurement ../hwi_inputs/measurement.zip --groups docs/railway_edges/bbs_landscape_frame.json.gz --out prediction_replay.json
+node scripts/build_hwi_mechanism_fig5.mjs --check
+```
+
+Python 3.11 and dependencies from the [existing replay workflow](../../.github/workflows/tetsu-hwi-manuscript-replay.yml) are needed for scientific replay; the new verifier is standard-library only. The historical environment has not been fully locked. BBS and European reproduction commands and checks are in [BBS evidence](bbs_rail_validation_ja.md) and [European evidence](european_breeding_validation_ja.md). This manifest pins 40 existing code, result, input-capsule and figure files. It is not a claim that every secondary result can be rerun from these files alone.
+
+## 4. Release decision and rights review
+
+| Source | Current determination | Action before release |
+|---|---|---|
+| iNaturalist | Open Data images and observations have distinct licensing; observation metadata are not a blanket CC0 grant ([provider guidance](https://help.inaturalist.org/en/support/solutions/articles/151000175695)) | Retain attribution and provider references; no raw occurrence, observer, GPS, image or sensitive-location redistribution in this package |
+| AVONET | [Open Traits Network](https://opentraits.org/datasets/avonet.html) reports CC BY 4.0 for canonical AVONET; the derivative's exact terms are not cleared | Cite both sources, retrieve by fixed commit/hash; verify derivative permission and version |
+| Overture rail | [Transportation theme](https://docs.overturemaps.org/attribution/) is ODbL | Appropriate Overture and OSM attribution; assess whether releasing a database triggers share-alike |
+| ESA biomass v7 | [CEDA catalogue](https://catalogue.ceda.ac.uk/uuid/6429d1aafe1e43b9b414e4a5a7f8b903/) indicates public access with product-specific license | Read full product terms and cite provider before any re-release |
+| USGS BBS | [2026 release](https://www.usgs.gov/data/2026-release-north-american-breeding-bird-survey-dataset-1966-2025) is marked CC0 1.0 | Cite original survey; minimize personal or spatial data |
+| EBCC and STOC | Prior project audit recorded CC BY 4.0 and exact source SHA-256 | Recheck provider terms and attribution at deposit |
+| Other inputs | Incomplete rights audit | Complete source-specific review before bundling or assigning a license |
+
+No raw third-party archives have been copied to this repository by this revision. Do not make the whole repository or an indiscriminate ZIP a new CC BY/CC0 release. A long-lived archive for permitted code, aggregate inputs and outputs is still needed; the source ZIPs with deadlines in February/March 2027 should be preserved in an authorized location before expiry. A Zenodo DOI has not been minted, and no deposit or journal submission has been made. Author approval and full raw/historical reproduction remain distinct open gates.
+
+## 5. Verification scope
+
+- [Earlier 537 replay](HWI_537_REPLAY_GATE_20261202.md) and [AGB replay](HWI_537_AGB_REPLAY_GATE_20261202.md): 15 checks each, same archived inputs, not independent biological replication.
+- [Reviewer audit](HWI_REVIEWER_CHALLENGE_AUDIT_20261207.md): selection, sensitivity and geographic limits remain.
+- Latest input revision's [normal CI](https://github.com/zuizui0223/tetsu/actions/runs/47791743321) and [figure export](https://github.com/zuizui0223/tetsu/actions/runs/47791736187) passed. The new verification workflow is separate. Raw occurrence reconstruction, full historical subset replay, all source licenses and final supplement output are not certified.

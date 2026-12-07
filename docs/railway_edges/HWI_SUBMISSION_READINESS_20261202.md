@@ -98,3 +98,8 @@ Do not upload the entire research branch or original third-party files indiscrim
 - [ ] Export/visually inspect all 4 figures, ensure caption/panel and source attributions agree; legacy graphical abstract not current.
 - [ ] Final reference formatting and complete data citations; source/rights review, permanent archive.
 - [ ] Verify institutional APC support and author's declarations/approval, then create submission-format package.
+
+
+## 2026-12-07 source-provenance follow-up
+
+Supersedes earlier provisional source wording: the actual AVONET input route is authenticated by the original successful job log, not inferred from a fallback branch of the scanner. [Machine-readable manifest](HWI_REPRODUCIBILITY_MANIFEST_20261207.json) and [reproduction guide](HWI_REPRODUCIBILITY_PACKAGE_20261207.md) pin source and archive identities, rights-status notes, code/results and input expiry. Six temporary archives were present at this audit; the earliest expires 2027-02-23. This is not permanent preservation or license clearance. No original observations or raw third-party archive is added to the branch.

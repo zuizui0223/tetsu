@@ -1,0 +1,41 @@
+name: Verify HWI reproducibility inputs
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - docs/railway_edges/HWI_REPRODUCIBILITY_MANIFEST_20261207.json
+      - scripts/verify_hwi_reproducibility_manifest.py
+      - .github/workflows/tetsu-hwi-source-manifest.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify committed files
+        run: python scripts/verify_hwi_reproducibility_manifest.py
+      - name: Retrieve exact temporary ZIP archives for identity check only
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/hwi_inputs"
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > "$RUNNER_TEMP/hwi_inputs/frame.zip"
+          gh api repos/${{ github.repository }}/actions/artifacts/15006167870/zip > "$RUNNER_TEMP/hwi_inputs/guild.zip"
+          gh api repos/${{ github.repository }}/actions/artifacts/15006407145/zip > "$RUNNER_TEMP/hwi_inputs/avonet_audit.zip"
+          gh api repos/${{ github.repository }}/actions/artifacts/15014608778/zip > "$RUNNER_TEMP/hwi_inputs/agb.zip"
+          gh api repos/${{ github.repository }}/actions/artifacts/15250694676/zip > "$RUNNER_TEMP/hwi_inputs/reach.zip"
+          gh api repos/${{ github.repository }}/actions/artifacts/16022585926/zip > "$RUNNER_TEMP/hwi_inputs/measurement.zip"
+      - name: Verify lengths, SHA256, archive CRC and executed trait audit
+        run: python scripts/verify_hwi_reproducibility_manifest.py --archives "$RUNNER_TEMP/hwi_inputs" --out results/hwi_source_identity_receipt.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-source-identity-receipt
+          path: results/hwi_source_identity_receipt.json
+          if-no-files-found: error

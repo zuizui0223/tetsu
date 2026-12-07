@@ -22,3 +22,8 @@ Input [0feb6e2](https://github.com/zuizui0223/tetsu/commit/0feb6e2136312c6fa2ae7
 ## Editorial cross-check
 
 The 1,000-m positional-accuracy limit was checked in the pinned [original scan source](https://github.com/zuizui0223/tetsu/blob/f778fd07eff06a3b8fce5690688c3419276f2132/scripts/scan_fullworld_2025_iNat_plant_macro_grid_v369.py) and stated in Methods. Supplementary Tables S6–S7 are placed after S1–S5 to preserve order of labels. The precise executed AVONET source route (official archive or pinned derivative fallback), exact occurrence archive metadata and all redistribution terms still need a durable provenance manifest; the source code's fallback is not itself proof of the file used. No data reanalysis or author approval.
+
+
+## Source identity follow-up
+
+The executed AVONET route and snapshot hashes are now recorded and Methods/Data availability corrected. The actual source CSV was a published derivative after direct official retrieval failed; 9,872 species matched and median 21. [Source manifest](HWI_REPRODUCIBILITY_MANIFEST_20261207.json) · [Reproduction guide](HWI_REPRODUCIBILITY_PACKAGE_20261207.md). Prior CI 47791743321 and 47791736187 succeeded on 7d90f29. Permanent archive, rights and raw reconstruction remain open.
