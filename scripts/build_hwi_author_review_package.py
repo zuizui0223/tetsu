@@ -181,19 +181,26 @@ def style_docx(path, kind, table_count):
     in_references=False
     figure_paragraphs=0
     captions=0
+    pending_caption=False
     for p in d.paragraphs:
         val=p.text.strip()
         if val in ("Literature cited and primary data","Additional sources"):
             in_references=True
         if p._p.xpath(".//w:drawing"):
+            require(not pending_caption, f"{kind}: preceding figure has no caption")
             require(not val, f"{kind}: image paragraph contains caption/text")
+            pending_caption=True
             figure_paragraphs+=1
             p.alignment=WD_ALIGN_PARAGRAPH.CENTER
             p.paragraph_format.keep_with_next=True
             p.paragraph_format.keep_together=True
             p.paragraph_format.space_before=Pt(8)
             p.paragraph_format.space_after=Pt(4)
-        elif re.match(r"^Fig\. (S?\d+)\b",val):
+        elif pending_caption and val:
+            expected_label = ("S" if kind == "Online_Resource_1" else "") + str(figure_paragraphs)
+            require(re.match(r"^Fig\. "+re.escape(expected_label)+r"\b", val),
+                    f"{kind}: figure {expected_label} has no matching next caption")
+            pending_caption=False
             captions+=1
             p.style=d.styles["Caption"]
             p.alignment=WD_ALIGN_PARAGRAPH.LEFT
@@ -211,7 +218,7 @@ def style_docx(path, kind, table_count):
             for rr in p.runs:
                 rr.font.size=Pt(10)
     expected_figures={"Manuscript":5,"Online_Resource_1":4,"Cover letter":0}[kind]
-    require(figure_paragraphs==captions==expected_figures,
+    require(not pending_caption and figure_paragraphs==captions==expected_figures,
             f"{kind}: figure/caption count {figure_paragraphs}/{captions}")
     for t in d.tables:
         t.autofit=False
