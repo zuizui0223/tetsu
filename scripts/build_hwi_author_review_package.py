@@ -6,6 +6,7 @@ from collections import Counter
 import hashlib
 import json
 from pathlib import Path
+from zipfile import ZipFile
 import re
 import shutil
 import subprocess
@@ -33,7 +34,7 @@ MAIN_IMAGES = {
 }
 SUP_IMAGES = {
     "hwi_integrated_fig2.svg": "FigS1",
-    "plant_cessation.png": "FigS2",
+    "hwi_supp_figS2.svg": "FigS2",
     "figures/figure_S3_bird_selection.svg": "FigS3",
     "figures/figure_S4_habitat_evidence.svg": "FigS4",
 }
@@ -79,6 +80,16 @@ def convert_additional_figures(out, work):
         cairosvg.svg2pdf(url=str(source), output_width=174/25.4*96,
                          output_height=174/25.4*96*h/w, write_to=str(pdf))
         shutil.copyfile(source, out / (label + ".svg"))
+        if label.startswith("FigS"):
+            eps=out/(label+".eps")
+            tif=out/(label+".tif")
+            run("gs","-dSAFER","-dBATCH","-dNOPAUSE","-sDEVICE=eps2write",
+                "-dAutoRotatePages=/None","-sOutputFile="+str(eps),pdf,capture_output=True)
+            with Image.open(png) as im:
+                im.convert("RGB").save(tif,compression="tiff_lzw",dpi=(600,600))
+            with Image.open(tif) as im:
+                require(im.size==(width_px,round(width_px*h/w)) and
+                        all(abs(v-600)<.1 for v in im.info["dpi"]), "Incorrect supplemental TIFF")
         report.append({"label":label, "source":name, "source_sha256":sha(source),
                        "raster_pixels":[width_px,round(width_px*h/w)],
                        "vector_pdf_sha256":sha(pdf),
@@ -249,25 +260,90 @@ def style_docx(path, kind, table_count):
     d.core_properties.subject="Author-review draft; author information pending"
     d.save(path)
 
+def source_visible_paragraphs(ast):
+    """Collect rendered source text from the Pandoc AST, not generated plain-list labels."""
+    def inline(v):
+        if isinstance(v,list): return "".join(inline(x) for x in v)
+        if not isinstance(v,dict): return ""
+        t=v.get("t"); c=v.get("c")
+        if t=="Str": return c
+        if t in ("Space","SoftBreak","LineBreak"): return " "
+        if t=="Image": return ""  # alternative text is not body text
+        if t in ("Link","Span"): return inline(c[1])
+        if t in ("Code","Math"): return c[1]
+        if t in ("Quoted","Cite"): return inline(c[1])
+        if t in ("Note","RawInline"): return ""
+        return inline(c)
+    def walk(v):
+        if isinstance(v,list):
+            for x in v: yield from walk(x)
+        elif isinstance(v,dict):
+            t=v.get("t"); c=v.get("c")
+            if t in ("Para","Plain"):
+                yield inline(c)
+            elif t=="Header":
+                yield inline(c[2])
+            elif t=="CodeBlock":
+                yield c[1]
+            elif t=="LineBlock":
+                yield " ".join(inline(x) for x in c)
+            elif t=="RawBlock":
+                require(False,"Unexpected raw block in source")
+            else:
+                for x in v.values(): yield from walk(x)
+    title=ast.get("meta",{}).get("title",{})
+    result=[inline(title.get("c",[]))]
+    result.extend(walk(ast["blocks"]))
+    return [p for p in result if p.strip()]
+
+def docx_visible_paragraphs(path):
+    """Read actual visible OOXML including hyperlink runs and table cells."""
+    with ZipFile(path) as z:
+        root=ET.fromstring(z.read("word/document.xml"))
+    w="{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    m="{http://schemas.openxmlformats.org/officeDocument/2006/math}"
+    body=root.find(w+"body")
+    result=[]
+    for p in body.iter(w+"p"):
+        pieces=[]
+        for node in p.iter():
+            if node.tag in (w+"t",m+"t"):
+                pieces.append(node.text or "")
+            elif node.tag in (w+"br",w+"tab"):
+                pieces.append(" ")
+        s="".join(pieces)
+        if s.strip():result.append(s)
+    return result
+
 def pandoc_doc(md, dest, reference, kind, table_count):
     run("pandoc", md, "--from=markdown-implicit_figures",
         "--to=docx", "--reference-doc="+str(reference), "-o", dest)
     style_docx(dest,kind,table_count)
-    # Check full text round-trip using numeric tokens. Pandoc plain includes
-    # metadata title and table cell text but not hidden link destinations.
-    def plain(p, form):
-        return run("pandoc",p,"--from="+form,"--to=plain",
-                   capture_output=True,text=True).stdout
-    before=plain(md,"markdown-implicit_figures")
-    after=plain(dest,"docx")
+    # The prior Pandoc DOCX-to-plain audit miscounted Caption-style cross-references.
+    # Compare source AST to actual document.xml instead. Do not waive any number.
+    ast=json.loads(run("pandoc",md,"--from=markdown-implicit_figures","--to=json",
+                       capture_output=True,text=True).stdout)
+    before=source_visible_paragraphs(ast)
+    after=docx_visible_paragraphs(dest)
     token=r"(?<![A-Za-z0-9])[-+−]?\d+(?:[.,]\d+)*(?:%|°)?"
-    missing=Counter(re.findall(token,before))-Counter(re.findall(token,after))
-    # Alt text in the source plain representation may be omitted in Word.
-    # Image alt labels contain no scientific numerical results.
-    require(not missing,f"{kind}: missing numeric tokens: {missing}")
-    return {"source_numeric_tokens":sum(Counter(re.findall(token,before)).values()),
-            "missing_numeric_tokens":dict(missing),"tables":table_count,
-            "docx_sha256":sha(dest)}
+    nums=lambda pp:[tuple(re.findall(token,p)) for p in pp if re.search(token,p)]
+    a,b=nums(before),nums(after)
+    ca=Counter(n for p in a for n in p)
+    cb=Counter(n for p in b for n in p)
+    missing=ca-cb; extra=cb-ca
+    if missing or extra:
+        print("NUMERIC_XML_AUDIT_DIAGNOSTIC "+json.dumps({
+            "missing":dict(missing),"extra":dict(extra),
+            "source_examples":[p[:250] for p in before if set(re.findall(token,p))&set(missing)][:20],
+            "word_examples":[p[:250] for p in after if set(re.findall(token,p))&set(extra)][:20]},ensure_ascii=False),flush=True)
+    require(not missing and not extra,f"{kind}: actual OOXML numeric mismatch; missing={missing}, extra={extra}")
+    # Verify paragraph-level numeric sequences too, allowing no token to move
+    # from one paragraph or table cell to another. Word table cells are in source order.
+    require(a==b,f"{kind}: numeric paragraph sequences differ; counts agree but placement requires audit")
+    return {"source_numeric_tokens":sum(ca.values()),"missing_numeric_tokens":{},
+            "extra_numeric_tokens":{},"numeric_paragraph_order":"pass",
+            "numeric_audit":"Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+            "tables":table_count,"docx_sha256":sha(dest)}
 
 def to_pdf(docx, target_dir, work):
     run("libreoffice","-env:UserInstallation=file://"+str(work/"lo_profile"),
@@ -323,6 +399,7 @@ def main():
     require(re.fullmatch(r"[0-9a-f]{40}",a.ref),"Expected immutable commit")
     # Original exporter and checked numerical figure ledger are untouched.
     run("node",ROOT/"scripts/build_hwi_mechanism_fig5.mjs","--check")
+    run("node",ROOT/"scripts/build_hwi_supp_figS2.mjs","--check")
     run("python",ROOT/"scripts/export_hwi_submission_figures.py","--out",figures)
     additional=convert_additional_figures(figures,work)
     reference=make_reference(work)

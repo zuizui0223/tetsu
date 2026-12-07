@@ -183,7 +183,7 @@ In Spain, the interrupted-minus-active change in mean stature of species recorde
 
 Fig. S2 contrasts local woody establishment in Poland with regional stature observations in Spain.
 
-![Mature woody plants in Polish track plots and species-average stature before and after interruption in Spain](plant_cessation.png)
+![Mature woody plants in Polish track plots and species-average stature before and after interruption in Spain](hwi_supp_figS2.svg)
 
 **Fig. S2** Left, counts from equal-area track plots grouped by operational status and individual closure year. Right, mean stature of nonwoody species recorded across two 200-km cells per Spanish route group. Each panel retains its own observational unit.
 

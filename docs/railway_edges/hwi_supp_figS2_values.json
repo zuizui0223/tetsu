@@ -1,0 +1,93 @@
+{
+  "poland": [
+    {
+      "key": "active",
+      "mature": 0,
+      "sites": 11
+    },
+    {
+      "key": "under10",
+      "mature": 4,
+      "sites": 16
+    },
+    {
+      "key": "over10",
+      "mature": 9,
+      "sites": 14
+    }
+  ],
+  "spain": [
+    {
+      "role": "stop",
+      "points": [
+        {
+          "period": "pre",
+          "mean": -0.611721504737365,
+          "known": [
+            439,
+            218
+          ]
+        },
+        {
+          "period": "early",
+          "mean": -0.6619150172434504,
+          "known": [
+            720,
+            544
+          ]
+        },
+        {
+          "period": "late",
+          "mean": -0.6746374077441394,
+          "known": [
+            871,
+            705
+          ]
+        }
+      ]
+    },
+    {
+      "role": "live",
+      "points": [
+        {
+          "period": "pre",
+          "mean": -0.675011786565701,
+          "known": [
+            468,
+            148
+          ]
+        },
+        {
+          "period": "early",
+          "mean": -0.6664615765901278,
+          "known": [
+            546,
+            408
+          ]
+        },
+        {
+          "period": "late",
+          "mean": -0.6971075982871546,
+          "known": [
+            643,
+            504
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Exact existing plotted values; no new fit, confidence interval or pooled effect. Cross-sectional Polish plots and two Spanish 200-km cells per route group; distinct scales and designs.",
+  "sources": [
+    {
+      "path": "poland_woody_recovery.json",
+      "git_blob_sha1": "eb2db6cc9542273b31ad290eaef347af2f4fd00f",
+      "selector": "age_by_table_year"
+    },
+    {
+      "path": "timed_cessation/full_calendar_flora.json",
+      "git_blob_sha1": "2a322041c9446d56799cf0182d46c5cefb6d118a",
+      "selector": "ES.{stop,live}.{pre,early,late}.traits.scaled_height_nonwoody"
+    }
+  ],
+  "original_plot_script": "scripts/plot_rail_plant_cessation.py"
+}

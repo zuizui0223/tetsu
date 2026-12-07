@@ -4,6 +4,10 @@ on:
     branches: [research/tetsu-manuscript-synthesis-20261120]
     paths:
       - scripts/build_hwi_author_review_package.py
+      - scripts/build_hwi_supp_figS2.mjs
+      - docs/railway_edges/hwi_supp_figS2*
+      - docs/railway_edges/poland_woody_recovery.json
+      - docs/railway_edges/timed_cessation/full_calendar_flora.json
       - .github/workflows/tetsu-hwi-author-review-package.yml
       - docs/railway_edges/railway_landscape_manuscript_en.md
       - docs/railway_edges/railway_landscape_supplement_en.md

@@ -8,12 +8,12 @@
 | Manuscript.pdf | Layout-review copy, not a substitute for editable text |
 | Online_Resource_1.pdf | Supplementary document: 4 figures, 7 numbered tables plus 2 explanatory tables |
 | Online_Resource_1.docx | Editable supplementary source |
-| Figures/ | Main figures 1–5 and S1 exported as EPS/PDF/TIFF/PNG; S2 original PNG, S3–S4 and graphical abstract as original SVG plus PDF/PNG |
+| Figures/ | Main figures 1–5 and S1–S4 exported as EPS/PDF/TIFF/PNG; S2–S4 also as SVG; graphical abstract as SVG/PDF/PNG |
 | Cover_letter_draft.docx | Editable letter; explicit unconfirmed declarations |
 | Reproducibility_manifest.json / Source_identity_receipt_summary.json | Previously verified input identities and instructions-linked source inventory, not permission to redistribute |
 | package_build_report.json | Source revision, file hashes, figure and render checks |
 
-Relative evidence links in the manuscripts resolve to the immutable source commit. Image assets are regenerated from existing figure sources. The S2 raster is not upsampled; its native resolution is reported. Supplementary vector figures are also separately supplied for zooming; the embedded raster render is for convenient review. The graphical abstract is the existing current study-design graphic, not a new quantitative result.
+Relative evidence links in the manuscripts resolve to the immutable source commit. Image assets are regenerated from existing figure sources. S2 is redrawn from the exact data and the original plot specification, as vector art and a 600-dpi raster, rather than upsampling the old 1820 × 740 PNG. [Its numerical ledger](hwi_supp_figS2_values.json) records the source and values. Supplementary vector figures are also separately supplied for zooming; the embedded raster render is for convenient review. The graphical abstract is the existing current study-design graphic, not a new quantitative result.
 
 ## Before submitting
 
