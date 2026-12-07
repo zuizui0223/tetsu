@@ -160,7 +160,7 @@ def make_markdown(src, mapping, figure_dir, ref):
         max_h=138 if label in ("Fig5","FigS3","FigS4") else 165
         width=min(170, max_h*w/h)
         return f'![{alt}]({file.as_posix()}){{width={width:.2f}mm}}'
-    rest=re.sub(r"^!\[([^\]\n]*)\]\(([^)\n]+)\)\s*$",img,rest,flags=re.M)
+    rest=re.sub(r"^!\[([^\]\n]*)\]\(([^)\n]+)\)[ \t]*$",img,rest,flags=re.M)
     require(found==list(mapping), "Missing or out-of-order figures")
     rest=re.sub(r"^## (?!#)", "# ", rest, flags=re.M)
     rest=re.sub(r"^### (?!#)", "## ", rest, flags=re.M)
@@ -178,22 +178,41 @@ def set_repeat_header(row):
 def style_docx(path, kind, table_count):
     d=Document(path)
     require(len(d.tables)==table_count, f"{kind}: wrong table count {len(d.tables)}")
+    in_references=False
+    figure_paragraphs=0
+    captions=0
     for p in d.paragraphs:
         val=p.text.strip()
+        if val in ("Literature cited and primary data","Additional sources"):
+            in_references=True
         if p._p.xpath(".//w:drawing"):
+            require(not val, f"{kind}: image paragraph contains caption/text")
+            figure_paragraphs+=1
             p.alignment=WD_ALIGN_PARAGRAPH.CENTER
             p.paragraph_format.keep_with_next=True
             p.paragraph_format.keep_together=True
             p.paragraph_format.space_before=Pt(8)
             p.paragraph_format.space_after=Pt(4)
         elif re.match(r"^Fig\. (S?\d+)\b",val):
+            captions+=1
             p.style=d.styles["Caption"]
+            p.alignment=WD_ALIGN_PARAGRAPH.LEFT
             p.paragraph_format.keep_together=True
             p.paragraph_format.keep_with_next=False
         elif re.match(r"^Table (S?\d+)\b",val):
             p.style=d.styles["Caption"]
+            p.alignment=WD_ALIGN_PARAGRAPH.LEFT
             p.paragraph_format.keep_with_next=True
             p.paragraph_format.keep_together=True
+        elif in_references and not p.style.name.startswith("Heading"):
+            p.paragraph_format.space_after=Pt(3)
+            p.paragraph_format.line_spacing=1.05
+            p.paragraph_format.keep_together=True
+            for rr in p.runs:
+                rr.font.size=Pt(10)
+    expected_figures={"Manuscript":5,"Online_Resource_1":4,"Cover letter":0}[kind]
+    require(figure_paragraphs==captions==expected_figures,
+            f"{kind}: figure/caption count {figure_paragraphs}/{captions}")
     for t in d.tables:
         t.autofit=False
         n=len(t.columns)
