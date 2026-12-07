@@ -1,0 +1,40 @@
+name: Build HWI author-review submission package
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/build_hwi_author_review_package.py
+      - .github/workflows/tetsu-hwi-author-review-package.yml
+      - docs/railway_edges/railway_landscape_manuscript_en.md
+      - docs/railway_edges/railway_landscape_supplement_en.md
+      - docs/railway_edges/landscape_ecology_cover_letter_draft.md
+      - docs/railway_edges/HWI_SUBMISSION_PACKAGE_README_20261207.md
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install document production dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc libreoffice-writer ghostscript poppler-utils libcairo2 fonts-liberation
+          python -m pip install 'cairosvg>=2.7,<3' 'Pillow>=10,<13' 'python-docx>=1.1,<2'
+      - name: Build and validate author-review package
+        run: python scripts/build_hwi_author_review_package.py --ref "${GITHUB_SHA}" --out results/hwi_author_review --work "${RUNNER_TEMP}/hwi_package_work" --log-previews
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-author-review-submission-package
+          path: results/hwi_author_review
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-author-review-rendered-pages
+          path: ${{ runner.temp }}/hwi_package_work/previews
+          if-no-files-found: error
