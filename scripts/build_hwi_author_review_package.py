@@ -425,6 +425,8 @@ def main():
     shutil.copyfile(DOCS/"HWI_SUBMISSION_PACKAGE_README_20261207.md",out/"READ_ME_FIRST.md")
     shutil.copyfile(DOCS/"HWI_REPRODUCIBILITY_MANIFEST_20261207.json",out/"Reproducibility_manifest.json")
     shutil.copyfile(DOCS/"HWI_SOURCE_IDENTITY_SUCCESS_20261207.json",out/"Source_identity_receipt_summary.json")
+    shutil.copyfile(DOCS/"HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",out/"Historical_replay_manifest.json")
+    shutil.copyfile(DOCS/"HWI_HISTORICAL_REPLAY_SUCCESS_20261208.json",out/"Historical_replay_receipt_summary.json")
     # Include only intended documents, figures and provenance; no raw records.
     report["files"]=[{"path":p.relative_to(out).as_posix(),"bytes":p.stat().st_size,"sha256":sha(p)}
                      for p in sorted(out.rglob("*")) if p.is_file()]
