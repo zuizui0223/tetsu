@@ -103,3 +103,5 @@ Do not upload the entire research branch or original third-party files indiscrim
 ## 2026-12-07 source-provenance follow-up
 
 Supersedes earlier provisional source wording: the actual AVONET input route is authenticated by the original successful job log, not inferred from a fallback branch of the scanner. [Machine-readable manifest](HWI_REPRODUCIBILITY_MANIFEST_20261207.json) and [reproduction guide](HWI_REPRODUCIBILITY_PACKAGE_20261207.md) pin source and archive identities, rights-status notes, code/results and input expiry. Six temporary archives were present at this audit; the earliest expires 2027-02-23. This is not permanent preservation or license clearance. No original observations or raw third-party archive is added to the branch.
+
+Source identity CI passed on `5141cdf`: 40 committed pins, six actual archive byte/CRC checks and trait-source audit. [Success summary](HWI_SOURCE_IDENTITY_SUCCESS_20261207.json) · [execution](https://github.com/zuizui0223/tetsu/actions/runs/47810740162). No automatic extension of archive retention or data release.

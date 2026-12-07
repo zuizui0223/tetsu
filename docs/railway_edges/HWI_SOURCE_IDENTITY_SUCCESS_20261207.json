@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "verified_revision": "5141cdf7dfb45bca5b78c8c22b2b7704a7121d11",
+  "manifest_input_revision": "7d90f293cf8df2a6f19953746a0eedfbb750414b",
+  "workflow_run": 47810740162,
+  "job": 146600172581,
+  "workflow_conclusion": "success",
+  "repo_files_verified": 40,
+  "archive_bytes_verified": 6,
+  "verified_at_utc": "2026-12-07T11:30:26.7707795Z",
+  "receipt_artifact": {
+    "id": 16055366517,
+    "sha256_metadata": "8615dd24edb3e1543fa363d5280846b7def06bea6aeba77b38d817def78b0365",
+    "bytes": 2592,
+    "expires": "2027-03-07T11:30:18Z"
+  },
+  "verification": "Transcribed from actual successful job stdout and artifact metadata; artifact ZIP not separately downloaded. The job verified the six input ZIP bytes, CRC, required members and executed AVONET audit contents, and 40 committed blobs. The uploaded receipt contains the detailed file list.",
+  "scope": "File identity only; no model re-estimation, raw occurrence reconstruction, permanent archive or rights clearance."
+}
