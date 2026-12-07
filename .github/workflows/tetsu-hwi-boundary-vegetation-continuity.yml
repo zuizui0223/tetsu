@@ -1,0 +1,46 @@
+name: HWI shared-edge vegetation patch continuity
+on:
+  push:
+    branches: [research/tetsu-joint-species-20261129]
+    paths:
+      - '.github/workflows/tetsu-hwi-boundary-vegetation-continuity.yml'
+      - 'scripts/measure_hwi_boundary_vegetation_continuity.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'pyarrow>=18,<25' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'netCDF4>=1.6,<2'
+      - run: python scripts/measure_hwi_boundary_vegetation_continuity.py --self-test
+      - name: Authenticate original HWI and connector reach aggregates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15250694676/zip > source/reach.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/frame.zip' | sha256sum -c -
+          echo '2cfa675e1a5038d369210ff7d12563e09ddfa0f471394e16c73e9e28cc908f98  source/reach.zip' | sha256sum -c -
+      - run: python -u scripts/measure_hwi_boundary_vegetation_continuity.py --helpers frozen-helpers/scripts --frame source/frame.zip --reach source/reach.zip --geometry-only --out results/hwi_vegetation_geometry.json
+      - run: python -u scripts/measure_hwi_boundary_vegetation_continuity.py --helpers frozen-helpers/scripts --frame source/frame.zip --reach source/reach.zip --out results/hwi_vegetation_measurement.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tetsu-hwi-boundary-vegetation-continuity
+          path: results/hwi_vegetation_*.json
+          if-no-files-found: error
