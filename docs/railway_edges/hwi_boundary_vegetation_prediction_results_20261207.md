@@ -25,7 +25,7 @@ Relative MSE improvement percent (positive is better); AR -> ARC adds vegetation
 Absolute spatial MSE-loss differences and adjusted fixed-fold resampling ranges, in the same row order:
 +0.0000328660368 [-0.0000996616085, +0.000168074552];
 -0.0000815156044 [-0.000190530667, -0.00000752677564];
--0.000106284969 [-0.000161674174, -0.0000496092035];
+-0.000106227453 [-0.000161674174, -0.0000496092035];
 -0.000146284969 [-0.000292305220, -0.0000513598879].
 (The complete exact values are in the workflow artifact.) Improving/worsening blocks for spatial: 30/42, 40/32, 25/47, 25/47. The second comparison illustrates how a minority of larger losses can outweigh a majority of gains.
 
