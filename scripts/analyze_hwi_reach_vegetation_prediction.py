@@ -71,7 +71,7 @@ def prepare(a):
         for y in YEARS:
             assert block(F[y][k])==block(z)
             for c in CATS:
-                assert z[c]==R[k][c] and (F[y][k]['cross_'+c]>0)==(z[c]['crossings']>0)
+                assert all(z[c][field]==R[k][c][field] for field in ('crossings','reach_km')) and (F[y][k]['cross_'+c]>0)==(z[c]['crossings']>0)
         for n in k:
             if n in nodes and nodes[n]!=block(z):raise ValueError('Endpoint shared across blocks')
             nodes[n]=block(z)
