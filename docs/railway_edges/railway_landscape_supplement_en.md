@@ -235,7 +235,7 @@ Sources: [Pair eligibility and disk estimates](https://github.com/zuizui0223/tet
 
 ## Exploratory mechanism tests and evidence hierarchy
 
-The following follow-ups use subsets or alternative aggregations of the regional bird archive, except where a separate survey or field source is explicitly identified. They are not independent replications of Table 1. Estimates refer to different responses and covariate units. All listed intervals are archived approximate 95% intervals unless described as prediction-loss ranges; the mechanism screens are exploratory and their intervals are not multiplicity-adjusted.
+Main-text Table 4 summarizes the competing-process tests. This section provides their detailed methods, additional estimates and support diagnostics. The following follow-ups use subsets or alternative aggregations of the regional bird archive, except where a separate survey or field source is explicitly identified. They are not independent replications of Table 1. Estimates refer to different responses and covariate units. All listed intervals are archived approximate 95% intervals unless described as prediction-loss ranges; the mechanism screens are exploratory and their intervals are not multiplicity-adjusted.
 
 ### Railway geometry, terrain and traffic
 
