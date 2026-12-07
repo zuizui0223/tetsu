@@ -9,3 +9,7 @@ Input [36eb872](https://github.com/zuizui0223/tetsu/commit/36eb87267342b8f0ca438
 - [SVG](hwi_mechanism_fig5.svg) · [exact values and paths](hwi_mechanism_fig5_values.json) · [generator](../../scripts/build_hwi_mechanism_fig5.mjs). Generator validates supports, finite estimates, interval and axis inclusion and deterministic output. Prediction percentages are parsed from the saved report, not reconstructed from raw losses.
 - Five main figures, four tables; four supplementary figures unchanged. Approximate main-text whitespace count 7830 (includes Markdown syntax and declarations; not final Word count). Static SVG 980 × 1116; at 174 mm width height 198.15 mm, minimum lettering 8.05 pt. Export workflow now includes Fig.5 and source check. Rendered inspection and workflow success are not yet established.
 - No changes to original numerical outputs, Fig.1–4 or main branch; no submission or archive DOI.
+
+## Render verification and typography correction
+
+The first export [run 47784185437](https://github.com/zuizui0223/tetsu/actions/runs/47784185437) passed the deterministic source check and EPS/PDF/600-dpi TIFF export; Fig.5 TIFF 4110 × 4681 pixels, embedded PDF fonts, and artifact 16043364625. Inspected its PNG preview: a superscript minus was not rendered and the first prey label was too close to the prediction line. Changed the unit to °/km and adjusted text/whisker spacing in the generator and SVG; the numeric ledger is untouched. The updated figure requires its own export check and visual review.

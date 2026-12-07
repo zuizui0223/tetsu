@@ -2,7 +2,7 @@
 <rect width="980" height="1116" fill="white"/>
 <g font-family="Liberation Sans, Arial, sans-serif">
 <text x="22" y="27" font-size="22" fill="#202833" font-weight="bold">a  Curvature on identical environmental support</text>
-<text x="22" y="50" font-size="17" fill="#465260">340 boundaries / 63 blocks; active-minus-inactive slope per 22.67° km⁻¹</text>
+<text x="22" y="50" font-size="17" fill="#465260">340 boundaries / 63 blocks; active-minus-inactive slope per 22.67°/km</text>
 <line x1="561.667" y1="66.000" x2="561.667" y2="252.000" stroke="#6B7280" stroke-width="1.4" stroke-dasharray="4 4"/>
 <text x="22" y="98" font-size="17" fill="#202833">Low HWI</text>
 <text x="205" y="91" font-size="16" fill="#6B7280">Original</text>
@@ -110,7 +110,7 @@
 <rect x="22" y="696" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
 <text x="34" y="720" font-size="19" fill="#202833" font-weight="bold">Territoriality</text>
 <text x="34" y="741" font-size="16" fill="#465260">Strong minus other contribution</text>
-<text x="34" y="760" font-size="16" fill="#465260">Predicted positive contrast</text>
+<text x="34" y="755" font-size="16" fill="#465260">Predicted positive contrast</text>
 <line x1="252.000" y1="769.000" x2="252.000" y2="841.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
 <text x="34" y="800" font-size="16" fill="#202833">Annual, n = 537</text>
 <text x="470" y="800" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0021</text>
@@ -128,7 +128,7 @@
 <rect x="498" y="696" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
 <text x="510" y="720" font-size="19" fill="#202833" font-weight="bold">Raptor diet</text>
 <text x="510" y="741" font-size="16" fill="#465260">Bird-eating minus mammal-eating</text>
-<text x="510" y="760" font-size="16" fill="#465260">Predicted negative contrast</text>
+<text x="510" y="755" font-size="16" fill="#465260">Predicted negative contrast</text>
 <line x1="818.000" y1="769.000" x2="818.000" y2="841.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
 <text x="510" y="800" font-size="16" fill="#202833">Relative HWI, n = 473</text>
 <text x="946" y="800" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">−0.0360</text>
@@ -148,20 +148,20 @@
 <rect x="22" y="887" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
 <text x="34" y="911" font-size="19" fill="#202833" font-weight="bold">Known predator–prey links</text>
 <text x="34" y="932" font-size="16" fill="#465260">Relative HWI × railway status</text>
-<text x="34" y="951" font-size="16" fill="#465260">Predicted negative contrast</text>
+<text x="34" y="946" font-size="16" fill="#465260">Predicted negative contrast</text>
 <line x1="147.000" y1="960.000" x2="147.000" y2="1032.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
-<text x="34" y="964" font-size="16" fill="#202833">Main change, n = 493</text>
-<text x="470" y="964" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0510</text>
-<line x1="77.456" y1="979.000" x2="395.161" y2="979.000" stroke="#155B73" stroke-width="2.4"/>
-<line x1="77.456" y1="974.000" x2="77.456" y2="984.000" stroke="#155B73" stroke-width="1.6"/>
-<line x1="395.161" y1="974.000" x2="395.161" y2="984.000" stroke="#155B73" stroke-width="1.6"/>
-<circle cx="236.309" cy="979" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
-<text x="34" y="1003" font-size="16" fill="#202833">Post-only (exploratory)</text>
-<text x="470" y="1003" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0932</text>
-<line x1="171.747" y1="1018.000" x2="448.564" y2="1018.000" stroke="#98451C" stroke-width="2.4"/>
-<line x1="171.747" y1="1013.000" x2="171.747" y2="1023.000" stroke="#98451C" stroke-width="1.6"/>
-<line x1="448.564" y1="1013.000" x2="448.564" y2="1023.000" stroke="#98451C" stroke-width="1.6"/>
-<rect x="305.6554739225704" y="1013.5" width="9" height="9" rx="1" fill="#98451C" stroke="#98451C"/>
+<text x="34" y="969" font-size="16" fill="#202833">Main change, n = 493</text>
+<text x="470" y="969" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0510</text>
+<line x1="77.456" y1="984.000" x2="395.161" y2="984.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="77.456" y1="979.000" x2="77.456" y2="989.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="395.161" y1="979.000" x2="395.161" y2="989.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="236.309" cy="984" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<text x="34" y="1007" font-size="16" fill="#202833">Post-only (exploratory)</text>
+<text x="470" y="1007" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0932</text>
+<line x1="171.747" y1="1022.000" x2="448.564" y2="1022.000" stroke="#98451C" stroke-width="2.4"/>
+<line x1="171.747" y1="1017.000" x2="171.747" y2="1027.000" stroke="#98451C" stroke-width="1.6"/>
+<line x1="448.564" y1="1017.000" x2="448.564" y2="1027.000" stroke="#98451C" stroke-width="1.6"/>
+<rect x="305.6554739225704" y="1017.5" width="9" height="9" rx="1" fill="#98451C" stroke="#98451C"/>
 <line x1="42.000" y1="1032.000" x2="462.000" y2="1032.000" stroke="#202833" stroke-width="1"/>
 <line x1="42.000" y1="1032.000" x2="42.000" y2="1038.000" stroke="#202833" stroke-width="1"/>
 <text x="42" y="1055" font-size="16" fill="#202833" text-anchor="middle">−0.06</text>
@@ -176,7 +176,7 @@
 <rect x="498" y="887" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
 <text x="510" y="911" font-size="19" fill="#202833" font-weight="bold">Plant–bird partners</text>
 <text x="510" y="932" font-size="16" fill="#465260">Excess co-sharing: active minus inactive</text>
-<text x="510" y="951" font-size="16" fill="#465260">Predicted positive contrast</text>
+<text x="510" y="946" font-size="16" fill="#465260">Predicted positive contrast</text>
 <line x1="711.846" y1="960.000" x2="711.846" y2="1032.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
 <text x="510" y="991" font-size="16" fill="#202833">Geography-conditioned, n = 498</text>
 <text x="946" y="991" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0103</text>

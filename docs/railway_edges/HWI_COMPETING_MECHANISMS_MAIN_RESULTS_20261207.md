@@ -11,3 +11,6 @@ Input revision [5c6b29e](https://github.com/zuizui0223/tetsu/commit/5c6b29ee6a47
 - No raw-data reconstruction, new model fitting, license clearance, archival DOI, new render or author approval. Earlier successful aggregate replay covers the principal HWI estimates but not the complete raw-observation pipeline. Earlier descriptive pilot CI was successful on input revision (run 47754707208); not evidence of CI on this revision.
 
 [Main manuscript](railway_landscape_manuscript_en.md) · [Standalone abstract](landscape_ecology_abstract.md) · [Evidence integration](evidence_integration_20261207.md) · [Full methods and sensitivity comparisons](railway_landscape_supplement_en.md) · [Earlier readiness ledger](HWI_SUBMISSION_READINESS_20261202.md).
+## Follow-up: Fig. 5
+
+The four-main-figure count above describes the input revision. Added a fifth main figure for selected competing mechanism contrasts, with a deterministic value ledger and vector export workflow. See [Fig. 5 audit](HWI_MECHANISM_FIGURE_AUDIT_20261207.md). No new biological model or pooled effect.
