@@ -6,32 +6,6 @@ Online Resource 1 accompanies the main article. It documents the regional specie
 
 For each opposite-observer pairing let a be the number of shared species, and b and c the numbers unique to the two cells. We calculated Jaccard similarity as J = a/(a+b+c). In the exploratory partition, T = a/[a+2 min(b,c)] is the complement of Jaccard turnover dissimilarity, and J−T is the negative nestedness-resultant dissimilarity component (Baselga 2012). We evaluated each function before averaging the two observer pairings. Each endpoint half contributed at least ten observations, three observers and five species. The same model frame, covariates and spatial-block weights were used for J and both components. We averaged the three annual coefficients equally, allowing for covariance across years within spatial blocks. Each replay from the archived counts and model frame reproduced 15 coefficient, interval or covariance checks to absolute tolerance 10⁻⁸, with and without 2020 woody biomass. This verifies the computation conditional on those archived aggregates. [Baseline replay](hwi_537_partition_replay_verified.json) · [Biomass-adjusted replay](hwi_537_partition_agb_replay_verified.json) · [Original estimator and verification code](../../scripts/replay_archived_hwi_537_partition.py)
 
-### Geographic support and alternative HWI classification
-
-The original AVONET guild scan classified HWI at the median of the matched external species pool and used the same deterministic observer assignment in every year. The 537-boundary comparison uses block fixed effects with 1,000-km blocks, equal total weight per block and the original 50% land threshold. The original broader guild model designated HWI and block fixed effects secondary. The focal contrast is exploratory. The following are archived sensitivity estimates, not additional independent studies.
-
-**Table S6.** Continent omission on the fixed 537-boundary analysis. Estimates are low-minus-high active-minus-inactive differences in Jaccard units, with approximate 95% intervals. The original support rule requires at least 20 residual-information blocks for the active coefficient.
-
-| Continent omitted | Boundaries retained | Active-varying blocks | Contrast |
-|---|---:|---:|---:|
-| Africa | 501 | 26 | +0.0233 [+0.0041, +0.0425] |
-| Asia | 496 | 26 | +0.0240 [+0.0070, +0.0411] |
-| Europe | 427 | 25 | +0.0233 [+0.0055, +0.0410] |
-| North America | 273 | 19 | Unsupported |
-| Oceania | 506 | 26 | +0.0277 [+0.0086, +0.0467] |
-| South America | 482 | 23 | +0.0413 [+0.0184, +0.0642] |
-
-**Table S7.** Paired relative-minus-absolute HWI difference in the active-minus-inactive status contrast on the same selected source species pool and geographic support, expressed in low-minus-high convention. Approximate 95% intervals incorporate paired block and year covariance. The stored high-minus-low estimates and interval endpoints have been sign-reversed. The labels differ in local community membership, absolute HWI gaps and guild-specific effort covariates; this is not a mediation estimate. All four endpoint-fixed-effect Jaccard paired comparisons failed the original residual-information or rank support gate.
-
-| Relative ranking | Land threshold | Boundaries | Relative minus absolute | Endpoint FE |
-|---|---:|---:|---:|---|
-| Family | 50% | 512 | −0.0412 [−0.0641, −0.0183] | Unsupported |
-| Family × habitat × migration | 50% | 496 | −0.0219 [−0.0439, +0.0001] | Unsupported |
-| Family | 80% | 405 | −0.0396 [−0.0641, −0.0151] | Unsupported |
-| Family × habitat × migration | 80% | 393 | −0.0108 [−0.0304, +0.0088] | Unsupported |
-
-In the original v416 family × ecology land50 panel, the low-minus-high status contrasts were +0.022915 under the selected-pool absolute split and +0.001017 under the within-stratum split (converted from high-minus-low). Within-stratum relative estimates under both land thresholds and both similarity metrics had intervals spanning zero. This is a different response definition on overlapping records, not proof that habitat or relatedness explains the original association. [Omission results](hwi_continent_transfer.json) · [Paired coefficient file](v418_paired_HWI_contrast.json) · [Original v416/v418 report](https://github.com/zuizui0223/tetsu/blob/d72d7d90470c07e32a7588e428bf21acd76214e5/docs/tetsu_v418_HWI_paired_contrast_frozen_ja.md) · [Original guild estimator](https://github.com/zuizui0223/tetsu/blob/f778fd07eff06a3b8fce5690688c3419276f2132/scripts/analyze_world_railstatus_bird_avonet_connectivity.py).
-
 ## Transfer to Japanese railway landscapes
 
 We used the published Monitoring Sites 1000 Satoyama occurrence archive (2005–2013). Of 22,096 April–May occurrence rows, 16,482 matched AVONET by exact scientific name (108 of 137 names). We pooled reports by site code and date. Within the global equal-area grid, neighbouring cells contributed 741 pairs of site-days within seven days of one another, drawn from 295 available site-days. We required a nonempty species union in each HWI group, calculated both Jaccard indices for each pair, then averaged within boundary-years and across years within boundaries. The resulting 58 boundary-years represented 18 distinct boundaries. The archive lacks checklist completeness and visit duration. Calendar matching leaves geographic variation in breeding stage and habitat unresolved.
@@ -298,6 +272,32 @@ Published plant–bird interaction pairs exhibited excess geographical co-sharin
 | Vegetation and recovery | Stature contrast, local artificial cover and cross-sectional woody establishment | A common three-taxon filter, rate of ecological recovery after actual cessation |
 
 The prespecified 529-boundary incremental prediction screen passed 0 of 4 criteria; a descriptive advantage of vegetation configuration over mapped reach is not a positive test of a habitat mechanism. Unsupported estimates, intervals spanning zero and contrasts contrary to a prediction are retained. [Evidence synthesis and figure roles](evidence_integration_20261207.md)
+
+## Geographic support and alternative HWI classification
+
+The original AVONET guild scan classified HWI at the median of the matched external species pool and used the same deterministic observer assignment in every year. The 537-boundary comparison uses block fixed effects with 1,000-km blocks, equal total weight per block and the original 50% land threshold. The original broader guild model designated HWI and block fixed effects secondary. The focal contrast is exploratory. The following are archived sensitivity estimates, not additional independent studies.
+
+**Table S6.** Continent omission on the fixed 537-boundary analysis. Estimates are low-minus-high active-minus-inactive differences in Jaccard units, with approximate 95% intervals. The original support rule requires at least 20 residual-information blocks for the active coefficient.
+
+| Continent omitted | Boundaries retained | Active-varying blocks | Contrast |
+|---|---:|---:|---:|
+| Africa | 501 | 26 | +0.0233 [+0.0041, +0.0425] |
+| Asia | 496 | 26 | +0.0240 [+0.0070, +0.0411] |
+| Europe | 427 | 25 | +0.0233 [+0.0055, +0.0410] |
+| North America | 273 | 19 | Unsupported |
+| Oceania | 506 | 26 | +0.0277 [+0.0086, +0.0467] |
+| South America | 482 | 23 | +0.0413 [+0.0184, +0.0642] |
+
+**Table S7.** Paired relative-minus-absolute HWI difference in the active-minus-inactive status contrast on the same selected source species pool and geographic support, expressed in low-minus-high convention. Approximate 95% intervals incorporate paired block and year covariance. The stored high-minus-low estimates and interval endpoints have been sign-reversed. The labels differ in local community membership, absolute HWI gaps and guild-specific effort covariates; this is not a mediation estimate. All four endpoint-fixed-effect Jaccard paired comparisons failed the original residual-information or rank support gate.
+
+| Relative ranking | Land threshold | Boundaries | Relative minus absolute | Endpoint FE |
+|---|---:|---:|---:|---|
+| Family | 50% | 512 | −0.0412 [−0.0641, −0.0183] | Unsupported |
+| Family × habitat × migration | 50% | 496 | −0.0219 [−0.0439, +0.0001] | Unsupported |
+| Family | 80% | 405 | −0.0396 [−0.0641, −0.0151] | Unsupported |
+| Family × habitat × migration | 80% | 393 | −0.0108 [−0.0304, +0.0088] | Unsupported |
+
+In the original v416 family × ecology land50 panel, the low-minus-high status contrasts were +0.022915 under the selected-pool absolute split and +0.001017 under the within-stratum split (converted from high-minus-low). Within-stratum relative estimates under both land thresholds and both similarity metrics had intervals spanning zero. This is a different response definition on overlapping records, not proof that habitat or relatedness explains the original association. [Omission results](hwi_continent_transfer.json) · [Paired coefficient file](v418_paired_HWI_contrast.json) · [Original v416/v418 report](https://github.com/zuizui0223/tetsu/blob/d72d7d90470c07e32a7588e428bf21acd76214e5/docs/tetsu_v418_HWI_paired_contrast_frozen_ja.md) · [Original guild estimator](https://github.com/zuizui0223/tetsu/blob/f778fd07eff06a3b8fce5690688c3419276f2132/scripts/analyze_world_railstatus_bird_avonet_connectivity.py).
 
 ## Additional sources
 
