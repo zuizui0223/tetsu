@@ -26,3 +26,10 @@ This index supersedes historical pending notes without erasing the original audi
 - Author identity/order, funding, declarations, ethics applicability, AI disclosure, final references and permissions, journal-format confirmation, full-size proofreading and approval. No actual submission made.
 
 The main claim remains a descriptive, exploratory, trait-dependent railway-status association, with alternative mechanisms and road-specificity falsification in main Results. Exact computational reconstruction is not independent biological replication, a mechanism proof, or a new biological effect.
+
+
+## 2026-12-08 private preservation — PASS
+
+All 28 unique input/reference ZIPs across the five existing manifests were retrieved and authenticated against the original lengths, SHA-256 and CRC checks (18,077,901 bytes). The current author-review package and later 12-model road-frame receipt were additionally preserved (30 original ZIPs total). The combined private preservation ZIP, including a consolidated inventory, checksums and restore helper, is 32,288,282 bytes; SHA-256 `b859a1352be927a870a87b3648c154d3ebba93d1a6dfab76510d7b85acad80df`. A private Google Drive copy was uploaded successfully and read back with exactly matching byte count and SHA-256 and owner-only sharing metadata. No private storage links or identifiers are exposed here. The restore helper was tested with the base, historical and raw aggregate manifests. [Durable verification receipt](HWI_PRIVATE_BACKUP_VERIFIED_20261208.json).
+
+The Actions artifact expiry (earliest 2027-02-22 UTC) no longer represents the only copy of these 28 inputs, but the private copy is not a perpetual public archive. No raw iNaturalist archive, original GPS, photos or individual records were newly distributed, and no public deposit or license assignment was made. Full road replay, WorldClim acquisition and other ancillary input reconstruction remain incomplete. Source-specific redistribution terms, author declarations, final proofreading, public archival DOI and submission remain open. The previously built scientific manuscript and numerical estimates are unchanged.
