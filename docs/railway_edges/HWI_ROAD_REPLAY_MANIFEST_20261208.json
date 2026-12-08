@@ -1,0 +1,211 @@
+{
+  "version": "tetsu-hwi-road-replay-v1",
+  "audit_date": "2026-12-08",
+  "input_revision": "d20697cc009b943c44573c81ac3de8181f9fec37",
+  "original_estimator": "b9aa1271bef2b564fc3f1672d82c9aa75d4a0d9a",
+  "original_run": 46084409163,
+  "original_job": 140793600027,
+  "archives": [
+    {
+      "role": "annual",
+      "id": 15003628756,
+      "run": 45572306696,
+      "bytes": 1367244,
+      "sha256": "129513c8a95924d606680d60118c8f547910a05eb7c9d6c3738a9ca46dd5b34a",
+      "expires_at": "2027-02-23T07:58:24Z",
+      "member": "observer_annual_beta.json"
+    },
+    {
+      "role": "built",
+      "id": 14914622910,
+      "run": 45382671629,
+      "bytes": 451934,
+      "sha256": "4d5ce1c05d0e426f4b0e6142848a9cc9dcb1c91a870b5bc7341b2a2d4df4c443",
+      "expires_at": "2027-02-22T11:16:31Z",
+      "member": "v376b_JRC_GHSL2020_real_world_builtup_m2_100km_200km.json"
+    },
+    {
+      "role": "conditional",
+      "id": 15009137514,
+      "run": 45584474048,
+      "bytes": 1992591,
+      "sha256": "521562915f2ab60f5ea621125ba39bcb58e08b271d772fdd9f5c3e8096756044",
+      "expires_at": "2027-02-23T09:20:32Z",
+      "member": "bird_conditional_hwi_pairs.json"
+    },
+    {
+      "role": "edges",
+      "id": 15000529074,
+      "run": 45568209801,
+      "bytes": 88247,
+      "sha256": "5fda63f30eb3c5e52dc50b7ebe7ba47592c63089fffa92cd943e4c726d95e3cd",
+      "expires_at": "2027-02-23T07:26:56Z",
+      "member": "direct_boundary_crossings.json"
+    },
+    {
+      "role": "historical",
+      "id": 15011869442,
+      "run": 45590411848,
+      "bytes": 2205023,
+      "sha256": "681453283b716226eec4ff0b3bfaeca42b3c57173e16ca6382bb269e96840702",
+      "expires_at": "2027-02-23T09:58:02Z",
+      "member": "bird_historical_hwi_pairs.json"
+    },
+    {
+      "role": "plant",
+      "id": 14912667253,
+      "run": 45375453375,
+      "bytes": 617659,
+      "sha256": "717253e5c2fb6e2331f9b9f7c6c03f9872f82edf1668b2017c30769a5cc076e0",
+      "expires_at": "2027-02-22T10:30:37Z",
+      "member": "v369_original_fullworld_2025_plant_100km_200km_grid_counts.json"
+    },
+    {
+      "role": "population",
+      "id": 14936957987,
+      "run": 45425219960,
+      "bytes": 527509,
+      "sha256": "799342c4e94b8a41b0c4867162f62020cdff7eab722c6ff7dfaf48663ea03e19",
+      "expires_at": "2027-02-22T15:24:52Z",
+      "member": "v391_original_global_GHS_POP2020_100km_200km.json"
+    },
+    {
+      "role": "prior",
+      "id": 14998137806,
+      "run": 45560367041,
+      "bytes": 395928,
+      "sha256": "019bacb9ad924106c7453b2b7387473edf669f184dc0eaae9c6406379cf357fa",
+      "expires_at": "2027-02-23T06:24:29Z",
+      "member": "four_taxa_counts.json"
+    },
+    {
+      "role": "rail",
+      "id": 14909598796,
+      "run": 45373985228,
+      "bytes": 117361,
+      "sha256": "214b25809e19ee474204982a290d77c16e652d86ba3c9846392a7e3728f12043",
+      "expires_at": "2027-02-22T10:21:16Z",
+      "member": "v370_original_fullworld_railkm_100km_200km_grid_counts.json"
+    },
+    {
+      "role": "road",
+      "id": 14921115328,
+      "run": 45394776556,
+      "bytes": 943796,
+      "sha256": "61ddd23a12dcbdb1a4b85c9d9c329605a3c4051e9e1faa24cfa9a563ba6f380a",
+      "expires_at": "2027-02-22T12:34:13Z",
+      "member": "v381a_original_GRIP4_global_road_density_100km_200km.json"
+    },
+    {
+      "role": "road_reference",
+      "id": 15239295154,
+      "run": 46084409163,
+      "bytes": 9409,
+      "sha256": "44d560a355c225c16b6a3c75a571df5fd41e06d363bb1bea663bd0874bc42133",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "hwi_road_crossing_comparison.json"
+    },
+    {
+      "role": "road_region_1",
+      "id": 15238673803,
+      "run": 46084409163,
+      "bytes": 4320,
+      "sha256": "95f205faa3d6c4242d00b3c28952e71cd354c088e9255826c4bbbab3d56c8c3b",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_1.json"
+    },
+    {
+      "role": "road_region_2",
+      "id": 15238662075,
+      "run": 46084409163,
+      "bytes": 2344,
+      "sha256": "36441df6a68aacab1023403123e33b3ef8de0d23a856ac965727c059de3f91db",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_2.json"
+    },
+    {
+      "role": "road_region_3",
+      "id": 15238526996,
+      "run": 46084409163,
+      "bytes": 1211,
+      "sha256": "a32ebe335f0d7d6d0378eb496d170655109b5e3a6ba83753bf52cb1b32352778",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_3.json"
+    },
+    {
+      "role": "road_region_4",
+      "id": 15238930917,
+      "run": 46084409163,
+      "bytes": 3290,
+      "sha256": "e195f14ac3fcfd82bcc2e31592e04cab0738e4005389ea56b956ba4da8a97d15",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_4.json"
+    },
+    {
+      "role": "road_region_5",
+      "id": 15237673490,
+      "run": 46084409163,
+      "bytes": 1429,
+      "sha256": "362aff2abef30490eca34640762466d8c814f313fc6ca2f0c9ab680d18431eba",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_5.json"
+    },
+    {
+      "role": "road_region_6",
+      "id": 15238624000,
+      "run": 46084409163,
+      "bytes": 1591,
+      "sha256": "bfd0bc6d64dab102739b631370210ebf17f2912738b4213e09a96c714c1d17bc",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_6.json"
+    },
+    {
+      "role": "road_region_7",
+      "id": 15238019039,
+      "run": 46084409163,
+      "bytes": 1189,
+      "sha256": "d7e75e355a157e552eeecfa391c1b4866cf358bc290534e5f92291c3a472e121",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_7.json"
+    },
+    {
+      "role": "split",
+      "id": 15002455539,
+      "run": 45568727573,
+      "bytes": 4008469,
+      "sha256": "c6d17580aabe0e32faab1405853cefeaa7f9857ca7c665adbd5b09d6bdc453fc",
+      "expires_at": "2027-02-23T07:30:53Z",
+      "member": "observer_split_beta.json"
+    },
+    {
+      "role": "status",
+      "id": 14995719075,
+      "run": 45556359068,
+      "bytes": 162568,
+      "sha256": "7338892461cac193d17460cdefd905de007c63384d49d16ce832c55f3631c3c0",
+      "expires_at": "2027-02-23T05:50:38Z",
+      "member": "world_rail_km_by_status_100km_200km.json"
+    },
+    {
+      "role": "tree",
+      "id": 14918744760,
+      "run": 45394188340,
+      "bytes": 951173,
+      "sha256": "235bca136a64103a9a5069fae16dba9f1e9830261fe8c548109c2c8897d7b9b2",
+      "expires_at": "2027-02-22T12:30:36Z",
+      "member": "v380a_original_global_EarthEnv_tree_consensus_100km_200km.json"
+    }
+  ],
+  "external_inputs": {
+    "ne": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_map_units.geojson",
+      "note": "Original pinned estimator verifies exact SHA256."
+    },
+    "climate": {
+      "url": "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip",
+      "note": "Original pinned estimator verifies exact SHA256; fail on source drift."
+    }
+  },
+  "tolerance": 1e-8,
+  "scope": "Replay archived GRIP4 type-1 and type-2 crossing comparisons on original historical and 2025 benchmark panels, with both land thresholds and FE definitions, preserving support gates; no raw observation/road geometry scan or new model selection."
+}

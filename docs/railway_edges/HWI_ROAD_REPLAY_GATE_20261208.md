@@ -1,0 +1,17 @@
+# Road-versus-rail reproduction gate — 2026-12-08 JST
+
+The original [road-comparison run 46084409163](https://github.com/zuizui0223/tetsu/actions/runs/46084409163) tested actual GRIP4 type-1 highway and type-2 primary-road crossings, not just road density. The [frozen analysis plan](https://github.com/zuizui0223/tetsu/blob/b9aa1271bef2b564fc3f1672d82c9aa75d4a0d9a/docs/railstatus_hwi_road_crossing_frozen_20261128.md) identifies the native historical 396-boundary standardized comparison with type-1 highways as primary. The 693-boundary raw, 2025 benchmark, Simpson, land80 and endpoint-FE analyses are sensitivity comparisons.
+
+The new wrapper authenticates 21 original ZIP inputs and references, reconstructs the seven regional road-crossing files without rescanning the road network, uses the original pinned estimator and source validation, and compares all output leaves (including unsupported statuses and all coefficients) at 1e-8 absolute tolerance for finite floats. It replays 96 original model specifications across two land gates, two time/geography panels, two HWI definitions, two FE definitions, two similarity metrics, and three crossing models. No altered weights, new observations, new thresholds or new biological test.
+
+| Existing contrast (low minus high HWI; block FE) | Estimate [approximate 95% interval] |
+|---|---|
+| 693 raw boundaries, highway-adjusted active minus inactive | +0.03205 [+0.00498,+0.05912] |
+| 693 raw boundaries, active minus highway | +0.02015 [−0.00523,+0.04553] |
+| 396 standardized boundaries, active minus highway (original primary comparison) | −0.00706 [−0.03591,+0.02179] |
+| 396 standardized boundaries, active minus type-2 primary road | Unsupported (8 residual road blocks) |
+| 537 raw 2025 benchmark boundaries, active minus highway | +0.01542 [−0.01255,+0.04338] |
+
+The intervals are not equivalence tests. No railway-specific increment is established by these direct contrasts; the mapped active/inactive contrast and the active/highway contrast are different estimands. Both endpoint cells contain mapped active rail, so results cannot identify a comparison to road-only landscapes. The saved estimates above are from the original successful run log; the new replay is not yet certified. No new raw archives are added to the repository.
+
+[Input manifest](HWI_ROAD_REPLAY_MANIFEST_20261208.json) · [Replay code](../../scripts/replay_archived_hwi_road.py) · [Workflow](../../.github/workflows/tetsu-hwi-road-replay.yml). Earliest expiry of the frozen source archives: 2027-02-22T10:21:16Z.
