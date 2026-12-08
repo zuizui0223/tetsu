@@ -313,6 +313,12 @@ In the original v416 family × ecology land50 panel, the low-minus-high status c
 
 ## Additional sources
 
+- DeLong JP, Coblentz KE, La Sorte FA, Uiterwaal SF (2024). The global diet diversity spectrum in avian apex predators. *Proceedings of the Royal Society B* 291, 20242156. https://doi.org/10.1098/rspb.2024.2156. Executed OS-Prey V2 archive: https://doi.org/10.5281/zenodo.14037096
+- Fricke EC, Svenning JC (2020). Accelerating homogenization of the global plant–frugivore meta-network. *Nature* 585, 74–78. https://doi.org/10.1038/s41586-020-2640-y
+- ESA WorldCover project (2022). ESA WorldCover 10 m 2021 v200. https://doi.org/10.5281/zenodo.7254221. Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+
+The ESA CCI and Biomass CCI project, individual biomass data providers, and Santoro and Cartus (2026) are acknowledged as the sources of the 2020 AGB covariate. See the [source and rights review](HWI_SOURCE_RIGHTS_AUDIT_20261208.md) for data-release restrictions and remaining exact-source citation checks.
+
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M (2019). Does railway noise affect forest birds during the winter?. *European Journal of Forest Research* 138, 907-915. [Publisher record](https://doi.org/10.1007/s10342-019-01212-3)
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Bohatkiewicz J (2015). Do Birds Avoid Railroads as Has Been Found for Roads?. *Environmental Management* 56, 643-652. [Publisher record](https://doi.org/10.1007/s00267-015-0528-7)
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Dawidowicz Ł (2020). Do railway lines affect the distribution of woodland birds during autumn?. *PLOS ONE* 15, e0231301. [Publisher record](https://doi.org/10.1371/journal.pone.0231301)

@@ -429,6 +429,8 @@ def main():
     shutil.copyfile(DOCS/"HWI_HISTORICAL_REPLAY_SUCCESS_20261208.json",out/"Historical_replay_receipt_summary.json")
     shutil.copyfile(DOCS/"HWI_RAW_AGGREGATE_RECONSTRUCTION_MANIFEST_20261208.json",out/"Raw_aggregate_reconstruction_manifest.json")
     shutil.copyfile(DOCS/"HWI_RAW_AGGREGATE_RECONSTRUCTION_SUCCESS_20261208.json",out/"Raw_aggregate_reconstruction_receipt.json")
+    shutil.copyfile(DOCS/"HWI_SOURCE_RIGHTS_AUDIT_20261208.json",out/"Source_rights_audit.json")
+    shutil.copyfile(DOCS/"HWI_ROAD_FRAME_REPLAY_SUCCESS_20261208.json",out/"Road_frame_replay_receipt.json")
     # Include only intended documents, figures and provenance; no raw records.
     report["files"]=[{"path":p.relative_to(out).as_posix(),"bytes":p.stat().st_size,"sha256":sha(p)}
                      for p in sorted(out.rglob("*")) if p.is_file()]

@@ -13,6 +13,7 @@
 | Reproducibility_manifest.json / Source_identity_receipt_summary.json | Previously verified input identities and instructions-linked source inventory, not permission to redistribute |
 | Historical_replay_manifest.json / Historical_replay_receipt_summary.json | Successful 20-model native historical replay and conditional biomass sensitivity; 15 exact input archives, earliest expiry 2027-02-22 UTC; no raw-data reconstruction |
 | Raw_aggregate_reconstruction_manifest.json / Raw_aggregate_reconstruction_receipt.json | Successful original dated observation-source to pair/guild reconstruction; not original gzip byte equality or new biological validation |
+| Source_rights_audit.json | Source-specific rights decisions; no public redistribution clearance |
 | package_build_report.json | Source revision, file hashes, figure and render checks |
 
 Relative evidence links in the manuscripts resolve to the immutable source commit. Image assets are regenerated from existing figure sources. S2 is redrawn from the exact data and the original plot specification, as vector art and a 600-dpi raster, rather than upsampling the old 1820 × 740 PNG. [Its numerical ledger](hwi_supp_figS2_values.json) records the source and values. Supplementary vector figures are also separately supplied for zooming; the embedded raster render is for convenient review. The graphical abstract is the existing current study-design graphic, not a new quantitative result.
