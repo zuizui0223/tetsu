@@ -19,3 +19,7 @@ The intervals are not equivalence tests. No railway-specific increment is establ
 ## Editorial integration
 
 The original successful run's stdout was checked before editing the manuscript. The direct highway comparison is now a main Results paragraph and Table 4 row, rather than solely a road-adjustment sensitivity. Supplement documents the original primary comparison and support failures. The abstract is synchronized. New replay status must be established separately from the original saved result. No numeric estimate or figure asset was changed.
+
+## Retrieval failure and repair
+
+The first replay attempt [47955433701](https://github.com/zuizui0223/tetsu/actions/runs/47955433701) failed before any archived model was fitted, at the combined Natural Earth/WorldClim download step (curl exit 28, repeated connection timeout). The original log does not uniquely distinguish which URL failed. The workflow now retrieves the same pinned Natural Earth object through the GitHub contents API, separates climate retrieval, and explicitly checks both original SHA-256 digests before running the original estimator. No alternate climate/map version, modified model or relaxed tolerance is permitted. Prior archived estimates and publication text remain unchanged; rerun success is not yet established.
