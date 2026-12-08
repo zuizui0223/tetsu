@@ -1,0 +1,70 @@
+{
+  "version": "tetsu-hwi-dated-archive-aggregate-reconstruction-v1",
+  "audit_date": "2026-12-08",
+  "input_revision": "8d6fb6c368b57c7aff2bf3822b1b7b086b4a9416",
+  "original_estimator": "0fe20bdba8863572e526757a5754904805309d2a",
+  "source_bundle": {
+    "bucket": "inaturalist-open-data",
+    "key": "metadata/inaturalist-open-data-20261027.tar.gz",
+    "etag": "c7001b0a7766bd93f9128f542edb0243-71",
+    "bytes": 36704646167,
+    "observations_member": "observations.csv",
+    "observations_plain_bytes": 33573892556,
+    "taxonomy_member": "taxa.csv",
+    "expected_observation_rows": 288721938
+  },
+  "trait": {
+    "commit": "34baf9b9241d3c2d55b92287412294cc128b0f72",
+    "sha256": "a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe",
+    "git_blob_sha1": "e210b459a740800551a6b4fa2f79c48f4ab98018",
+    "bytes": 2651813
+  },
+  "archives": [
+    {
+      "role": "historical",
+      "id": 15011869442,
+      "run": 45590411848,
+      "bytes": 2205023,
+      "sha256": "681453283b716226eec4ff0b3bfaeca42b3c57173e16ca6382bb269e96840702",
+      "expires_at": "2027-02-23T09:58:02Z",
+      "member": "bird_historical_hwi_pairs.json"
+    },
+    {
+      "role": "conditional",
+      "id": 15009137514,
+      "run": 45584474048,
+      "bytes": 1992591,
+      "sha256": "521562915f2ab60f5ea621125ba39bcb58e08b271d772fdd9f5c3e8096756044",
+      "expires_at": "2027-02-23T09:20:32Z",
+      "member": "bird_conditional_hwi_pairs.json"
+    },
+    {
+      "role": "annual",
+      "id": 15003628756,
+      "run": 45572306696,
+      "bytes": 1367244,
+      "sha256": "129513c8a95924d606680d60118c8f547910a05eb7c9d6c3738a9ca46dd5b34a",
+      "expires_at": "2027-02-23T07:58:24Z",
+      "member": "observer_annual_beta.json"
+    },
+    {
+      "role": "split",
+      "id": 15002455539,
+      "run": 45568727573,
+      "bytes": 4008469,
+      "sha256": "c6d17580aabe0e32faab1405853cefeaa7f9857ca7c665adbd5b09d6bdc453fc",
+      "expires_at": "2027-02-23T07:30:53Z",
+      "member": "observer_split_beta.json"
+    },
+    {
+      "role": "guild",
+      "id": 15006167870,
+      "run": 45578805811,
+      "bytes": 1955365,
+      "sha256": "27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2",
+      "expires_at": "2027-02-23T08:43:36Z",
+      "member": "bird_avonet_guilds.json"
+    }
+  ],
+  "scope": "Reconstruct scientific pair/guild aggregates from the same dated provider bundle; original compressed root objects no longer current. Compare every reconstructed aggregate with the original archived records exactly; do not assert compressed-byte equality or independent biological replication. No new model or thresholds."
+}

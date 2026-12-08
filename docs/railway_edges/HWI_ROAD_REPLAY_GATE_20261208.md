@@ -23,3 +23,7 @@ The original successful run's stdout was checked before editing the manuscript. 
 ## Retrieval failure and repair
 
 The first replay attempt [47955433701](https://github.com/zuizui0223/tetsu/actions/runs/47955433701) failed before any archived model was fitted, at the combined Natural Earth/WorldClim download step (curl exit 28, repeated connection timeout). The original log does not uniquely distinguish which URL failed. The workflow now retrieves the same pinned Natural Earth object through the GitHub contents API, separates climate retrieval, and explicitly checks both original SHA-256 digests before running the original estimator. No alternate climate/map version, modified model or relaxed tolerance is permitted. Prior archived estimates and publication text remain unchanged; rerun success is not yet established.
+
+## Second retrieval attempt
+
+[47957153841](https://github.com/zuizui0223/tetsu/actions/runs/47957153841) verified the exact Natural Earth SHA-256 through the GitHub API, then failed at WorldClim (three connection timeouts, curl exit 28), before fitting any model. A historically documented alternate UC Davis route is tried only if the downloaded archive matches the same original SHA-256; failure to obtain exact bytes stops replay. The original road comparison remains available and the successful older historical replay remains valid. No road-replay pass is claimed.

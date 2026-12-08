@@ -35,11 +35,20 @@ jobs:
           mkdir -p "$RUNNER_TEMP/hwi_road"
           gh api -H 'Accept: application/vnd.github.raw+json' 'repos/nvkelso/natural-earth-vector/contents/geojson/ne_110m_admin_0_map_units.geojson?ref=ca96624a56bd078437bca8184e78163e5039ad19' > "$RUNNER_TEMP/hwi_road/ne.geojson"
           echo '718ac51d68ed2bf5de4f563fff2e2e045db706c1d3222805f3e317140a64213b  '"$RUNNER_TEMP/hwi_road/ne.geojson" | sha256sum -c -
-      - name: Retrieve original WorldClim and verify byte identity
+      - name: Retrieve exact WorldClim archive through official or historical provider route
         run: |
           set -euo pipefail
-          curl -LfsS --retry 2 --retry-all-errors --connect-timeout 20 --max-time 240 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip' -o "$RUNNER_TEMP/hwi_road/climate.zip"
-          echo '00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf  '"$RUNNER_TEMP/hwi_road/climate.zip" | sha256sum -c -
+          dest="$RUNNER_TEMP/hwi_road/climate.zip"
+          expected='00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf'
+          for url in 'https://biogeo.ucdavis.edu/data/worldclim/v2.1/base/wc2.1_10m_bio.zip' 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip'; do
+            echo "Checking provider route: $url"
+            if curl -LfsS --connect-timeout 20 --max-time 240 "$url" -o "$dest" && echo "$expected  $dest" | sha256sum -c -; then
+              exit 0
+            fi
+            rm -f "$dest"
+          done
+          echo "Could not retrieve exact WorldClim archive; no substitute accepted." >&2
+          exit 1
       - name: Verify archived inputs and replay all original comparisons
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
