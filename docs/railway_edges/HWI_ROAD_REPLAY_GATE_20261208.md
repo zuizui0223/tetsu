@@ -15,3 +15,7 @@ The new wrapper authenticates 21 original ZIP inputs and references, reconstruct
 The intervals are not equivalence tests. No railway-specific increment is established by these direct contrasts; the mapped active/inactive contrast and the active/highway contrast are different estimands. Both endpoint cells contain mapped active rail, so results cannot identify a comparison to road-only landscapes. The saved estimates above are from the original successful run log; the new replay is not yet certified. No new raw archives are added to the repository.
 
 [Input manifest](HWI_ROAD_REPLAY_MANIFEST_20261208.json) · [Replay code](../../scripts/replay_archived_hwi_road.py) · [Workflow](../../.github/workflows/tetsu-hwi-road-replay.yml). Earliest expiry of the frozen source archives: 2027-02-22T10:21:16Z.
+
+## Editorial integration
+
+The original successful run's stdout was checked before editing the manuscript. The direct highway comparison is now a main Results paragraph and Table 4 row, rather than solely a road-adjustment sensitivity. Supplement documents the original primary comparison and support failures. The abstract is synchronized. New replay status must be established separately from the original saved result. No numeric estimate or figure asset was changed.
