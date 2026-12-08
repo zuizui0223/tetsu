@@ -109,3 +109,7 @@ Source identity CI passed on `5141cdf`: 40 committed pins, six actual archive by
 ## 2026-12-08 historical reproduction update
 
 The previously open native historical conditional replay passed (20 original fits, including unsupported statuses, plus the archived 396-boundary AGB sensitivity). [Gate and result](HWI_HISTORICAL_REPLAY_GATE_20261208.md) · [Run](https://github.com/zuizui0223/tetsu/actions/runs/47861564630). The main Results now explicitly report the 693-boundary endpoint-fixed-effect sign change and the uncertain same-support standardization change. Original 537 estimates and figures unchanged. This does not verify the separate road-crossing extension, raw records, final new-package render, or rights. Earliest additional source artifact expiry 2027-02-22 UTC.
+
+## 2026-12-08 original bird aggregate reconstruction update
+
+PASS: original dated archive, 288,721,938 rows, exact annual and historical pair/guild aggregates, 9,872 species. [Run](https://github.com/zuizui0223/tetsu/actions/runs/47958118650) · [Receipt](HWI_RAW_AGGREGATE_RECONSTRUCTION_SUCCESS_20261208.json). This supersedes earlier pending raw-bird reconstruction notes within that scientific scope. Original root gzip byte equality, ancillary raw-data reconstruction and rights/archive clearance remain unresolved. Road full replay still blocked before fitting; manuscript scientific coefficients unchanged.

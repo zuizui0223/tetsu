@@ -27,3 +27,7 @@ The first replay attempt [47955433701](https://github.com/zuizui0223/tetsu/actio
 ## Second retrieval attempt
 
 [47957153841](https://github.com/zuizui0223/tetsu/actions/runs/47957153841) verified the exact Natural Earth SHA-256 through the GitHub API, then failed at WorldClim (three connection timeouts, curl exit 28), before fitting any model. A historically documented alternate UC Davis route is tried only if the downloaded archive matches the same original SHA-256; failure to obtain exact bytes stops replay. The original road comparison remains available and the successful older historical replay remains valid. No road-replay pass is claimed.
+
+## Third retrieval attempt — blocked before model fitting
+
+[47958118554](https://github.com/zuizui0223/tetsu/actions/runs/47958118554) passed Natural Earth identity verification, but both WorldClim routes failed (historical host DNS failure; current host connection timeout). No model comparison was executed; no substituted climate version or relaxed checksum was accepted. The original published archived road comparison remains the source of the reported coefficients. A narrower 2025 benchmark verification using the previously frozen environmental model frame can be attempted without obtaining the raster again; this must not be confused with the full 96-model replay.
