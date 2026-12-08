@@ -1,0 +1,28 @@
+# Current HWI manuscript and reproducibility status | 2026-12-08 JST
+
+This index supersedes historical pending notes without erasing the original audit history. Scope: author review, not journal submission or public data deposit.
+
+## Completed empirical and computational verification
+
+| Gate | Verified scope | Evidence |
+|---|---|---|
+| Original observation to aggregate | Dated 2026-10-27 iNaturalist TAR, 288,721,938 source observation rows; 18,151,920 bird observation records on candidate cells across four nonoverlapping periods; 9,872 trait-matched species; exact annual and historical full and trait-guild aggregates | [Success](HWI_RAW_AGGREGATE_RECONSTRUCTION_SUCCESS_20261208.json) |
+| 537-boundary baseline and biomass models | Archived frame and original guild inputs; 15 checks per model (30 including repeated identities), original estimate +0.0294 and biomass-adjusted +0.0304 | [Baseline](hwi_537_partition_replay_verified.json) · [AGB](hwi_537_partition_agb_replay_verified.json) |
+| Native historical 693/396 models | 20 archived model specifications, including unsupported statuses, plus the 396-boundary biomass contrast | [Success](HWI_HISTORICAL_REPLAY_SUCCESS_20261208.json) |
+| 2025 raw road comparison | 12 of 96 original specifications, 537-boundary frozen frame, 212 output-leaf checks | [Success](HWI_ROAD_FRAME_REPLAY_SUCCESS_20261208.json) |
+| Author-review documents | 5 main and 4 supplemental figures; 4 main and 9 supplemental tables (7 numbered); 742+1022 numerical tokens matched in actual Word XML | [Production receipt](HWI_RAW_RECONSTRUCTION_PACKAGE_SUCCESS_20261208.json) |
+
+## Current author-review files
+
+- [Word/PDF/figures/cover letter and provenance ZIP](https://github.com/zuizui0223/tetsu/actions/runs/48021152408/artifacts/16148774819) (14,195,042 bytes), generated from [9f705ed](https://github.com/zuizui0223/tetsu/commit/9f705edb9bd9cadc199a7ba6f1b75c2b95b897ac), expires 2027-03-08.
+- [Page previews](https://github.com/zuizui0223/tetsu/actions/runs/48021152408/artifacts/16148709696); full-size author proofreading still required. Last main reference page sparse.
+- [Separate subsequent road benchmark receipt](HWI_ROAD_FRAME_REPLAY_SUCCESS_20261208.json), not yet bundled in the successful ZIP. The scientific manuscript and figure values have not changed since its build.
+
+## Outstanding and not implied by the completed gates
+
+- Full road replay (remaining specifications including native historical 693/396 road-adjusted fits): exact WorldClim archive unavailable from tested routes; no changed climate version permitted. Original successful full road results remain reported. The partial replay does not certify their new reconstruction.
+- Original gzip root byte identity is not established by dated plain-member aggregate equality. The environmental raster extraction, geometry reconstruction and all ancillary raw-source pipelines have not all been replayed.
+- Earliest source archive expiry from the additional manifests is 2027-02-22 UTC. Preserve permitted aggregates, code and source versions in authorized durable storage after source-specific rights review; no indiscriminate redistribution, no DOI minted.
+- Author identity/order, funding, declarations, ethics applicability, AI disclosure, final references and permissions, journal-format confirmation, full-size proofreading and approval. No actual submission made.
+
+The main claim remains a descriptive, exploratory, trait-dependent railway-status association, with alternative mechanisms and road-specificity falsification in main Results. Exact computational reconstruction is not independent biological replication, a mechanism proof, or a new biological effect.

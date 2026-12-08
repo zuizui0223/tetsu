@@ -113,3 +113,7 @@ The previously open native historical conditional replay passed (20 original fit
 ## 2026-12-08 original bird aggregate reconstruction update
 
 PASS: original dated archive, 288,721,938 rows, exact annual and historical pair/guild aggregates, 9,872 species. [Run](https://github.com/zuizui0223/tetsu/actions/runs/47958118650) · [Receipt](HWI_RAW_AGGREGATE_RECONSTRUCTION_SUCCESS_20261208.json). This supersedes earlier pending raw-bird reconstruction notes within that scientific scope. Original root gzip byte equality, ancillary raw-data reconstruction and rights/archive clearance remain unresolved. Road full replay still blocked before fitting; manuscript scientific coefficients unchanged.
+
+## 2026-12-08 final verified scope for current author-review package
+
+The raw scientific aggregate reconstruction, 537 baseline/biomass numerical replays, native historical fits and 12-specification 2025 road benchmark all passed. Full road rerun remains blocked by WorldClim, not a detected model discrepancy. [Current status and author-review package](HWI_CURRENT_REPRODUCIBILITY_STATUS_20261208.md). Rights, authorized durable preservation and author declarations remain open; no submission or DOI deposit. Earlier unchecked formatting and raw reconstruction entries are historical and superseded where documented.
