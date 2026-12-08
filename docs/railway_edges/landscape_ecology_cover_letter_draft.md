@@ -16,7 +16,7 @@ The article explicitly examines competing mechanisms instead of treating composi
 
 The manuscript includes the main article, Online Resource 1, separate figures and documentation of source identities and reproducibility. The final data-access and archival arrangements are subject to source-specific permissions and author verification.
 
-[Confirm originality and whether the manuscript is under consideration elsewhere. Confirm that all authors approve the submission and authorship order. Confirm funding, competing interests, ethics applicability, and any other required declarations. Review the full AI-assistance disclosure. Do not replace these placeholders with assertions until verified.]
+[Confirm originality and whether the manuscript is under consideration elsewhere. Disclose how, in what form, and to what extent any data were or will be used in other published, submitted or planned work. Confirm that all authors approve the submission and authorship order. Confirm funding, competing interests, ethics applicability, and any other required declarations. Review the full AI-assistance disclosure. Do not replace these placeholders with assertions until verified.]
 
 Thank you for considering our manuscript.
 
@@ -25,3 +25,5 @@ Sincerely,
 [Corresponding author on behalf of all authors]
 
 [Affiliation and contact details]
+
+[If applicable after confirming first-author eligibility, request the SERC incentive mentioned in the journal instructions.]

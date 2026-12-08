@@ -319,10 +319,10 @@ In the original v416 family × ecology land50 panel, the low-minus-high status c
 
 The ESA CCI and Biomass CCI project, individual biomass data providers, and Santoro and Cartus (2026) are acknowledged as the sources of the 2020 AGB covariate. See the [source and rights review](HWI_SOURCE_RIGHTS_AUDIT_20261208.md) for data-release restrictions and remaining exact-source citation checks.
 
-- Wiącek J, Polak M, Filipiuk M, Kucharczyk M (2019). Does railway noise affect forest birds during the winter?. *European Journal of Forest Research* 138, 907-915. [Publisher record](https://doi.org/10.1007/s10342-019-01212-3)
-- Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Bohatkiewicz J (2015). Do Birds Avoid Railroads as Has Been Found for Roads?. *Environmental Management* 56, 643-652. [Publisher record](https://doi.org/10.1007/s00267-015-0528-7)
-- Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Dawidowicz Ł (2020). Do railway lines affect the distribution of woodland birds during autumn?. *PLOS ONE* 15, e0231301. [Publisher record](https://doi.org/10.1371/journal.pone.0231301)
+- Wiącek J, Polak M, Filipiuk M, Kucharczyk M (2019). Does railway noise affect forest birds during the winter? *European Journal of Forest Research* 138, 907-915. https://doi.org/10.1007/s10342-019-01212-3
+- Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Bohatkiewicz J (2015). Do Birds Avoid Railroads as Has Been Found for Roads? *Environmental Management* 56, 643-652. https://doi.org/10.1007/s00267-015-0528-7
+- Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Dawidowicz Ł (2020). Do railway lines affect the distribution of woodland birds during autumn? *PLOS ONE* 15, e0231301. https://doi.org/10.1371/journal.pone.0231301
 
 The [Savannah River vulture-tracking archive](https://doi.org/10.5441/001/1.67f77j31) contains the US telemetry data.
 
-Zhang X, Zhao T, Xu H et al. (2024). GLC_FCS30D: the first global 30 m land-cover dynamics monitoring product with a fine classification system for the period from 1985 to 2022 generated using dense-time-series Landsat imagery and the continuous change-detection method. *Earth System Science Data* 16, 1353–1381. [Publisher record](https://doi.org/10.5194/essd-16-1353-2024)
+Zhang X, Zhao T, Xu H et al. (2024). GLC_FCS30D: the first global 30 m land-cover dynamics monitoring product with a fine classification system for the period from 1985 to 2022 generated using dense-time-series Landsat imagery and the continuous change-detection method. *Earth System Science Data* 16, 1353–1381. https://doi.org/10.5194/essd-16-1353-2024

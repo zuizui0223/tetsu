@@ -38,3 +38,8 @@ The Actions artifact expiry (earliest 2027-02-22 UTC) no longer represents the o
 ## 2026-12-08 source-rights and citation follow-up
 
 [Source-rights audit](HWI_SOURCE_RIGHTS_AUDIT_20261208.md) and [machine-readable decision matrix](HWI_SOURCE_RIGHTS_AUDIT_20261208.json) now distinguish provider reuse terms from permission to deposit combined inputs. WorldClim restricts redistribution; EarthEnv is CC BY-NC; Overture transportation is ODbL; GRIP4 and BBS are CC0; GHSL, EBCC and STOC have attribution requirements. Added original article/data citations and ESA acknowledgment. No public deposit, new license, or blanket rights clearance. Unverified source records and remaining bibliography/author checks are explicitly open.
+
+
+## Submission-format follow-up — 2026-12-08
+
+[Format and reference audit](HWI_LANDSCAPE_ECOLOGY_FORMAT_AUDIT_20261208.md) records mandatory line numbering, structured abstract, declarations, title page and verified reference corrections. Previous rights-review package 48059679208 succeeded; revised production is subject to new checks. Scientific Results unchanged; rights and author approval open.

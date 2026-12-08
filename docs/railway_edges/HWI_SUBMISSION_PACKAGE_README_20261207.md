@@ -20,8 +20,8 @@ Relative evidence links in the manuscripts resolve to the immutable source commi
 
 ## Before submitting
 
-- Confirm author names, order, affiliations, correspondence and title-page information.
-- Confirm the actual journal requirements and upload the appropriate figure formats; check final Word count, manuscript metadata, all pages and figure readability.
+- Confirm author names, order, affiliations/addresses, corresponding-author email and telephone, ORCID if available, funding and acknowledgments. The revised editable manuscripts include continuous line numbering; verify the submission portal requirements.
+- Confirm current journal requirements and upload appropriate figure formats; use separate vector figures where possible. Check structured abstract, final Word count, metadata, all pages and figure readability. The existing graphical abstract is optional review material; the current instructions page did not establish it as mandatory.
 - Verify references, source-specific attribution and redistribution terms; preserve expiring source inputs in an authorized archive. Do not release raw observer or third-party data indiscriminately. Permanent DOI, rights clearance, full road-model replay and ancillary raw-input reconstruction are outstanding. Original bird aggregates and historical native model replays have passed.
 - Confirm funding, competing interests, contributions, ethics applicability, acknowledgments, originality, author approval and full AI disclosure. The letter and statements intentionally contain placeholders.
 - Submit only after author approval. No submission, deposit, or license assignment was performed.

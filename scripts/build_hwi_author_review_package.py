@@ -178,8 +178,10 @@ def make_markdown(src, mapping, figure_dir, ref):
     # Unambiguous placeholders; no affiliation, funding, declarations inferred.
     front = ("**AUTHOR-REVIEW DRAFT — NOT FOR SUBMISSION**\n\n"
              "Authors: [confirm names and order]\n\n"
-             "Affiliations: [confirm institutional affiliations]\n\n"
-             "Corresponding author: [confirm name and contact details]\n\n")
+             "Affiliations and addresses: [confirm institutional affiliations]\n\n"
+             "Corresponding author: [confirm name, email and telephone]\n\n"
+             "ORCID: [confirm if available]\n\n"
+             "Acknowledgments: [confirm contributors and funding organizations]\n\n")
     return "---\ntitle: "+json.dumps(title[2:],ensure_ascii=False)+"\n---\n\n"+front+rest
 
 def set_repeat_header(row):
@@ -189,6 +191,19 @@ def set_repeat_header(row):
 def style_docx(path, kind, table_count):
     d=Document(path)
     require(len(d.tables)==table_count, f"{kind}: wrong table count {len(d.tables)}")
+    if kind in ("Manuscript","Online_Resource_1"):
+        for sec in d.sections:
+            sp=sec._sectPr
+            for old in sp.findall(qn("w:lnNumType")):
+                sp.remove(old)
+            line=OxmlElement("w:lnNumType")
+            line.set(qn("w:countBy"),"1")
+            line.set(qn("w:start"),"1")
+            line.set(qn("w:restart"),"continuous")
+            line.set(qn("w:distance"),"160")
+            sp.insert_element_before(line,"w:pgNumType","w:cols","w:formProt",
+                                     "w:vAlign","w:noEndnote","w:titlePg",
+                                     "w:textDirection","w:bidi","w:rtlGutter","w:docGrid","w:sectPrChange")
     in_references=False
     figure_paragraphs=0
     captions=0
@@ -197,6 +212,8 @@ def style_docx(path, kind, table_count):
         val=p.text.strip()
         if val in ("Literature cited and primary data","Additional sources"):
             in_references=True
+        if val=="Statements and Declarations":
+            in_references=False
         if p._p.xpath(".//w:drawing"):
             require(not pending_caption, f"{kind}: preceding figure has no caption")
             require(not val, f"{kind}: image paragraph contains caption/text")
@@ -259,6 +276,16 @@ def style_docx(path, kind, table_count):
     d.core_properties.author=""
     d.core_properties.subject="Author-review draft; author information pending"
     d.save(path)
+    if kind in ("Manuscript","Online_Resource_1"):
+        with ZipFile(path) as z:
+            root=ET.fromstring(z.read("word/document.xml"))
+        w="{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+        secs=list(root.iter(w+"sectPr"))
+        require(bool(secs),"Document has no section")
+        for sec in secs:
+            ln=sec.find(w+"lnNumType")
+            require(ln is not None and ln.get(w+"countBy")=="1" and
+                    ln.get(w+"restart")=="continuous","Continuous line numbers missing")
 
 def source_visible_paragraphs(ast):
     """Collect rendered source text from the Pandoc AST, not generated plain-list labels."""
@@ -415,6 +442,20 @@ def main():
         check=pandoc_doc(md,docx,reference,name,ntables)
         pdf=to_pdf(docx,out,work)
         check.update(inspect_pdf(pdf,work,previews,a.log_previews))
+        # Inspect the margin labels in the actual PDF in addition to Word XML.
+        bbox=run("pdftotext","-bbox",pdf,"-",capture_output=True,text=True).stdout
+        br=ET.fromstring(bbox)
+        numbers=[]
+        for word in br.iter():
+            if word.tag.split("}")[-1]!="word": continue
+            if (re.fullmatch(r"\d+",word.text or "") and
+                float(word.get("xMax","999"))<54 and
+                35<float(word.get("yMin","0"))<805):
+                numbers.append(int(word.text))
+        require(len(numbers)>100 and max(numbers)>100,
+                f"{name}: rendered line numbering not detected")
+        check["continuous_line_numbering"]="Word section properties and PDF margin labels verified"
+        check["rendered_margin_number_count"]=len(numbers)
         report["documents"][name]=check
     cover=DOCS/"landscape_ecology_cover_letter_draft.md"
     letter=out/"Cover_letter_draft.docx"
