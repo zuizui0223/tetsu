@@ -1,0 +1,60 @@
+{
+  "none": {
+    "pairs": 537,
+    "varying_active_blocks": 29,
+    "estimate": 0.029358512149208676,
+    "interval": [
+      0.011624602578495152,
+      0.0470924217199222
+    ]
+  },
+  "Africa": {
+    "pairs": 501,
+    "varying_active_blocks": 26,
+    "estimate": 0.023275798246082318,
+    "interval": [
+      0.00408639915107583,
+      0.042465197341088806
+    ]
+  },
+  "Asia": {
+    "pairs": 496,
+    "varying_active_blocks": 26,
+    "estimate": 0.024044419006139097,
+    "interval": [
+      0.006988509992131676,
+      0.041100328020146515
+    ]
+  },
+  "Europe": {
+    "pairs": 427,
+    "varying_active_blocks": 25,
+    "estimate": 0.023281274740941067,
+    "interval": [
+      0.005525988048353015,
+      0.041036561433529115
+    ]
+  },
+  "North America": {
+    "pairs": 273,
+    "varying_active_blocks": 19
+  },
+  "Oceania": {
+    "pairs": 506,
+    "varying_active_blocks": 26,
+    "estimate": 0.027650778199688864,
+    "interval": [
+      0.008639566426355317,
+      0.046661989973022414
+    ]
+  },
+  "South America": {
+    "pairs": 482,
+    "varying_active_blocks": 23,
+    "estimate": 0.041311664938455665,
+    "interval": [
+      0.018396318326402605,
+      0.06422701155050872
+    ]
+  }
+}

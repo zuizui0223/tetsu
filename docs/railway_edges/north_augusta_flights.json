@@ -1,0 +1,206 @@
+{
+  "former_full_m": 1765.6856393317094,
+  "axis_metres": {
+    "active_rail": 1032.937060960653,
+    "active_left": 959.181867334222,
+    "active_right": 1106.6736383598038,
+    "former_rail": 1032.9370609606276,
+    "former_left": 703.6152258838936,
+    "former_right": 1361.7682483934839
+  },
+  "train_reports": 13,
+  "candidate_crossings": 2,
+  "crossing_id": "279462P",
+  "train_dates": [
+    "2013-11-19",
+    "2014-05-17"
+  ],
+  "distance_from_former_m": 5402.458263817953,
+  "distance_from_active_m": 0.10914161418176127,
+  "species": {
+    "Coragyps atratus": {
+      "former_full_bouts": 0,
+      "former_full_birds": 0,
+      "axes": {
+        "active_rail": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "active_left": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "active_right": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "former_rail": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "former_left": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "former_right": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        }
+      },
+      "alignment": {
+        "birds_with_both_real": 0,
+        "bird_quarters_both_real": 0,
+        "paired": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "active": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "former": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        }
+      },
+      "crossing": {
+        "birds_with_both_real": 0,
+        "bird_quarters_both_real": 0,
+        "paired": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "active": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "former": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        }
+      }
+    },
+    "Cathartes aura": {
+      "former_full_bouts": 0,
+      "former_full_birds": 0,
+      "axes": {
+        "active_rail": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "active_left": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "active_right": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "former_rail": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "former_left": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        },
+        "former_right": {
+          "bouts": 0,
+          "birds": 0,
+          "assessable_crossing": 0,
+          "crossing_bouts": 0
+        }
+      },
+      "alignment": {
+        "birds_with_both_real": 0,
+        "bird_quarters_both_real": 0,
+        "paired": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "active": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "former": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        }
+      },
+      "crossing": {
+        "birds_with_both_real": 0,
+        "bird_quarters_both_real": 0,
+        "paired": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "active": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        },
+        "former": {
+          "bird_quarters": 0,
+          "birds": 0,
+          "estimate": null,
+          "individual_bootstrap95": null,
+          "positive_birds": 0
+        }
+      }
+    }
+  }
+}

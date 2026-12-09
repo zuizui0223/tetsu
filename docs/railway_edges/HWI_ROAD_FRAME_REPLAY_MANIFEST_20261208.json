@@ -1,0 +1,110 @@
+{
+  "version": "tetsu-hwi-road-frame-replay-v1",
+  "date": "2026-12-08",
+  "input_revision": "9f705edb9bd9cadc199a7ba6f1b75c2b95b897ac",
+  "original_estimator": "b9aa1271bef2b564fc3f1672d82c9aa75d4a0d9a",
+  "original_run": 46084409163,
+  "archives": [
+    {
+      "role": "historical",
+      "id": 15011869442,
+      "run": 45590411848,
+      "bytes": 2205023,
+      "sha256": "681453283b716226eec4ff0b3bfaeca42b3c57173e16ca6382bb269e96840702",
+      "expires_at": "2027-02-23T09:58:02Z",
+      "member": "bird_historical_hwi_pairs.json"
+    },
+    {
+      "role": "road_reference",
+      "id": 15239295154,
+      "run": 46084409163,
+      "bytes": 9409,
+      "sha256": "44d560a355c225c16b6a3c75a571df5fd41e06d363bb1bea663bd0874bc42133",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "hwi_road_crossing_comparison.json"
+    },
+    {
+      "role": "road_region_1",
+      "id": 15238673803,
+      "run": 46084409163,
+      "bytes": 4320,
+      "sha256": "95f205faa3d6c4242d00b3c28952e71cd354c088e9255826c4bbbab3d56c8c3b",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_1.json"
+    },
+    {
+      "role": "road_region_2",
+      "id": 15238662075,
+      "run": 46084409163,
+      "bytes": 2344,
+      "sha256": "36441df6a68aacab1023403123e33b3ef8de0d23a856ac965727c059de3f91db",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_2.json"
+    },
+    {
+      "role": "road_region_3",
+      "id": 15238526996,
+      "run": 46084409163,
+      "bytes": 1211,
+      "sha256": "a32ebe335f0d7d6d0378eb496d170655109b5e3a6ba83753bf52cb1b32352778",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_3.json"
+    },
+    {
+      "role": "road_region_4",
+      "id": 15238930917,
+      "run": 46084409163,
+      "bytes": 3290,
+      "sha256": "e195f14ac3fcfd82bcc2e31592e04cab0738e4005389ea56b956ba4da8a97d15",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_4.json"
+    },
+    {
+      "role": "road_region_5",
+      "id": 15237673490,
+      "run": 46084409163,
+      "bytes": 1429,
+      "sha256": "362aff2abef30490eca34640762466d8c814f313fc6ca2f0c9ab680d18431eba",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_5.json"
+    },
+    {
+      "role": "road_region_6",
+      "id": 15238624000,
+      "run": 46084409163,
+      "bytes": 1591,
+      "sha256": "bfd0bc6d64dab102739b631370210ebf17f2912738b4213e09a96c714c1d17bc",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_6.json"
+    },
+    {
+      "role": "road_region_7",
+      "id": 15238019039,
+      "run": 46084409163,
+      "bytes": 1189,
+      "sha256": "d7e75e355a157e552eeecfa391c1b4866cf358bc290534e5f92291c3a472e121",
+      "expires_at": "2027-02-25T23:47:16Z",
+      "member": "road_crossings_7.json"
+    },
+    {
+      "role": "frame",
+      "id": 15469412617,
+      "run": 46613959756,
+      "bytes": 748184,
+      "sha256": "808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f",
+      "expires_at": "2027-03-01T09:11:11Z",
+      "member": "frozen_hwi_537_frame.json"
+    },
+    {
+      "role": "guild",
+      "id": 15006167870,
+      "run": 45578805811,
+      "bytes": 1955365,
+      "sha256": "27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2",
+      "expires_at": "2027-02-23T08:43:36Z",
+      "member": "bird_avonet_guilds.json"
+    }
+  ],
+  "tolerance": 1e-8,
+  "scope": "Existing raw 2025 land50 537-boundary benchmark only, fixed archived environmental frame plus original guild and GRIP4 boundary crossing aggregates. Twelve existing model specifications, no new fit specification, no full WorldClim extraction, no historical 693/396-road replay."
+}

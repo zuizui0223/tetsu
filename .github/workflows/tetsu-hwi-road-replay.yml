@@ -1,0 +1,66 @@
+name: Replay archived railway and road crossing comparisons
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/replay_archived_hwi_road.py
+      - docs/railway_edges/HWI_ROAD_REPLAY_MANIFEST_20261208.json
+      - .github/workflows/tetsu-hwi-road-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: b9aa1271bef2b564fc3f1672d82c9aa75d4a0d9a
+          path: frozen-road
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'fiona>=1.10,<2'
+      - name: Retrieve pinned Natural Earth via GitHub API and verify byte identity
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/hwi_road"
+          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/nvkelso/natural-earth-vector/contents/geojson/ne_110m_admin_0_map_units.geojson?ref=ca96624a56bd078437bca8184e78163e5039ad19' > "$RUNNER_TEMP/hwi_road/ne.geojson"
+          echo '718ac51d68ed2bf5de4f563fff2e2e045db706c1d3222805f3e317140a64213b  '"$RUNNER_TEMP/hwi_road/ne.geojson" | sha256sum -c -
+      - name: Retrieve exact WorldClim archive through official or historical provider route
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/hwi_road/climate.zip"
+          expected='00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf'
+          for url in 'https://biogeo.ucdavis.edu/data/worldclim/v2.1/base/wc2.1_10m_bio.zip' 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip'; do
+            echo "Checking provider route: $url"
+            if curl -LfsS --connect-timeout 20 --max-time 240 "$url" -o "$dest" && echo "$expected  $dest" | sha256sum -c -; then
+              exit 0
+            fi
+            rm -f "$dest"
+          done
+          echo "Could not retrieve exact WorldClim archive; no substitute accepted." >&2
+          exit 1
+      - name: Verify archived inputs and replay all original comparisons
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -u scripts/replay_archived_hwi_road.py --fetch \
+            --archives "$RUNNER_TEMP/hwi_road/archives" \
+            --work "$RUNNER_TEMP/hwi_road/work" --helpers frozen-road \
+            --ne "$RUNNER_TEMP/hwi_road/ne.geojson" \
+            --climate "$RUNNER_TEMP/hwi_road/climate.zip" \
+            --out results/hwi_road_replay_receipt.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-road-replay-receipt
+          path: results/hwi_road_replay_receipt.json
+          if-no-files-found: error

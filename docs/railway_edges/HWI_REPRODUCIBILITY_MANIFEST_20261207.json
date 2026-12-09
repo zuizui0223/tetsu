@@ -1,0 +1,428 @@
+{
+  "version": "tetsu-hwi-reproducibility-manifest-v1",
+  "audit_date": "2026-12-07",
+  "input_revision": "7d90f293cf8df2a6f19953746a0eedfbb750414b",
+  "repo": "zuizui0223/tetsu",
+  "original_estimator_ref": "f778fd07eff06a3b8fce5690688c3419276f2132",
+  "scope": "Focused preservation and verification plan, not license clearance, raw reanalysis, or permanent archive. Six artifact metadata records live at audit time; no bytes downloaded in this editorial session.",
+  "raw_sources": {
+    "iNaturalist": {
+      "identity": "2026-10-27 monthly photo-linked metadata snapshot as labelled by the original scanner; current root objects can change",
+      "source_docs": "https://github.com/inaturalist/inaturalist-open-data/blob/main/Metadata/README.md",
+      "source_citation": "https://registry.opendata.aws/inaturalist-open-data/",
+      "bucket": "inaturalist-open-data",
+      "objects": [
+        {
+          "key": "observations.csv.gz",
+          "bytes": 13697505636,
+          "etag": "4539360677c8190d9aa12dbf6982ee72-27",
+          "sha256": "1c48a9646f3bf6d56ffdfdc91a1a176c173c98014830ad48fa162b2803c3b279"
+        },
+        {
+          "key": "taxa.csv.gz",
+          "bytes": 40184871,
+          "etag": "0a6a162c57bb2f24ea4f00c76c20080d",
+          "sha256": "011d8480747419b1bbbd1ba85d2d0bcd24681c5a72487e384df4f45ba8951117"
+        }
+      ],
+      "filter": "2023–2025 research-grade, photo-linked bird records, reported positional uncertainty 0–1000 m",
+      "rights": "Observation and photograph licenses are distinct; no record/photo/observer redistribution authorized. Raw root-object bytes not re-downloaded or currently verified obtainable.",
+      "rights_url": "https://help.inaturalist.org/en/support/solutions/articles/151000175695",
+      "evidence": "Pinned scanner and archived source_replay in v418_paired_HWI_contrast.json; not a new scan."
+    },
+    "AVONET": {
+      "paper_doi": "10.1111/ele.13898",
+      "canonical_dataset_doi": "10.6084/m9.figshare.16586228.v7",
+      "actual_source_url": "https://raw.githubusercontent.com/BrentPease1/alan/34baf9b9241d3c2d55b92287412294cc128b0f72/data/traits/avonet.csv",
+      "actual_source_commit": "34baf9b9241d3c2d55b92287412294cc128b0f72",
+      "actual_source_sha256": "a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe",
+      "actual_source_git_blob": "e210b459a740800551a6b4fa2f79c48f4ab98018",
+      "actual_source_bytes": 2651813,
+      "actual_source_rows": 11009,
+      "matched_species": 9872,
+      "low": 4920,
+      "high": 4952,
+      "median": 21,
+      "official_retrieval_failure": "BadZipFile",
+      "source_run": 45578805811,
+      "source_job": 139083335268,
+      "related_paper_doi": "10.1126/science.adv9472",
+      "related_repository_archive_doi": "10.5281/zenodo.15635107",
+      "rights": "Canonical AVONET reported CC BY 4.0 by Open Traits Network; exact derivative redistribution terms not cleared. Cite Tobias et al. and Pease & Gilbert, and identify fixed CSV commit. Do not imply this is the original publisher workbook.",
+      "rights_url": "https://opentraits.org/datasets/avonet.html"
+    },
+    "woody_AGB": {
+      "doi": "10.5285/6429d1aafe1e43b9b414e4a5a7f8b903",
+      "source_url": "https://dap.ceda.ac.uk/neodc/esacci/biomass/data/agb/maps/v7.0/netcdf/ESACCI-BIOMASS-L4-AGB-MERGED-10000m-fv7.0.nc",
+      "source_sha256": "98e8d735f0940aea7884e823cf743eab1c0e56a56cb9ef94a88bb176b9db8d3c",
+      "epoch": 2020,
+      "rights": "Public access under product-specific terms; cite product. Review license text before re-distributing raster or derived input archive.",
+      "rights_url": "https://catalogue.ceda.ac.uk/uuid/6429d1aafe1e43b9b414e4a5a7f8b903/"
+    },
+    "rail": {
+      "release_label": "Overture 2026-11-18",
+      "rights": "Transportation theme ODbL; cite Overture Maps Foundation and OpenStreetMap contributors, review derivative-database obligations before release.",
+      "rights_url": "https://docs.overturemaps.org/attribution/"
+    },
+    "BBS": {
+      "doi": "10.5066/P144YU3S",
+      "release": "2026 release, 1966–2025",
+      "rights": "CC0 1.0 on official dataset landing page; cite dataset and do not re-export observer identities or locations unnecessarily.",
+      "rights_url": "https://www.usgs.gov/data/2026-release-north-american-breeding-bird-survey-dataset-1966-2025",
+      "source_capsules_sha256": {
+        "bbs_landscape_frame.json.gz": "34f5659ee329daa2c9fce558c44897c425a74f1926d1aee4785518bebf462f21",
+        "bbs_cell_incidences.json.gz": "a0783f5a323a6b566efa19db592e46d64b523efb238f7f3b18e6832240a6fb81",
+        "plant_bird_bridge_inputs.json.gz": "234ac05db6ba1c90c34fe4052f12fe31a1d24fa891b70da007006e8614716261"
+      },
+      "scope": "Independent survey; separate official AVONET workbook check and matched 420 species documented in bbs_rail_validation_ja.md."
+    },
+    "EBCC": {
+      "doi": "10.15468/adtfvf",
+      "source_url": "https://orphans.gbif.org/NL/c779b049-28f3-4daf-bbf4-0a40830819b6.137.zip",
+      "sha256": "8b0ed734f23c16660ecba95aad8233e5d7bf89dab5a260cadef90430fce35d5b",
+      "years": "1972–1995, mainly 1980s",
+      "rights": "CC BY 4.0 recorded in previous project audit; provider and archive-specific attribution review before release."
+    },
+    "STOC": {
+      "doi": "10.15468/ocucid",
+      "source_url": "https://apt-inpn.gbif.fr/dataset/75444185-2A1C-4086-E053-2614A8C05C76",
+      "sha256": "85ede3c89c94a6cda93b86517480d2b98fd8eb796f5e8b9f881993b62023bbf4",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "rights": "CC BY 4.0 recorded in previous project audit; no names or point coordinates in proposed package."
+    },
+    "other_sources": {
+      "scope": "Source-by-source permissions and citations still open for plant traits, field reconstructions, GPS, climate, tree cover, road and population data, prey/interaction datasets, and ancillary results; do not treat this focused manifest as blanket clearance."
+    }
+  },
+  "archives": [
+    {
+      "role": "frozen_model_frame",
+      "id": 15469412617,
+      "run": 46613959756,
+      "head": "42c687143029cbc2c3ec3f608fe6ba966224c533",
+      "filename": "frame.zip",
+      "bytes": 748184,
+      "sha256": "808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f",
+      "expires_at": "2027-03-01T09:11:11Z",
+      "expired_at_audit": false,
+      "members": [
+        "frozen_hwi_537_frame.json"
+      ],
+      "source": "GitHub artifact metadata checked 2026-12-07; original replay code/logs corroborate core expected digests"
+    },
+    {
+      "role": "observer_half_guild_aggregates",
+      "id": 15006167870,
+      "run": 45578805811,
+      "head": "77f8392648ce45d4d0df43b60a081e4ac3657bb8",
+      "filename": "guild.zip",
+      "bytes": 1955365,
+      "sha256": "27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2",
+      "expires_at": "2027-02-23T08:43:36Z",
+      "expired_at_audit": false,
+      "members": [
+        "bird_avonet_guilds.json"
+      ],
+      "source": "GitHub artifact metadata checked 2026-12-07; original replay code/logs corroborate core expected digests"
+    },
+    {
+      "role": "executed_AVONET_source_audit",
+      "id": 15006407145,
+      "run": 45578805811,
+      "head": "77f8392648ce45d4d0df43b60a081e4ac3657bb8",
+      "filename": "avonet_audit.zip",
+      "bytes": 686,
+      "sha256": "cbf3dadf64c1c7cfdbc4f3264f53a5072d738081809ebe0f1fcf4e60d63448e2",
+      "expires_at": "2027-02-23T08:43:36Z",
+      "expired_at_audit": false,
+      "members": [],
+      "source": "GitHub artifact metadata checked 2026-12-07; original replay code/logs corroborate core expected digests"
+    },
+    {
+      "role": "coarse_woody_AGB",
+      "id": 15014608778,
+      "run": 45600821930,
+      "head": "a6f67750c344e6d48f8ee659a9e543173b991719",
+      "filename": "agb.zip",
+      "bytes": 1326131,
+      "sha256": "4bb22b00236eae01332ba322519b4c8bafe0a4e37249d7810c51aa3eb065ea43",
+      "expires_at": "2027-02-23T11:03:29Z",
+      "expired_at_audit": false,
+      "members": [
+        "ESA_CCI_woody_AGB_2020_2024.json"
+      ],
+      "source": "GitHub artifact metadata checked 2026-12-07; original replay code/logs corroborate core expected digests"
+    },
+    {
+      "role": "rail_component_reach",
+      "id": 15250694676,
+      "run": 46113948062,
+      "head": "2229555630ee1b95c9ff7892532a23aeddb15abb",
+      "filename": "reach.zip",
+      "bytes": 36059,
+      "sha256": "2cfa675e1a5038d369210ff7d12563e09ddfa0f471394e16c73e9e28cc908f98",
+      "expires_at": "2027-02-26T05:51:04Z",
+      "expired_at_audit": false,
+      "members": [
+        "rail_component_reach.json"
+      ],
+      "source": "GitHub artifact metadata checked 2026-12-07; original replay code/logs corroborate core expected digests"
+    },
+    {
+      "role": "boundary_vegetation_measurements",
+      "id": 16022585926,
+      "run": 47730499573,
+      "head": "f5c77f92cb399e46c8a73cf7d5c12bbe86eaab06",
+      "filename": "measurement.zip",
+      "bytes": 140737,
+      "sha256": "5354bd86bf40e778053a16d1adff883fab7c51ecd5207af618581d4cb0eacb49",
+      "expires_at": "2027-03-07T01:40:05Z",
+      "expired_at_audit": false,
+      "members": [
+        "hwi_vegetation_geometry.json",
+        "hwi_vegetation_measurement.json"
+      ],
+      "source": "GitHub artifact metadata checked 2026-12-07; original replay code/logs corroborate core expected digests"
+    }
+  ],
+  "repo_files": [
+    {
+      "path": "docs/railway_edges/global_200km_edge_results.json",
+      "bytes": 7911,
+      "git_blob_sha1": "f1e3b7987e88f504ac21981da10d9273b6f117f9"
+    },
+    {
+      "path": "docs/railway_edges/hwi_group_components.json",
+      "bytes": 12687,
+      "git_blob_sha1": "84f63e985e42e190253b41b9d0c3b45acbc71dc2"
+    },
+    {
+      "path": "docs/railway_edges/hwi_similarity_partition.json",
+      "bytes": 3881,
+      "git_blob_sha1": "e29b28bc8c278d46177fe90fb0c8ecfe1b5648cb"
+    },
+    {
+      "path": "docs/railway_edges/hwi_537_partition_replay_verified.json",
+      "bytes": 12803,
+      "git_blob_sha1": "dc73b2da6e5312becd4ac593c94b071128135a64"
+    },
+    {
+      "path": "docs/railway_edges/hwi_537_partition_agb_replay_verified.json",
+      "bytes": 13418,
+      "git_blob_sha1": "986c19092af0238bf0e055baca8ef2bbfabe2249"
+    },
+    {
+      "path": "docs/railway_edges/hwi_continent_transfer.json",
+      "bytes": 1201,
+      "git_blob_sha1": "697b9dee7d8cc448c6881ef70a86ef1b5578bffd"
+    },
+    {
+      "path": "docs/railway_edges/v418_paired_HWI_contrast.json",
+      "bytes": 62113,
+      "git_blob_sha1": "a67239037737ed5c7135ecc8b4732e0629291240"
+    },
+    {
+      "path": "docs/railway_edges/hwi_edge_distance_band_support.json",
+      "bytes": 112888,
+      "git_blob_sha1": "30bcca6beeb556c7e2168e641321575e7335f439"
+    },
+    {
+      "path": "docs/railway_edges/plant_bird_bridge_results.json",
+      "bytes": 41008,
+      "git_blob_sha1": "a12e4a1c7d1b59bf3d75942bb6909b6b39c43363"
+    },
+    {
+      "path": "docs/railway_edges/plant_bird_bridge_inputs.json.gz",
+      "bytes": 732695,
+      "git_blob_sha1": "aba0395545a2c9a6b8117527b06a75a4bfa1cbeb",
+      "sha256": "234ac05db6ba1c90c34fe4052f12fe31a1d24fa891b70da007006e8614716261"
+    },
+    {
+      "path": "docs/railway_edges/bbs_rail_validation.json",
+      "bytes": 27791,
+      "git_blob_sha1": "0186de0c042c55639f3d1976b30d770fc9a709bf"
+    },
+    {
+      "path": "docs/railway_edges/bbs_cell_incidences.json.gz",
+      "bytes": 60787,
+      "git_blob_sha1": "594ee2382a9c5602f88530680cb24781525a1ce5",
+      "sha256": "a0783f5a323a6b566efa19db592e46d64b523efb238f7f3b18e6832240a6fb81"
+    },
+    {
+      "path": "docs/railway_edges/bbs_landscape_frame.json.gz",
+      "bytes": 189605,
+      "git_blob_sha1": "886c81db3b174ecbdbb83b19625fea49bda10c2c",
+      "sha256": "34f5659ee329daa2c9fce558c44897c425a74f1926d1aee4785518bebf462f21"
+    },
+    {
+      "path": "docs/railway_edges/european_breeding_validation.json",
+      "bytes": 14670,
+      "git_blob_sha1": "5cf89dce86284bb4ab79c9a79347b793612979af"
+    },
+    {
+      "path": "docs/railway_edges/european_breeding_incidences.json.gz",
+      "bytes": 28499,
+      "git_blob_sha1": "cf6fdd1f1c03b679501b66a1a8670230864b4250"
+    },
+    {
+      "path": "docs/railway_edges/hwi_reach_vegetation_predictions.json.gz",
+      "bytes": 221652,
+      "git_blob_sha1": "8d6010810909aed581d047f1028d18ff489bf8fb"
+    },
+    {
+      "path": "docs/railway_edges/bird_curve_terrain_results.json",
+      "bytes": 14536,
+      "git_blob_sha1": "334d7b0c9d193c5e397421ff310578b414bdba7f"
+    },
+    {
+      "path": "docs/railway_edges/macro_territorial_contributions.json",
+      "bytes": 26752,
+      "git_blob_sha1": "d8dbe6ae2f47ceeb233ae5736961243f78d44b2b"
+    },
+    {
+      "path": "docs/railway_edges/raptor_diet_specificity.json",
+      "bytes": 21359,
+      "git_blob_sha1": "2cd982d8d1dc9bb36bee0e5d446d7ea2e7899d83"
+    },
+    {
+      "path": "docs/railway_edges/global_raptor_prey_links.json",
+      "bytes": 22062,
+      "git_blob_sha1": "00fd2208b60a61fb825a85e75b710ed7274e9191"
+    },
+    {
+      "path": "docs/railway_edges/global_seed_partners.json",
+      "bytes": 9892,
+      "git_blob_sha1": "0ea4c430959fddd26acbb070a2aafc3ca15f81af"
+    },
+    {
+      "path": "docs/railway_edges/poland_woody_recovery.json",
+      "bytes": 9494,
+      "git_blob_sha1": "eb2db6cc9542273b31ad290eaef347af2f4fd00f"
+    },
+    {
+      "path": "docs/railway_edges/hwi_integrated_figure_values.csv",
+      "bytes": 5953,
+      "git_blob_sha1": "0a93d4a7d3dc20ae6f2b10bf512cf03f48a414bf"
+    },
+    {
+      "path": "docs/railway_edges/hwi_mechanism_fig5_values.json",
+      "bytes": 6630,
+      "git_blob_sha1": "de2d59de2dcd0b1eb0a2ba11bae1c82fd2f16c23"
+    },
+    {
+      "path": "docs/railway_edges/hwi_integrated_fig1.svg",
+      "bytes": 7226,
+      "git_blob_sha1": "e339207a5ceeb9d27b4cd9a67bc0bc54eaac0acb"
+    },
+    {
+      "path": "docs/railway_edges/hwi_directional_paper_fig2.svg",
+      "bytes": 3917,
+      "git_blob_sha1": "c7f03d1303541cc39d3807c4ea69dd29e849dea7"
+    },
+    {
+      "path": "docs/railway_edges/hwi_integrated_fig3.svg",
+      "bytes": 5153,
+      "git_blob_sha1": "686a62bed00aef60806cb2a20e18d54e4ca4dc75"
+    },
+    {
+      "path": "docs/railway_edges/hwi_integrated_fig4.svg",
+      "bytes": 4985,
+      "git_blob_sha1": "219fcd28fb26ccb21bafa3d278a9b63d6fba2506"
+    },
+    {
+      "path": "docs/railway_edges/hwi_mechanism_fig5.svg",
+      "bytes": 18381,
+      "git_blob_sha1": "5d5646c57f2666f67e66666b40c1f62097250fba"
+    },
+    {
+      "path": "docs/railway_edges/hwi_integrated_fig2.svg",
+      "bytes": 15022,
+      "git_blob_sha1": "ccffe7092fe1635f9ed336022c9a29f8613d68ef"
+    },
+    {
+      "path": "docs/railway_edges/plant_cessation.png",
+      "bytes": 128781,
+      "git_blob_sha1": "ca137079b32686b13312fbb39d92e85d7beb9827"
+    },
+    {
+      "path": "docs/railway_edges/figures/figure_S3_bird_selection.svg",
+      "bytes": 49522,
+      "git_blob_sha1": "7df7da9030bf07b289eb34a70312e59c04083b32"
+    },
+    {
+      "path": "docs/railway_edges/figures/figure_S4_habitat_evidence.svg",
+      "bytes": 14780,
+      "git_blob_sha1": "06f91a035f01c624d75b89ac4ea7b1790dbd0e2d"
+    },
+    {
+      "path": "scripts/replay_archived_hwi_537_partition.py",
+      "bytes": 11227,
+      "git_blob_sha1": "5ef7cf3c7086cc84052e7170fc50d097b87d155b"
+    },
+    {
+      "path": "scripts/analyze_hwi_reach_vegetation_prediction.py",
+      "bytes": 11105,
+      "git_blob_sha1": "e0364d2ea565da4ccda03d135b7d497bf57aacf0"
+    },
+    {
+      "path": "scripts/build_bbs_rail_validation.py",
+      "bytes": 9581,
+      "git_blob_sha1": "d945e60fbca5a10c4eaf1fc4f231563b196616e5"
+    },
+    {
+      "path": "scripts/analyze_bbs_rail_validation.py",
+      "bytes": 8758,
+      "git_blob_sha1": "c24aa47a99110f073b3ca7ffe9e07582ce01780c"
+    },
+    {
+      "path": "scripts/check_european_breeding_surveys.py",
+      "bytes": 13623,
+      "git_blob_sha1": "d5c26fadddd76af368d5e31b59e3f87b62a30ed9"
+    },
+    {
+      "path": "scripts/build_hwi_mechanism_fig5.mjs",
+      "bytes": 9150,
+      "git_blob_sha1": "510501c7b156e70d7da91f04900064ca8054e6b7"
+    },
+    {
+      "path": "scripts/export_hwi_submission_figures.py",
+      "bytes": 5012,
+      "git_blob_sha1": "79e1fb199495e5b165caef86220e187d397fd7c1"
+    }
+  ],
+  "completed_evidence": {
+    "baseline": {
+      "workflow_run": 46893606336,
+      "job": 143503962545,
+      "artifact": 15611131589,
+      "run_commit": "227036e57f5579297227f8d46cf5b8d2993fe571",
+      "workflow_conclusion": "success",
+      "artifact_zip_sha256": "cb86e533bebee54d30d188fb1d956e77b5e1d237ef497d30aac023a426606f4b",
+      "transcription": "JSON extracted directly from successful job stdout; artifact ZIP digest is metadata, not independently downloaded."
+    },
+    "biomass": {
+      "workflow_run": 46894805458,
+      "job": 143508201256,
+      "artifact": 15609972848,
+      "run_commit": "6fdf82e01b0c0917ee3d6bf99e1c4f74e308f3dc",
+      "workflow_conclusion": "success",
+      "artifact_zip_sha256": "05c3b99b7e43e4bc7c46a60c06d8bc80b251f62666b03e7fcfd9d42503c214c7",
+      "transcription": "Extracted from successful job stdout; artifact ZIP digest from GitHub metadata, not an independent download."
+    },
+    "baseline_checks": 15,
+    "biomass_checks": 15,
+    "normal_ci": 47791743321,
+    "figure_ci": 47791736187
+  },
+  "open_gates": [
+    "full raw occurrence reconstruction",
+    "historical conditional subset replay",
+    "exact source rights and durable storage",
+    "supplement figures S2–S4 and final manuscript packaging",
+    "author declarations and approval"
+  ]
+}

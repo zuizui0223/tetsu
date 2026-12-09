@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "activity": "Archived bird selection results: visualization and manuscript integration; no new model fitting",
+  "base_commit": "b0bbb6383f96c6bebe82a3d68139744cfde9fcc2",
+  "source": {
+    "date": "2026-12-06",
+    "artifact": {
+      "run": 46543062712,
+      "id": 15436958153,
+      "frozen_analysis_commit": "520cda610619b40662b58f5ba5042b1a9ce2e207",
+      "sha256": "654bad3310ce80411e19c6356a4e2d3f23ff11643265a5665545e4654d661b83"
+    },
+    "documents": [
+      {
+        "name": "selection_results.md",
+        "blob_sha": "27c576dcfe10e50119731d692c0e94e68c0af5d8",
+        "url": "https://github.com/zuizui0223/tetsu/blob/2a7c5120de94828520ae6e33dfff0148806ddcec/docs/common_selection_audit_results_20261201.md",
+        "commit": "2a7c5120de94828520ae6e33dfff0148806ddcec"
+      },
+      {
+        "name": "selection_protocol.md",
+        "blob_sha": "fb069a6ddb21b682739e6e0e18ec7ea96f25246c",
+        "url": "https://github.com/zuizui0223/tetsu/blob/2a7c5120de94828520ae6e33dfff0148806ddcec/docs/common_selection_audit_frozen_20261201.md",
+        "commit": "2a7c5120de94828520ae6e33dfff0148806ddcec"
+      },
+      {
+        "name": "butterfly_selection_results.md",
+        "blob_sha": "6e087441c214821d70550a1cc21459a470184a9c",
+        "url": "https://github.com/zuizui0223/tetsu/blob/2a7c5120de94828520ae6e33dfff0148806ddcec/docs/butterfly_coverage_selection_results_20261201.md",
+        "commit": "2a7c5120de94828520ae6e33dfff0148806ddcec"
+      }
+    ],
+    "manuscript_base_commit": "b0bbb6383f96c6bebe82a3d68139744cfde9fcc2"
+  },
+  "independent_source_verification": {
+    "source_head": "2a7c5120de94828520ae6e33dfff0148806ddcec",
+    "source_run": 46543062712,
+    "source_artifact": 15436958153,
+    "archive_sha256": "654bad3310ce80411e19c6356a4e2d3f23ff11643265a5665545e4654d661b83",
+    "crc_passed": true,
+    "prior_common_artifact_member_matches_hash": true,
+    "primary_and_strict_bird_scalar_comparisons": 36,
+    "maximum_prior_comparison_difference": 7.518985434273873e-14,
+    "prior_comparison_tolerance": 1e-09,
+    "positive_draws": 375,
+    "draws_at_least_observed": 66,
+    "total_draws": 399,
+    "two_order_arithmetic_identity_passed": true,
+    "block_share_of_point_change": 0.8669132756125378,
+    "within_share_of_point_change": 0.1330867243874621,
+    "new_models_fitted": 0,
+    "source_sha256": {
+      "design": "b5d08fda3afa9dc2b7cf736c9e01f43a3aa84b352941a0edc1787d3b0eab7f50",
+      "birds": "eace06a12446148b14ea5622949290ea084a00107710e20e4ba00783aea74956",
+      "bird_result": "c4a8a12a1b71abdde0a7363bf0f73118d4a03d1364b3ffd564fb0af320ab85cc",
+      "plants": "3c7bfbb3e7eeb0e2b7abfdcdf6bcf0d219e89b3b0811ac2430c4b7655e4aaa13",
+      "butterflies": "8a1f35ecac67db0dfbd989c874692c4e1912fefd039eeeabd1d4b0566bc16ac7",
+      "previous": "dec8bf7dbe400ccd1023e338e662a28060da9428cf42c2cdc6d6a63e74689258"
+    }
+  },
+  "figure_verification": {
+    "source_artifact_sha256": "654bad3310ce80411e19c6356a4e2d3f23ff11643265a5665545e4654d661b83",
+    "zip_crc": "passed",
+    "json_byte_match": true,
+    "plotted_stage_models": 6,
+    "decomposition_total": 0.10079091267099519,
+    "whole_block_component": 0.08737698025558968,
+    "within_block_component": 0.013413932415405498,
+    "whole_block_share_percent": 86.69132756125379,
+    "archived_draws": 399,
+    "positive_draws": 375,
+    "at_least_selected_draws": 66,
+    "archived_quantiles_reproduced": true,
+    "new_models_fitted": 0,
+    "new_random_subsets_generated": 0,
+    "paths": [
+      {
+        "order": "blocks_first",
+        "start": -0.0459530994893778,
+        "intermediate": 0.033599533309748575,
+        "end": 0.05483781318161739
+      },
+      {
+        "order": "within_first",
+        "start": -0.0459530994893778,
+        "intermediate": -0.040363514530435615,
+        "end": 0.05483781318161739
+      }
+    ],
+    "figure_formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  "manuscript_verification": {
+    "passed": true,
+    "checks": {
+      "railway_landscape_manuscript_en.md": {
+        "all_pre_discussion_text_unchanged": true,
+        "sha256": "d4e9d40cff914d70a471b0554ea67d0d3fe138988b4f72566f5e0a3a4b769758"
+      },
+      "railway_edges_manuscript_ja.md": {
+        "all_pre_discussion_text_unchanged": true,
+        "sha256": "34df4c5d4cacaae092c31e6c904ea524d4a335f1d19490c32a194fad359f713a"
+      }
+    },
+    "existing_figures_retained": true,
+    "new_supplementary_figure": "S3"
+  },
+  "figure_sha256": {
+    "figure_S3_bird_selection.pdf": "cb84b1177864ab0eda42e5f9b4227dd6975296b376992739622c91f8054814b1",
+    "figure_S3_bird_selection.png": "20bad7e9c089aea6448a1fbca183145da61db7dd0bb733f0a10e7befc1958765",
+    "figure_S3_bird_selection.svg": "d86346f0a7592c9cde7f47459b2102416f0d7a8fc6e35e5dfa7a0b4bb9cee7c0"
+  },
+  "review": "Scientific review of arithmetic decomposition, actual intermediate models, HWI distinction, butterfly comparison, intervals and visual readability passed."
+}

@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1116" viewBox="0 0 980 1116" role="img" aria-label="Railway mechanism tests with separate estimands">
+<rect width="980" height="1116" fill="white"/>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<text x="22" y="27" font-size="22" fill="#202833" font-weight="bold">a  Curvature on identical environmental support</text>
+<text x="22" y="50" font-size="17" fill="#465260">340 boundaries / 63 blocks; active-minus-inactive slope per 22.67°/km</text>
+<line x1="561.667" y1="66.000" x2="561.667" y2="252.000" stroke="#6B7280" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="22" y="98" font-size="17" fill="#202833">Low HWI</text>
+<text x="205" y="91" font-size="16" fill="#6B7280">Original</text>
+<line x1="342.771" y1="86.000" x2="534.838" y2="86.000" stroke="#6B7280" stroke-width="2.4"/>
+<line x1="342.771" y1="81.000" x2="342.771" y2="91.000" stroke="#6B7280" stroke-width="1.6"/>
+<line x1="534.838" y1="81.000" x2="534.838" y2="91.000" stroke="#6B7280" stroke-width="1.6"/>
+<rect x="434.3042543410801" y="81.5" width="9" height="9" rx="1" fill="#6B7280" stroke="#6B7280"/>
+<text x="718" y="91" font-size="16" fill="#202833">−0.0100  [−0.0177, −0.0022]</text>
+<text x="205" y="115" font-size="16" fill="#155B73">Adjusted</text>
+<line x1="326.511" y1="110.000" x2="577.755" y2="110.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="326.511" y1="105.000" x2="326.511" y2="115.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="577.755" y1="105.000" x2="577.755" y2="115.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="452.133" cy="110" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<text x="718" y="115" font-size="16" fill="#202833">−0.0089  [−0.0191, +0.0013]</text>
+<line x1="22.000" y1="128.000" x2="958.000" y2="128.000" stroke="#CBD3D9" stroke-width="0.7"/>
+<text x="22" y="158" font-size="17" fill="#202833">High HWI</text>
+<text x="205" y="151" font-size="16" fill="#6B7280">Original</text>
+<line x1="436.315" y1="146.000" x2="594.537" y2="146.000" stroke="#6B7280" stroke-width="2.4"/>
+<line x1="436.315" y1="141.000" x2="436.315" y2="151.000" stroke="#6B7280" stroke-width="1.6"/>
+<line x1="594.537" y1="141.000" x2="594.537" y2="151.000" stroke="#6B7280" stroke-width="1.6"/>
+<rect x="510.9261975266586" y="141.5" width="9" height="9" rx="1" fill="#6B7280" stroke="#6B7280"/>
+<text x="718" y="151" font-size="16" fill="#202833">−0.0037  [−0.0102, +0.0027]</text>
+<text x="205" y="175" font-size="16" fill="#155B73">Adjusted</text>
+<line x1="407.743" y1="170.000" x2="575.316" y2="170.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="407.743" y1="165.000" x2="407.743" y2="175.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="575.316" y1="165.000" x2="575.316" y2="175.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="491.529" cy="170" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<text x="718" y="175" font-size="16" fill="#202833">−0.0057  [−0.0125, +0.0011]</text>
+<line x1="22.000" y1="188.000" x2="958.000" y2="188.000" stroke="#CBD3D9" stroke-width="0.7"/>
+<text x="22" y="218" font-size="17" fill="#202833" font-weight="bold">Low minus high HWI</text>
+<text x="205" y="211" font-size="16" fill="#6B7280">Original</text>
+<line x1="425.745" y1="206.000" x2="544.345" y2="206.000" stroke="#6B7280" stroke-width="2.4"/>
+<line x1="425.745" y1="201.000" x2="425.745" y2="211.000" stroke="#6B7280" stroke-width="1.6"/>
+<line x1="544.345" y1="201.000" x2="544.345" y2="211.000" stroke="#6B7280" stroke-width="1.6"/>
+<rect x="480.5447234810883" y="201.5" width="9" height="9" rx="1" fill="#6B7280" stroke="#6B7280"/>
+<text x="718" y="211" font-size="16" fill="#202833">−0.0062  [−0.0110, −0.0014]</text>
+<text x="205" y="235" font-size="16" fill="#155B73">Adjusted</text>
+<line x1="415.520" y1="230.000" x2="629.020" y2="230.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="415.520" y1="225.000" x2="415.520" y2="235.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="629.020" y1="225.000" x2="629.020" y2="235.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="522.270" cy="230" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<text x="718" y="235" font-size="16" fill="#202833">−0.0032  [−0.0118, +0.0055]</text>
+<line x1="315.000" y1="252.000" x2="685.000" y2="252.000" stroke="#202833" stroke-width="1"/>
+<line x1="315.000" y1="252.000" x2="315.000" y2="258.000" stroke="#202833" stroke-width="1"/>
+<text x="315" y="275" font-size="16" fill="#202833" text-anchor="middle">−0.02</text>
+<line x1="438.333" y1="252.000" x2="438.333" y2="258.000" stroke="#202833" stroke-width="1"/>
+<text x="438.33333333333337" y="275" font-size="16" fill="#202833" text-anchor="middle">−0.01</text>
+<line x1="561.667" y1="252.000" x2="561.667" y2="258.000" stroke="#202833" stroke-width="1"/>
+<text x="561.6666666666667" y="275" font-size="16" fill="#202833" text-anchor="middle">0</text>
+<line x1="685.000" y1="252.000" x2="685.000" y2="258.000" stroke="#202833" stroke-width="1"/>
+<text x="685" y="275" font-size="16" fill="#202833" text-anchor="middle">+0.01</text>
+<text x="500" y="294" font-size="17" fill="#465260" text-anchor="middle">Difference in curvature slopes (Jaccard units)</text>
+<line x1="22.000" y1="310.000" x2="958.000" y2="310.000" stroke="#CBD3D9" stroke-width="1"/>
+<text x="22" y="338" font-size="22" fill="#202833" font-weight="bold">b  Railway reach (R) versus vegetation configuration (C)</text>
+<text x="22" y="362" font-size="17" fill="#465260">529 boundaries / 72 blocks; positive values = reduction in held-out MSE</text>
+<text x="500" y="391" font-size="16" fill="#202833" font-weight="bold" text-anchor="middle">Spatial blocks</text>
+<text x="675" y="391" font-size="16" fill="#202833" font-weight="bold" text-anchor="middle">New blocks, 2025</text>
+<text x="850" y="391" font-size="16" fill="#202833" font-weight="bold" text-anchor="middle">Continents</text>
+<text x="22" y="423" font-size="16" fill="#202833" font-weight="bold">Relative HWI</text>
+<text x="165" y="423" font-size="16" fill="#202833">C instead of R (descriptive)</text>
+<rect x="435" y="403" width="130" height="28" rx="3" fill="#E4F0F3" stroke="none"/>
+<text x="500" y="423" font-size="17" fill="#155B73" font-weight="bold" text-anchor="middle">+1.68%</text>
+<rect x="610" y="403" width="130" height="28" rx="3" fill="#E4F0F3" stroke="none"/>
+<text x="675" y="423" font-size="17" fill="#155B73" font-weight="bold" text-anchor="middle">+1.38%</text>
+<rect x="785" y="403" width="130" height="28" rx="3" fill="#E4F0F3" stroke="none"/>
+<text x="850" y="423" font-size="17" fill="#155B73" font-weight="bold" text-anchor="middle">+4.72%</text>
+<line x1="22.000" y1="435.000" x2="958.000" y2="435.000" stroke="#CBD3D9" stroke-width="1.1"/>
+<text x="22" y="455" font-size="16" fill="#202833">Relative HWI</text>
+<text x="165" y="455" font-size="16" fill="#202833">Add C to R</text>
+<rect x="435" y="435" width="130" height="28" rx="3" fill="#E4F0F3" stroke="none"/>
+<text x="500" y="455" font-size="17" fill="#155B73" font-weight="bold" text-anchor="middle">+0.48%</text>
+<rect x="610" y="435" width="130" height="28" rx="3" fill="#E4F0F3" stroke="none"/>
+<text x="675" y="455" font-size="17" fill="#155B73" font-weight="bold" text-anchor="middle">+0.27%</text>
+<rect x="785" y="435" width="130" height="28" rx="3" fill="#E4F0F3" stroke="none"/>
+<text x="850" y="455" font-size="17" fill="#155B73" font-weight="bold" text-anchor="middle">+1.36%</text>
+<text x="22" y="487" font-size="16" fill="#202833">Relative HWI</text>
+<text x="165" y="487" font-size="16" fill="#202833">Add R to C</text>
+<rect x="435" y="467" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="500" y="487" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−1.22%</text>
+<rect x="610" y="467" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="675" y="487" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−1.13%</text>
+<rect x="785" y="467" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="850" y="487" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−3.52%</text>
+<text x="22" y="519" font-size="16" fill="#202833">Low HWI</text>
+<text x="165" y="519" font-size="16" fill="#202833">Add C to R</text>
+<rect x="435" y="499" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="500" y="519" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−1.28%</text>
+<rect x="610" y="499" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="675" y="519" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−0.94%</text>
+<rect x="785" y="499" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="850" y="519" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−2.81%</text>
+<text x="22" y="551" font-size="16" fill="#202833">Low HWI</text>
+<text x="165" y="551" font-size="16" fill="#202833">Add R to C</text>
+<rect x="435" y="531" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="500" y="551" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−1.78%</text>
+<rect x="610" y="531" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="675" y="551" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−1.59%</text>
+<rect x="785" y="531" width="130" height="28" rx="3" fill="#F5E8E0" stroke="none"/>
+<text x="850" y="551" font-size="17" fill="#98451C" font-weight="bold" text-anchor="middle">−4.92%</text>
+<text x="22" y="590" font-size="17" fill="#202833" font-weight="bold">0/4 prespecified incremental criteria met; C-versus-R comparison is descriptive.</text>
+<text x="22" y="613" font-size="16" fill="#465260">MSE changes are conditional on the archived prediction splits and available predictors.</text>
+<line x1="22.000" y1="631.000" x2="958.000" y2="631.000" stroke="#CBD3D9" stroke-width="1"/>
+<text x="22" y="658" font-size="22" fill="#202833" font-weight="bold">c  Ecological alternatives: direct contrasts, separate axes</text>
+<text x="22" y="681" font-size="16" fill="#465260">Tests use different response definitions; coefficient magnitudes are not comparable across boxes.</text>
+<rect x="22" y="696" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
+<text x="34" y="720" font-size="19" fill="#202833" font-weight="bold">Territoriality</text>
+<text x="34" y="741" font-size="16" fill="#465260">Strong minus other contribution</text>
+<text x="34" y="755" font-size="16" fill="#465260">Predicted positive contrast</text>
+<line x1="252.000" y1="769.000" x2="252.000" y2="841.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="34" y="800" font-size="16" fill="#202833">Annual, n = 537</text>
+<text x="470" y="800" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0021</text>
+<line x1="135.865" y1="815.000" x2="397.735" y2="815.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="135.865" y1="810.000" x2="135.865" y2="820.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="397.735" y1="810.000" x2="397.735" y2="820.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="266.800" cy="815" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<line x1="42.000" y1="841.000" x2="462.000" y2="841.000" stroke="#202833" stroke-width="1"/>
+<line x1="42.000" y1="841.000" x2="42.000" y2="847.000" stroke="#202833" stroke-width="1"/>
+<text x="42" y="864" font-size="16" fill="#202833" text-anchor="middle">−0.03</text>
+<line x1="252.000" y1="841.000" x2="252.000" y2="847.000" stroke="#202833" stroke-width="1"/>
+<text x="252" y="864" font-size="16" fill="#202833" text-anchor="middle">0</text>
+<line x1="462.000" y1="841.000" x2="462.000" y2="847.000" stroke="#202833" stroke-width="1"/>
+<text x="462" y="864" font-size="16" fill="#202833" text-anchor="middle">+0.03</text>
+<rect x="498" y="696" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
+<text x="510" y="720" font-size="19" fill="#202833" font-weight="bold">Raptor diet</text>
+<text x="510" y="741" font-size="16" fill="#465260">Bird-eating minus mammal-eating</text>
+<text x="510" y="755" font-size="16" fill="#465260">Predicted negative contrast</text>
+<line x1="818.000" y1="769.000" x2="818.000" y2="841.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="510" y="800" font-size="16" fill="#202833">Relative HWI, n = 473</text>
+<text x="946" y="800" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">−0.0360</text>
+<line x1="587.327" y1="815.000" x2="832.783" y2="815.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="587.327" y1="810.000" x2="587.327" y2="820.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="832.783" y1="810.000" x2="832.783" y2="820.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="710.055" cy="815" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<line x1="518.000" y1="841.000" x2="938.000" y2="841.000" stroke="#202833" stroke-width="1"/>
+<line x1="518.000" y1="841.000" x2="518.000" y2="847.000" stroke="#202833" stroke-width="1"/>
+<text x="518" y="864" font-size="16" fill="#202833" text-anchor="middle">−0.10</text>
+<line x1="668.000" y1="841.000" x2="668.000" y2="847.000" stroke="#202833" stroke-width="1"/>
+<text x="668" y="864" font-size="16" fill="#202833" text-anchor="middle">−0.05</text>
+<line x1="818.000" y1="841.000" x2="818.000" y2="847.000" stroke="#202833" stroke-width="1"/>
+<text x="818" y="864" font-size="16" fill="#202833" text-anchor="middle">0</text>
+<line x1="938.000" y1="841.000" x2="938.000" y2="847.000" stroke="#202833" stroke-width="1"/>
+<text x="938" y="864" font-size="16" fill="#202833" text-anchor="middle">+0.04</text>
+<rect x="22" y="887" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
+<text x="34" y="911" font-size="19" fill="#202833" font-weight="bold">Known predator–prey links</text>
+<text x="34" y="932" font-size="16" fill="#465260">Relative HWI × railway status</text>
+<text x="34" y="946" font-size="16" fill="#465260">Predicted negative contrast</text>
+<line x1="147.000" y1="960.000" x2="147.000" y2="1032.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="34" y="969" font-size="16" fill="#202833">Main change, n = 493</text>
+<text x="470" y="969" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0510</text>
+<line x1="77.456" y1="984.000" x2="395.161" y2="984.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="77.456" y1="979.000" x2="77.456" y2="989.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="395.161" y1="979.000" x2="395.161" y2="989.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="236.309" cy="984" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<text x="34" y="1007" font-size="16" fill="#202833">Post-only (exploratory)</text>
+<text x="470" y="1007" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0932</text>
+<line x1="171.747" y1="1022.000" x2="448.564" y2="1022.000" stroke="#98451C" stroke-width="2.4"/>
+<line x1="171.747" y1="1017.000" x2="171.747" y2="1027.000" stroke="#98451C" stroke-width="1.6"/>
+<line x1="448.564" y1="1017.000" x2="448.564" y2="1027.000" stroke="#98451C" stroke-width="1.6"/>
+<rect x="305.6554739225704" y="1017.5" width="9" height="9" rx="1" fill="#98451C" stroke="#98451C"/>
+<line x1="42.000" y1="1032.000" x2="462.000" y2="1032.000" stroke="#202833" stroke-width="1"/>
+<line x1="42.000" y1="1032.000" x2="42.000" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="42" y="1055" font-size="16" fill="#202833" text-anchor="middle">−0.06</text>
+<line x1="147.000" y1="1032.000" x2="147.000" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="147" y="1055" font-size="16" fill="#202833" text-anchor="middle">0</text>
+<line x1="252.000" y1="1032.000" x2="252.000" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="252" y="1055" font-size="16" fill="#202833" text-anchor="middle">+0.06</text>
+<line x1="357.000" y1="1032.000" x2="357.000" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="357" y="1055" font-size="16" fill="#202833" text-anchor="middle">+0.12</text>
+<line x1="462.000" y1="1032.000" x2="462.000" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="462" y="1055" font-size="16" fill="#202833" text-anchor="middle">+0.18</text>
+<rect x="498" y="887" width="460" height="181" rx="5" fill="white" stroke="#CBD3D9"/>
+<text x="510" y="911" font-size="19" fill="#202833" font-weight="bold">Plant–bird partners</text>
+<text x="510" y="932" font-size="16" fill="#465260">Excess co-sharing: active minus inactive</text>
+<text x="510" y="946" font-size="16" fill="#465260">Predicted positive contrast</text>
+<line x1="711.846" y1="960.000" x2="711.846" y2="1032.000" stroke="#6B7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="510" y="991" font-size="16" fill="#202833">Geography-conditioned, n = 498</text>
+<text x="946" y="991" font-size="16" fill="#202833" font-weight="bold" text-anchor="end">+0.0103</text>
+<line x1="671.149" y1="1006.000" x2="885.741" y2="1006.000" stroke="#155B73" stroke-width="2.4"/>
+<line x1="671.149" y1="1001.000" x2="671.149" y2="1011.000" stroke="#155B73" stroke-width="1.6"/>
+<line x1="885.741" y1="1001.000" x2="885.741" y2="1011.000" stroke="#155B73" stroke-width="1.6"/>
+<circle cx="778.445" cy="1006" r="5" stroke="#155B73" stroke-width="2" fill="#155B73"/>
+<line x1="518.000" y1="1032.000" x2="905.692" y2="1032.000" stroke="#202833" stroke-width="1"/>
+<line x1="518.000" y1="1032.000" x2="518.000" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="518" y="1055" font-size="16" fill="#202833" text-anchor="middle">−0.03</text>
+<line x1="711.846" y1="1032.000" x2="711.846" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="711.8461538461538" y="1055" font-size="16" fill="#202833" text-anchor="middle">0</text>
+<line x1="905.692" y1="1032.000" x2="905.692" y2="1038.000" stroke="#202833" stroke-width="1"/>
+<text x="905.6923076923076" y="1055" font-size="16" fill="#202833" text-anchor="middle">+0.03</text>
+<text x="22" y="1093" font-size="16" fill="#465260">Whiskers: archived approximate 95% intervals. Square in prey panel: exploratory later-year contrast.</text>
+</g></svg>

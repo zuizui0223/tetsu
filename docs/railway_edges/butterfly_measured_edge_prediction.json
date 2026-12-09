@@ -1,0 +1,4403 @@
+{
+  "years": [
+    "2023",
+    "2024"
+  ],
+  "selected": 200,
+  "complete": 197,
+  "blocks": 37,
+  "singleton_blocks": 5,
+  "frozen_overlap_frame": 500,
+  "comparisons": {
+    "types_over_base": {
+      "0.01": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0008266346041573999,
+          "context_mse": 0.0008972251079668712,
+          "relative_gain": -0.08539505055129548,
+          "fixed_fold_loss_resampling_range95": [
+            -0.15923098729913587,
+            -0.008567300494460639
+          ],
+          "blocks_improved": 13,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.000674626311967852,
+          "context_mse": 0.0006941467056204159,
+          "relative_gain": -0.028935120534542724,
+          "fixed_fold_loss_resampling_range95": [
+            -0.1175903770790856,
+            0.010681906176223775
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0007398125054879788,
+          "context_mse": 0.0008087546886900081,
+          "relative_gain": -0.093188723751777,
+          "fixed_fold_loss_resampling_range95": [
+            -0.23212270708064178,
+            0.04748155449947057
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0006514181536101452,
+          "context_mse": 0.0006640043696015018,
+          "relative_gain": -0.019321254591392778,
+          "fixed_fold_loss_resampling_range95": [
+            -0.1391526213987702,
+            0.04587398625497658
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.0007390263788837725,
+          "context_mse": 0.0007806147387841865,
+          "relative_gain": -0.05627452698404234,
+          "fixed_fold_loss_resampling_range95": [
+            -0.1465902808416616,
+            0.011186486122368553
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0007072194087279153,
+          "context_mse": 0.0007514506971552119,
+          "relative_gain": -0.06254252623928402,
+          "fixed_fold_loss_resampling_range95": [
+            -0.1883199100253371,
+            0.025255002511586536
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        }
+      },
+      "0.1": {
+        "2023_to_2023": {
+          "baseline_mse": 0.000769924063337775,
+          "context_mse": 0.0008162364135478317,
+          "relative_gain": -0.06015184148068253,
+          "fixed_fold_loss_resampling_range95": [
+            -0.10539986508722875,
+            -0.010205266141558325
+          ],
+          "blocks_improved": 12,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0006224357441899964,
+          "context_mse": 0.0006327613059934806,
+          "relative_gain": -0.016588960225800253,
+          "fixed_fold_loss_resampling_range95": [
+            -0.06731719838111619,
+            0.007814995902520938
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0006984715650483756,
+          "context_mse": 0.0007448882464856887,
+          "relative_gain": -0.06645464720399663,
+          "fixed_fold_loss_resampling_range95": [
+            -0.16190241853900617,
+            0.04110232256134075
+          ],
+          "blocks_improved": 13,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0006077348480923232,
+          "context_mse": 0.0006156123230730076,
+          "relative_gain": -0.012962026129341941,
+          "fixed_fold_loss_resampling_range95": [
+            -0.1161507077366138,
+            0.041879411214230354
+          ],
+          "blocks_improved": 11,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.000688829455715049,
+          "context_mse": 0.0007159243683104197,
+          "relative_gain": -0.03933471829720814,
+          "fixed_fold_loss_resampling_range95": [
+            -0.10170155358446595,
+            0.00912068285610834
+          ],
+          "blocks_improved": 13,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.000660453654619186,
+          "context_mse": 0.0006888247762395845,
+          "relative_gain": -0.04295702116563671,
+          "fixed_fold_loss_resampling_range95": [
+            -0.12573919495287042,
+            0.02033242780661225
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        }
+      },
+      "1.0": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0007207935880278201,
+          "context_mse": 0.0007340154201962793,
+          "relative_gain": -0.01834343755004242,
+          "fixed_fold_loss_resampling_range95": [
+            -0.030329877590926434,
+            -0.0013131186124872797
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0005796177165951932,
+          "context_mse": 0.0005800630583274063,
+          "relative_gain": -0.0007683369908517701,
+          "fixed_fold_loss_resampling_range95": [
+            -0.01953110077081167,
+            0.010786957010844193
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.000688394403985361,
+          "context_mse": 0.0006970797838954632,
+          "relative_gain": -0.012616865941703637,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04347794009358737,
+            0.031075750230175933
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.000572762245969544,
+          "context_mse": 0.000569629718484554,
+          "relative_gain": 0.005469158463277224,
+          "fixed_fold_loss_resampling_range95": [
+            -0.03509398777143591,
+            0.030886189024130845
+          ],
+          "blocks_improved": 13,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.000646777916998682,
+          "context_mse": 0.0006518225693404166,
+          "relative_gain": -0.0077996669477273795,
+          "fixed_fold_loss_resampling_range95": [
+            -0.030676435159087145,
+            0.011764216594526034
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0006340060602902772,
+          "context_mse": 0.0006385714211114347,
+          "relative_gain": -0.007200815744674793,
+          "fixed_fold_loss_resampling_range95": [
+            -0.03367104903633229,
+            0.019336889394369686
+          ],
+          "blocks_improved": 17,
+          "n_blocks": 37
+        }
+      }
+    },
+    "types_over_all": {
+      "0.01": {
+        "2023_to_2023": {
+          "baseline_mse": 0.000857458765529424,
+          "context_mse": 0.0008972251079668712,
+          "relative_gain": -0.04637697348967462,
+          "fixed_fold_loss_resampling_range95": [
+            -0.0991504109070765,
+            0.010127792496798729
+          ],
+          "blocks_improved": 19,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.000690767252125595,
+          "context_mse": 0.0006941467056204159,
+          "relative_gain": -0.004892318627470749,
+          "fixed_fold_loss_resampling_range95": [
+            -0.07116880045045254,
+            0.02366079386292714
+          ],
+          "blocks_improved": 19,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0007745976726188572,
+          "context_mse": 0.0008087546886900081,
+          "relative_gain": -0.044096461012681054,
+          "fixed_fold_loss_resampling_range95": [
+            -0.13689062216201178,
+            0.05706618576689644
+          ],
+          "blocks_improved": 18,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0006720360132509538,
+          "context_mse": 0.0006640043696015018,
+          "relative_gain": 0.011951210189762307,
+          "fixed_fold_loss_resampling_range95": [
+            -0.059378950688206436,
+            0.054233954451083435
+          ],
+          "blocks_improved": 20,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.0007647473893901887,
+          "context_mse": 0.0007806147387841865,
+          "relative_gain": -0.020748484550761948,
+          "fixed_fold_loss_resampling_range95": [
+            -0.08229813955763174,
+            0.0294085757698815
+          ],
+          "blocks_improved": 19,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0007326824623722261,
+          "context_mse": 0.0007514506971552119,
+          "relative_gain": -0.025615782752898664,
+          "fixed_fold_loss_resampling_range95": [
+            -0.11052378108308318,
+            0.03689832312964697
+          ],
+          "blocks_improved": 17,
+          "n_blocks": 37
+        }
+      },
+      "0.1": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0007885408335352263,
+          "context_mse": 0.0008162364135478317,
+          "relative_gain": -0.035122569225032096,
+          "fixed_fold_loss_resampling_range95": [
+            -0.07166531428036485,
+            0.003334335608501848
+          ],
+          "blocks_improved": 19,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0006334092581422032,
+          "context_mse": 0.0006327613059934806,
+          "relative_gain": 0.0010229597063722284,
+          "fixed_fold_loss_resampling_range95": [
+            -0.03435871380783363,
+            0.0170481451922468
+          ],
+          "blocks_improved": 22,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0007239497475119323,
+          "context_mse": 0.0007448882464856887,
+          "relative_gain": -0.02892258619568233,
+          "fixed_fold_loss_resampling_range95": [
+            -0.09877293267172635,
+            0.05543308283863145
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.000625232679716521,
+          "context_mse": 0.0006156123230730076,
+          "relative_gain": 0.01538684229985432,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04267286635807792,
+            0.05078919487387157
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.0007068867566258738,
+          "context_mse": 0.0007159243683104197,
+          "relative_gain": -0.012785091246700242,
+          "fixed_fold_loss_resampling_range95": [
+            -0.05866360520830727,
+            0.024282737207539682
+          ],
+          "blocks_improved": 18,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0006786795028270679,
+          "context_mse": 0.0006888247762395845,
+          "relative_gain": -0.014948548424191577,
+          "fixed_fold_loss_resampling_range95": [
+            -0.07461972609933182,
+            0.03308964995053262
+          ],
+          "blocks_improved": 18,
+          "n_blocks": 37
+        }
+      },
+      "1.0": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0007265340926270198,
+          "context_mse": 0.0007340154201962793,
+          "relative_gain": -0.01029728356202586,
+          "fixed_fold_loss_resampling_range95": [
+            -0.02024728875897027,
+            0.004560862993075149
+          ],
+          "blocks_improved": 19,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0005829925405028092,
+          "context_mse": 0.0005800630583274063,
+          "relative_gain": 0.005024905074902608,
+          "fixed_fold_loss_resampling_range95": [
+            -0.006643949470422694,
+            0.011750360780780194
+          ],
+          "blocks_improved": 21,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0006953464236687342,
+          "context_mse": 0.0006970797838954632,
+          "relative_gain": -0.002492800951766627,
+          "fixed_fold_loss_resampling_range95": [
+            -0.027999528902413796,
+            0.03665146058853445
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0005782372049806068,
+          "context_mse": 0.000569629718484554,
+          "relative_gain": 0.014885736202916111,
+          "fixed_fold_loss_resampling_range95": [
+            -0.010291458679179199,
+            0.03384029256211946
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.0006523856488038133,
+          "context_mse": 0.0006518225693404166,
+          "relative_gain": 0.0008631082925093514,
+          "fixed_fold_loss_resampling_range95": [
+            -0.015496195495705,
+            0.016758208756235078
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0006391694820857718,
+          "context_mse": 0.0006385714211114347,
+          "relative_gain": 0.0009356844954260257,
+          "fixed_fold_loss_resampling_range95": [
+            -0.019435933794406633,
+            0.022923300835626312
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        }
+      }
+    },
+    "all_over_base": {
+      "0.01": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0008266346041573999,
+          "context_mse": 0.000857458765529424,
+          "relative_gain": -0.037288738236942676,
+          "fixed_fold_loss_resampling_range95": [
+            -0.060150422864618615,
+            -0.009830596562775277
+          ],
+          "blocks_improved": 17,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.000674626311967852,
+          "context_mse": 0.000690767252125595,
+          "relative_gain": -0.023925749517033523,
+          "fixed_fold_loss_resampling_range95": [
+            -0.053054353023071155,
+            -0.0029407006774180952
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0007398125054879788,
+          "context_mse": 0.0007745976726188572,
+          "relative_gain": -0.047018895832173335,
+          "fixed_fold_loss_resampling_range95": [
+            -0.10049964470440478,
+            0.013769888682079788
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0006514181536101452,
+          "context_mse": 0.0006720360132509538,
+          "relative_gain": -0.03165072929967483,
+          "fixed_fold_loss_resampling_range95": [
+            -0.1139566888790773,
+            0.016886002408718077
+          ],
+          "blocks_improved": 18,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.0007390263788837725,
+          "context_mse": 0.0007647473893901887,
+          "relative_gain": -0.03480391396213123,
+          "fixed_fold_loss_resampling_range95": [
+            -0.07547274047555699,
+            -0.005234465599679221
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0007072194087279153,
+          "context_mse": 0.0007326824623722261,
+          "relative_gain": -0.036004461034393254,
+          "fixed_fold_loss_resampling_range95": [
+            -0.08047421978376633,
+            -0.0004293541837682906
+          ],
+          "blocks_improved": 12,
+          "n_blocks": 37
+        }
+      },
+      "0.1": {
+        "2023_to_2023": {
+          "baseline_mse": 0.000769924063337775,
+          "context_mse": 0.0007885408335352263,
+          "relative_gain": -0.02418000824229849,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04197385172634721,
+            -0.007000536584248823
+          ],
+          "blocks_improved": 17,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0006224357441899964,
+          "context_mse": 0.0006334092581422032,
+          "relative_gain": -0.01762995466542039,
+          "fixed_fold_loss_resampling_range95": [
+            -0.041323814631205644,
+            0.0004490975804042536
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0006984715650483756,
+          "context_mse": 0.0007239497475119323,
+          "relative_gain": -0.03647705037468807,
+          "fixed_fold_loss_resampling_range95": [
+            -0.08178243607965453,
+            0.009488388145083017
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0006077348480923232,
+          "context_mse": 0.000625232679716521,
+          "relative_gain": -0.02879188461731852,
+          "fixed_fold_loss_resampling_range95": [
+            -0.10600124542645731,
+            0.015860645719010226
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.000688829455715049,
+          "context_mse": 0.0007068867566258738,
+          "relative_gain": -0.026214472626000296,
+          "fixed_fold_loss_resampling_range95": [
+            -0.06325320945474108,
+            -0.0015526031030144638
+          ],
+          "blocks_improved": 11,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.000660453654619186,
+          "context_mse": 0.0006786795028270679,
+          "relative_gain": -0.027595953297269382,
+          "fixed_fold_loss_resampling_range95": [
+            -0.0634107195590246,
+            7.323293370652191e-05
+          ],
+          "blocks_improved": 12,
+          "n_blocks": 37
+        }
+      },
+      "1.0": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0007207935880278201,
+          "context_mse": 0.0007265340926270198,
+          "relative_gain": -0.007964144929349937,
+          "fixed_fold_loss_resampling_range95": [
+            -0.018563228603530525,
+            -0.0006524922432482958
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0005796177165951932,
+          "context_mse": 0.0005829925405028092,
+          "relative_gain": -0.005822499573409523,
+          "fixed_fold_loss_resampling_range95": [
+            -0.018788009742589318,
+            0.003969936828657839
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.000688394403985361,
+          "context_mse": 0.0006953464236687342,
+          "relative_gain": -0.010098890466170962,
+          "fixed_fold_loss_resampling_range95": [
+            -0.032850444210472826,
+            0.009197253843062914
+          ],
+          "blocks_improved": 17,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.000572762245969544,
+          "context_mse": 0.0005782372049806068,
+          "relative_gain": -0.009558868535050058,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04401559444198293,
+            0.011688826110566911
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.000646777916998682,
+          "context_mse": 0.0006523856488038133,
+          "relative_gain": -0.008670258612343273,
+          "fixed_fold_loss_resampling_range95": [
+            -0.02662587600771661,
+            0.0028723657779571345
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0006340060602902772,
+          "context_mse": 0.0006391694820857718,
+          "relative_gain": -0.008144120567444624,
+          "fixed_fold_loss_resampling_range95": [
+            -0.024847960199813546,
+            0.004261835763495037
+          ],
+          "blocks_improved": 13,
+          "n_blocks": 37
+        }
+      }
+    },
+    "built_over_base": {
+      "0.01": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0008266346041573999,
+          "context_mse": 0.0008321375963345629,
+          "relative_gain": -0.006657103573316059,
+          "fixed_fold_loss_resampling_range95": [
+            -0.021453881797960594,
+            0.002027082841946898
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.000674626311967852,
+          "context_mse": 0.0006779417781450763,
+          "relative_gain": -0.004914522482162287,
+          "fixed_fold_loss_resampling_range95": [
+            -0.025365376253229422,
+            0.008176910667720142
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0007398125054879788,
+          "context_mse": 0.0007588762183578367,
+          "relative_gain": -0.025768303088204103,
+          "fixed_fold_loss_resampling_range95": [
+            -0.06965575538617397,
+            0.00920534262676718
+          ],
+          "blocks_improved": 11,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0006514181536101452,
+          "context_mse": 0.0006607841903078361,
+          "relative_gain": -0.014377917848596322,
+          "fixed_fold_loss_resampling_range95": [
+            -0.08904063596038078,
+            0.022792600889316283
+          ],
+          "blocks_improved": 13,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.0007390263788837725,
+          "context_mse": 0.0007464608933211997,
+          "relative_gain": -0.010059876954130242,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04616254925043771,
+            0.009903876772727953
+          ],
+          "blocks_improved": 15,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0007072194087279153,
+          "context_mse": 0.0007184089982514565,
+          "relative_gain": -0.015821949151067605,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04797409893909278,
+            0.005281494874640991
+          ],
+          "blocks_improved": 9,
+          "n_blocks": 37
+        }
+      },
+      "0.1": {
+        "2023_to_2023": {
+          "baseline_mse": 0.000769924063337775,
+          "context_mse": 0.0007763548324911634,
+          "relative_gain": -0.008352471963935848,
+          "fixed_fold_loss_resampling_range95": [
+            -0.02086559400306185,
+            -0.001171495997255159
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0006224357441899964,
+          "context_mse": 0.0006273711613453612,
+          "relative_gain": -0.00792919944176318,
+          "fixed_fold_loss_resampling_range95": [
+            -0.026543001943964372,
+            0.0037175956697550906
+          ],
+          "blocks_improved": 17,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.0006984715650483756,
+          "context_mse": 0.0007197322748196524,
+          "relative_gain": -0.030438905225589785,
+          "fixed_fold_loss_resampling_range95": [
+            -0.07285075789636178,
+            0.002311051030521576
+          ],
+          "blocks_improved": 9,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.0006077348480923232,
+          "context_mse": 0.0006157081460153489,
+          "relative_gain": -0.01311969841461913,
+          "fixed_fold_loss_resampling_range95": [
+            -0.08418979856057711,
+            0.02359249322823015
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.000688829455715049,
+          "context_mse": 0.0006960314892532561,
+          "relative_gain": -0.0104554668480763,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04409959492135322,
+            0.008523949047056978
+          ],
+          "blocks_improved": 14,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.000660453654619186,
+          "context_mse": 0.0006735517180825069,
+          "relative_gain": -0.01983191912364113,
+          "fixed_fold_loss_resampling_range95": [
+            -0.04946514318304544,
+            -0.0001747356967833911
+          ],
+          "blocks_improved": 9,
+          "n_blocks": 37
+        }
+      },
+      "1.0": {
+        "2023_to_2023": {
+          "baseline_mse": 0.0007207935880278201,
+          "context_mse": 0.0007236072035614515,
+          "relative_gain": -0.003903496896149994,
+          "fixed_fold_loss_resampling_range95": [
+            -0.012746665111614796,
+            0.0007814990841401858
+          ],
+          "blocks_improved": 18,
+          "n_blocks": 37
+        },
+        "2023_to_2024": {
+          "baseline_mse": 0.0005796177165951932,
+          "context_mse": 0.0005809546478055623,
+          "relative_gain": -0.0023065740954617553,
+          "fixed_fold_loss_resampling_range95": [
+            -0.01525907100654914,
+            0.004642676228329703
+          ],
+          "blocks_improved": 21,
+          "n_blocks": 37
+        },
+        "2024_to_2023": {
+          "baseline_mse": 0.000688394403985361,
+          "context_mse": 0.0006928907113909293,
+          "relative_gain": -0.0065315862237369515,
+          "fixed_fold_loss_resampling_range95": [
+            -0.03353518761120713,
+            0.00807965578655973
+          ],
+          "blocks_improved": 17,
+          "n_blocks": 37
+        },
+        "2024_to_2024": {
+          "baseline_mse": 0.000572762245969544,
+          "context_mse": 0.0005742493461681512,
+          "relative_gain": -0.0025963656108127786,
+          "fixed_fold_loss_resampling_range95": [
+            -0.040370668069797375,
+            0.01839459513347789
+          ],
+          "blocks_improved": 20,
+          "n_blocks": 37
+        },
+        "spatial": {
+          "baseline_mse": 0.000646777916998682,
+          "context_mse": 0.0006489282748648014,
+          "relative_gain": -0.0033247236951099435,
+          "fixed_fold_loss_resampling_range95": [
+            -0.023304492426006396,
+            0.007596709722196314
+          ],
+          "blocks_improved": 20,
+          "n_blocks": 37
+        },
+        "crossyear": {
+          "baseline_mse": 0.0006340060602902772,
+          "context_mse": 0.0006369226795982458,
+          "relative_gain": -0.004600301938175733,
+          "fixed_fold_loss_resampling_range95": [
+            -0.022846665992613178,
+            0.0055896543088811675
+          ],
+          "blocks_improved": 16,
+          "n_blocks": 37
+        }
+      }
+    }
+  },
+  "count_uncertainty": {
+    "draws": 200,
+    "seed": 20261202,
+    "quantiles_025_50_975_spatial_crossyear": [
+      [
+        -0.05283656817468816,
+        -0.06409415782837874
+      ],
+      [
+        -0.026843754929726016,
+        -0.026322055760916063
+      ],
+      [
+        0.016815392670578,
+        0.017964072921841365
+      ]
+    ]
+  },
+  "cell_counts": [
+    {
+      "cell": [
+        200,
+        42
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          4.666666666666667
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        232,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          5.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        232,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.333333333333333
+        ],
+        [
+          4.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        233,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          6.333333333333334
+        ],
+        [
+          1.0,
+          2.0,
+          2.666666666666667
+        ]
+      ]
+    },
+    {
+      "cell": [
+        250,
+        90
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.9999999999999996
+        ],
+        [
+          1.0,
+          2.0,
+          4.333333333333334
+        ]
+      ]
+    },
+    {
+      "cell": [
+        244,
+        101
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        245,
+        96
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          4.333333333333334
+        ],
+        [
+          0.0,
+          1.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        259,
+        102
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          4.0
+        ],
+        [
+          0.0,
+          3.0,
+          3.333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        259,
+        107
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          5.0,
+          5.333333333333333
+        ],
+        [
+          0.0,
+          2.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        254,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          5.333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          2.3333333333333335
+        ]
+      ]
+    },
+    {
+      "cell": [
+        254,
+        133
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.3333333333333335
+        ],
+        [
+          0.0,
+          1.0,
+          3.3333333333333335
+        ]
+      ]
+    },
+    {
+      "cell": [
+        255,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          2.0,
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        254,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          5.666666666666666
+        ],
+        [
+          0.0,
+          2.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        255,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.333333333333333
+        ],
+        [
+          0.0,
+          2.0,
+          3.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        256,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          4.666666666666666
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        283,
+        102
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          6.666666666666667
+        ],
+        [
+          1.0,
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        290,
+        102
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          5.0,
+          5.333333333333333
+        ],
+        [
+          0.0,
+          1.0,
+          3.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        290,
+        103
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        166,
+        121
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          3.3333333333333335
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        166,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          4.0,
+          3.0
+        ],
+        [
+          0.0,
+          3.0,
+          3.9999999999999996
+        ]
+      ]
+    },
+    {
+      "cell": [
+        166,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.6666666666666665
+        ],
+        [
+          1.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        167,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          4.666666666666667
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        168,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          4.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        169,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          5.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        170,
+        121
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          6.333333333333333
+        ],
+        [
+          0.0,
+          2.0,
+          2.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        170,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        171,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.9999999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        171,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          3.6666666666666665
+        ],
+        [
+          1.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        171,
+        133
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        172,
+        127
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        172,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        172,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          4.333333333333334
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        173,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          1.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        173,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        173,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.3333333333333335
+        ]
+      ]
+    },
+    {
+      "cell": [
+        175,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        176,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          4.666666666666667
+        ],
+        [
+          1.0,
+          3.0,
+          2.9999999999999996
+        ]
+      ]
+    },
+    {
+      "cell": [
+        174,
+        127
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        174,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        175,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.6666666666666665
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        175,
+        129
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          4.666666666666667
+        ],
+        [
+          1.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        181,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.333333333333333
+        ],
+        [
+          1.0,
+          0.0,
+          2.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        183,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          4.333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        183,
+        127
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.0,
+          3.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        183,
+        128
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          4.0,
+          5.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        183,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        185,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          2.333333333333333
+        ],
+        [
+          0.0,
+          1.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        186,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        187,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          3.0
+        ],
+        [
+          1.0,
+          1.0,
+          3.3333333333333335
+        ]
+      ]
+    },
+    {
+      "cell": [
+        189,
+        121
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        184,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        184,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        187,
+        129
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          2.0,
+          3.3333333333333335
+        ]
+      ]
+    },
+    {
+      "cell": [
+        188,
+        127
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          2.0,
+          1.0,
+          4.666666666666666
+        ],
+        [
+          0.0,
+          1.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        188,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        189,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        190,
+        130
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.9999999999999996
+        ],
+        [
+          0.0,
+          1.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        193,
+        129
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        185,
+        136
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          3.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        188,
+        136
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          3.666666666666667
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        189,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ],
+        [
+          1.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        189,
+        136
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        190,
+        137
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        194,
+        120
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          4.0
+        ],
+        [
+          2.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        194,
+        121
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.3333333333333335
+        ],
+        [
+          0.0,
+          1.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        196,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        196,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          5.666666666666667
+        ],
+        [
+          0.0,
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        197,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.3333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        198,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        199,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        200,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          4.666666666666667
+        ],
+        [
+          1.0,
+          0.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        194,
+        129
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          5.000000000000001
+        ],
+        [
+          1.0,
+          0.0,
+          1.9999999999999998
+        ]
+      ]
+    },
+    {
+      "cell": [
+        194,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          5.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        195,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          2.333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        196,
+        127
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          3.6666666666666665
+        ],
+        [
+          2.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        196,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.6666666666666665
+        ],
+        [
+          1.0,
+          1.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        196,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          5.0,
+          6.0
+        ],
+        [
+          1.0,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        196,
+        133
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          2.6666666666666665
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        197,
+        133
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          1.3333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        196,
+        138
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.3333333333333335
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        197,
+        138
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        198,
+        138
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          3.333333333333333
+        ],
+        [
+          0.0,
+          2.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        198,
+        140
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          4.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        199,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          4.999999999999999
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        200,
+        138
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.0
+        ],
+        [
+          1.0,
+          1.0,
+          2.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        200,
+        139
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.9999999999999998
+        ],
+        [
+          2.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        202,
+        137
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          4.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        204,
+        129
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.3333333333333335
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        207,
+        128
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          4.666666666666667
+        ],
+        [
+          0.0,
+          0.0,
+          2.666666666666667
+        ]
+      ]
+    },
+    {
+      "cell": [
+        208,
+        130
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          4.333333333333333
+        ],
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        208,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          4.666666666666666
+        ],
+        [
+          2.0,
+          2.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        208,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          4.666666666666666
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        209,
+        133
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        211,
+        133
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        212,
+        133
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          5.333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        208,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          4.666666666666666
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        208,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          5.666666666666667
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        209,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          5.0,
+          5.666666666666667
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        209,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.3333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        210,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.3333333333333333
+        ],
+        [
+          0.0,
+          1.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        211,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.666666666666667
+        ],
+        [
+          1.0,
+          2.0,
+          3.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        211,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        213,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          0.0,
+          1.6666666666666665
+        ],
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        213,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.0,
+          2.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        217,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          7.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        222,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        215,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        216,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          0.0,
+          1.3333333333333333
+        ],
+        [
+          0.0,
+          2.0,
+          2.666666666666667
+        ]
+      ]
+    },
+    {
+      "cell": [
+        216,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        217,
+        135
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        219,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        220,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          4.333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        221,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        224,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          3.3333333333333335
+        ],
+        [
+          1.0,
+          2.0,
+          3.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        231,
+        134
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          3.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        57,
+        130
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          5.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        60,
+        129
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          3.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        60,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.6666666666666665
+        ],
+        [
+          1.0,
+          2.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        63,
+        129
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          3.3333333333333335
+        ],
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        63,
+        131
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.9999999999999998
+        ]
+      ]
+    },
+    {
+      "cell": [
+        64,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          3.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        65,
+        132
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        79,
+        113
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.3333333333333335
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        80,
+        110
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        80,
+        112
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.3333333333333335
+        ],
+        [
+          2.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        81,
+        110
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          5.333333333333334
+        ],
+        [
+          1.0,
+          1.0,
+          2.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        81,
+        111
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          5.333333333333333
+        ],
+        [
+          1.0,
+          0.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        81,
+        113
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          2.9999999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        82,
+        112
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          0.6666666666666666
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        83,
+        113
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          3.0,
+          5.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        79,
+        114
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          6.666666666666667
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        79,
+        119
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          4.333333333333333
+        ],
+        [
+          2.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        80,
+        118
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        81,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          5.333333333333333
+        ],
+        [
+          0.0,
+          3.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        82,
+        118
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.666666666666667
+        ],
+        [
+          1.0,
+          1.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        82,
+        119
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.333333333333333
+        ],
+        [
+          0.0,
+          2.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        83,
+        114
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        83,
+        119
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        77,
+        130
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.333333333333333
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        81,
+        130
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          2.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        83,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          2.9999999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        83,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          6.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        85,
+        111
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        86,
+        111
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          4.666666666666666
+        ],
+        [
+          1.0,
+          1.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        87,
+        113
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          4.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        88,
+        111
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          2.0,
+          2.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        90,
+        111
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.0
+        ],
+        [
+          3.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        91,
+        111
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          4.666666666666666
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        91,
+        112
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          2.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        91,
+        113
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        84,
+        119
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.6666666666666665
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        86,
+        116
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        87,
+        118
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        89,
+        115
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.666666666666666
+        ],
+        [
+          0.0,
+          2.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        90,
+        116
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        92,
+        116
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          2.6666666666666665
+        ],
+        [
+          2.0,
+          2.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        93,
+        114
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        93,
+        116
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          4.333333333333333
+        ],
+        [
+          2.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        84,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          5.333333333333334
+        ],
+        [
+          0.0,
+          1.0,
+          3.3333333333333335
+        ]
+      ]
+    },
+    {
+      "cell": [
+        84,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.3333333333333333
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        84,
+        127
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          2.666666666666667
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        85,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.3333333333333335
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        85,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.3333333333333335
+        ],
+        [
+          1.0,
+          1.0,
+          2.333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        86,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.9999999999999996
+        ],
+        [
+          1.0,
+          1.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        87,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        87,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          5.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        88,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          3.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        94,
+        109
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        94,
+        110
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          2.3333333333333335
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        95,
+        106
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          6.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        95,
+        107
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        95,
+        108
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          6.333333333333333
+        ],
+        [
+          2.0,
+          0.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        95,
+        109
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          3.9999999999999996
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        94,
+        121
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        95,
+        114
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          2.6666666666666665
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        95,
+        115
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.6666666666666665
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        96,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          4.0,
+          4.666666666666666
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        97,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          1.9999999999999998
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        99,
+        121
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          3.0,
+          4.666666666666666
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        100,
+        122
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        100,
+        123
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          3.0
+        ],
+        [
+          2.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        96,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.3333333333333333
+        ],
+        [
+          1.0,
+          1.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        97,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          2.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        99,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          2.6666666666666665
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        100,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          1.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        101,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        102,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        102,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          2.333333333333333
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        103,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.333333333333333
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        103,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          2.0,
+          1.6666666666666665
+        ]
+      ]
+    },
+    {
+      "cell": [
+        104,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        104,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "cell": [
+        104,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          1.6666666666666665
+        ],
+        [
+          0.0,
+          2.0,
+          1.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        105,
+        124
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          1.0,
+          1.0,
+          2.6666666666666665
+        ],
+        [
+          0.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "cell": [
+        105,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          1.0,
+          2.333333333333333
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        106,
+        125
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "cell": [
+        110,
+        126
+      ],
+      "active_inactive_counts_natural_dependent_built": [
+        [
+          0.0,
+          2.0,
+          5.333333333333333
+        ],
+        [
+          1.0,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    }
+  ]
+}

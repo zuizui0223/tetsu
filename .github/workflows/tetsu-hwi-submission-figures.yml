@@ -1,0 +1,38 @@
+name: Export HWI manuscript figures
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/export_hwi_submission_figures.py
+      - .github/workflows/tetsu-hwi-submission-figures.yml
+      - docs/railway_edges/hwi_integrated_fig*.svg
+      - docs/railway_edges/hwi_directional_paper_fig2.svg
+      - docs/railway_edges/hwi_mechanism_fig5*
+      - scripts/build_hwi_mechanism_fig5.mjs
+      - docs/railway_edges/railway_landscape_manuscript_en.md
+      - docs/railway_edges/railway_landscape_supplement_en.md
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  figures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ghostscript poppler-utils libcairo2 fonts-liberation
+          python -m pip install 'cairosvg>=2.7,<3' 'Pillow>=10,<13'
+      - name: Check Figure 5 against archived inputs
+        run: node scripts/build_hwi_mechanism_fig5.mjs --check
+      - name: Render and validate existing figures
+        run: python scripts/export_hwi_submission_figures.py --out results/submission_figures --log-previews
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-manuscript-submission-figures
+          path: results/submission_figures
+          if-no-files-found: error

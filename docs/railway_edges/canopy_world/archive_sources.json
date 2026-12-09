@@ -1,0 +1,344 @@
+{
+ "snapshot": "2026-08-01",
+ "doi": "10.15468/dl.8yrbe7",
+ "taxonomic_prefixes": [
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Accipitriformes",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Anseriformes",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Charadriiformes",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Cardinalidae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Corvidae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Fringillidae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Furnariidae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Icteridae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Paridae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Passerellidae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Turdidae",
+  "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Tyrannidae"
+ ],
+ "h3_r0": [
+  579521792675151871,
+  579768083279773695,
+  579803267651862527,
+  580155111372750847,
+  580331033233195007
+ ],
+ "objects": [
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 10904,
+   "retained_rows": 8692
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579521792675151871/data_1.parquet",
+   "candidate_rows": 709,
+   "retained_rows": 561
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 5948,
+   "retained_rows": 5948
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579768083279773695/data_1.parquet",
+   "candidate_rows": 65,
+   "retained_rows": 65
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 2154,
+   "retained_rows": 1709
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579803267651862527/data_1.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579803267651862527/data_2.parquet",
+   "candidate_rows": 16363,
+   "retained_rows": 13740
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=579803267651862527/data_3.parquet",
+   "candidate_rows": 9556,
+   "retained_rows": 7674
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=580155111372750847/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 874,
+   "retained_rows": 874
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Accipitriformes/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Accipitriformes/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Accipitriformes/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Accipitriformes/h3_r0=579803267651862527/data_1.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Accipitriformes/h3_r0=580155111372750847/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Accipitriformes/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Anseriformes/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Anseriformes/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Anseriformes/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Anseriformes/h3_r0=579803267651862527/data_1.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Anseriformes/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Charadriiformes/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Charadriiformes/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Charadriiformes/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Charadriiformes/h3_r0=579803267651862527/data_1.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Charadriiformes/h3_r0=580155111372750847/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Charadriiformes/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 78805,
+   "retained_rows": 66783
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579521792675151871/data_1.parquet",
+   "candidate_rows": 12790,
+   "retained_rows": 10319
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 127976,
+   "retained_rows": 127976
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579768083279773695/data_1.parquet",
+   "candidate_rows": 9727,
+   "retained_rows": 9727
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 17880,
+   "retained_rows": 14117
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579803267651862527/data_1.parquet",
+   "candidate_rows": 96,
+   "retained_rows": 75
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579803267651862527/data_2.parquet",
+   "candidate_rows": 18117,
+   "retained_rows": 15695
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579803267651862527/data_3.parquet",
+   "candidate_rows": 76938,
+   "retained_rows": 64731
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579803267651862527/data_4.parquet",
+   "candidate_rows": 87300,
+   "retained_rows": 75355
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=579803267651862527/data_5.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=580155111372750847/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 40880,
+   "retained_rows": 40880
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Cardinalidae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Corvidae/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Corvidae/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Corvidae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Corvidae/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Fringillidae/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 1056,
+   "retained_rows": 951
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Fringillidae/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Fringillidae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 1811,
+   "retained_rows": 1501
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Fringillidae/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Furnariidae/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Furnariidae/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Furnariidae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Furnariidae/h3_r0=579803267651862527/data_1.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Furnariidae/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Icteridae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Paridae/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 151,
+   "retained_rows": 133
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Paridae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 287,
+   "retained_rows": 225
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Turdidae/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Turdidae/h3_r0=579768083279773695/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Turdidae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Turdidae/h3_r0=580155111372750847/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Turdidae/h3_r0=580331033233195007/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Tyrannidae/h3_r0=579521792675151871/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  },
+  {
+   "key": "gbif-public-data/development/2026-08-01-DWCA/occurrence/p_taxon_h3/taxonpartition=Animalia_Chordata_Aves_Passeriformes_Tyrannidae/h3_r0=579803267651862527/data_0.parquet",
+   "candidate_rows": 0,
+   "retained_rows": 0
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+  "reaches_sha256": "0546e18dea647cb9b59cccf5ec7fa897f15bf5bbe0b821159997785d7be995a0",
+  "australian_anchor": {
+    "distance_full_track_m": 400.56465566017965,
+    "projection_beyond_wooded_span_m": 818.378805633467,
+    "tree_cover_class_2025": [
+      "other_former",
+      {
+        "n": 5,
+        "valid": 5,
+        "stable_open": 0,
+        "recent_trees": 3,
+        "open_to_trees": 0
+      }
+    ],
+    "annual_classes": {
+      "2017": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          11,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "2018": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          11,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "2023": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "2024": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "2025": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          11
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "tiles": {
+      "56J_2017": "\"cdef9bf3a7c9b4c0fc2cdc4db58c5a6a-16\"",
+      "56J_2018": "\"b5514b6f0405cb59bf19dee6d1611027-16\"",
+      "56J_2023": "\"d90fd8615fc9d85c84775dd41e690216-13\"",
+      "56J_2024": "\"73c16cafc8485638141427400b6575ac-13\""
+    }
+  },
+  "rows": [
+    {
+      "route": "AU_nsw",
+      "reach": 0,
+      "year": 2017,
+      "source_sha256": "0aefac3754c7a20b7de3811e2f982e9a37606689f7e2036ebf44e25f869c3bbc",
+      "query": {
+        "taxonKey": 212,
+        "year": 2017,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459"
+      },
+      "n_survey_ids": 12,
+      "sites": 5,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "AU_nsw",
+      "reach": 0,
+      "year": 2018,
+      "source_sha256": "c5ee94a1c4f8fd04ed46d7224827fa0202e7bce6452f4795c00553c75ae4ef60",
+      "query": {
+        "taxonKey": 212,
+        "year": 2018,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459"
+      },
+      "n_survey_ids": 11,
+      "sites": 5,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "AU_nsw",
+      "reach": 0,
+      "year": 2024,
+      "source_sha256": "61731a936d906450abf96914f0be1a7be98efb4ded06652ec72296f9693e460b",
+      "query": {
+        "taxonKey": 212,
+        "year": 2024,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459"
+      },
+      "n_survey_ids": 31,
+      "sites": 9,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "AU_nsw",
+      "reach": 0,
+      "year": 2025,
+      "source_sha256": "5533530d44582477b5ac868950b38b84dd8f9e9ad006994e4858f54914636c36",
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459"
+      },
+      "n_survey_ids": 61,
+      "sites": 12,
+      "positions_in_span": 1,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "NZ_stratford",
+      "reach": 0,
+      "year": 2024,
+      "source_sha256": "85eb7d48d87da6ce944ae44a96871af446ecb3af6a629e4aab7d0f0411e3cf9f",
+      "query": {
+        "taxonKey": 212,
+        "year": 2024,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "174.69098,174.73830",
+        "decimalLatitude": "-39.15300,-39.12277"
+      },
+      "n_survey_ids": 2,
+      "sites": 1,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "NZ_stratford",
+      "reach": 0,
+      "year": 2025,
+      "source_sha256": "aab6239b8535dbaf6157a58ff06b36bf5bd063b81503f68cf3ac79a239a42c5b",
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "174.69098,174.73830",
+        "decimalLatitude": "-39.15300,-39.12277"
+      },
+      "n_survey_ids": 0,
+      "sites": 0,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 0,
+      "year": 2024,
+      "source_sha256": "0b3fbf1870b78fee1e37baba694c1dc40bac0b578e7905042f9ea9309d644a54",
+      "query": {
+        "taxonKey": 212,
+        "year": 2024,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.90555,22.94929",
+        "decimalLatitude": "-34.05028,-34.02279"
+      },
+      "n_survey_ids": 5,
+      "sites": 5,
+      "positions_in_span": 1,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 0,
+      "year": 2025,
+      "source_sha256": "c453eda9f20c9f3a1764164c052540293ec34fe5aeeefdac05306f4cac8788e3",
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.90555,22.94929",
+        "decimalLatitude": "-34.05028,-34.02279"
+      },
+      "n_survey_ids": 4,
+      "sites": 2,
+      "positions_in_span": 1,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 1,
+      "year": 2024,
+      "source_sha256": "a9923b735eb63dacefe91ceef58470f062ef474a3d5fd328c14ae948a08cb81f",
+      "query": {
+        "taxonKey": 212,
+        "year": 2024,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.92153,22.96465",
+        "decimalLatitude": "-34.05257,-34.02492"
+      },
+      "n_survey_ids": 5,
+      "sites": 5,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 1,
+      "year": 2025,
+      "source_sha256": "d3c4c708941f7c8e9e988ed0dcd6fd072f2f4c1a1fe5a5ef848914e3840b5d0e",
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.92153,22.96465",
+        "decimalLatitude": "-34.05257,-34.02492"
+      },
+      "n_survey_ids": 6,
+      "sites": 4,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 2,
+      "year": 2024,
+      "source_sha256": "c1b701f7744e959a192e6d6be7be127b9cb9a79fa1f0b51c1c9d95f239007aaf",
+      "query": {
+        "taxonKey": 212,
+        "year": 2024,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.95162,22.99707",
+        "decimalLatitude": "-34.05244,-34.02352"
+      },
+      "n_survey_ids": 1,
+      "sites": 1,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 2,
+      "year": 2025,
+      "source_sha256": "3a195de0f23a20c4d6f18bdcee73fae65cf925a4a73bf0c3a66562aa65a8f534",
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.95162,22.99707",
+        "decimalLatitude": "-34.05244,-34.02352"
+      },
+      "n_survey_ids": 1,
+      "sites": 1,
+      "positions_in_span": 1,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 3,
+      "year": 2024,
+      "source_sha256": "061fc059a859ef973e4de9a773566d5fe9c6053795061afbec98bc6d6d048310",
+      "query": {
+        "taxonKey": 212,
+        "year": 2024,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.95916,23.00670",
+        "decimalLatitude": "-34.05292,-34.02667"
+      },
+      "n_survey_ids": 1,
+      "sites": 1,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    },
+    {
+      "route": "ZA_knysna",
+      "reach": 3,
+      "year": 2025,
+      "source_sha256": "25bb981ce43dbe88c04b3280427d2e3cb7ee6969f2299314cb1cbf7471a76ccd",
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.95916,23.00670",
+        "decimalLatitude": "-34.05292,-34.02667"
+      },
+      "n_survey_ids": 5,
+      "sites": 5,
+      "positions_in_span": 0,
+      "geometry_all": 0,
+      "geometry_in_span": 0,
+      "anchor_in_span": false,
+      "anchor_as_focal": 0
+    }
+  ]
+}

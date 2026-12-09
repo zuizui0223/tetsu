@@ -1,0 +1,55 @@
+{
+  "taiwan.zip": {
+    "source": "https://ipt.taibif.tw/archive.do?r=bbstaiwan_dataset",
+    "bytes": 41480765,
+    "sha256": "6719a4228ba525e3d6df8fef6a4c68ed5c3b4ebe94257f6474cabd801075d31c"
+  },
+  "birdata.zip": {
+    "source": "https://dwca-exports.ala.org.au/dr359.zip",
+    "bytes": 3245395039,
+    "sha256": "aef1e80fa3e73cbe1bff8b85de6abd68d939a61d3f424c212ef6785de5e455a7"
+  },
+  "nps.csv": {
+    "source": "https://irma.nps.gov/DataStore/DownloadFile/761230",
+    "bytes": 78849620,
+    "sha256": "0c5ea0244101039ab51efec80c056a7bf2a411c8c158020877280e74811dae29"
+  },
+  "tw20.pbf": {
+    "source": "https://download.geofabrik.de/asia/taiwan/taiwan-200101.osm.pbf",
+    "bytes": 73283058,
+    "sha256": "351d477216677c5b7c9136460f1970031e22b8bd069875ea3d8e234348773204"
+  },
+  "tw23.pbf": {
+    "source": "https://download.geofabrik.de/asia/taiwan/taiwan-230101.osm.pbf",
+    "bytes": 114165920,
+    "sha256": "891dd721eca709a4c09d8dd6e2367975c5bf2a52b8f5903fa4bcea752fc5a4ba"
+  },
+  "pennsylvania20.pbf": {
+    "source": "https://download.geofabrik.de/north-america/us/pennsylvania/pennsylvania-200101.osm.pbf",
+    "bytes": 168513810,
+    "sha256": "18dfb91d64dc11b73b4e1b3754ca4f6d005338a8d02437af83b2d95671551274"
+  },
+  "PaRailLines2025_01.zip": {
+    "source": "https://www.pasda.psu.edu/download/padot/state/historic/PaRailLines/PaRailLines2025_01.zip",
+    "bytes": 3658623,
+    "sha256": "c066e6d53cf4d1ba205c81efe9228716a678f6942ff06afaeee5c4928f5d4c75"
+  },
+  "rail_pages": {
+    "source": "https://services-ap1.arcgis.com/ypkPEy1AmwPKGNNv/arcgis/rest/services/Railway_Lines_vw/FeatureServer/0",
+    "features": 24174,
+    "checksum_method": "SHA256 of each sorted filename, NUL, file bytes concatenated",
+    "sha256": "d2ea8f2e67c03badd9dc612fb2e8fcfe575b64454f3a79b5b0a574df512933cd"
+  },
+  "state_va20": {
+    "source": "https://services.arcgis.com/04HiymDgLlsbhaV4/arcgis/rest/services/DRPT_AGOL_GeneralRail_May2020/FeatureServer/7",
+    "features": 7572,
+    "checksum_method": "SHA256 of each sorted filename, NUL, file bytes concatenated",
+    "sha256": "cc4c6623c484967bdbea9d07f46d3c1a0ffc519ba9260b9d9aad7ab76eb084ae"
+  },
+  "state_va25": {
+    "source": "https://services9.arcgis.com/9oDT7ErWemWCzvY7/arcgis/rest/services/Statewide_Rail/FeatureServer/1",
+    "features": 7411,
+    "checksum_method": "SHA256 of each sorted filename, NUL, file bytes concatenated",
+    "sha256": "75f6fa001779dec1bc20ecc2a98ed13ef75dba2e48bedf975002928cb04dc097"
+  }
+}

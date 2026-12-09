@@ -1,0 +1,40 @@
+{
+ "fire_layer": "https://services5.arcgis.com/G8Pqo3DzH8fIDN8F/arcgis/rest/services/GRDM_Viewer_WFL1/FeatureServer/34",
+ "fire_feature_ids": [
+  1,
+  3
+ ],
+ "sampled_centres_inside": 131,
+ "sampled_centres_total": 595,
+ "contiguous_indices": [
+  571,
+  585
+ ],
+ "inside_counts_centre_and_flanks": [
+  15,
+  15,
+  15
+ ],
+ "nominal_open_flanks": 23,
+ "converted_flanks": 15,
+ "tunnel_layer": "https://services6.arcgis.com/eqX2HMCD3H8MUs6Q/arcgis/rest/services/KiwiRailTunnels/FeatureServer/0",
+ "distance_m_from_tunnel": {
+  "432": 1916,
+  "436": 1533,
+  "439": 1262,
+  "506": 3012,
+  "527": 2142,
+  "534": 1460,
+  "535": 1374
+ },
+ "burn_by_initially_open_centre": {
+  "inside": {
+   "initially_open": 81,
+   "tree_2023_24": 44
+  },
+  "outside": {
+   "initially_open": 61,
+   "tree_2023_24": 8
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "program": "NZ",
+  "counts": {
+    "source_occurrences": 98924,
+    "visits": 15187,
+    "positions": 4947,
+    "within_1km": 0,
+    "within_1km_positions": 0,
+    "tracks": 9,
+    "within_1km_by_route": {},
+    "minimum_track_distance_m": 1145.1,
+    "observer_is_agency_only": [],
+    "fixed_effort_near": 0,
+    "geometry_and_dates": 0,
+    "near_unambiguous_track": 0,
+    "geometry_status": {}
+  },
+  "selection": {},
+  "tiles": {},
+  "rows": []
+}

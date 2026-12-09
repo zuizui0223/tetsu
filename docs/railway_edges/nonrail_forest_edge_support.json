@@ -1,0 +1,1486 @@
+{
+  "total_program_visits": 48887,
+  "distinct_grid_cells": 93,
+  "distinct_cell_years": 264,
+  "surveys": {
+    "panel": {
+      "fr_early": {
+        "visits": 8929,
+        "cells": 14,
+        "cell_years": 17,
+        "years": [
+          2020,
+          2021
+        ],
+        "common_focal_forest_screen": {
+          "visits": 8929,
+          "away_from_mapped_rails": 7413,
+          "survey_windows": 1087,
+          "windows_with_forest_edge": 720,
+          "geometry_located_with_duplicates": 2182,
+          "directional_candidates": 3,
+          "nonrail_inside_cell": 3
+        },
+        "independent_pair_forest_screen": {
+          "visits": 8929,
+          "away_from_mapped_rails": 7413,
+          "survey_windows": 1159,
+          "windows_with_forest_edge": 754
+        },
+        "distinct_directional_forest_pairs": 144,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 102,
+              "across": 42
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {
+              "along": 828,
+              "across": 379
+            },
+            "eligible_sets": 129,
+            "summary": {
+              "selected": 39,
+              "estimable": 29,
+              "cells": 8,
+              "same_team": 13,
+              "low": 0.11607142857142858,
+              "low_ci": [
+                -0.13014706344404975,
+                0.3622899205869069
+              ],
+              "high": -0.0697773233749088,
+              "high_ci": [
+                -0.17966930564002453,
+                0.04011465889020692
+              ],
+              "diff": 0.18584875194633738,
+              "diff_ci": [
+                -0.0468888473969889,
+                0.41858635128966365
+              ]
+            },
+            "identified_same_team": {
+              "selected": 17,
+              "estimable": 13,
+              "cells": 7,
+              "same_team": 13,
+              "low": 0.1130952380952381,
+              "low_ci": [
+                -0.06588188228447296,
+                0.29207235847494917
+              ],
+              "high": -0.07911488604765918,
+              "high_ci": [
+                -0.19734126991280998,
+                0.03911149781749161
+              ],
+              "diff": 0.19221012414289726,
+              "diff_ci": [
+                -0.01981774326094815,
+                0.40423799154674267
+              ]
+            }
+          },
+          "open_former": {
+            "pairs": {
+              "along": 34,
+              "across": 13
+            },
+            "eligible_sets": 10,
+            "summary": {
+              "selected": 2,
+              "estimable": 2,
+              "cells": 1,
+              "same_team": 2,
+              "low": 0.2916666666666667,
+              "high": 0.3041666666666667,
+              "diff": -0.012500000000000011
+            },
+            "identified_same_team": {
+              "selected": 2,
+              "estimable": 2,
+              "cells": 1,
+              "same_team": 2,
+              "low": 0.2916666666666667,
+              "high": 0.3041666666666667,
+              "diff": -0.012500000000000011
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        },
+        "three_point_rails": {
+          "arms": {
+            "active": {
+              "selected": 30,
+              "estimable": 27,
+              "cell_weighted": {
+                "n_rows": 27,
+                "n_routes": 20,
+                "n_cells": 14,
+                "estimates": {
+                  "low": {
+                    "estimate": 0.09387755102040815,
+                    "interval": [
+                      -0.037690184806782906,
+                      0.2254452868475992
+                    ]
+                  },
+                  "high": {
+                    "estimate": -0.03838469905199228,
+                    "interval": [
+                      -0.10771772456806637,
+                      0.030948326464081813
+                    ]
+                  },
+                  "difference": {
+                    "estimate": 0.13226225007240044,
+                    "interval": [
+                      0.010089972674221653,
+                      0.25443452747057926
+                    ]
+                  }
+                }
+              }
+            },
+            "closed_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            },
+            "open_former": {
+              "selected": 2,
+              "estimable": 2,
+              "cell_weighted": {
+                "n_rows": 2,
+                "n_routes": 1,
+                "n_cells": 1,
+                "estimates": {
+                  "low": {
+                    "estimate": -0.20833333333333331,
+                    "interval": null
+                  },
+                  "high": {
+                    "estimate": 0.07720588235294118,
+                    "interval": null
+                  },
+                  "difference": {
+                    "estimate": -0.2855392156862745,
+                    "interval": null
+                  }
+                }
+              }
+            }
+          },
+          "matched_six_visit_options": {
+            "active_minus_closed_former": 0,
+            "active_minus_open_former": 0,
+            "closed_former_minus_open_former": 0
+          }
+        },
+        "four_point_geometry_rails": {
+          "geometry_active": 1216,
+          "survey_dated_active": 1207,
+          "geometry_former": 192,
+          "survey_dated_former": 180,
+          "along_active": 828,
+          "across_active": 379,
+          "along_open_former": 34,
+          "across_open_former": 13
+        }
+      },
+      "fr_late": {
+        "visits": 11034,
+        "cells": 13,
+        "cell_years": 20,
+        "years": [
+          2020,
+          2021
+        ],
+        "common_focal_forest_screen": {
+          "visits": 11034,
+          "away_from_mapped_rails": 9176,
+          "survey_windows": 1368,
+          "windows_with_forest_edge": 904,
+          "geometry_located_with_duplicates": 2712,
+          "directional_candidates": 2,
+          "nonrail_inside_cell": 2
+        },
+        "independent_pair_forest_screen": {
+          "visits": 11034,
+          "away_from_mapped_rails": 9176,
+          "survey_windows": 1456,
+          "windows_with_forest_edge": 948
+        },
+        "distinct_directional_forest_pairs": 175,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 116,
+              "across": 59
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {
+              "along": 1092,
+              "across": 510
+            },
+            "eligible_sets": 135,
+            "summary": {
+              "selected": 49,
+              "estimable": 27,
+              "cells": 10,
+              "same_team": 13,
+              "low": -0.03919642857142856,
+              "low_ci": [
+                -0.21451179453252817,
+                0.13611893738967107
+              ],
+              "high": 0.035336871406641435,
+              "high_ci": [
+                -0.0687946904533731,
+                0.13946843326665598
+              ],
+              "diff": -0.07453329997806998,
+              "diff_ci": [
+                -0.26966893777379164,
+                0.1206023378176517
+              ]
+            },
+            "identified_same_team": {
+              "selected": 25,
+              "estimable": 13,
+              "cells": 6,
+              "same_team": 13,
+              "low": -0.16018518518518518,
+              "low_ci": [
+                -0.4862682513723843,
+                0.16589788100201394
+              ],
+              "high": 0.08894397405426817,
+              "high_ci": [
+                -0.03130397034379655,
+                0.20919191845233287
+              ],
+              "diff": -0.24912915923945342,
+              "diff_ci": [
+                -0.5385509508751392,
+                0.04029263239623229
+              ]
+            }
+          },
+          "open_former": {
+            "pairs": {
+              "along": 36,
+              "across": 14
+            },
+            "eligible_sets": 10,
+            "summary": {
+              "selected": 2,
+              "estimable": 2,
+              "cells": 1,
+              "same_team": 2,
+              "low": 0.5,
+              "high": 0.2777777777777778,
+              "diff": 0.2222222222222222
+            },
+            "identified_same_team": {
+              "selected": 2,
+              "estimable": 2,
+              "cells": 1,
+              "same_team": 2,
+              "low": 0.5,
+              "high": 0.2777777777777778,
+              "diff": 0.2222222222222222
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        },
+        "three_point_rails": {
+          "arms": {
+            "active": {
+              "selected": 35,
+              "estimable": 30,
+              "cell_weighted": {
+                "n_rows": 30,
+                "n_routes": 19,
+                "n_cells": 13,
+                "estimates": {
+                  "low": {
+                    "estimate": 0.045192307692307705,
+                    "interval": [
+                      -0.2115170818246624,
+                      0.3019016972092778
+                    ]
+                  },
+                  "high": {
+                    "estimate": 0.03912488919484634,
+                    "interval": [
+                      -0.03157824469451488,
+                      0.10982802308420757
+                    ]
+                  },
+                  "difference": {
+                    "estimate": 0.006067418497461372,
+                    "interval": [
+                      -0.2681165762183295,
+                      0.2802514132132523
+                    ]
+                  }
+                }
+              }
+            },
+            "closed_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            },
+            "open_former": {
+              "selected": 2,
+              "estimable": 2,
+              "cell_weighted": {
+                "n_rows": 2,
+                "n_routes": 1,
+                "n_cells": 1,
+                "estimates": {
+                  "low": {
+                    "estimate": -0.16666666666666666,
+                    "interval": null
+                  },
+                  "high": {
+                    "estimate": 0.15993589743589745,
+                    "interval": null
+                  },
+                  "difference": {
+                    "estimate": -0.3266025641025641,
+                    "interval": null
+                  }
+                }
+              }
+            }
+          },
+          "matched_six_visit_options": {
+            "active_minus_closed_former": 0,
+            "active_minus_open_former": 0,
+            "closed_former_minus_open_former": 0
+          }
+        },
+        "four_point_geometry_rails": {
+          "geometry_active": 1614,
+          "survey_dated_active": 1602,
+          "geometry_former": 233,
+          "survey_dated_former": 209,
+          "along_active": 1092,
+          "across_active": 510,
+          "along_open_former": 36,
+          "across_open_former": 14
+        }
+      },
+      "fi": {
+        "visits": 312,
+        "cells": 2,
+        "cell_years": 3,
+        "years": [
+          2020,
+          2022,
+          2023
+        ],
+        "common_focal_forest_screen": {
+          "visits": 312,
+          "away_from_mapped_rails": 253,
+          "survey_windows": 30,
+          "windows_with_forest_edge": 30,
+          "geometry_located_with_duplicates": 190
+        },
+        "independent_pair_forest_screen": {
+          "visits": 312,
+          "away_from_mapped_rails": 253,
+          "survey_windows": 32,
+          "windows_with_forest_edge": 32
+        },
+        "distinct_directional_forest_pairs": 21,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 14,
+              "across": 7
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {
+              "across": 13,
+              "along": 8
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        },
+        "three_point_rails": {
+          "arms": {
+            "active": {
+              "selected": 3,
+              "estimable": 3,
+              "cell_weighted": {
+                "n_rows": 3,
+                "n_routes": 2,
+                "n_cells": 2,
+                "estimates": {
+                  "low": {
+                    "estimate": 0.0,
+                    "interval": null
+                  },
+                  "high": {
+                    "estimate": -0.036327030812324926,
+                    "interval": null
+                  },
+                  "difference": {
+                    "estimate": 0.036327030812324926,
+                    "interval": null
+                  }
+                }
+              }
+            },
+            "closed_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            },
+            "open_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            }
+          },
+          "matched_six_visit_options": {
+            "active_minus_closed_former": 0,
+            "active_minus_open_former": 0,
+            "closed_former_minus_open_former": 0
+          }
+        },
+        "four_point_geometry_rails": {
+          "geometry_active": 21,
+          "survey_dated_active": 21,
+          "across_active": 13,
+          "along_active": 8
+        }
+      },
+      "tw": {
+        "visits": 3408,
+        "cells": 1,
+        "cell_years": 2,
+        "years": [
+          2020,
+          2021
+        ],
+        "common_focal_forest_screen": {
+          "visits": 3408,
+          "away_from_mapped_rails": 2812,
+          "survey_windows": 332,
+          "windows_with_forest_edge": 202,
+          "geometry_located_with_duplicates": 583
+        },
+        "independent_pair_forest_screen": {
+          "visits": 3408,
+          "away_from_mapped_rails": 2812,
+          "survey_windows": 369,
+          "windows_with_forest_edge": 222
+        },
+        "distinct_directional_forest_pairs": 62,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 55,
+              "across": 7
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {
+              "along": 16,
+              "across": 4
+            },
+            "eligible_sets": 1,
+            "summary": {
+              "selected": 1,
+              "estimable": 1,
+              "cells": 1,
+              "same_team": 1,
+              "low": -0.04166666666666666,
+              "high": 0.041666666666666685,
+              "diff": -0.08333333333333334
+            },
+            "identified_same_team": {
+              "selected": 1,
+              "estimable": 1,
+              "cells": 1,
+              "same_team": 1,
+              "low": -0.04166666666666666,
+              "high": 0.041666666666666685,
+              "diff": -0.08333333333333334
+            }
+          },
+          "open_former": {
+            "pairs": {
+              "along": 6,
+              "across": 6
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        },
+        "three_point_rails": {
+          "arms": {
+            "active": {
+              "selected": 2,
+              "estimable": 2,
+              "cell_weighted": {
+                "n_rows": 2,
+                "n_routes": 1,
+                "n_cells": 1,
+                "estimates": {
+                  "low": {
+                    "estimate": -0.3660714285714286,
+                    "interval": null
+                  },
+                  "high": {
+                    "estimate": 0.0513888888888889,
+                    "interval": null
+                  },
+                  "difference": {
+                    "estimate": -0.41746031746031753,
+                    "interval": null
+                  }
+                }
+              }
+            },
+            "closed_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            },
+            "open_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            }
+          },
+          "matched_six_visit_options": {
+            "active_minus_closed_former": 0,
+            "active_minus_open_former": 0,
+            "closed_former_minus_open_former": 0
+          }
+        },
+        "four_point_geometry_rails": {
+          "geometry_former": 120,
+          "survey_dated_former": 117,
+          "geometry_active": 47,
+          "survey_dated_active": 20,
+          "along_active": 16,
+          "across_active": 4,
+          "along_open_former": 6,
+          "across_open_former": 6
+        }
+      },
+      "au": {
+        "visits": 238,
+        "cells": 3,
+        "cell_years": 4,
+        "years": [
+          2020,
+          2022,
+          2024
+        ],
+        "common_focal_forest_screen": {
+          "visits": 238,
+          "away_from_mapped_rails": 195,
+          "survey_windows": 13,
+          "windows_with_forest_edge": 12,
+          "geometry_located_with_duplicates": 233,
+          "directional_candidates": 16,
+          "nonrail_inside_cell": 14
+        },
+        "independent_pair_forest_screen": {
+          "visits": 238,
+          "away_from_mapped_rails": 195,
+          "survey_windows": 22,
+          "windows_with_forest_edge": 19
+        },
+        "distinct_directional_forest_pairs": 90,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 68,
+              "across": 22
+            },
+            "eligible_sets": 1,
+            "summary": {
+              "selected": 1,
+              "estimable": 1,
+              "cells": 1,
+              "same_team": null,
+              "low": 0.0,
+              "high": 0.0,
+              "diff": 0.0
+            },
+            "identified_same_team": null
+          },
+          "active": {
+            "pairs": {
+              "across": 35,
+              "along": 46
+            },
+            "eligible_sets": 7,
+            "summary": {
+              "selected": 1,
+              "estimable": 1,
+              "cells": 1,
+              "same_team": null,
+              "low": 1.0,
+              "high": -0.041666666666666685,
+              "diff": 1.0416666666666667
+            },
+            "identified_same_team": null
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": null
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": null
+          }
+        },
+        "three_point_rails": {
+          "arms": {
+            "active": {
+              "selected": 5,
+              "estimable": 2,
+              "cell_weighted": {
+                "n_rows": 2,
+                "n_routes": 2,
+                "n_cells": 2,
+                "estimates": {
+                  "low": {
+                    "estimate": 0.25,
+                    "interval": null
+                  },
+                  "high": {
+                    "estimate": 0.00972222222222223,
+                    "interval": null
+                  },
+                  "difference": {
+                    "estimate": 0.24027777777777778,
+                    "interval": null
+                  }
+                }
+              }
+            },
+            "closed_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            },
+            "open_former": {
+              "selected": 0,
+              "estimable": 0,
+              "cell_weighted": null
+            }
+          },
+          "matched_six_visit_options": {
+            "active_minus_closed_former": 0,
+            "active_minus_open_former": 0,
+            "closed_former_minus_open_former": 0
+          }
+        },
+        "four_point_geometry_rails": {
+          "geometry_active": 81,
+          "survey_dated_active": 81,
+          "across_active": 35,
+          "along_active": 46
+        }
+      }
+    },
+    "extra": {
+      "fr_early": {
+        "visits": 4666,
+        "cells": 19,
+        "cell_years": 24,
+        "years": [
+          2020,
+          2021
+        ],
+        "common_focal_forest_screen": {
+          "visits": 4666,
+          "away_from_mapped_rails": 4144,
+          "survey_windows": 633,
+          "windows_with_forest_edge": 415,
+          "geometry_located_with_duplicates": 1341,
+          "directional_candidates": 3,
+          "nonrail_inside_cell": 3
+        },
+        "independent_pair_forest_screen": {
+          "visits": 4666,
+          "away_from_mapped_rails": 4144,
+          "survey_windows": 651,
+          "windows_with_forest_edge": 423
+        },
+        "distinct_directional_forest_pairs": 100,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 64,
+              "across": 36
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        }
+      },
+      "fr_late": {
+        "visits": 5820,
+        "cells": 16,
+        "cell_years": 26,
+        "years": [
+          2020,
+          2021
+        ],
+        "common_focal_forest_screen": {
+          "visits": 5820,
+          "away_from_mapped_rails": 5186,
+          "survey_windows": 791,
+          "windows_with_forest_edge": 522,
+          "geometry_located_with_duplicates": 1887,
+          "directional_candidates": 3,
+          "nonrail_inside_cell": 3
+        },
+        "independent_pair_forest_screen": {
+          "visits": 5820,
+          "away_from_mapped_rails": 5186,
+          "survey_windows": 819,
+          "windows_with_forest_edge": 534
+        },
+        "distinct_directional_forest_pairs": 122,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 89,
+              "across": 33
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        }
+      },
+      "fi": {
+        "visits": 2376,
+        "cells": 11,
+        "cell_years": 42,
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "common_focal_forest_screen": {
+          "visits": 2376,
+          "away_from_mapped_rails": 1921,
+          "survey_windows": 236,
+          "windows_with_forest_edge": 225,
+          "geometry_located_with_duplicates": 904
+        },
+        "independent_pair_forest_screen": {
+          "visits": 2376,
+          "away_from_mapped_rails": 1921,
+          "survey_windows": 244,
+          "windows_with_forest_edge": 233
+        },
+        "distinct_directional_forest_pairs": 46,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "across": 5,
+              "along": 41
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        }
+      },
+      "tw": {
+        "visits": 5713,
+        "cells": 5,
+        "cell_years": 13,
+        "years": [
+          2020,
+          2021,
+          2022
+        ],
+        "common_focal_forest_screen": {
+          "visits": 5713,
+          "away_from_mapped_rails": 4890,
+          "survey_windows": 504,
+          "windows_with_forest_edge": 266,
+          "geometry_located_with_duplicates": 683
+        },
+        "independent_pair_forest_screen": {
+          "visits": 5713,
+          "away_from_mapped_rails": 4890,
+          "survey_windows": 561,
+          "windows_with_forest_edge": 297
+        },
+        "distinct_directional_forest_pairs": 70,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "across": 6,
+              "along": 64
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        }
+      },
+      "au": {
+        "visits": 5672,
+        "cells": 49,
+        "cell_years": 135,
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "common_focal_forest_screen": {
+          "visits": 5672,
+          "away_from_mapped_rails": 5461,
+          "survey_windows": 79,
+          "windows_with_forest_edge": 63,
+          "geometry_located_with_duplicates": 2975,
+          "directional_candidates": 1,
+          "nonrail_inside_cell": 1
+        },
+        "independent_pair_forest_screen": {
+          "visits": 5672,
+          "away_from_mapped_rails": 5461,
+          "survey_windows": 217,
+          "windows_with_forest_edge": 164
+        },
+        "distinct_directional_forest_pairs": 3747,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "along": 932,
+              "across": 2815
+            },
+            "eligible_sets": 1,
+            "summary": {
+              "selected": 1,
+              "estimable": 1,
+              "cells": 1,
+              "same_team": null,
+              "low": 0.125,
+              "high": 0.06944444444444442,
+              "diff": 0.05555555555555558
+            },
+            "identified_same_team": null
+          },
+          "active": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": null
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": null
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": null
+          }
+        }
+      },
+      "us": {
+        "visits": 719,
+        "cells": 5,
+        "cell_years": 19,
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "common_focal_forest_screen": {
+          "visits": 719,
+          "away_from_mapped_rails": 422,
+          "survey_windows": 31,
+          "windows_with_forest_edge": 31,
+          "geometry_located_with_duplicates": 259
+        },
+        "independent_pair_forest_screen": {
+          "visits": 719,
+          "away_from_mapped_rails": 422,
+          "survey_windows": 38,
+          "windows_with_forest_edge": 38
+        },
+        "distinct_directional_forest_pairs": 14,
+        "four_point_arms": {
+          "forest_edge": {
+            "pairs": {
+              "across": 5,
+              "along": 9
+            },
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "active": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "open_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          },
+          "closed_former": {
+            "pairs": {},
+            "eligible_sets": 0,
+            "summary": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            },
+            "identified_same_team": {
+              "selected": 0,
+              "estimable": 0,
+              "cells": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "raster_etags": {
+    "30T_2020": "\"d02d16f072d42cfb677c82059b20c4b2-17\"",
+    "30T_2021": "\"72be41957b774af85f4be0fb8bf23323-17\"",
+    "30U_2021": "\"c0ff3450d91540d17a8c064a769e70d9-15\"",
+    "31T_2020": "\"395fc72f445159b3bdd7f82b6eb0b50a-24\"",
+    "31T_2021": "\"09fd088fe595cd670c2cbfd4a67b617f-24\"",
+    "31U_2020": "\"6536125b6a099691b3571e5926f49487-13\"",
+    "31U_2021": "\"169b35ade6516702e12fc89c3561b467-13\"",
+    "32T_2020": "\"893f27c94f057c8e9f2250b0b95b5754-20\"",
+    "32T_2021": "\"98e3fbd81d7d9d163f18bd0d4f1edb2a-20\"",
+    "32U_2021": "\"314dd5fd8c90675bdfb25daed883313f-20\"",
+    "32U_2020": "\"437a25418d839d0115f2b5bad1e23957-19\"",
+    "34V_2020": "\"47807ada9abe8bf0e753c7813cac5e62-11\"",
+    "35V_2020": "\"165b042f630e7b2280cd2442ec8d7c07-18\"",
+    "35V_2022": "\"a5ff8295ddaf3327828080f1b5c6f637-18\"",
+    "35V_2023": "\"4c37015fdcee8d5cf5e1e0f493e7d1fa-16\"",
+    "51Q_2020": "\"1e82749730d9eae6d295a3f5597c677a-10\"",
+    "51Q_2021": "\"3d0c6e035895e1ecbef9d3b65007fc83-10\"",
+    "51R_2020": "\"be167e67f45097d59f454752355761da-12\"",
+    "51R_2021": "\"5279ae7374e6e0f3f116ed45daaca797-12\"",
+    "50J_2022": "\"f120e3c874fe7cf0fed7af3531452ae1-17\"",
+    "55H_2020": "\"7fbf622084c87288ef22076adc4990ca-18\"",
+    "55H_2022": "\"877c3dde3d3995ad880109df0570643a-18\"",
+    "55H_2024": "\"cf43f0074faf7a76a9a26f533f79be45-15\"",
+    "30U_2020": "\"6be684ee1e15780bd198c4f5b217bbbc-15\"",
+    "34V_2021": "\"d357cbe933f03d96b8dc60b274c82009-11\"",
+    "34V_2022": "\"a0bbc17cc3214022b569de3170cb3c65-11\"",
+    "34V_2023": "\"caa558490c703b8041c917b532554c75-9\"",
+    "34V_2024": "\"0c3e352804673bf77d4257ef25103731-9\"",
+    "35V_2021": "\"c180cc28bb4402526ebbbca674735c72-17\"",
+    "35V_2024": "\"4b881f5dd1b686914b5020db3f2ec921-16\"",
+    "35W_2020": "\"409f64cbdc01d7b6d07449555cb8f49e-13\"",
+    "35W_2021": "\"111a83e8902ccad0adf520c22e1912be-13\"",
+    "35W_2022": "\"d26cb5f65613569e5329744a847c4c7f-13\"",
+    "35W_2023": "\"f0831d81d7c2e70f70a90c7b312dec97-11\"",
+    "35W_2024": "\"435d7e4af92c01c16aa3217532211b51-11\"",
+    "50R_2020": "\"eb5939fab464b13c2a9e4407e4c5e247-32\"",
+    "50R_2021": "\"2c993aa4dd0022e9406803aeb9a41006-32\"",
+    "50R_2022": "\"ce284811b454de33a5b3fc710329fec8-33\"",
+    "51Q_2022": "\"44d385756fe134dc2ad63130e5361185-10\"",
+    "51R_2022": "\"a207074e453d7655f194a7d287f764df-12\"",
+    "50H_2020": "\"a64426e62fb83af9b6be59f6eb06c0dc-11\"",
+    "50H_2021": "\"7c7c0b67c8b664d6e25b2c844c9b2699-11\"",
+    "50H_2022": "\"bd4dd1aa690b304b8722c171918debd5-11\"",
+    "50H_2023": "\"721a3277da420016df4e4572b007b530-8\"",
+    "50H_2024": "\"b12f1b86d8ddb22277f91c4e0ce08ce4-8\"",
+    "50J_2020": "\"0415805cc3bac2cb490db42eb8821ac1-15\"",
+    "50J_2021": "\"51da2150e8d9070bd1518013d1ca89b6-16\"",
+    "50J_2023": "\"3aa38d37bd03035935cc0ad505187487-14\"",
+    "50J_2024": "\"5a0e2fdd1da08919ba234637bc9aa8a5-14\"",
+    "51H_2023": "\"41d64dad0a9f75dc26aa57be82edb92a-6\"",
+    "51H_2024": "\"43769263de6de9c31f008ad74b6e97e1-6\"",
+    "52J_2021": "\"b0e64e28a9098dca34b0faeb7ce5e762-10\"",
+    "52J_2023": "\"9019205e70fd6700abac081c1992f36d-8\"",
+    "53H_2021": "\"ac2cf0fe305690018fb6352845680e24-9\"",
+    "53H_2022": "\"f84f1ad43a53dfac76ee047da6a81a53-9\"",
+    "53H_2023": "\"bbf6b0d23afbb9f71a4f9ea2514793b7-6\"",
+    "53H_2024": "\"76f66a84d18e374d5f4565e28a2356f9-6\"",
+    "53J_2021": "\"8eb9383936e73e8f5e1e235d75585142-10\"",
+    "54G_2020": "\"66184a9ece852d63a1ba328a0810046e-5\"",
+    "54H_2020": "\"c4c340c966d12b041fcb3ecab61e0624-14\"",
+    "54H_2021": "\"cded846a0a1a58a91561f03ec87545d8-15\"",
+    "54H_2022": "\"1edfeb60b1fae6f44f29928ca6b509b5-15\"",
+    "54H_2023": "\"e482020629db44054f7e3fe696491421-12\"",
+    "54H_2024": "\"fbc7172b536145259b34d419e48e742a-12\"",
+    "54J_2022": "\"453eac2acc80c8b06e85610d4a5c65c6-11\"",
+    "54J_2024": "\"be3a79cbf0859f3872302f11d09c90d3-8\"",
+    "55G_2020": "\"cd2dfcbc499d444ddc57542b2ecfe5a9-8\"",
+    "55G_2021": "\"8817fb9af3a567d9dd87c4a2f34e6216-8\"",
+    "55G_2022": "\"dca9290cc22a37acb79b07bce46b2818-8\"",
+    "55G_2023": "\"568cc2c9f65a0217b1da21d7e0f691b4-5\"",
+    "55G_2024": "\"80694b6de0572f64006d55c6cb1facfb-5\"",
+    "55H_2021": "\"d847abb7015b5a2a7315482395dd2c7f-18\"",
+    "55H_2023": "\"d8ae1e9b071af63f2f6bfa94c57129f5-15\"",
+    "55J_2020": "\"3a3887915a6c72aca133b9cfcf5c6bcc-20\"",
+    "55J_2021": "\"22cfe80c93deb0fa1b623c7c23ef51e2-21\"",
+    "55J_2022": "\"08da8452e62487f957e14f44d0624b46-21\"",
+    "55J_2024": "\"70427ca450ac6d75e4fa47f9483c5b24-17\"",
+    "56H_2020": "\"cbd4f3f0721ba484863e060fc6c15a04-8\"",
+    "56H_2021": "\"480961678c5d1122d2de22c62bfb4c97-8\"",
+    "56H_2022": "\"68e72ac487efdc43f72b7361cd8531a2-8\"",
+    "56H_2023": "\"b9de1ced7f0dbcecdf6e85d34291e1b7-5\"",
+    "56H_2024": "\"9d02e6cd0f5e8128ea878b3d4d957fdd-5\"",
+    "56J_2020": "\"add3aad5b94bbc752f9ed288556b00dc-16\"",
+    "56J_2021": "\"2c91f5cf00c0786f159d0609fb417d32-16\"",
+    "56J_2022": "\"2da4e3307e8c9c05988afb0eb756b5da-16\"",
+    "56J_2023": "\"d90fd8615fc9d85c84775dd41e690216-13\"",
+    "56J_2024": "\"73c16cafc8485638141427400b6575ac-13\"",
+    "17S_2021": "\"d20022c46a51437b3fdbe96e5347a66f-31\"",
+    "17S_2022": "\"a408b2dee0330387639e1eb6cd2c299d-31\"",
+    "17S_2023": "\"5b2d19ee72296e01126e5c978906027a-28\"",
+    "17S_2024": "\"10d0efe7a9ff92f545f47887a8b99be2-28\"",
+    "18S_2020": "\"e829b18839a5626cadbc80870bb7c13d-14\"",
+    "18S_2021": "\"e2d2466b78d05d6807e5437d32d00ff7-14\"",
+    "18S_2022": "\"638de10a6706e95b741dce71def44c33-14\"",
+    "18S_2023": "\"b5ffe87bdb03c80dda015f4e564bad35-11\"",
+    "18S_2024": "\"3d20a00b6af4cd2d827014c809a6a765-11\"",
+    "18T_2020": "\"d21eb48d09e6fa66253b34d82eb4d8f8-25\"",
+    "18T_2021": "\"8351b9a34112a2589cb35da0a26f13b5-25\"",
+    "18T_2022": "\"fb96411f867b97f026f3632e45a6406d-24\"",
+    "18T_2023": "\"1a5acc83ae25d04848b5e9dae630a35e-22\"",
+    "18T_2024": "\"99329c194dbc084a796e5da2343d97e8-22\""
+  },
+  "source_archives": {
+    "France": {
+      "bytes": 413881337,
+      "sha256": "85ede3c89c94a6cda93b86517480d2b98fd8eb796f5e8b9f881993b62023bbf4"
+    },
+    "Finland": {
+      "bytes": 8562514,
+      "sha256": "447d015396df1a3add22f3243fe4909ab3359bac8502361b8654104a5cd6c612"
+    },
+    "Australia": {
+      "bytes": 3245395039,
+      "sha256": "aef1e80fa3e73cbe1bff8b85de6abd68d939a61d3f424c212ef6785de5e455a7"
+    },
+    "Taiwan": {
+      "bytes": 41480765,
+      "sha256": "6719a4228ba525e3d6df8fef6a4c68ed5c3b4ebe94257f6474cabd801075d31c"
+    },
+    "USA": {
+      "bytes": 78849620,
+      "sha256": "0c5ea0244101039ab51efec80c056a7bf2a411c8c158020877280e74811dae29"
+    },
+    "AVONET": {
+      "bytes": 21524673,
+      "sha256": "eb645e83dddb40f1654a3e8d721998dbca76eff540231b7b809267c1e96f8d3e"
+    }
+  }
+}

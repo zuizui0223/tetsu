@@ -1,0 +1,115 @@
+{
+  "version": "tetsu-hwi-author-review-production-receipt-v1",
+  "source_revision": "f786773847073b0f1828c10309feea321281e582",
+  "workflow_run": 47825229198,
+  "job": 146649686257,
+  "conclusion": "success",
+  "report": {
+    "source_revision": "f786773847073b0f1828c10309feea321281e582",
+    "scope": "Author-review package; no new analyses, author approval, license clearance, DOI deposit or submission.",
+    "source_hashes": {
+      "railway_landscape_manuscript_en.md": "feb58daf1c8cff53021a87f45ac7b1a23efab0755d7946ad8256fa5db4b66034",
+      "railway_landscape_supplement_en.md": "1682a3cce13750b4169a84283e261849ee8b3d7c0ad7c9a365b3eb5761d35c2b"
+    },
+    "additional_figures": [
+      {
+        "label": "FigS2",
+        "source": "hwi_supp_figS2.svg",
+        "source_sha256": "53f32e4ec3a5cf29d8113f9dd55c592363b5e03a7d51b87a95a0c6cd77298244",
+        "raster_pixels": [
+          4110,
+          2055
+        ],
+        "vector_pdf_sha256": "3ad943f75e9d022d736464000c021bceca1f70920e9e6f10e5904208b9420b1a",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      },
+      {
+        "label": "FigS3",
+        "source": "figures/figure_S3_bird_selection.svg",
+        "source_sha256": "d86346f0a7592c9cde7f47459b2102416f0d7a8fc6e35e5dfa7a0b4bb9cee7c0",
+        "raster_pixels": [
+          4110,
+          2980
+        ],
+        "vector_pdf_sha256": "b296a8318f96202bfc691b82229aa83eb74b1970be115dd6f86d1608267eaa27",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      },
+      {
+        "label": "FigS4",
+        "source": "figures/figure_S4_habitat_evidence.svg",
+        "source_sha256": "87777e94db920b9e2da0604e4203ff4d41df404e5dd6d17a52a90dddf7cad14a",
+        "raster_pixels": [
+          4110,
+          4236
+        ],
+        "vector_pdf_sha256": "a281bb15d40484c9f9ed1be2500e9ac8d1050e15b938b2d418b379f02a39c264",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      },
+      {
+        "label": "Graphical_abstract",
+        "source": "hwi_crossing_graphical_abstract.svg",
+        "source_sha256": "5eb707885b292204f7d349fb6563a65876022ce6acd08d122e87f538999852d6",
+        "raster_pixels": [
+          4110,
+          1646
+        ],
+        "vector_pdf_sha256": "b06e5cef563f6b04f14330c86c6c65929fb4b80a83b00dd778c1fbcaa8662c6c",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      }
+    ],
+    "documents": {
+      "Manuscript": {
+        "source_numeric_tokens": 701,
+        "missing_numeric_tokens": {},
+        "extra_numeric_tokens": {},
+        "numeric_paragraph_order": "pass",
+        "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+        "tables": 4,
+        "docx_sha256": "fb59a4e9f828277298cc989e9fa4a874ce55e02f8f10618de8c4fa4e34a4378b",
+        "pages": 18,
+        "pdf_sha256": "a85a6d5d2a8c243dc40ad6dff27d1ffa6d14a87c7b7984fc2a702f0cba64c404",
+        "all_pages_rasterized": true,
+        "text_extraction_nonblank": true
+      },
+      "Online_Resource_1": {
+        "source_numeric_tokens": 939,
+        "missing_numeric_tokens": {},
+        "extra_numeric_tokens": {},
+        "numeric_paragraph_order": "pass",
+        "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+        "tables": 9,
+        "docx_sha256": "5f17f35e5a65f1eda3b821eef8ba17d435c8a1367ec954288f19a69ab817eee4",
+        "pages": 19,
+        "pdf_sha256": "be5647ed78c6e6687573b35955af767d82608e018ab26b1c679c795d5fc81971",
+        "all_pages_rasterized": true,
+        "text_extraction_nonblank": true
+      },
+      "Cover_letter_draft": {
+        "pages": 1,
+        "pdf_sha256": "de1cd02fd067d420af3aabf0a17248d1069d421d8c68cc41d1be0b54b458d806",
+        "all_pages_rasterized": true,
+        "text_extraction_nonblank": true
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "id": 16062631032,
+      "name": "hwi-author-review-rendered-pages",
+      "bytes": 10553690,
+      "digest": "sha256:0034e02fea8040d5cbe3dad78a4a73ad676fef3a3dd74cd3b6cc54c8b622df04",
+      "expires_at": "2027-03-07T12:56:32Z",
+      "expired": false
+    },
+    {
+      "id": 16062516268,
+      "name": "hwi-author-review-submission-package",
+      "bytes": 14174171,
+      "digest": "sha256:50b0a9c1439769e354ddad6a5f0fcb5e692ef88b00c071e170a2d3f5814277f7",
+      "expires_at": "2027-03-07T12:56:32Z",
+      "expired": false
+    }
+  ],
+  "review": "All 38 page previews examined as contact sheets; no apparent missing figures, caption/figure separation errors, blank pages or clipped layout at that scale. Full-size proofreading and scientific/author verification are not certified.",
+  "checks": "Manuscript 5 figures/4 tables; supplement 4 figures/9 tables, including 7 numbered and 2 unnumbered. Source numeric paragraphs match actual OOXML in counts and order. S2 vector generator verified exact inputs. Separate main/supplement vector and 600 dpi TIFF files built. No new analyses, submission, permanent archive, data-rights clearance or author approval."
+}

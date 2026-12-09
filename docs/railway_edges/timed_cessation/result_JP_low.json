@@ -1,0 +1,288 @@
+{
+  "rows": 172,
+  "scores": {
+    "stop": {
+      "pre": {
+        "counts": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            4,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "early": {
+        "counts": [
+          [
+            11,
+            2,
+            5
+          ],
+          [
+            36,
+            6,
+            3
+          ],
+          [
+            4,
+            3,
+            3
+          ],
+          [
+            13,
+            1,
+            3
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "late": {
+        "counts": [
+          [
+            8,
+            6,
+            4
+          ],
+          [
+            34,
+            9,
+            4
+          ],
+          [
+            8,
+            5,
+            4
+          ],
+          [
+            19,
+            7,
+            5
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    },
+    "live": {
+      "pre": {
+        "counts": [
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "early": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "late": {
+        "counts": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            3,
+            2
+          ],
+          [
+            5,
+            4,
+            3
+          ],
+          [
+            10,
+            3,
+            5
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    }
+  },
+  "change_difference": {
+    "pre_early": {
+      "jaccard": null
+    },
+    "pre_late": {
+      "jaccard": null
+    },
+    "early_late": {
+      "jaccard": null
+    }
+  },
+  "equal_record_jaccard": null,
+  "equal_record_traits": {},
+  "annual_pre": {
+    "stop": {
+      "2017": {
+        "counts": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "2018": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    },
+    "live": {
+      "2017": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "2018": {
+        "counts": [
+          [
+            5,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    }
+  }
+}

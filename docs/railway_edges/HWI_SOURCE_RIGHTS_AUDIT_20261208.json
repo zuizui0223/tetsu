@@ -1,0 +1,190 @@
+{
+  "version": "tetsu-hwi-source-rights-review-v1",
+  "date_jst": "2026-12-08",
+  "source_revision": "548f8dd4631f47079347e623e62d9eae4c771ba0",
+  "scope": "Source-policy and selected bibliographic checks. Not legal clearance, complete ancillary data audit, archive deposit, or permission to assign licenses.",
+  "sources": [
+    {
+      "source": "iNaturalist observation metadata",
+      "version": "October 27 2026 dated TAR; original gzip hashes and reconstructed plain hashes are recorded",
+      "evidence": [
+        "https://registry.opendata.aws/inaturalist-open-data/",
+        "https://help.inaturalist.org/en/support/solutions/articles/151000175695"
+      ],
+      "terms": "Image licenses vary; observation data have separate user licenses, default CC BY-NC but not uniform",
+      "disposition": "hold",
+      "action": "Do not deposit raw rows, observer identifiers, exact coordinates or images; review aggregate release and attribution separately."
+    },
+    {
+      "source": "AVONET original and executed derivative",
+      "version": "Original AVONET DOI 10.6084/m9.figshare.16586228.v7; actual derivative CSV at 34baf9b",
+      "evidence": [
+        "https://doi.org/10.6084/m9.figshare.16586228.v7",
+        "https://opentraits.org/datasets/avonet.html",
+        "https://github.com/BrentPease1/alan/tree/34baf9b9241d3c2d55b92287412294cc128b0f72"
+      ],
+      "terms": "Earlier audit reports CC BY 4.0 canonical data; direct archive/license record and derivative terms not reverified today",
+      "disposition": "hold",
+      "action": "Cite Tobias et al. and Pease & Gilbert. Do not relabel the derivative or redistribute the trait table without checking exact terms."
+    },
+    {
+      "source": "WorldClim",
+      "version": "v2.1 1970–2000, 10 arc-minute bioclimatic archive; original SHA-256 recorded",
+      "evidence": [
+        "https://worldclim.org/about.html",
+        "https://worldclim.org/data/worldclim21.html"
+      ],
+      "terms": "Provider permits academic/noncommercial use and article maps; redistribution and commercial use require prior permission",
+      "disposition": "restricted",
+      "action": "Link original archive, cite Fick & Hijmans; hold climate-containing model frames for derivative-data review. Exact original ZIP remains unavailable through tried routes."
+    },
+    {
+      "source": "EarthEnv consensus land cover",
+      "version": "Version 1; original tree consensus grid",
+      "evidence": [
+        "https://www.earthenv.org/landcover"
+      ],
+      "terms": "CC BY-NC 4.0; beyond scope requires permission",
+      "disposition": "restricted",
+      "action": "Cite Tuanmu & Jetz. Do not grant unrestricted commercial reuse of the source or license-inheriting derivatives."
+    },
+    {
+      "source": "GRIP4",
+      "version": "2018 inventory; exact density and seven regional vector archives pinned",
+      "evidence": [
+        "https://zenodo.org/records/6420961"
+      ],
+      "terms": "CC0 per repository description",
+      "disposition": "attribution_candidate",
+      "action": "Cite original provider and paper, preserve source provenance; mixed rail/road and bird frames still held."
+    },
+    {
+      "source": "GHSL",
+      "version": "2020 population and built-up surface grids",
+      "evidence": [
+        "https://human-settlement.emergency.copernicus.eu/GHSLhowToCite.php"
+      ],
+      "terms": "CC BY 4.0 with source acknowledgment, changes and relevant release/product citations",
+      "disposition": "attribution_candidate",
+      "action": "Exact product-version citation still to be checked; mixed derivatives not cleared by this source license alone."
+    },
+    {
+      "source": "Overture transportation",
+      "version": "Mapped November 2026 railway snapshot, release label in existing manifest",
+      "evidence": [
+        "https://docs.overturemaps.org/attribution/"
+      ],
+      "terms": "ODbL transportation theme; OSM and other provider attributions",
+      "disposition": "conditional",
+      "action": "Distinguish Produced Work from Derivative Database, assess share-alike and source notices. No blanket CC BY for mixed geodata."
+    },
+    {
+      "source": "ESA Biomass CCI",
+      "version": "v7.0 2020 epoch, 10-km source product",
+      "evidence": [
+        "https://catalogue.ceda.ac.uk/uuid/6429d1aafe1e43b9b414e4a5a7f8b903/",
+        "https://artefacts.ceda.ac.uk/licences/specific_licences/esacci_biomass_terms_and_conditions_v2.pdf"
+      ],
+      "terms": "Any-purpose use under product terms; acknowledge ESA CCI, Biomass CCI and providers; cite DOI; producer IPR retained",
+      "disposition": "conditional",
+      "action": "Add Santoro & Cartus citation and acknowledgments; terms do not automatically establish a new CC license for mixed input files. PDF text accessible; screenshot request failed."
+    },
+    {
+      "source": "ESA WorldCover",
+      "version": "2021 v200, 10 m",
+      "evidence": [
+        "https://esa-worldcover.org/en/data-access",
+        "https://doi.org/10.5281/zenodo.7254221"
+      ],
+      "terms": "CC BY 4.0 per public product documentation; retain project/modified Sentinel attribution",
+      "disposition": "attribution_candidate",
+      "action": "Cite 2021 v200 release and acknowledge consortium. Review mixed road/rail vegetation capsules."
+    },
+    {
+      "source": "USGS BBS",
+      "version": "2026 release 1966–2025",
+      "evidence": [
+        "https://www.usgs.gov/data/2026-release-north-american-breeding-bird-survey-dataset-1966-2025"
+      ],
+      "terms": "CC0 1.0; provider citation retained",
+      "disposition": "attribution_candidate",
+      "action": "Use provider's citation; don't include unnecessary observer IDs or exact routes in public deposit."
+    },
+    {
+      "source": "EBCC Atlas",
+      "version": "GBIF publisher record 2016; observations 1972–1995",
+      "evidence": [
+        "https://www.gbif.org/dataset/c779b049-28f3-4daf-bbf4-0a40830819b6"
+      ],
+      "terms": "CC BY 4.0 on publisher metadata",
+      "disposition": "attribution_candidate",
+      "action": "Cite publisher and original atlas; review archived version and author attribution."
+    },
+    {
+      "source": "STOC-EPS",
+      "version": "2019–2021 subset of publisher dataset",
+      "evidence": [
+        "https://www.gbif.org/dataset/c4e76595-b467-4f88-8067-b8de661b99c5"
+      ],
+      "terms": "CC BY 4.0 on publisher metadata",
+      "disposition": "attribution_candidate",
+      "action": "Cite Inventaire National du Patrimoine Naturel, publisher and exact archive; do not include observer identifiers."
+    },
+    {
+      "source": "Plant stature source",
+      "version": "Beccari & Carmona 2024, Figshare 25600650",
+      "evidence": [
+        "https://doi.org/10.1038/s41467-024-53180-x",
+        "https://doi.org/10.6084/m9.figshare.25600650"
+      ],
+      "terms": "Original paper confirms dataset DOI and upstream trait sources; exact dataset license not retrieved today",
+      "disposition": "hold",
+      "action": "Cite original article plus dataset; review exact Figshare and upstream TRY/GRooT reuse conditions before deposit."
+    },
+    {
+      "source": "OS-Prey V2",
+      "version": "Raptor diet and prey interactions, fixed Zenodo record",
+      "evidence": [
+        "https://doi.org/10.1098/rspb.2024.2156",
+        "https://doi.org/10.5281/zenodo.14037096"
+      ],
+      "terms": "Paper metadata confirmed; exact data license not retrieved today",
+      "disposition": "hold",
+      "action": "Cite DeLong et al. plus archive; no dataset license inferred from paper."
+    },
+    {
+      "source": "Global plant–frugivore partners",
+      "version": "Fricke & Svenning 2020, original commit 0ced631; additional dispersal trait source",
+      "evidence": [
+        "https://doi.org/10.1038/s41586-020-2640-y",
+        "https://github.com/evancf/network-homogenization/tree/0ced631fb8e01f52d4c54e6417514fb405498a6d"
+      ],
+      "terms": "Original paper confirmed; repository/data terms and constituent network attributions not fully verified",
+      "disposition": "hold",
+      "action": "Cite article; retain network-level sources; no wholesale network file deposit."
+    },
+    {
+      "source": "Other ancillary sources",
+      "version": "GPS, sPlotOpen, local surveys, plant floras, territoriality, butterfly traits, train counts, terrain and abandonment",
+      "evidence": [
+        "https://doi.org/10.5441/001/1.67f77j31",
+        "https://doi.org/10.1111/geb.13346"
+      ],
+      "terms": "Incomplete item-by-item rights audit; paper availability is not a grant for raw data",
+      "disposition": "hold",
+      "action": "Keep original provider links; clear exact versions, sensitive locations, source-specific conditions before any public archive."
+    }
+  ],
+  "release_policy": {
+    "private_backup": "Keep all 30 ZIPs owner-only; no new public data copying.",
+    "proposed_public": "Author-approved original code, citation/source manifests, checksums, methods and non-identifying independently authored summary outputs only after file-level rights and privacy review.",
+    "mixed_input_archives": "Hold all 28 original input/reference ZIPs until file-level review; one permissive component does not clear the combined archive.",
+    "repository": "Existing public repository has no detected repository-wide license; do not assign one without author and third-party rights review."
+  },
+  "limitations": [
+    "Not all original references independently reverified; remaining Galera and other inaccessible records require final metadata check.",
+    "Direct Figshare and two Zenodo record requests unsuccessful; article/source links retained, license unresolved.",
+    "ESA Biomass terms extracted as text; screenshot retrieval failed.",
+    "No raw data or scientific fit rerun. No public release or journal submission."
+  ]
+}

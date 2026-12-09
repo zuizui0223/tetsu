@@ -1,0 +1,152 @@
+{
+  "matched_observed_species": {
+    "bird": 58,
+    "wind": 124
+  },
+  "pooled_observations": {
+    "bird": 223683,
+    "wind": 141245
+  },
+  "all": {
+    "n": 207,
+    "blocks": 29,
+    "continents": {
+      "Europe": 108,
+      "North America": 93,
+      "Asia": 4,
+      "Africa": 1,
+      "Oceania": 1
+    },
+    "active_varying_blocks": 8,
+    "status_counts": {
+      "active0_inactive0": 9,
+      "active0_inactive1": 4,
+      "active1_inactive0": 47,
+      "active1_inactive1": 147
+    },
+    "bird": {
+      "estimate": 0.017466455396100925,
+      "interval": [
+        -0.058945329855200165,
+        0.09387824064740201
+      ]
+    },
+    "wind": {
+      "estimate": 0.080431443736452,
+      "interval": [
+        -0.020811460112472535,
+        0.18167434758537654
+      ]
+    },
+    "bird_minus_wind": {
+      "estimate": -0.06296498834035108,
+      "interval": [
+        -0.1479852025262789,
+        0.02205522584557673
+      ]
+    }
+  },
+  "Europe": {
+    "n": 108,
+    "blocks": 14,
+    "continents": {
+      "Europe": 108
+    },
+    "active_varying_blocks": 4,
+    "status_counts": {
+      "active0_inactive0": 3,
+      "active0_inactive1": 2,
+      "active1_inactive0": 23,
+      "active1_inactive1": 80
+    },
+    "bird": {
+      "estimate": -0.09944650158242892,
+      "interval": [
+        -0.15620048661886024,
+        -0.0426925165459976
+      ]
+    },
+    "wind": {
+      "estimate": 0.032452597987648775,
+      "interval": [
+        -0.07105601200591358,
+        0.13596120798121114
+      ]
+    },
+    "bird_minus_wind": {
+      "estimate": -0.1318990995700777,
+      "interval": [
+        -0.2646923296479209,
+        0.0008941305077654893
+      ]
+    }
+  },
+  "outside_Europe": {
+    "n": 99,
+    "blocks": 15,
+    "continents": {
+      "North America": 93,
+      "Asia": 4,
+      "Africa": 1,
+      "Oceania": 1
+    },
+    "active_varying_blocks": 4,
+    "status_counts": {
+      "active0_inactive0": 6,
+      "active0_inactive1": 2,
+      "active1_inactive0": 24,
+      "active1_inactive1": 67
+    },
+    "bird": {
+      "estimate": 0.14835068509436908,
+      "interval": [
+        0.035139030872038526,
+        0.26156233931669964
+      ]
+    },
+    "wind": {
+      "estimate": 0.12649431712260023,
+      "interval": [
+        -0.02662856936226099,
+        0.27961720360746145
+      ]
+    },
+    "bird_minus_wind": {
+      "estimate": 0.021856367971768847,
+      "interval": [
+        -0.12905558769861453,
+        0.17276832364215222
+      ]
+    }
+  },
+  "European_partners": {
+    "boundaries": 110,
+    "blocks": 14,
+    "plants": 58,
+    "bird_species": 37,
+    "links": 400,
+    "rail_partner_interaction": {
+      "estimate": 0.05211987717993636,
+      "interval": [
+        -0.0401654159001737,
+        0.14440517026004643
+      ]
+    },
+    "partner_HWI": {
+      "plants": 47,
+      "low": 0.03430249273289276,
+      "high": 0.05170130630053232,
+      "difference": -0.01739881356763956,
+      "interval": [
+        -0.18722662185724281,
+        0.1524289947219637
+      ]
+    },
+    "slope": 0.02356083537741605,
+    "jackknife_interval": [
+      -0.21384411499582612,
+      0.2609657857506582
+    ],
+    "one_sided_permutation_p": 0.392
+  }
+}

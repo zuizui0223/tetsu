@@ -1,0 +1,3850 @@
+{
+  "tiles": {
+    "50H_2017": "\"b5b8be7b81b985c9a2f81c13a6621c10-12\"",
+    "50J_2017": "\"095acaef3abaf922e544a38ec91a93b8-16\"",
+    "51J_2017": "\"a5eda5c808b960fd97857ca1d63c20da-14\"",
+    "53H_2017": "\"09c0a758c09e936bf8bea2211c77660a-9\"",
+    "54H_2017": "\"1e52fbe77311b80c45ac63685c0a9713-15\"",
+    "54J_2017": "\"d3ae1d92bfc6ba92900021fe3c1e71d7-12\"",
+    "55G_2017": "\"56194074afd9680d0b3281c42a039b0d-8\"",
+    "55H_2017": "\"0c91e4eae845d520778f61c0d2006537-18\"",
+    "56H_2017": "\"db641fdd8eb447229e1e82cd09814a62-8\"",
+    "50H_2018": "\"625f48266bca3c43c5d6a092befe82d6-11\"",
+    "50J_2018": "\"601f6a903dce37684cd3cfce53e29fb1-16\"",
+    "51J_2018": "\"305d0ebcc33adc24cb135cdc80e16fec-14\"",
+    "53H_2018": "\"ef837f3f880823c1ffdacebe361b13c9-9\"",
+    "54H_2018": "\"214d712fe7a620cad4c0527aa22d08f7-15\"",
+    "54J_2018": "\"7d86b209637247d9e9c6f87f737e25ed-12\"",
+    "55G_2018": "\"41569a3dc526ea234cb356fa9b1feb13-8\"",
+    "55H_2018": "\"d6ce452e71e484bf544c2b5753f17f86-18\"",
+    "56H_2018": "\"883285a388fa38dd4280e216a9317d0e-8\"",
+    "50H_2019": "\"144d1344e06a47682ded93c384a6f1fe-11\"",
+    "50J_2019": "\"85522fa56242db6922644e255110a9d4-16\"",
+    "54H_2019": "\"00cb03603ba93ac7568522e86723346d-15\"",
+    "55G_2019": "\"784c1ac8342bfab4ef651dfe55631a18-8\"",
+    "55H_2019": "\"b2a10f6655e50db537d7eaf569c6f14e-18\"",
+    "56H_2019": "\"f694ab675748336e9ef6da09f122c38e-8\"",
+    "50H_2020": "\"a64426e62fb83af9b6be59f6eb06c0dc-11\"",
+    "50J_2020": "\"0415805cc3bac2cb490db42eb8821ac1-15\"",
+    "51J_2020": "\"45633c2508e2e9f5292c1357d2a852b6-13\"",
+    "54H_2020": "\"c4c340c966d12b041fcb3ecab61e0624-14\"",
+    "55G_2020": "\"cd2dfcbc499d444ddc57542b2ecfe5a9-8\"",
+    "55H_2020": "\"7fbf622084c87288ef22076adc4990ca-18\"",
+    "56H_2020": "\"cbd4f3f0721ba484863e060fc6c15a04-8\"",
+    "50H_2021": "\"7c7c0b67c8b664d6e25b2c844c9b2699-11\"",
+    "50J_2021": "\"51da2150e8d9070bd1518013d1ca89b6-16\"",
+    "51J_2021": "\"cac5d3048f5029578a46dbe7fbf6ad85-13\"",
+    "54H_2021": "\"cded846a0a1a58a91561f03ec87545d8-15\"",
+    "54J_2021": "\"316af2c18891e553604eea3ecb4cac40-11\"",
+    "55G_2021": "\"8817fb9af3a567d9dd87c4a2f34e6216-8\"",
+    "55H_2021": "\"d847abb7015b5a2a7315482395dd2c7f-18\"",
+    "56H_2021": "\"480961678c5d1122d2de22c62bfb4c97-8\"",
+    "50H_2022": "\"bd4dd1aa690b304b8722c171918debd5-11\"",
+    "50J_2022": "\"f120e3c874fe7cf0fed7af3531452ae1-17\"",
+    "51J_2022": "\"feea8953395cba17be40819a60628022-14\"",
+    "53H_2022": "\"f84f1ad43a53dfac76ee047da6a81a53-9\"",
+    "54H_2022": "\"1edfeb60b1fae6f44f29928ca6b509b5-15\"",
+    "54J_2022": "\"453eac2acc80c8b06e85610d4a5c65c6-11\"",
+    "55G_2022": "\"dca9290cc22a37acb79b07bce46b2818-8\"",
+    "55H_2022": "\"877c3dde3d3995ad880109df0570643a-18\"",
+    "56H_2022": "\"68e72ac487efdc43f72b7361cd8531a2-8\"",
+    "50H_2023": "\"721a3277da420016df4e4572b007b530-8\"",
+    "50J_2023": "\"3aa38d37bd03035935cc0ad505187487-14\"",
+    "51J_2023": "\"29624c21b7c6a13af509a8058b779c85-11\"",
+    "53H_2023": "\"bbf6b0d23afbb9f71a4f9ea2514793b7-6\"",
+    "54H_2023": "\"e482020629db44054f7e3fe696491421-12\"",
+    "55G_2023": "\"568cc2c9f65a0217b1da21d7e0f691b4-5\"",
+    "55H_2023": "\"d8ae1e9b071af63f2f6bfa94c57129f5-15\"",
+    "56H_2023": "\"b9de1ced7f0dbcecdf6e85d34291e1b7-5\"",
+    "50H_2024": "\"b12f1b86d8ddb22277f91c4e0ce08ce4-8\"",
+    "50J_2024": "\"5a0e2fdd1da08919ba234637bc9aa8a5-14\"",
+    "51J_2024": "\"614cdf13be945ae10ee341b384e2a683-11\"",
+    "53H_2024": "\"76f66a84d18e374d5f4565e28a2356f9-6\"",
+    "54H_2024": "\"fbc7172b536145259b34d419e48e742a-12\"",
+    "55G_2024": "\"80694b6de0572f64006d55c6cb1facfb-5\"",
+    "55H_2024": "\"cf43f0074faf7a76a9a26f533f79be45-15\"",
+    "56H_2024": "\"9d02e6cd0f5e8128ea878b3d4d957fdd-5\""
+  },
+  "windows": [
+    {
+      "cell": [
+        142,
+        16
+      ],
+      "year": 2023,
+      "route": "WONNERUP NANNUP RAILWAY",
+      "center": [
+        115.762082,
+        -33.9790231
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2023,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1486421,
+        -34.2377838
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2023,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1340425,
+        -33.9671058
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2021,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1440578,
+        -34.2458663
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2021,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1468553,
+        -34.2420217
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2023,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1381627,
+        -33.9589027
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2024,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1345921,
+        -33.9351508
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2020,
+      "route": "ELLEKER NORNALUP RAILWAY",
+      "center": [
+        117.3684633,
+        -34.9667486
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2022,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1440578,
+        -34.2458663
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2020,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1440578,
+        -34.2458663
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        16
+      ],
+      "year": 2023,
+      "route": "PICTON JUNCTION NORTHCLIFFE RAILWAY",
+      "center": [
+        116.1468553,
+        -34.2420217
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        17
+      ],
+      "year": 2020,
+      "route": "YORK BRUCE ROCK RAILWAY",
+      "center": [
+        116.807802,
+        -31.8873061
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        17
+      ],
+      "year": 2020,
+      "route": "YORK BRUCE ROCK RAILWAY",
+      "center": [
+        117.7591581,
+        -31.9288172
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        17
+      ],
+      "year": 2021,
+      "route": "unnamed_former_6",
+      "center": [
+        116.8859795,
+        -32.8136834
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        17
+      ],
+      "year": 2021,
+      "route": "YORK BRUCE ROCK RAILWAY",
+      "center": [
+        117.7591581,
+        -31.9288172
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        17
+      ],
+      "year": 2020,
+      "route": "unnamed_former_6",
+      "center": [
+        116.5887161,
+        -32.7783166
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        18
+      ],
+      "year": 2022,
+      "route": "GOOMALLING WEST MERREDIN RAILWAY",
+      "center": [
+        117.389592,
+        -31.1878081
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        143,
+        18
+      ],
+      "year": 2024,
+      "route": "BURAKIN BONNIE ROCK RAILWAY",
+      "center": [
+        117.8697295,
+        -30.447738
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        144,
+        17
+      ],
+      "year": 2021,
+      "route": "unnamed_former_14",
+      "center": [
+        119.6510472,
+        -31.2953746
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        144,
+        18
+      ],
+      "year": 2022,
+      "route": "BURAKIN BONNIE ROCK RAILWAY",
+      "center": [
+        118.3623549,
+        -30.5354907
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        144,
+        18
+      ],
+      "year": 2020,
+      "route": "unnamed_former_14",
+      "center": [
+        119.3351614,
+        -31.2273252
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        18
+      ],
+      "year": 2022,
+      "route": "unnamed_former_14",
+      "center": [
+        121.1507697,
+        -30.9560394
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        18
+      ],
+      "year": 2022,
+      "route": "unnamed_former_14",
+      "center": [
+        120.2891316,
+        -31.2102226
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        18
+      ],
+      "year": 2024,
+      "route": "unnamed_former_14",
+      "center": [
+        120.385687,
+        -31.1897379
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        18
+      ],
+      "year": 2021,
+      "route": "unnamed_former_14",
+      "center": [
+        120.559524,
+        -31.1600008
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.6754085,
+        -34.5423637
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 1
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.8450847,
+        -34.7465993
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.6769941,
+        -34.5466567
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.6754085,
+        -34.5423637
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 1
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.8450847,
+        -34.7465993
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.6755805,
+        -34.5379569
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.7127076,
+        -34.6346227
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.692526,
+        -34.4555102
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 4,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.677364,
+        -34.5337447
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.6755805,
+        -34.5379569
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.7337794,
+        -34.6609446
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.6767862,
+        -34.551162
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.691066,
+        -34.4598539
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.691066,
+        -34.4598539
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "KAPPINNIE LINE",
+      "center": [
+        135.4992941,
+        -34.1392529
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.677364,
+        -34.5337447
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.8202115,
+        -34.7633723
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.7217524,
+        -34.6458956
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2023,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.7307643,
+        -34.657187
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.7337794,
+        -34.6609446
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        152,
+        16
+      ],
+      "year": 2024,
+      "route": "PORT LINCOLN - THEVENARD",
+      "center": [
+        135.7157209,
+        -34.6383812
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        15
+      ],
+      "year": 2023,
+      "route": "COAST TO VINES RAIL TRAIL",
+      "center": [
+        138.4958331,
+        -35.1750239
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2022,
+      "route": "HAMLEY BRIDGE - BURRA",
+      "center": [
+        138.7777704,
+        -34.0922566
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2024,
+      "route": "HAMLEY BRIDGE - BURRA",
+      "center": [
+        138.7777704,
+        -34.0922566
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2024,
+      "route": "RATTLER TRAIL",
+      "center": [
+        138.632912,
+        -33.8830739
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2024,
+      "route": "GAWLER - KAPUNDA",
+      "center": [
+        138.8081909,
+        -34.453613
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2022,
+      "route": "HAMLEY BRIDGE - BURRA",
+      "center": [
+        138.775721,
+        -34.0963996
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2022,
+      "route": "unnamed_former_21",
+      "center": [
+        138.1516312,
+        -34.1829787
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2022,
+      "route": "unnamed_former_19",
+      "center": [
+        138.1474149,
+        -34.1810188
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2023,
+      "route": "HAMLEY BRIDGE - BURRA",
+      "center": [
+        138.7808503,
+        -34.088614
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2023,
+      "route": "GAWLER - PENRICE",
+      "center": [
+        138.7857714,
+        -34.6003613
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2023,
+      "route": "HAMLEY BRIDGE - BURRA",
+      "center": [
+        138.7777704,
+        -34.0922566
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2023,
+      "route": "SNOWTOWN - WALLAROO",
+      "center": [
+        137.7063961,
+        -33.963281
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        16
+      ],
+      "year": 2024,
+      "route": "SNOWTOWN - WALLAROO",
+      "center": [
+        137.9752382,
+        -33.8792141
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        17
+      ],
+      "year": 2022,
+      "route": "MELROSE-WILMINGTON RAIL TRAIL",
+      "center": [
+        138.1659296,
+        -32.7509603
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        17
+      ],
+      "year": 2024,
+      "route": "MELROSE-WILMINGTON RAIL TRAIL",
+      "center": [
+        138.1681935,
+        -32.7550395
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        17
+      ],
+      "year": 2024,
+      "route": "MELROSE-WILMINGTON RAIL TRAIL",
+      "center": [
+        138.1659296,
+        -32.7509603
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        153,
+        18
+      ],
+      "year": 2022,
+      "route": "LEIGH CREEK COALFIELD LINE",
+      "center": [
+        138.4246124,
+        -30.5548099
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        14
+      ],
+      "year": 2022,
+      "route": "NARACOORTE - KINGSTON",
+      "center": [
+        140.6896279,
+        -36.9575089
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        14
+      ],
+      "year": 2023,
+      "route": "NARACOORTE - KINGSTON",
+      "center": [
+        140.6896279,
+        -36.9575089
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        14
+      ],
+      "year": 2023,
+      "route": "NARACOORTE - KINGSTON",
+      "center": [
+        140.7006843,
+        -36.9590904
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        14
+      ],
+      "year": 2022,
+      "route": "NARACOORTE - KINGSTON",
+      "center": [
+        140.7006843,
+        -36.9590904
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2021,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1385442,
+        -35.0956599
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2021,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1464556,
+        -35.0838256
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2023,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1464556,
+        -35.0838256
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2024,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1385442,
+        -35.0956599
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2024,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1464556,
+        -35.0838256
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2021,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1346049,
+        -35.1040613
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2023,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1346049,
+        -35.1040613
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        15
+      ],
+      "year": 2024,
+      "route": "APAMURRA LINE",
+      "center": [
+        139.1346049,
+        -35.1040613
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2024,
+      "route": "GAWLER - PENRICE",
+      "center": [
+        138.9618911,
+        -34.5249208
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2024,
+      "route": "unnamed_former_39",
+      "center": [
+        139.1247149,
+        -34.4071143
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2021,
+      "route": "unnamed_former_41",
+      "center": [
+        139.3215571,
+        -34.1314506
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2021,
+      "route": "unnamed_former_41",
+      "center": [
+        139.4829038,
+        -34.0929999
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2020,
+      "route": "GAWLER - KAPUNDA",
+      "center": [
+        138.9100264,
+        -34.3398675
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2020,
+      "route": "KAPUNDA - EUDUNDA",
+      "center": [
+        138.9157675,
+        -34.3361541
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2024,
+      "route": "BURRA - HALLETT",
+      "center": [
+        138.923996,
+        -33.6687849
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2024,
+      "route": "HALLETT - PETERBOROUGH",
+      "center": [
+        138.8887066,
+        -33.4127206
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2020,
+      "route": "unnamed_former_43",
+      "center": [
+        140.784492,
+        -34.1791363
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2020,
+      "route": "unnamed_former_43",
+      "center": [
+        140.7791567,
+        -34.1799235
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2021,
+      "route": "unnamed_former_41",
+      "center": [
+        139.1775205,
+        -34.1698091
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2021,
+      "route": "unnamed_former_41",
+      "center": [
+        139.4100035,
+        -34.1099496
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2024,
+      "route": "BURRA - HALLETT",
+      "center": [
+        138.8920845,
+        -33.5516289
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2021,
+      "route": "unnamed_former_41",
+      "center": [
+        139.6173019,
+        -34.0582007
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2022,
+      "route": "GAWLER - PENRICE",
+      "center": [
+        138.9931121,
+        -34.4797326
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        154,
+        16
+      ],
+      "year": 2021,
+      "route": "unnamed_former_41",
+      "center": [
+        139.3527621,
+        -34.1238228
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_61",
+      "center": [
+        142.2376966,
+        -38.3811112
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_49",
+      "center": [
+        141.6067181,
+        -38.3441259
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        14
+      ],
+      "year": 2021,
+      "route": "unnamed_former_48",
+      "center": [
+        141.4055682,
+        -37.5885992
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_73",
+      "center": [
+        142.806008,
+        -38.086528
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_61",
+      "center": [
+        142.2361856,
+        -38.3759838
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_60",
+      "center": [
+        142.2337709,
+        -38.367181
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "NATIMUK-GAROKE",
+      "center": [
+        141.5949559,
+        -36.7345648
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "YAAPEET LINE",
+      "center": [
+        141.9927295,
+        -35.8976164
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2023,
+      "route": "KULWIN LINE",
+      "center": [
+        142.6564993,
+        -35.1580047
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2023,
+      "route": "YAAPEET LINE",
+      "center": [
+        142.0528365,
+        -35.7681127
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2024,
+      "route": "YANAC-JEPARIT",
+      "center": [
+        141.9314787,
+        -36.1378827
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "NATIMUK-GAROKE",
+      "center": [
+        141.4689938,
+        -36.7237145
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "NATIMUK-GAROKE",
+      "center": [
+        141.7820048,
+        -36.7274479
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "NATIMUK-GAROKE",
+      "center": [
+        141.8523738,
+        -36.7352558
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2023,
+      "route": "LUBREK-WALLALOO",
+      "center": [
+        142.6317973,
+        -36.6279398
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "YAAPEET LINE",
+      "center": [
+        141.9974629,
+        -35.8222446
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "NATIMUK-GAROKE",
+      "center": [
+        141.3414898,
+        -36.7290033
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "NATIMUK-GAROKE",
+      "center": [
+        141.8314024,
+        -36.7293401
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2022,
+      "route": "YAAPEET LINE",
+      "center": [
+        142.0528365,
+        -35.7681127
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "year": 2020,
+      "route": "WARRACKNABEAL-BEULAH",
+      "center": [
+        142.2494664,
+        -35.4586828
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        16
+      ],
+      "year": 2020,
+      "route": "REDCLIFFS - MERINGUR",
+      "center": [
+        142.1281319,
+        -34.3350183
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        16
+      ],
+      "year": 2020,
+      "route": "REDCLIFFS - MERINGUR",
+      "center": [
+        142.1334293,
+        -34.3340106
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        155,
+        16
+      ],
+      "year": 2022,
+      "route": "REDCLIFFS - MERINGUR",
+      "center": [
+        142.1334293,
+        -34.3340106
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_81",
+      "center": [
+        143.5543681,
+        -38.3371152
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2020,
+      "route": "BALLARAT-SKIPTON RAIL TRAIL",
+      "center": [
+        143.6009665,
+        -37.7047566
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_132",
+      "center": [
+        144.7501194,
+        -36.9602743
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_132",
+      "center": [
+        144.7460479,
+        -36.9571754
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2020,
+      "route": "BALLARAT-BUNINYONG RAILWAY",
+      "center": [
+        143.8809119,
+        -37.5748037
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_93",
+      "center": [
+        143.872722,
+        -38.3988222
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2021,
+      "route": "unnamed_former_89",
+      "center": [
+        143.6377621,
+        -38.2020277
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2021,
+      "route": "unnamed_former_87",
+      "center": [
+        143.6378253,
+        -38.1909318
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2021,
+      "route": "unnamed_former_138",
+      "center": [
+        144.7923858,
+        -37.7773973
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2021,
+      "route": "BALLARAT-SKIPTON RAIL TRAIL",
+      "center": [
+        143.6009665,
+        -37.7047566
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2021,
+      "route": "CASTLEMAINE-MARYBOROUGH LINE",
+      "center": [
+        144.20463,
+        -37.0777561
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2020,
+      "route": "BALLARAT-SKIPTON RAIL TRAIL",
+      "center": [
+        143.5956164,
+        -37.7033649
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2021,
+      "route": "CASTLEMAINE-MARYBOROUGH LINE",
+      "center": [
+        143.8102507,
+        -37.0426113
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2022,
+      "route": "unnamed_former_79",
+      "center": [
+        143.3899353,
+        -38.6813999
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 4,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_132",
+      "center": [
+        144.7534919,
+        -36.9638662
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 1
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2023,
+      "route": "CASTLEMAINE-MARYBOROUGH LINE",
+      "center": [
+        144.0603524,
+        -37.1156617
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "year": 2024,
+      "route": "CASTLEMAINE-MARYBOROUGH LINE",
+      "center": [
+        143.814931,
+        -37.0401218
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2022,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0295633,
+        -36.8963756
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2024,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0295633,
+        -36.8963756
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2020,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0329726,
+        -36.8999337
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2021,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0329726,
+        -36.8999337
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2022,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0105026,
+        -36.8745771
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2023,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0329726,
+        -36.8999337
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2024,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0035976,
+        -36.86753
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2020,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0295633,
+        -36.8963756
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2023,
+      "route": "unnamed_former_111",
+      "center": [
+        144.2144476,
+        -35.8125579
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2023,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0295633,
+        -36.8963756
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2024,
+      "route": "EAGLEHAWK-INGLEWOOD LINE",
+      "center": [
+        143.9393856,
+        -36.5992127
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        156,
+        15
+      ],
+      "year": 2021,
+      "route": "unnamed_former_102",
+      "center": [
+        144.0295633,
+        -36.8963756
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2023,
+      "route": "WESTERN LINE",
+      "center": [
+        145.7025015,
+        -40.9875936
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2023,
+      "route": "WESTERN LINE",
+      "center": [
+        145.6967364,
+        -40.9860601
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2020,
+      "route": "WESTERN LINE",
+      "center": [
+        145.7025015,
+        -40.9875936
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2020,
+      "route": "WESTERN LINE",
+      "center": [
+        145.6967364,
+        -40.9860601
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2021,
+      "route": "WESTERN LINE",
+      "center": [
+        145.7025015,
+        -40.9875936
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2021,
+      "route": "WESTERN LINE",
+      "center": [
+        145.6967364,
+        -40.9860601
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2022,
+      "route": "WESTERN LINE",
+      "center": [
+        145.7025015,
+        -40.9875936
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2022,
+      "route": "WESTERN LINE",
+      "center": [
+        145.6967364,
+        -40.9860601
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2023,
+      "route": "WESTERN LINE",
+      "center": [
+        145.8414447,
+        -41.0393129
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2020,
+      "route": "DERWENT VALLEY LINE",
+      "center": [
+        146.7206646,
+        -42.6848796
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2022,
+      "route": "WESTERN LINE",
+      "center": [
+        145.8788284,
+        -41.0417617
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2024,
+      "route": "WESTERN LINE",
+      "center": [
+        145.7025015,
+        -40.9875936
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        12
+      ],
+      "year": 2024,
+      "route": "WESTERN LINE",
+      "center": [
+        145.6967364,
+        -40.9860601
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        13
+      ],
+      "year": 2022,
+      "route": "WESTERN LINE",
+      "center": [
+        145.3129483,
+        -40.8570065
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "TALLAROOK-MANSFIELD RAIL TRAIL",
+      "center": [
+        145.42633,
+        -37.213316
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_177",
+      "center": [
+        145.1165687,
+        -37.5166134
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_177",
+      "center": [
+        145.1106949,
+        -37.5514021
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_177",
+      "center": [
+        145.114465,
+        -37.5290767
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_176",
+      "center": [
+        145.1037182,
+        -37.5862701
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_176",
+      "center": [
+        145.1027885,
+        -37.5907131
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_175",
+      "center": [
+        145.0996798,
+        -37.6122949
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2023,
+      "route": "unnamed_former_175",
+      "center": [
+        145.0996798,
+        -37.6122949
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_177",
+      "center": [
+        145.1137112,
+        -37.5335418
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2021,
+      "route": "TALLAROOK-MANSFIELD RAIL TRAIL",
+      "center": [
+        145.4101894,
+        -37.2121494
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_176",
+      "center": [
+        145.1067382,
+        -37.571205
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_177",
+      "center": [
+        145.110215,
+        -37.5558883
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2020,
+      "route": "unnamed_former_196",
+      "center": [
+        146.2336572,
+        -38.2583165
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        15
+      ],
+      "year": 2022,
+      "route": "NUMURKAH-COBRAM RAILWAY",
+      "center": [
+        145.5651498,
+        -35.9263104
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        15
+      ],
+      "year": 2022,
+      "route": "DOOKIE-KATAMATITE RAILWAY",
+      "center": [
+        145.691252,
+        -36.0889136
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        15
+      ],
+      "year": 2024,
+      "route": "NUMURKAH-NATHALIA RAILWAY",
+      "center": [
+        145.3309011,
+        -36.0535217
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        17
+      ],
+      "year": 2023,
+      "route": "unnamed_former_188",
+      "center": [
+        145.8794856,
+        -32.8496758
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        157,
+        17
+      ],
+      "year": 2022,
+      "route": "unnamed_former_188",
+      "center": [
+        145.8794856,
+        -32.8496758
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2023,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3359445,
+        -42.8678949
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2023,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3296792,
+        -42.8622217
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2021,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3359445,
+        -42.8678949
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2021,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3296792,
+        -42.8622217
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2022,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3359445,
+        -42.8678949
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2022,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3296792,
+        -42.8622217
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2023,
+      "route": "SOUTH LINE",
+      "center": [
+        147.2428469,
+        -42.7638868
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2023,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3345818,
+        -42.8639797
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2024,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3359445,
+        -42.8678949
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2024,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3296792,
+        -42.8622217
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2022,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3346499,
+        -42.8699445
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2022,
+      "route": "SOUTH LINE",
+      "center": [
+        147.3345818,
+        -42.8639797
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        12
+      ],
+      "year": 2020,
+      "route": "SOUTH LINE",
+      "center": [
+        147.334976,
+        -42.8743548
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        14
+      ],
+      "year": 2022,
+      "route": "EAST GIPPSLAND RAIL TRAIL",
+      "center": [
+        148.0986306,
+        -37.730104
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        15
+      ],
+      "year": 2022,
+      "route": "GOULBURN BOMBALA RAILWAY",
+      "center": [
+        149.1365348,
+        -36.2433195
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        15
+      ],
+      "year": 2021,
+      "route": "GOULBURN BOMBALA RAILWAY",
+      "center": [
+        149.1363863,
+        -36.2303308
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        16
+      ],
+      "year": 2020,
+      "route": "KOORAWATHA GRENFELL RAILWAY",
+      "center": [
+        148.2159676,
+        -33.9172252
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        16
+      ],
+      "year": 2020,
+      "route": "KOORAWATHA GRENFELL RAILWAY",
+      "center": [
+        148.1582117,
+        -33.9047693
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        16
+      ],
+      "year": 2020,
+      "route": "KOORAWATHA GRENFELL RAILWAY",
+      "center": [
+        148.1541225,
+        -33.9022336
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        158,
+        16
+      ],
+      "year": 2023,
+      "route": "KOORAWATHA GRENFELL RAILWAY",
+      "center": [
+        148.1541225,
+        -33.9022336
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "year": 2024,
+      "route": "unnamed_former_355",
+      "center": [
+        151.1684568,
+        -33.8731345
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "year": 2024,
+      "route": "unnamed_former_356",
+      "center": [
+        151.1683148,
+        -33.8727878
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "year": 2020,
+      "route": "unnamed_former_355",
+      "center": [
+        151.1684568,
+        -33.8731345
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "year": 2020,
+      "route": "unnamed_former_356",
+      "center": [
+        151.1683148,
+        -33.8727878
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "year": 2024,
+      "route": "unnamed_former_355",
+      "center": [
+        151.1729627,
+        -33.8707912
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "year": 2024,
+      "route": "unnamed_former_356",
+      "center": [
+        151.1725025,
+        -33.870302
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        159,
+        16
+      ],
+      "year": 2024,
+      "route": "unnamed_former_358",
+      "center": [
+        151.1770954,
+        -33.8679536
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2022,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.474697,
+        -32.8589494
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2022,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.4810373,
+        -32.855251
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2022,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.4767708,
+        -32.8501587
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2021,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.4830797,
+        -32.855044
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2021,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.4774042,
+        -32.8465096
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2021,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.474697,
+        -32.8589494
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2021,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.4810373,
+        -32.855251
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        160,
+        17
+      ],
+      "year": 2021,
+      "route": "RICHMOND VALE RAILWAY",
+      "center": [
+        151.4767708,
+        -32.8501587
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 0
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "geometry": [
+    {
+      "group": "low",
+      "model": "original",
+      "estimate": -0.009961817215588104,
+      "lower": -0.017748330790239318,
+      "upper": -0.0021753036409368886,
+      "n": 340,
+      "blocks": 63,
+      "source": "bird_curve_terrain_results.json",
+      "key": "original.low"
+    },
+    {
+      "group": "low",
+      "model": "adjusted",
+      "estimate": -0.008881114107210458,
+      "lower": -0.019066647234718098,
+      "upper": 0.00130441902029718,
+      "n": 340,
+      "blocks": 63,
+      "source": "bird_curve_terrain_results.json",
+      "key": "adjusted.low"
+    },
+    {
+      "group": "high",
+      "model": "original",
+      "estimate": -0.0037492272275682246,
+      "lower": -0.010163622414396136,
+      "upper": 0.0026651679592596877,
+      "n": 340,
+      "blocks": 63,
+      "source": "bird_curve_terrain_results.json",
+      "key": "original.high"
+    },
+    {
+      "group": "high",
+      "model": "adjusted",
+      "estimate": -0.0056867990178505416,
+      "lower": -0.012480268038319944,
+      "upper": 0.0011066700026188606,
+      "n": 340,
+      "blocks": 63,
+      "source": "bird_curve_terrain_results.json",
+      "key": "adjusted.high"
+    },
+    {
+      "group": "relative",
+      "model": "original",
+      "estimate": -0.00621258998801987,
+      "lower": -0.01102069378389725,
+      "upper": -0.0014044861921424902,
+      "n": 340,
+      "blocks": 63,
+      "source": "bird_curve_terrain_results.json",
+      "key": "original.relative"
+    },
+    {
+      "group": "relative",
+      "model": "adjusted",
+      "estimate": -0.0031943150893599098,
+      "lower": -0.011849712200068073,
+      "upper": 0.005461082021348254,
+      "n": 340,
+      "blocks": 63,
+      "source": "bird_curve_terrain_results.json",
+      "key": "adjusted.relative"
+    }
+  ],
+  "predictions": [
+    {
+      "outcome": "Relative HWI",
+      "comparison": "C instead of R (descriptive)",
+      "values": [
+        1.68,
+        1.38,
+        4.72
+      ],
+      "n": 529,
+      "blocks": 72,
+      "source": "hwi_reach_vegetation_529_ja.md",
+      "key": "低−高HWI、RモデルからCモデルに切替（記述比較）"
+    },
+    {
+      "outcome": "Relative HWI",
+      "comparison": "Add C to R",
+      "values": [
+        0.48,
+        0.27,
+        1.36
+      ],
+      "n": 529,
+      "blocks": 72,
+      "source": "hwi_reach_vegetation_529_ja.md",
+      "key": "低−高HWI、RにCを追加"
+    },
+    {
+      "outcome": "Relative HWI",
+      "comparison": "Add R to C",
+      "values": [
+        -1.22,
+        -1.13,
+        -3.52
+      ],
+      "n": 529,
+      "blocks": 72,
+      "source": "hwi_reach_vegetation_529_ja.md",
+      "key": "低−高HWI、CにRを追加"
+    },
+    {
+      "outcome": "Low HWI",
+      "comparison": "Add C to R",
+      "values": [
+        -1.28,
+        -0.94,
+        -2.81
+      ],
+      "n": 529,
+      "blocks": 72,
+      "source": "hwi_reach_vegetation_529_ja.md",
+      "key": "低HWI単独、RにCを追加"
+    },
+    {
+      "outcome": "Low HWI",
+      "comparison": "Add R to C",
+      "values": [
+        -1.78,
+        -1.59,
+        -4.92
+      ],
+      "n": 529,
+      "blocks": 72,
+      "source": "hwi_reach_vegetation_529_ja.md",
+      "key": "低HWI単独、CにRを追加"
+    }
+  ],
+  "tests": [
+    {
+      "id": "territory",
+      "title": "Territoriality",
+      "sub": "Strong minus other contribution",
+      "rows": [
+        {
+          "label": "Annual, n = 537",
+          "estimate": 0.0021142904448666674,
+          "lower": -0.0165907724423648,
+          "upper": 0.02081935333209814,
+          "n": 537,
+          "blocks": 72,
+          "source": "macro_territorial_contributions.json",
+          "key": "annual.difference"
+        }
+      ],
+      "domain": [
+        -0.03,
+        0.03
+      ],
+      "ticks": [
+        -0.03,
+        0,
+        0.03
+      ],
+      "prediction": "Predicted positive contrast"
+    },
+    {
+      "id": "diet",
+      "title": "Raptor diet",
+      "sub": "Bird-eating minus mammal-eating",
+      "rows": [
+        {
+          "label": "Relative HWI, n = 473",
+          "estimate": -0.03598165215164801,
+          "lower": -0.07689110350254054,
+          "upper": 0.00492779919924452,
+          "n": 473,
+          "blocks": 62,
+          "source": "raptor_diet_specificity.json",
+          "key": "global_photo.total.specificity"
+        }
+      ],
+      "domain": [
+        -0.1,
+        0.04
+      ],
+      "ticks": [
+        -0.1,
+        -0.05,
+        0,
+        0.04
+      ],
+      "prediction": "Predicted negative contrast"
+    },
+    {
+      "id": "prey",
+      "title": "Known predator–prey links",
+      "sub": "Relative HWI × railway status",
+      "rows": [
+        {
+          "label": "Main change, n = 493",
+          "estimate": 0.05103348460078644,
+          "lower": -0.03973929488408694,
+          "upper": 0.14180626408565983,
+          "n": 493,
+          "blocks": 66,
+          "source": "global_raptor_prey_links.json",
+          "key": "same_continent.rail_contrast.difference"
+        },
+        {
+          "label": "Post-only (exploratory)",
+          "estimate": 0.09323169938432595,
+          "lower": 0.014141001161591449,
+          "upper": 0.17232239760706045,
+          "n": 493,
+          "blocks": 66,
+          "source": "global_raptor_prey_links.json",
+          "key": "post_only.rail_contrast.difference"
+        }
+      ],
+      "domain": [
+        -0.06,
+        0.18
+      ],
+      "ticks": [
+        -0.06,
+        0,
+        0.06,
+        0.12,
+        0.18
+      ],
+      "prediction": "Predicted negative contrast"
+    },
+    {
+      "id": "partner",
+      "title": "Plant–bird partners",
+      "sub": "Excess co-sharing: active minus inactive",
+      "rows": [
+        {
+          "label": "Geography-conditioned, n = 498",
+          "estimate": 0.010306996284870749,
+          "lower": -0.006298329772075907,
+          "upper": 0.026912322341817403,
+          "n": 498,
+          "blocks": 68,
+          "source": "global_seed_partners.json",
+          "key": "partner_geography_test.rail_contrast"
+        }
+      ],
+      "domain": [
+        -0.03,
+        0.035
+      ],
+      "ticks": [
+        -0.03,
+        0,
+        0.03
+      ],
+      "prediction": "Predicted positive contrast"
+    }
+  ],
+  "incremental_gate": {
+    "passed": 0,
+    "total": 4
+  },
+  "prediction_columns": [
+    "Spatial blocks",
+    "New blocks, 2025",
+    "Continents"
+  ],
+  "limits": "Archived estimates; no pooled effect or new model. Prediction values rounded in source; approximate 95% intervals, no cross-test multiplicity correction."
+}

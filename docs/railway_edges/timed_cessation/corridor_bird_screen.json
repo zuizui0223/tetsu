@@ -1,0 +1,321 @@
+{
+  "frame": [
+    {
+      "route": "ES_stop",
+      "phase": "before",
+      "bbox_records": 10,
+      "bands": {
+        "surroundings": 1
+      },
+      "with_photo": 1,
+      "photo_entries": 2
+    },
+    {
+      "route": "ES_stop",
+      "phase": "early",
+      "bbox_records": 37,
+      "bands": {
+        "surroundings": 13
+      },
+      "with_photo": 13,
+      "photo_entries": 15
+    },
+    {
+      "route": "ES_stop",
+      "phase": "late",
+      "bbox_records": 18,
+      "bands": {
+        "surroundings": 3,
+        "rail": 2
+      },
+      "with_photo": 5,
+      "photo_entries": 5
+    },
+    {
+      "route": "ES_live",
+      "phase": "before",
+      "bbox_records": 90,
+      "bands": {
+        "surroundings": 20
+      },
+      "with_photo": 20,
+      "photo_entries": 34
+    },
+    {
+      "route": "ES_live",
+      "phase": "early",
+      "bbox_records": 1045,
+      "bands": {
+        "rail": 23,
+        "surroundings": 44
+      },
+      "with_photo": 64,
+      "photo_entries": 113
+    },
+    {
+      "route": "ES_live",
+      "phase": "late",
+      "bbox_records": 1363,
+      "bands": {
+        "rail": 8,
+        "surroundings": 63
+      },
+      "with_photo": 67,
+      "photo_entries": 86
+    },
+    {
+      "route": "JP_stop",
+      "phase": "before",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "early",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "JP_stop",
+      "phase": "late",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "before",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "early",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "JP_live",
+      "phase": "late",
+      "bbox_records": 1,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "before",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "early",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "SK_stop",
+      "phase": "late",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "before",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    },
+    {
+      "route": "SK_live",
+      "phase": "early",
+      "bbox_records": 1,
+      "bands": {
+        "surroundings": 1
+      },
+      "with_photo": 1,
+      "photo_entries": 1
+    },
+    {
+      "route": "SK_live",
+      "phase": "late",
+      "bbox_records": 0,
+      "bands": {},
+      "with_photo": 0,
+      "photo_entries": 0
+    }
+  ],
+  "distinct_bird_photos": 253,
+  "larva_windows": [
+    {
+      "larva_id": 111524512,
+      "start": "2022-04-01",
+      "end": "2022-04-29",
+      "inat_within_1200m": 0,
+      "ebird_enclosing_bbox": 0
+    }
+  ],
+  "larval_metadata_inspected": 591,
+  "selected_plant_links": [
+    {
+      "source": "https://www.inaturalist.org/observations/130844107",
+      "route": "ES_stop",
+      "phase": "early",
+      "date": "2022-05-24",
+      "larva": "Cameraria ohridella",
+      "reported_plant": "Aesculus hippocastanum",
+      "evidence": "Host Plant ID",
+      "partner": null,
+      "distance_km": 137.01
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/124785568",
+      "route": "ES_stop",
+      "phase": "early",
+      "date": "2022-05-31",
+      "larva": "Brithys crini",
+      "reported_plant": "Pancratium maritimum",
+      "evidence": "observer described feeding",
+      "partner": null,
+      "distance_km": 79.55
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/213358932",
+      "route": "ES_stop",
+      "phase": "late",
+      "date": "2024-04-26",
+      "larva": "Muschampia proto",
+      "reported_plant": "Phlomis herba-venti",
+      "evidence": "Name of Host Plant",
+      "partner": null,
+      "distance_km": 112.2
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/156051380",
+      "route": "ES_live",
+      "phase": "early",
+      "date": "2023-04-22",
+      "larva": "Thaumetopoea pityocampa",
+      "reported_plant": "Pinus pinaster",
+      "evidence": "Host",
+      "partner": null,
+      "distance_km": 87.04
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/167962694",
+      "route": "ES_live",
+      "phase": "early",
+      "date": "2023-06-11",
+      "larva": "Tyria jacobaeae",
+      "reported_plant": "Jacobaea vulgaris",
+      "evidence": "observer described feeding",
+      "partner": null,
+      "distance_km": 123.43
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/115804659",
+      "route": "ES_live",
+      "phase": "early",
+      "date": "2022-05-06",
+      "larva": "Thaumetopoea pityocampa",
+      "reported_plant": "Pinus pinaster",
+      "evidence": "Host",
+      "partner": null,
+      "distance_km": 84.42
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/120838082",
+      "route": "ES_live",
+      "phase": "early",
+      "date": "2022-06-08",
+      "larva": "Hyles livornica",
+      "reported_plant": "Polygonum sp. (observer spelling uncertain)",
+      "evidence": "observer described feeding",
+      "partner": null,
+      "distance_km": 46.17
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/127116899",
+      "route": "ES_live",
+      "phase": "early",
+      "date": "2022-07-20",
+      "larva": "Hypena lividalis",
+      "reported_plant": "Parietaria",
+      "evidence": "Eating",
+      "partner": null,
+      "distance_km": 121.49
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/281354685",
+      "route": "ES_live",
+      "phase": "late",
+      "date": "2025-05-14",
+      "larva": "Zerynthia rumina",
+      "reported_plant": "Aristolochia",
+      "evidence": "Host plant",
+      "partner": null,
+      "distance_km": 67.59
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/277498805",
+      "route": "ES_live",
+      "phase": "late",
+      "date": "2025-05-01",
+      "larva": "Zerynthia rumina",
+      "reported_plant": "Aristolochia paucinervis",
+      "evidence": "Feeding on",
+      "partner": null,
+      "distance_km": 88.61
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/329337324",
+      "route": "ES_live",
+      "phase": "late",
+      "date": "2025-06-01",
+      "larva": "Hippotion celerio",
+      "reported_plant": "Rumex induratus",
+      "evidence": "Feeding on",
+      "partner": null,
+      "distance_km": 49.63
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/222803914",
+      "route": "ES_live",
+      "phase": "late",
+      "date": "2024-05-26",
+      "larva": "Euphydryas aurinia",
+      "reported_plant": "Lonicera implexa",
+      "evidence": "Host",
+      "partner": null,
+      "distance_km": 101.41
+    },
+    {
+      "source": "https://www.inaturalist.org/observations/207652457",
+      "route": "ES_live",
+      "phase": "late",
+      "date": "2024-04-16",
+      "larva": "Xylena exsoleta",
+      "reported_plant": "Spartium junceum",
+      "evidence": "reciprocal feeding record",
+      "partner": "https://www.inaturalist.org/observations/207652456",
+      "distance_km": 120.14
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "version": "tetsu-hwi-dated-archive-aggregate-reconstruction-receipt-v1",
+  "status": "pass_exact_scientific_aggregate_reconstruction",
+  "original_estimator": "0fe20bdba8863572e526757a5754904805309d2a",
+  "input_archives": [
+    {
+      "role": "historical",
+      "artifact": 15011869442,
+      "bytes": 2205023,
+      "sha256": "681453283b716226eec4ff0b3bfaeca42b3c57173e16ca6382bb269e96840702",
+      "crc": "pass"
+    },
+    {
+      "role": "conditional",
+      "artifact": 15009137514,
+      "bytes": 1992591,
+      "sha256": "521562915f2ab60f5ea621125ba39bcb58e08b271d772fdd9f5c3e8096756044",
+      "crc": "pass"
+    },
+    {
+      "role": "annual",
+      "artifact": 15003628756,
+      "bytes": 1367244,
+      "sha256": "129513c8a95924d606680d60118c8f547910a05eb7c9d6c3738a9ca46dd5b34a",
+      "crc": "pass"
+    },
+    {
+      "role": "split",
+      "artifact": 15002455539,
+      "bytes": 4008469,
+      "sha256": "c6d17580aabe0e32faab1405853cefeaa7f9857ca7c665adbd5b09d6bdc453fc",
+      "crc": "pass"
+    },
+    {
+      "role": "guild",
+      "artifact": 15006167870,
+      "bytes": 1955365,
+      "sha256": "27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2",
+      "crc": "pass"
+    }
+  ],
+  "source_bundle": {
+    "bucket": "inaturalist-open-data",
+    "key": "metadata/inaturalist-open-data-20261027.tar.gz",
+    "etag": "c7001b0a7766bd93f9128f542edb0243-71",
+    "bytes": 36704646167,
+    "observations_member": "observations.csv",
+    "observations_plain_bytes": 33573892556,
+    "taxonomy_member": "taxa.csv",
+    "expected_observation_rows": 288721938
+  },
+  "scope": "Reconstruct scientific pair/guild aggregates from the same dated provider bundle; original compressed root objects no longer current. Compare every reconstructed aggregate with the original archived records exactly; do not assert compressed-byte equality or independent biological replication. No new model or thresholds.",
+  "compressed_root_hash_equivalence": "not established",
+  "periods": {
+    "2023": {
+      "status": "exact_aggregate_match",
+      "bird_records": 2922965,
+      "full_pairs": 1645,
+      "original_guild_entries": 8307,
+      "conditional_guild_entries": 10173
+    },
+    "2024": {
+      "status": "exact_aggregate_match",
+      "bird_records": 3483507,
+      "full_pairs": 1645,
+      "original_guild_entries": 8578,
+      "conditional_guild_entries": 10803
+    },
+    "2025": {
+      "status": "exact_aggregate_match",
+      "bird_records": 4190247,
+      "full_pairs": 1645,
+      "original_guild_entries": 8799,
+      "conditional_guild_entries": 11541,
+      "historical_guild_entries": 11541
+    },
+    "2018_2022": {
+      "status": "exact_aggregate_match",
+      "bird_records": 7555201,
+      "full_pairs": 1634,
+      "historical_guild_entries": 13183
+    }
+  },
+  "observations_plain": {
+    "bytes": 33573892556,
+    "plain_sha256": "155a0dc6646661020f2bd4770b77545adbef1a84df6846e2f38a4fe2bfcbcd4e",
+    "rows": 288721938,
+    "spooled_counts": {
+      "rows": 288721938,
+      "spooled_2018_2022": 37573214,
+      "spooled_2023": 14117202,
+      "spooled_2024": 16518971,
+      "spooled_2025": 19877315
+    }
+  },
+  "archive_prefix_bytes_read": 36704646167,
+  "taxonomy_plain": {
+    "bytes": 192205683,
+    "plain_sha256": "6391efe2ef91c18dbe16e48ace75954c55dde6c8ce3f807f60c57578e86a58b2"
+  },
+  "trait_source_sha256": "a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe",
+  "trait_match": {
+    "matched": 9872,
+    "HWI_median_matched_external_pool": 21,
+    "guild_species_counts": {
+      "dense": 4586,
+      "resident": 7861,
+      "high_HWI": 4952,
+      "migrant": 911,
+      "open": 2079,
+      "low_HWI": 4920
+    },
+    "habitat_known": 9872,
+    "migration_known": 9855,
+    "HWI_known": 9872
+  },
+  "joint_species_counts": {
+    "high_HWI": 4952,
+    "h1_m1_high": 1469,
+    "h1_m2_high": 126,
+    "h2_m1_high": 1232,
+    "h1_m3_high": 172,
+    "h3_m2_high": 535,
+    "h3_m3_high": 435,
+    "h2_m3_high": 185,
+    "h3_m1_high": 636,
+    "h2_m2_high": 153,
+    "low_HWI": 4920,
+    "h1_m1_low": 2694,
+    "h2_m1_low": 1450,
+    "h3_m1_low": 380,
+    "h3_m3_low": 19,
+    "h3_m2_low": 69,
+    "h2_m2_low": 117,
+    "h1_m3_low": 35,
+    "h2_m3_low": 65,
+    "h1_m2_low": 83
+  },
+  "canonical_species_counts": {
+    "birds": 11363,
+    "insects": 516617,
+    "plants": 284070,
+    "fungi": 63182
+  },
+  "provenance": {
+    "source_revision": "afabf44e587b392d26cd0bce2b2cf9ac06dc4e4c",
+    "workflow_run": 47958118650,
+    "job": 147113171383,
+    "workflow_conclusion": "success",
+    "artifact": {
+      "id": 16125205658,
+      "bytes": 1818,
+      "digest_metadata": "sha256:f347fea0cfa0b94c431bfc2be0160abdd462db778aa280d765b25a34e0d71746",
+      "expires_at": "2027-03-08T00:55:34Z"
+    },
+    "transcription": "Actual successful job stdout; uploaded ZIP identity is from artifact metadata."
+  }
+}

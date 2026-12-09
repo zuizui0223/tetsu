@@ -1,0 +1,287 @@
+{
+  "fr_early_single_band": {
+    "selected": 26,
+    "baseline": {
+      "sets": 19,
+      "cells": 8,
+      "d": {
+        "mean": 0.16853991936712526,
+        "ci95": [
+          0.008356088854857863,
+          0.3287237498793927
+        ]
+      }
+    },
+    "species_by_group": [
+      1,
+      7,
+      1,
+      67
+    ],
+    "low_strong_species": [
+      "Erithacus rubecula"
+    ],
+    "non_year_round_hwi": {
+      "sets": 17,
+      "cells": 7,
+      "d": {
+        "mean": 0.17196144457864934,
+        "ci95": [
+          -0.033692461543943675,
+          0.37761535070124236
+        ]
+      }
+    },
+    "baseline_on_these_sets": {
+      "sets": 17,
+      "cells": 7,
+      "d": {
+        "mean": 0.11600140444678261,
+        "ci95": [
+          -0.019328501380055624,
+          0.2513313102736209
+        ]
+      }
+    },
+    "hwi_species_without_territoriality": 0,
+    "within_low": {
+      "sets": 5,
+      "cells": 3,
+      "strong": {
+        "mean": -0.25
+      },
+      "other": {
+        "mean": 0.375
+      },
+      "strong_minus_other": {
+        "mean": -0.625
+      }
+    },
+    "four_groups": {
+      "sets": 0,
+      "cells": 0
+    }
+  },
+  "fr_early_endpoint": {
+    "selected": 55,
+    "baseline": {
+      "sets": 42,
+      "cells": 13,
+      "d": {
+        "mean": 0.25109308248731327,
+        "ci95": [
+          0.09701128412625223,
+          0.4051748808483743
+        ]
+      }
+    },
+    "species_by_group": [
+      1,
+      10,
+      3,
+      74
+    ],
+    "low_strong_species": [
+      "Erithacus rubecula"
+    ],
+    "non_year_round_hwi": {
+      "sets": 40,
+      "cells": 13,
+      "d": {
+        "mean": 0.22868240618523425,
+        "ci95": [
+          0.07090935734860374,
+          0.38645545502186474
+        ]
+      }
+    },
+    "baseline_on_these_sets": {
+      "sets": 40,
+      "cells": 13,
+      "d": {
+        "mean": 0.23565019204442278,
+        "ci95": [
+          0.08172643745096075,
+          0.3895739466378848
+        ]
+      }
+    },
+    "hwi_species_without_territoriality": 0,
+    "within_low": {
+      "sets": 13,
+      "cells": 7,
+      "strong": {
+        "mean": 0.4523809523809524,
+        "ci95": [
+          -0.26352752913789185,
+          1.1682894338997967
+        ]
+      },
+      "other": {
+        "mean": 0.37830687830687826,
+        "ci95": [
+          0.12140201933008077,
+          0.6352117372836757
+        ]
+      },
+      "strong_minus_other": {
+        "mean": 0.07407407407407407,
+        "ci95": [
+          -0.7292646996979701,
+          0.8774128478461183
+        ]
+      }
+    },
+    "four_groups": {
+      "sets": 3,
+      "cells": 3,
+      "interaction": {
+        "mean": 0.18510101010101007
+      }
+    }
+  },
+  "fr_late_single_band": {
+    "selected": 24,
+    "baseline": {
+      "sets": 13,
+      "cells": 7,
+      "d": {
+        "mean": 0.09657954090727201,
+        "ci95": [
+          -0.1869545090476098,
+          0.3801135908621538
+        ]
+      }
+    },
+    "species_by_group": [
+      1,
+      9,
+      2,
+      66
+    ],
+    "low_strong_species": [
+      "Erithacus rubecula"
+    ],
+    "non_year_round_hwi": {
+      "sets": 11,
+      "cells": 7,
+      "d": {
+        "mean": 0.21939601598215044,
+        "ci95": [
+          -0.09222357809568191,
+          0.5310156100599828
+        ]
+      }
+    },
+    "baseline_on_these_sets": {
+      "sets": 11,
+      "cells": 7,
+      "d": {
+        "mean": 0.1288172844895534,
+        "ci95": [
+          -0.17175166755928314,
+          0.4293862365383899
+        ]
+      }
+    },
+    "hwi_species_without_territoriality": 0,
+    "within_low": {
+      "sets": 3,
+      "cells": 3,
+      "strong": {
+        "mean": 0.0
+      },
+      "other": {
+        "mean": 0.3611111111111111
+      },
+      "strong_minus_other": {
+        "mean": -0.3611111111111111
+      }
+    },
+    "four_groups": {
+      "sets": 1,
+      "cells": 1,
+      "interaction": {
+        "mean": -1.6666666666666665
+      }
+    }
+  },
+  "fr_late_endpoint": {
+    "selected": 57,
+    "baseline": {
+      "sets": 40,
+      "cells": 12,
+      "d": {
+        "mean": -0.11297783943472152,
+        "ci95": [
+          -0.3111613315860512,
+          0.08520565271660817
+        ]
+      }
+    },
+    "species_by_group": [
+      1,
+      10,
+      2,
+      80
+    ],
+    "low_strong_species": [
+      "Erithacus rubecula"
+    ],
+    "non_year_round_hwi": {
+      "sets": 35,
+      "cells": 11,
+      "d": {
+        "mean": -0.035778065950191625,
+        "ci95": [
+          -0.20153284042811986,
+          0.12997670852773663
+        ]
+      }
+    },
+    "baseline_on_these_sets": {
+      "sets": 35,
+      "cells": 11,
+      "d": {
+        "mean": -0.04389046126354387,
+        "ci95": [
+          -0.18969151595913877,
+          0.10191059343205103
+        ]
+      }
+    },
+    "hwi_species_without_territoriality": 0,
+    "within_low": {
+      "sets": 8,
+      "cells": 7,
+      "strong": {
+        "mean": 0.0,
+        "ci95": [
+          -0.5339599417503018,
+          0.5339599417503018
+        ]
+      },
+      "other": {
+        "mean": -0.03571428571428571,
+        "ci95": [
+          -0.27885156577985193,
+          0.20742299435128048
+        ]
+      },
+      "strong_minus_other": {
+        "mean": 0.03571428571428571,
+        "ci95": [
+          -0.5709061815477132,
+          0.6423347529762846
+        ]
+      }
+    },
+    "four_groups": {
+      "sets": 2,
+      "cells": 2,
+      "interaction": {
+        "mean": -1.0071428571428571
+      }
+    }
+  }
+}

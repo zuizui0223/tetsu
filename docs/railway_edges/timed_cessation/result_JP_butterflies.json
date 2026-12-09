@@ -1,0 +1,351 @@
+{
+  "rows": 189,
+  "scores": {
+    "stop": {
+      "pre": {
+        "counts": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            11,
+            6,
+            8
+          ],
+          [
+            5,
+            5,
+            5
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "edge_fraction": {
+            "n_known": [
+              0,
+              1,
+              4,
+              1
+            ],
+            "value": null
+          }
+        }
+      },
+      "early": {
+        "counts": [
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            14,
+            6,
+            10
+          ],
+          [
+            19,
+            4,
+            7
+          ],
+          [
+            22,
+            7,
+            15
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "edge_fraction": {
+            "n_known": [
+              2,
+              3,
+              1,
+              7
+            ],
+            "value": null
+          }
+        }
+      },
+      "late": {
+        "counts": [
+          [
+            9,
+            7,
+            7
+          ],
+          [
+            11,
+            8,
+            7
+          ],
+          [
+            25,
+            14,
+            15
+          ],
+          [
+            23,
+            16,
+            16
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "edge_fraction": {
+            "n_known": [
+              2,
+              2,
+              7,
+              6
+            ],
+            "value": null
+          }
+        }
+      }
+    },
+    "live": {
+      "pre": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "edge_fraction": {
+            "n_known": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "value": null
+          }
+        }
+      },
+      "early": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "edge_fraction": {
+            "n_known": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "value": null
+          }
+        }
+      },
+      "late": {
+        "counts": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            14,
+            5,
+            9
+          ],
+          [
+            16,
+            9,
+            9
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "edge_fraction": {
+            "n_known": [
+              1,
+              1,
+              5,
+              5
+            ],
+            "value": null
+          }
+        }
+      }
+    }
+  },
+  "change_difference": {
+    "pre_early": {
+      "jaccard": null,
+      "edge_fraction": null
+    },
+    "pre_late": {
+      "jaccard": null,
+      "edge_fraction": null
+    },
+    "early_late": {
+      "jaccard": null,
+      "edge_fraction": null
+    }
+  },
+  "equal_record_jaccard": null,
+  "equal_record_traits": {},
+  "annual_pre": {
+    "stop": {
+      "2017": {
+        "counts": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            3,
+            4
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "2018": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            5,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    },
+    "live": {
+      "2017": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "2018": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    }
+  }
+}
