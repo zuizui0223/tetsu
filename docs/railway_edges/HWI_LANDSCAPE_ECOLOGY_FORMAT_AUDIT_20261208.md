@@ -13,3 +13,8 @@ Input [76e2561](https://github.com/zuizui0223/tetsu/commit/76e25612b148233aae4ec
 - Main Results byte-identical to input; original figures and numerical outputs untouched. No new models, public deposit, author approval or submission.
 
 [Previous rights review](HWI_SOURCE_RIGHTS_AUDIT_20261208.md) remains in force. The new production workflow must pass separately.
+
+
+## 2026-12-09 author-review freeze — verified
+
+The line-numbered production run 48066724370 and figure export 48066724355 both passed on `6fe576d`. The actual downloaded package, all 57 manifest file hashes, Word numeric audit (1,884 tokens), nine 600-dpi TIFFs and PDF margin labels were checked; all 41 manuscript/supplement pages reviewed as contact sheets. The extracted main-text whitespace count including tables/captions is 8,150 (declarations 177, front placeholders 46, keyword line 13, abstract 210 separately). The matching 14,226,051-byte ZIP has been preserved in the existing owner-only private Drive backup. [Frozen verification](HWI_AUTHOR_REVIEW_FREEZE_20261209.json) · [Author sign-off and final formatting checklist (Japanese)](HWI_AUTHOR_SIGNOFF_CHECKLIST_20261209_ja.md). The manuscript has not changed during this audit; minor reference/caption/table-order cleanup and full-size proofreading are listed for the final author-approved package. Rights, author and funding decisions remain open; no submission or new analysis.
