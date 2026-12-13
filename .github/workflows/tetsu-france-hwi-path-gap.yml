@@ -1,0 +1,38 @@
+name: France HWI symmetric woody path-gap audit
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/audit_france_hwi_path_gap.py
+      - .github/workflows/tetsu-france-hwi-path-gap.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install raster reader and model dependencies
+        run: python -m pip install 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'pyproj>=3.6,<4' 'rasterio>=1.4,<2' 'affine>=2.4,<3' 'requests>=2.31,<3' 'tifffile>=2024.8.30' 'imagecodecs' 'fsspec>=2024.6.0'
+      - name: Replay previous endpoint-cover result
+        run: |
+          mkdir -p results/france_hwi_path
+          node scripts/audit_france_hwi_endpoint_alignment.mjs > results/france_hwi_path/endpoint_replay.json
+      - name: Verify synthetic tests and pinned archive
+        run: python -u scripts/audit_france_hwi_path_gap.py --self-test
+      - name: Read ETag-pinned native annual pixels and evaluate fixed contrast
+        run: python -u scripts/audit_france_hwi_path_gap.py --cache "$RUNNER_TEMP/france_hwi_path" --out results/france_hwi_path
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: france-hwi-path-gap-audit
+          path: results/france_hwi_path/
+          if-no-files-found: error
