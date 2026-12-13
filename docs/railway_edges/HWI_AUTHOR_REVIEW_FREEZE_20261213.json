@@ -1,0 +1,157 @@
+{
+  "version": "hwi-author-review-candidate-freeze-20261213",
+  "date_jst": "2026-12-13",
+  "source_revision": "786c8239a238f66daf4072ff869c6bfa5553a771",
+  "scientific_source_revision": "c115961c94837a39996d54978ed81337c24e6830",
+  "workflow_run": 49086023983,
+  "job_id": 150991543554,
+  "conclusion": "success",
+  "scope": "Author-review candidate frozen by immutable commit and successful production run; not approval or submission.",
+  "package": {
+    "id": 16664835713,
+    "bytes": 14265475,
+    "sha256_metadata": "6d5175c83f4dfa3cc198a9bfa3bff637bfe5032d5ea7b6fa74269adb25aa0e83",
+    "expires_at": "2027-03-13T08:15:00Z",
+    "url": "https://github.com/zuizui0223/tetsu/actions/runs/49086023983/artifacts/16664835713"
+  },
+  "previews": {
+    "id": 16664830822,
+    "bytes": 12711080,
+    "sha256_metadata": "1199669cb8b3b2d0e669199b93c17007d6bcb240c50881d92458786450414a65",
+    "expires_at": "2027-03-13T08:15:00Z",
+    "url": "https://github.com/zuizui0223/tetsu/actions/runs/49086023983/artifacts/16664830822"
+  },
+  "build_report": {
+    "source_revision": "786c8239a238f66daf4072ff869c6bfa5553a771",
+    "scope": "Author-review package; no new analyses, author approval, license clearance, DOI deposit or submission.",
+    "source_hashes": {
+      "railway_landscape_manuscript_en.md": "80ce783bc819f0c2d681ed1b00edbae448e90c3c70e780014ebcbafd6d2ac10a",
+      "railway_landscape_supplement_en.md": "4deb41547139028278baef8fd58abd14c19cddad40c594e70d8a6b8d6bed23aa"
+    },
+    "additional_figures": [
+      {
+        "label": "FigS2",
+        "source": "hwi_supp_figS2.svg",
+        "source_sha256": "53f32e4ec3a5cf29d8113f9dd55c592363b5e03a7d51b87a95a0c6cd77298244",
+        "raster_pixels": [
+          4110,
+          2055
+        ],
+        "vector_pdf_sha256": "acbf92d2d28c3b4f63d423e96b8dcd410cf65eeba43256792a8ff5882e3217d0",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      },
+      {
+        "label": "FigS3",
+        "source": "figures/figure_S3_bird_selection.svg",
+        "source_sha256": "d86346f0a7592c9cde7f47459b2102416f0d7a8fc6e35e5dfa7a0b4bb9cee7c0",
+        "raster_pixels": [
+          4110,
+          2980
+        ],
+        "vector_pdf_sha256": "10f3bb528a8ee0bf318b0058b01d915042119eb183246d29559fa8975c9104ed",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      },
+      {
+        "label": "FigS4",
+        "source": "figures/figure_S4_habitat_evidence.svg",
+        "source_sha256": "87777e94db920b9e2da0604e4203ff4d41df404e5dd6d17a52a90dddf7cad14a",
+        "raster_pixels": [
+          4110,
+          4236
+        ],
+        "vector_pdf_sha256": "572564d9670c450e18ce391f14387142b851910de0991658c98a9f629eccefcf",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      },
+      {
+        "label": "Graphical_abstract",
+        "source": "hwi_crossing_graphical_abstract.svg",
+        "source_sha256": "5eb707885b292204f7d349fb6563a65876022ce6acd08d122e87f538999852d6",
+        "raster_pixels": [
+          4110,
+          1646
+        ],
+        "vector_pdf_sha256": "80b566e1da93693aaa47bfe437e5a3d3daaa97c3eeed1e854b0f1791ba7e516c",
+        "note": "Vector source preserved. Raster dimensions describe rendering, not original measurement resolution."
+      }
+    ],
+    "documents": {
+      "Manuscript": {
+        "source_numeric_tokens": 858,
+        "missing_numeric_tokens": {},
+        "extra_numeric_tokens": {},
+        "numeric_paragraph_order": "pass",
+        "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+        "tables": 4,
+        "docx_sha256": "876ddd5c44fbe2b10d9375ec2dd2a602457e02ec3f1d4dd08c4df87783283be3",
+        "table_caption_numbers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "word_count_method": "Whitespace count of actual visible Word OOXML; includes table cells and captions; not Microsoft Word's native counter",
+        "abstract_including_labels": 240,
+        "main_body_including_tables_captions": 8049,
+        "declarations": 177,
+        "front_placeholders": 46,
+        "keywords": 13,
+        "conservative_nonreference_nonabstract_total": 8285,
+        "abstract_limit_250": true,
+        "conservative_limit_8500": true,
+        "limits_note": "Based on previously checked journal instructions; final completed author fields and native Word count still required.",
+        "pages": 20,
+        "pdf_sha256": "316e72537538da60108498939f21ed6197a2025c3eee31c95ca70c3bdf8863c4",
+        "all_pages_rasterized": true,
+        "text_extraction_nonblank": true,
+        "continuous_line_numbering": "Word section properties and PDF margin labels verified",
+        "rendered_margin_number_count": 714
+      },
+      "Online_Resource_1": {
+        "source_numeric_tokens": 1217,
+        "missing_numeric_tokens": {},
+        "extra_numeric_tokens": {},
+        "numeric_paragraph_order": "pass",
+        "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+        "tables": 9,
+        "docx_sha256": "ec693e48423ad72a7ed6a05522d2b049aaf514002dc8ecad21e7cc9efbbb5dc6",
+        "table_caption_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "pages": 23,
+        "pdf_sha256": "b072b56f93cc0319283c33ec07815d1bef1942df4232c67ef9040f56b101f4a9",
+        "all_pages_rasterized": true,
+        "text_extraction_nonblank": true,
+        "continuous_line_numbering": "Word section properties and PDF margin labels verified",
+        "rendered_margin_number_count": 797
+      },
+      "Cover_letter_draft": {
+        "pages": 1,
+        "pdf_sha256": "3f241d653f91ef017efac84b7c463094241b468fb452167e206e3b4d9020b805",
+        "all_pages_rasterized": true,
+        "text_extraction_nonblank": true
+      }
+    }
+  },
+  "receipt_scope": "Workflow stdout report and GitHub artifact metadata inspected; this session did not download and independently hash the ZIP, inspect all pages at full size, or save this new package to private Drive.",
+  "repair": {
+    "failed_run": 49085916735,
+    "cause": "Prose reference beginning Table 3 gives was counted as a caption.",
+    "fix": "Top-level Word table adjacency and Caption-style sequence checks; no scientific source changes."
+  },
+  "remaining": [
+    "Author identity/order/affiliation/contribution/funding/ethics/conflict/approval and full-project AI disclosure",
+    "Source-specific rights, reviewer data access, durable private preservation and public DOI decision",
+    "Native Word word count after author fields are completed; final full-size proofreading",
+    "Some ancillary raw-input pipelines and original compressed root-object identity; not independent biological validation",
+    "Actual submission and publication funding arrangement"
+  ],
+  "reviewer_handoff": "docs/railway_edges/HWI_REVIEWER_AUTHOR_HANDOFF_20261213.md"
+}
