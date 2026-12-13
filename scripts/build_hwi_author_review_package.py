@@ -188,6 +188,15 @@ def set_repeat_header(row):
     p = row._tr.get_or_add_trPr()
     p.append(OxmlElement("w:tblHeader"))
 
+def next_is_table(p):
+    # A caption immediately precedes its table at body level. A prose
+    # sentence beginning "Table 3 gives..." must not be styled as a caption.
+    node=p._p.getnext()
+    while node is not None and node.tag==qn("w:p") and not node.xpath(".//w:t"):
+        node=node.getnext()
+    return node is not None and node.tag==qn("w:tbl")
+
+
 def style_docx(path, kind, table_count):
     d=Document(path)
     require(len(d.tables)==table_count, f"{kind}: wrong table count {len(d.tables)}")
@@ -234,7 +243,7 @@ def style_docx(path, kind, table_count):
             p.alignment=WD_ALIGN_PARAGRAPH.LEFT
             p.paragraph_format.keep_together=True
             p.paragraph_format.keep_with_next=False
-        elif re.match(r"^Table (S?\d+)\b",val):
+        elif re.match(r"^Table (S?\d+)\b",val) and next_is_table(p):
             p.style=d.styles["Caption"]
             p.alignment=WD_ALIGN_PARAGRAPH.LEFT
             p.paragraph_format.keep_with_next=True
@@ -347,9 +356,19 @@ def manuscript_word_and_caption_audit(path, kind):
     count=lambda xs:sum(len(x.split()) for x in xs)
     expected=4 if kind=="Manuscript" else 9
     prefix=r"Table\s+" if kind=="Manuscript" else r"Table\s+S"
-    caps=[int(re.match("^"+prefix+r"(\d+)\b",x).group(1))
-          for x in paragraphs if re.match("^"+prefix+r"(\d+)\b",x)]
-    require(caps==list(range(1,expected+1)),kind+": table captions not sequential")
+    # Audit top-level paragraphs actually attached to each table, rather
+    # than scanning prose or cells for a leading table reference.
+    doc=Document(path)
+    caps=[]
+    for p in doc.paragraphs:
+        if not next_is_table(p):
+            continue
+        match=re.match("^"+prefix+r"(\d+)\b",p.text.strip())
+        require(match is not None,kind+": table without a numbered preceding caption")
+        require(p.style.name=="Caption",kind+": preceding paragraph not styled as Caption")
+        caps.append(int(match.group(1)))
+    require(caps==list(range(1,expected+1)),
+            f"{kind}: table captions not sequential: {caps}")
     result={"table_caption_numbers":caps}
     if kind=="Manuscript":
         ia,ii,ir,ide=[paragraphs.index(x) for x in
