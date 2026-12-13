@@ -106,7 +106,7 @@ None of the 213 mapped US reaches used in the regional telemetry study, or eithe
 
 GRIP4 type-1 highways and type-2 primary roads (https://doi.org/10.5281/zenodo.6420961) were screened for actual intersections with the shared boundary, using a conservative within-feature crossing rule on the original 1,645 candidate pairs. All seven regional source receipts were required. These binary crossing indicators were added separately to the original design, which already included endpoint road density. A direct coefficient contrast was reported only if both constituent crossing indicators met the original 20-residual-block threshold. The original frozen primary test was the 2018–2022 native land50 habitat × migration-standardized active-minus-highway contrast. All results below use low-minus-high HWI Jaccard and block fixed effects; other land thresholds, endpoint models and Simpson metrics remain in the original archive.
 
-On 693 raw historical boundaries, the highway-adjusted active, inactive and highway coefficients were +0.0309 (+0.0067 to +0.0550), −0.0012 (−0.0200 to +0.0176) and +0.0107 (−0.0105 to +0.0319), respectively. The direct active-minus-highway contrast was +0.0201 (−0.0052 to +0.0455), and active-minus-inactive +0.0321 (+0.0050 to +0.0591). The active-minus-type-2-primary-road contrast was +0.0400 (−0.0001 to +0.0801). On the 396 standardized boundaries (23 residual active blocks, 26 highway blocks), the active-minus-highway contrast was −0.0071 (−0.0359 to +0.0218); the active-minus-inactive contrast was +0.0027 (−0.0242 to +0.0296). Type-2 road variation supported only eight residual blocks, so its direct contrast was not identified. On the 537-boundary raw 2025 benchmark the active-minus-highway contrast was +0.0154 (−0.0125 to +0.0434), whereas the 291-boundary standardized benchmark was below the active-crossing support threshold. The stricter land80 historical standardized comparison was also unsupported. All models remain conditional on railway-positive endpoint landscapes. GRIP4's earlier mapping epoch and road/rail feature segmentation differ. These estimates do not establish equivalence, causal effects, or rail superiority over roads in road-only landscapes. [Original frozen comparison and archived source specification](HWI_ROAD_REPLAY_GATE_20261208.md).
+On 693 raw historical boundaries, the highway-adjusted active, inactive and highway coefficients were +0.0309 (+0.0067 to +0.0550), −0.0012 (−0.0200 to +0.0176) and +0.0107 (−0.0105 to +0.0319), respectively. The direct active-minus-highway contrast was +0.0201 (−0.0052 to +0.0455), and active-minus-inactive +0.0321 (+0.0050 to +0.0591). The active-minus-type-2-primary-road contrast was +0.0400 (−0.0001 to +0.0801). On the 396 standardized boundaries (23 residual active blocks, 26 highway blocks), the active-minus-highway contrast was −0.0071 (−0.0359 to +0.0218); the active-minus-inactive contrast was +0.0027 (−0.0242 to +0.0296). Type-2 road variation supported only eight residual blocks, so its direct contrast was not identified. On the 537-boundary raw 2025 benchmark the active-minus-highway contrast was +0.0154 (−0.0125 to +0.0434), whereas the 291-boundary standardized benchmark was below the active-crossing support threshold. The stricter land80 historical standardized comparison was also unsupported. All models remain conditional on railway-positive endpoint landscapes. GRIP4's earlier mapping epoch and road/rail feature segmentation differ. These estimates do not establish equivalence, causal effects, or rail superiority over roads in road-only landscapes. The complete road replay verified 21 input ZIPs, both original external source checksums and all 96 specifications (1,577 output leaves, absolute tolerance 10⁻⁸), including unsupported fits. The original map coding is retained in this replay. [Original design](HWI_ROAD_REPLAY_GATE_20261208.md) · [Full replay receipt](HWI_ROAD_REPLAY_SUCCESS_20261213.json).
 
 ## Road crossings in the plant–bird sample
 
@@ -276,6 +276,8 @@ Main-text Table 4 summarizes the competing-process tests. This section provides 
 
 In the 345 eligible boundaries, 2,166 five-kilometre crossing windows (1,826 active and 340 disused/abandoned) were measured at 100-m increments. The metric was summed absolute heading change per kilometre; windows required the full measured segment on one mapped feature. Mapped status is from November 2026 and is not a contemporaneous operational record for each bird observation. The complete environment subset comprised 340 boundaries and 63 spatial blocks across six continents. Terrain was measured at nine locations per window; cover used WorldCover 2021 in trackside and broader windows, plus pre-existing boundary vegetation measures. Status-specific median geometry and covariates entered a common model with crossing counts, connected length and existing environmental and effort covariates, within-block centring and equal block weights. The contrast is the active-minus-inactive slope per 22.67°/km increase in heading change, not an observed change after closure.
 
+**Table S6.** Curvature status-contrast slopes on identical environmental support.
+
 | Response, 340 common boundaries | Original covariates | Terrain and vegetation added |
 |---|---:|---:|
 | Low HWI | −0.0100 [−0.0177, −0.0022] | −0.0089 [−0.0191, +0.0013] |
@@ -298,6 +300,8 @@ Published plant–bird interaction pairs exhibited excess geographical co-sharin
 
 ### Evidence roles
 
+**Table S7.** Evidence roles and limits for the competing interpretations.
+
 | Evidence role | Supported observation | Inference not warranted |
 |---|---|---|
 | Primary regional association | Table 1; stable annual direction; balanced species component | Individual movement, causal effect of operation, independent replication across six continents |
@@ -312,7 +316,7 @@ The prespecified 529-boundary incremental prediction screen passed 0 of 4 criter
 
 The original AVONET guild scan classified HWI at the median of the matched external species pool and used the same deterministic observer assignment in every year. The 537-boundary comparison uses block fixed effects with 1,000-km blocks, equal total weight per block and the original 50% land threshold. The original broader guild model designated HWI and block fixed effects secondary. The focal contrast is exploratory. The following are archived sensitivity estimates, not additional independent studies.
 
-**Table S6.** Continent omission on the fixed 537-boundary analysis. Estimates are low-minus-high active-minus-inactive differences in Jaccard units, with approximate 95% intervals. The original support rule requires at least 20 residual-information blocks for the active coefficient.
+**Table S8.** Continent omission on the fixed 537-boundary analysis. Estimates are low-minus-high active-minus-inactive differences in Jaccard units, with approximate 95% intervals. The original support rule requires at least 20 residual-information blocks for the active coefficient.
 
 | Continent omitted | Boundaries retained | Active-varying blocks | Contrast |
 |---|---:|---:|---:|
@@ -323,7 +327,7 @@ The original AVONET guild scan classified HWI at the median of the matched exter
 | Oceania | 506 | 26 | +0.0277 [+0.0086, +0.0467] |
 | South America | 482 | 23 | +0.0413 [+0.0184, +0.0642] |
 
-**Table S7.** Paired relative-minus-absolute HWI difference in the active-minus-inactive status contrast on the same selected source species pool and geographic support, expressed in low-minus-high convention. Approximate 95% intervals incorporate paired block and year covariance. The stored high-minus-low estimates and interval endpoints have been sign-reversed. The labels differ in local community membership, absolute HWI gaps and guild-specific effort covariates; this is not a mediation estimate. All four endpoint-fixed-effect Jaccard paired comparisons failed the original residual-information or rank support gate.
+**Table S9.** Paired relative-minus-absolute HWI difference in the active-minus-inactive status contrast on the same selected source species pool and geographic support, expressed in low-minus-high convention. Approximate 95% intervals incorporate paired block and year covariance. The stored high-minus-low estimates and interval endpoints have been sign-reversed. The labels differ in local community membership, absolute HWI gaps and guild-specific effort covariates; this is not a mediation estimate. All four endpoint-fixed-effect Jaccard paired comparisons failed the original residual-information or rank support gate.
 
 | Relative ranking | Land threshold | Boundaries | Relative minus absolute | Endpoint FE |
 |---|---:|---:|---:|---|
@@ -346,6 +350,6 @@ The ESA CCI and Biomass CCI project, individual biomass data providers, and Sant
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Bohatkiewicz J (2015). Do Birds Avoid Railroads as Has Been Found for Roads? *Environmental Management* 56, 643-652. https://doi.org/10.1007/s00267-015-0528-7
 - Wiącek J, Polak M, Filipiuk M, Kucharczyk M, Dawidowicz Ł (2020). Do railway lines affect the distribution of woodland birds during autumn? *PLOS ONE* 15, e0231301. https://doi.org/10.1371/journal.pone.0231301
 
-The [Savannah River vulture-tracking archive](https://doi.org/10.5441/001/1.67f77j31) contains the US telemetry data.
+The [Savannah River vulture-tracking archive](https://doi.org/10.5441/001/1.67f77j31) contains the US telemetry data used by Holland et al. (2017; https://doi.org/10.1371/journal.pone.0179819).
 
 Zhang X, Zhao T, Xu H et al. (2024). GLC_FCS30D: the first global 30 m land-cover dynamics monitoring product with a fine classification system for the period from 1985 to 2022 generated using dense-time-series Landsat imagery and the continuous change-detection method. *Earth System Science Data* 16, 1353–1381. https://doi.org/10.5194/essd-16-1353-2024

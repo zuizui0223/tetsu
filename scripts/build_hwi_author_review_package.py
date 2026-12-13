@@ -342,6 +342,35 @@ def docx_visible_paragraphs(path):
         if s.strip():result.append(s)
     return result
 
+def manuscript_word_and_caption_audit(path, kind):
+    paragraphs=docx_visible_paragraphs(path)
+    count=lambda xs:sum(len(x.split()) for x in xs)
+    expected=4 if kind=="Manuscript" else 9
+    prefix=r"Table\s+" if kind=="Manuscript" else r"Table\s+S"
+    caps=[int(re.match("^"+prefix+r"(\d+)\b",x).group(1))
+          for x in paragraphs if re.match("^"+prefix+r"(\d+)\b",x)]
+    require(caps==list(range(1,expected+1)),kind+": table captions not sequential")
+    result={"table_caption_numbers":caps}
+    if kind=="Manuscript":
+        ia,ii,ir,ide=[paragraphs.index(x) for x in
+                      ("Abstract","Introduction","Literature cited and primary data","Statements and Declarations")]
+        kw=[i for i,x in enumerate(paragraphs) if x.startswith("Keywords")]
+        require(len(kw)==1 and ia<kw[0]<ii<ir<ide,"Word count section boundaries invalid")
+        abstract=count(paragraphs[ia:kw[0]])
+        body=count(paragraphs[ii:ir])
+        declarations=count(paragraphs[ide:])
+        front=count(paragraphs[:ia])
+        keywords=count(paragraphs[kw[0]:ii])
+        conservative=body+declarations+front+keywords
+        result.update(word_count_method="Whitespace count of actual visible Word OOXML; includes table cells and captions; not Microsoft Word's native counter",
+                      abstract_including_labels=abstract,main_body_including_tables_captions=body,
+                      declarations=declarations,front_placeholders=front,keywords=keywords,
+                      conservative_nonreference_nonabstract_total=conservative,
+                      abstract_limit_250=abstract<=250,conservative_limit_8500=conservative<=8500,
+                      limits_note="Based on previously checked journal instructions; final completed author fields and native Word count still required.")
+        require(abstract<=250 and conservative<=8500,"Author-review draft exceeds conservative word-count gate")
+    return result
+
 def pandoc_doc(md, dest, reference, kind, table_count):
     run("pandoc", md, "--from=markdown-implicit_figures",
         "--to=docx", "--reference-doc="+str(reference), "-o", dest)
@@ -440,6 +469,7 @@ def main():
         md.write_text(make_markdown(DOCS/source,mapping,figures,a.ref),encoding="utf-8")
         docx=out/(name+".docx")
         check=pandoc_doc(md,docx,reference,name,ntables)
+        check.update(manuscript_word_and_caption_audit(docx,name))
         pdf=to_pdf(docx,out,work)
         check.update(inspect_pdf(pdf,work,previews,a.log_previews))
         # Inspect the margin labels in the actual PDF in addition to Word XML.
@@ -477,6 +507,7 @@ def main():
     shutil.copyfile(DOCS/"HWI_FRANCE_DIRECTION_REVIEWER_AUDIT_20261213.md",out/"France_direction_reviewer_audit.md")
     shutil.copyfile(DOCS/"HWI_537_SCOPED_STATUS_SUCCESS_20261213.json",out/"Scoped_status_receipt.json")
     shutil.copyfile(DOCS/"HWI_537_SCOPED_STATUS_GATE_20261213.md",out/"Scoped_status_design.md")
+    shutil.copyfile(DOCS/"HWI_ROAD_REPLAY_SUCCESS_20261213.json",out/"Road_full_replay_receipt.json")
     # Include only intended documents, figures and provenance; no raw records.
     report["files"]=[{"path":p.relative_to(out).as_posix(),"bytes":p.stat().st_size,"sha256":sha(p)}
                      for p in sorted(out.rglob("*")) if p.is_file()]

@@ -6,7 +6,7 @@
 |---|---|
 | Manuscript.docx | Editable English main manuscript, 5 figures and 4 tables |
 | Manuscript.pdf | Layout-review copy, not a substitute for editable text |
-| Online_Resource_1.pdf | Supplementary document: 4 figures, 7 numbered tables plus 2 explanatory tables |
+| Online_Resource_1.pdf | Supplementary document: 4 figures and 9 numbered tables |
 | Online_Resource_1.docx | Editable supplementary source |
 | Figures/ | Main figures 1–5 and S1–S4 exported as EPS/PDF/TIFF/PNG; S2–S4 also as SVG; graphical abstract as SVG/PDF/PNG |
 | Cover_letter_draft.docx | Editable letter; explicit unconfirmed declarations |
@@ -16,6 +16,7 @@
 | Source_rights_audit.json | Source-specific rights decisions; no public redistribution clearance |
 | France_path_gap_receipt.json / France_path_gap_design.md / France_direction_reviewer_audit.md | December 13 source-pixel audit, frozen design and reviewer checks; insufficient support for model fitting |
 | Scoped_status_receipt.json / Scoped_status_design.md | Successful 537-boundary coding sensitivity including biomass and paired changes; original model retained |
+| Road_full_replay_receipt.json | Complete 96-specification road replay, including originally unsupported fits |
 | package_build_report.json | Source revision, file hashes, figure and render checks |
 
 Relative evidence links in the manuscripts resolve to the immutable source commit. Image assets are regenerated from existing figure sources. S2 is redrawn from the exact data and the original plot specification, as vector art and a 600-dpi raster, rather than upsampling the old 1820 × 740 PNG. [Its numerical ledger](hwi_supp_figS2_values.json) records the source and values. Supplementary vector figures are also separately supplied for zooming; the embedded raster render is for convenient review. The graphical abstract is the existing current study-design graphic, not a new quantitative result.
@@ -24,7 +25,7 @@ Relative evidence links in the manuscripts resolve to the immutable source commi
 
 - Confirm author names, order, affiliations/addresses, corresponding-author email and telephone, ORCID if available, funding and acknowledgments. The revised editable manuscripts include continuous line numbering; verify the submission portal requirements.
 - Confirm current journal requirements and upload appropriate figure formats; use separate vector figures where possible. Check structured abstract, final Word count, metadata, all pages and figure readability. The existing graphical abstract is optional review material; the current instructions page did not establish it as mandatory.
-- Verify references, source-specific attribution and redistribution terms; preserve expiring source inputs in an authorized archive. Do not release raw observer or third-party data indiscriminately. Permanent DOI, rights clearance, full road-model replay and ancillary raw-input reconstruction are outstanding. Original bird aggregates and historical native model replays have passed.
+- Verify references, source-specific attribution and redistribution terms; preserve expiring source inputs in an authorized archive. Do not release raw observer or third-party data indiscriminately. Permanent DOI, rights clearance and ancillary raw-input reconstruction are outstanding. All original road-comparison specifications have been reproduced, including their support failures. Original bird aggregates and historical native model replays have passed.
 - Confirm funding, competing interests, contributions, ethics applicability, acknowledgments, originality, author approval and full AI disclosure. The letter and statements intentionally contain placeholders.
 - Submit only after author approval. No submission, deposit, or license assignment was performed.
 
