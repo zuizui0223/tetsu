@@ -1,0 +1,1583 @@
+{
+  "bbs": {
+    "support": {
+      "edges": 177,
+      "cells": 149,
+      "blocks": 13,
+      "continents": {
+        "North America": 177
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 6,
+        "0active_1inactive": 3,
+        "1active_0inactive": 25,
+        "1active_1inactive": 143
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 7,
+        "cross_inactive_normal": 11
+      },
+      "informative_blocks": 13
+    },
+    "gate20": false,
+    "fit": {
+      "two": {
+        "value": -0.032517284015220235,
+        "ci": [
+          -0.09056735661349158,
+          0.025532788583051108
+        ],
+        "annual": [
+          -0.050367265727221236,
+          -0.030308576263561066,
+          -0.016876010054878408
+        ],
+        "omit": [
+          -0.04344060342332392,
+          -0.011477107158583855
+        ],
+        "p": 0.24572317143314112
+      },
+      "all_routes": {
+        "value": -0.04001160439795481,
+        "ci": [
+          -0.11273468611830692,
+          0.03271147732239731
+        ],
+        "annual": [
+          -0.03902030949666338,
+          -0.04217891023586741,
+          -0.03883559346133363
+        ],
+        "omit": [
+          -0.05460639593494002,
+          -0.016733546468879163
+        ],
+        "p": 0.2537575262613305
+      },
+      "all_minus_two": {
+        "value": -0.007494320382734565,
+        "ci": [
+          -0.05784764225106214,
+          0.04285900148559301
+        ],
+        "annual": [
+          0.011346956230557852,
+          -0.011870333972306331,
+          -0.021959583406455215
+        ],
+        "omit": [
+          -0.020311361726371626,
+          0.00802879849245807
+        ],
+        "p": 0.7513066204584754
+      }
+    }
+  },
+  "design": {
+    "refs": [
+      4.0,
+      7.0,
+      11.0,
+      17.0,
+      23.0
+    ],
+    "zero_share": [
+      0.0,
+      0.008869179600886918,
+      0.021798365122615803,
+      0.0477326968973747,
+      0.33819241982507287
+    ],
+    "condition": [
+      2.2476582801982863,
+      5.126692199955147,
+      7.432185935614991,
+      9.750722016651777,
+      28.408433492528605
+    ],
+    "species_count": [
+      107.0,
+      209.0,
+      240.0,
+      270.0,
+      467.0
+    ],
+    "prior_refs": [
+      4.0,
+      7.0,
+      11.0,
+      17.0,
+      23.0
+    ]
+  },
+  "primary": {
+    "support": {
+      "edges": 475,
+      "cells": 401,
+      "blocks": 37,
+      "continents": {
+        "North America": 254,
+        "Europe": 103,
+        "South America": 44,
+        "Africa": 32,
+        "Oceania": 28,
+        "Asia": 14
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 28,
+        "0active_1inactive": 24,
+        "1active_0inactive": 120,
+        "1active_1inactive": 303
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 24,
+        "cross_inactive_normal": 32
+      },
+      "informative_blocks": 37
+    },
+    "gate20": true,
+    "fit": {
+      "main": {
+        "value": 0.0031406108637274037,
+        "ci": [
+          -0.013756740409594664,
+          0.020037962137049472
+        ],
+        "annual": [
+          0.0014871741690305335,
+          0.01598146277889094,
+          -0.008046804356739263
+        ],
+        "omit": [
+          0.0005692575851797282,
+          0.0072709494588761555
+        ],
+        "p": 0.7084237948433716
+      },
+      "lowfreq": {
+        "value": -0.004827366250905352,
+        "ci": [
+          -0.021146508013780572,
+          0.011491775511969868
+        ],
+        "annual": [
+          0.0014006808911882626,
+          -0.007727518031779578,
+          -0.008155261612124739
+        ],
+        "omit": [
+          -0.007340960921756904,
+          -0.0014062813881557865
+        ],
+        "p": 0.5523103049647836
+      },
+      "highfreq": {
+        "value": -0.001686755387177933,
+        "ci": [
+          -0.012565991903237345,
+          0.009192481128881477
+        ],
+        "annual": [
+          0.002887855060218811,
+          0.008253944747111374,
+          -0.016202065968863984
+        ],
+        "omit": [
+          -0.003239947159919643,
+          0.0003230900275907368
+        ],
+        "p": 0.7549998623481209
+      },
+      "freq_slope": {
+        "value": -0.029544813445396778,
+        "ci": [
+          -0.09010190685816608,
+          0.031012279967372526
+        ],
+        "annual": [
+          -0.01661452263213738,
+          -0.05460569253586421,
+          -0.017414225168188746
+        ],
+        "omit": [
+          -0.04187509302393868,
+          -0.019200838218070868
+        ],
+        "p": 0.3290355864993378
+      },
+      "photo_difference": {
+        "value": 0.027683657919303013,
+        "ci": [
+          0.004426550612728949,
+          0.05094076522587708
+        ],
+        "annual": [
+          0.050104625396935804,
+          0.014039985333373306,
+          0.01890636302759994
+        ],
+        "omit": [
+          0.02334353420362914,
+          0.03362637016281478
+        ],
+        "p": 0.020984899865344513
+      }
+    }
+  },
+  "wild": {
+    "value": 0.003140610863727412,
+    "two_sided": 0.6324
+  },
+  "simple": {
+    "support": {
+      "edges": 475,
+      "cells": 401,
+      "blocks": 37,
+      "continents": {
+        "North America": 254,
+        "Europe": 103,
+        "South America": 44,
+        "Africa": 32,
+        "Oceania": 28,
+        "Asia": 14
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 28,
+        "0active_1inactive": 24,
+        "1active_0inactive": 120,
+        "1active_1inactive": 303
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 24,
+        "cross_inactive_normal": 32
+      },
+      "informative_blocks": 37
+    },
+    "gate20": true,
+    "fit": {
+      "main": {
+        "value": -2.6623882923211897e-05,
+        "ci": [
+          -0.013064299717789137,
+          0.013011051951942713
+        ],
+        "annual": [
+          -0.006868124464688007,
+          0.015000873680058108,
+          -0.008212620864139738
+        ],
+        "omit": [
+          -0.002093472174252958,
+          0.003144442881714688
+        ],
+        "p": 0.9967184234795627
+      }
+    }
+  },
+  "coexist": {
+    "support": {
+      "edges": 475,
+      "cells": 401,
+      "blocks": 37,
+      "continents": {
+        "North America": 254,
+        "Europe": 103,
+        "South America": 44,
+        "Africa": 32,
+        "Oceania": 28,
+        "Asia": 14
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 28,
+        "0active_1inactive": 24,
+        "1active_0inactive": 120,
+        "1active_1inactive": 303
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 24,
+        "cross_inactive_normal": 32
+      },
+      "informative_blocks": 37
+    },
+    "gate20": true,
+    "fit": {
+      "main": {
+        "value": -0.0007222934527967113,
+        "ci": [
+          -0.02163191962796085,
+          0.020187332722367425
+        ],
+        "annual": [
+          -0.0011593488812708394,
+          0.006033258323955314,
+          -0.007040789801074608
+        ],
+        "omit": [
+          -0.003957688305244573,
+          0.005899714046433177
+        ],
+        "p": 0.9445355109572245
+      }
+    }
+  },
+  "sensitivity": {
+    "other_years": {
+      "support": {
+        "edges": 475,
+        "cells": 401,
+        "blocks": 37,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 28,
+          "0active_1inactive": 24,
+          "1active_0inactive": 120,
+          "1active_1inactive": 303
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 24,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.003140610863727402,
+          "ci": [
+            -0.013756740409594683,
+            0.020037962137049486
+          ],
+          "annual": [
+            0.0014871741690305443,
+            0.015981462778890922,
+            -0.00804680435673926
+          ],
+          "omit": [
+            0.0005692575851797161,
+            0.0072709494588761615
+          ],
+          "p": 0.708423794843372
+        },
+        "other_years": {
+          "value": 0.0063692878681930075,
+          "ci": [
+            -0.013543034468460034,
+            0.02628161020484605
+          ],
+          "annual": [
+            0.004006359529573531,
+            0.023639819199517458,
+            -0.00853831512451197
+          ],
+          "omit": [
+            0.00231816104215078,
+            0.010907010572205793
+          ],
+          "p": 0.5206366890803051
+        }
+      }
+    },
+    "prior": {
+      "support": {
+        "edges": 475,
+        "cells": 401,
+        "blocks": 37,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 28,
+          "0active_1inactive": 24,
+          "1active_0inactive": 120,
+          "1active_1inactive": 303
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 24,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.003140610863727402,
+          "ci": [
+            -0.013756740409594683,
+            0.020037962137049486
+          ],
+          "annual": [
+            0.0014871741690305443,
+            0.015981462778890922,
+            -0.00804680435673926
+          ],
+          "omit": [
+            0.0005692575851797161,
+            0.0072709494588761615
+          ],
+          "p": 0.708423794843372
+        },
+        "prior": {
+          "value": 0.0009944183049679957,
+          "ci": [
+            -0.021144031492196003,
+            0.023132868102131995
+          ],
+          "annual": [
+            0.0013066154911138429,
+            0.013381017870724342,
+            -0.011704378446934198
+          ],
+          "omit": [
+            -0.00545023367765429,
+            0.007088113002584317
+          ],
+          "p": 0.9279195461255064
+        }
+      }
+    },
+    "curved": {
+      "support": {
+        "edges": 475,
+        "cells": 401,
+        "blocks": 37,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 28,
+          "0active_1inactive": 24,
+          "1active_0inactive": 120,
+          "1active_1inactive": 303
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 24,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.003140610863727402,
+          "ci": [
+            -0.013756740409594683,
+            0.020037962137049486
+          ],
+          "annual": [
+            0.0014871741690305443,
+            0.015981462778890922,
+            -0.00804680435673926
+          ],
+          "omit": [
+            0.0005692575851797161,
+            0.0072709494588761615
+          ],
+          "p": 0.708423794843372
+        },
+        "curved": {
+          "value": 0.004829474890490813,
+          "ci": [
+            -0.01029030435472719,
+            0.01994925413570882
+          ],
+          "annual": [
+            0.006224613462722949,
+            0.017932562827300175,
+            -0.009668751618550686
+          ],
+          "omit": [
+            0.002368593714829781,
+            0.00829252504056424
+          ],
+          "p": 0.5212230527949882
+        }
+      }
+    },
+    "detected": {
+      "support": {
+        "edges": 475,
+        "cells": 401,
+        "blocks": 37,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 28,
+          "0active_1inactive": 24,
+          "1active_0inactive": 120,
+          "1active_1inactive": 303
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 24,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.003140610863727402,
+          "ci": [
+            -0.013756740409594683,
+            0.020037962137049486
+          ],
+          "annual": [
+            0.0014871741690305443,
+            0.015981462778890922,
+            -0.00804680435673926
+          ],
+          "omit": [
+            0.0005692575851797161,
+            0.0072709494588761615
+          ],
+          "p": 0.708423794843372
+        },
+        "detected": {
+          "value": 0.002695563175229052,
+          "ci": [
+            -0.018857728571982525,
+            0.024248854922440628
+          ],
+          "annual": [
+            -0.0038926141090727703,
+            0.015905005735339706,
+            -0.0039257021005797785
+          ],
+          "omit": [
+            -0.0007669641145432098,
+            0.007989281427812104
+          ],
+          "p": 0.801213904176778
+        }
+      }
+    },
+    "half": {
+      "support": {
+        "edges": 475,
+        "cells": 401,
+        "blocks": 37,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 28,
+          "0active_1inactive": 24,
+          "1active_0inactive": 120,
+          "1active_1inactive": 303
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 24,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.003140610863727402,
+          "ci": [
+            -0.013756740409594683,
+            0.020037962137049486
+          ],
+          "annual": [
+            0.0014871741690305443,
+            0.015981462778890922,
+            -0.00804680435673926
+          ],
+          "omit": [
+            0.0005692575851797161,
+            0.0072709494588761615
+          ],
+          "p": 0.708423794843372
+        },
+        "half": {
+          "value": -0.0019930874926947246,
+          "ci": [
+            -0.01852975591194686,
+            0.014543580926557413
+          ],
+          "annual": [
+            -0.001197677470465387,
+            0.010536003118127819,
+            -0.015317588125746606
+          ],
+          "omit": [
+            -0.004737859418966168,
+            0.0020315283424258506
+          ],
+          "p": 0.8082804697674987
+        }
+      }
+    },
+    "binary": {
+      "support": {
+        "edges": 474,
+        "cells": 400,
+        "blocks": 37,
+        "continents": {
+          "North America": 254,
+          "Europe": 102,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 28,
+          "0active_1inactive": 24,
+          "1active_0inactive": 120,
+          "1active_1inactive": 302
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 24,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.0036187530273861534,
+          "ci": [
+            -0.013703577041344775,
+            0.020941083096117082
+          ],
+          "annual": [
+            0.001930789867847939,
+            0.017095783744426985,
+            -0.008170314530116463
+          ],
+          "omit": [
+            0.0005692575851797161,
+            0.007761621912842388
+          ],
+          "p": 0.6743180609812925
+        },
+        "binary": {
+          "value": 0.05569024297466869,
+          "ci": [
+            -0.05198391845921247,
+            0.16336440440854985
+          ],
+          "annual": [
+            0.049448011963124226,
+            0.09054925510419053,
+            0.02707346185669133
+          ],
+          "omit": [
+            0.010525771993424797,
+            0.07174320837418915
+          ],
+          "p": 0.3011914305031204
+        }
+      }
+    },
+    "Forest": {
+      "support": {
+        "edges": 454,
+        "cells": 383,
+        "blocks": 36,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 38,
+          "Oceania": 28,
+          "Africa": 17,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 25,
+          "0active_1inactive": 21,
+          "1active_0inactive": 114,
+          "1active_1inactive": 294
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 22,
+          "cross_inactive_normal": 30
+        },
+        "informative_blocks": 36
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.005668566954912662,
+          "ci": [
+            -0.014366955965558117,
+            0.025704089875383442
+          ],
+          "annual": [
+            0.0018178413595115997,
+            0.02279712048227492,
+            -0.007609260977048531
+          ],
+          "omit": [
+            0.0025113702913527563,
+            0.01078643198666103
+          ],
+          "p": 0.5693909507725146
+        },
+        "Forest": {
+          "value": 0.005948169014871355,
+          "ci": [
+            -0.04951742540137021,
+            0.061413763431112926
+          ],
+          "annual": [
+            -0.009251502809153584,
+            0.016995560590725486,
+            0.010100449263042165
+          ],
+          "omit": [
+            -0.007109681092368835,
+            0.01805802598566634
+          ],
+          "p": 0.8289192195827504
+        }
+      }
+    },
+    "nonforest": {
+      "support": {
+        "edges": 475,
+        "cells": 401,
+        "blocks": 37,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 28,
+          "0active_1inactive": 24,
+          "1active_0inactive": 120,
+          "1active_1inactive": 303
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 24,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.003140610863727402,
+          "ci": [
+            -0.013756740409594683,
+            0.020037962137049486
+          ],
+          "annual": [
+            0.0014871741690305443,
+            0.015981462778890922,
+            -0.00804680435673926
+          ],
+          "omit": [
+            0.0005692575851797161,
+            0.0072709494588761615
+          ],
+          "p": 0.708423794843372
+        },
+        "nonforest": {
+          "value": 0.0050165127427129865,
+          "ci": [
+            -0.01071042404738937,
+            0.02074344953281534
+          ],
+          "annual": [
+            0.002378657075225496,
+            0.02093022514133706,
+            -0.008259343988423595
+          ],
+          "omit": [
+            0.0022252513796980245,
+            0.00780450081582439
+          ],
+          "p": 0.5217919589103981
+        }
+      }
+    },
+    "Shrubland": {
+      "support": {
+        "edges": 379,
+        "cells": 330,
+        "blocks": 31,
+        "continents": {
+          "North America": 245,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 27,
+          "Europe": 17,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 24,
+          "0active_1inactive": 24,
+          "1active_0inactive": 96,
+          "1active_1inactive": 235
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 20,
+          "cross_inactive_normal": 24
+        },
+        "informative_blocks": 31
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.0006536637407657848,
+          "ci": [
+            -0.015870479642650988,
+            0.017177807124182556
+          ],
+          "annual": [
+            0.0031430356727284326,
+            0.008478387176934568,
+            -0.009660431627365646
+          ],
+          "omit": [
+            -0.002290066084860432,
+            0.004507312926128122
+          ],
+          "p": 0.9361467787983495
+        },
+        "Shrubland": {
+          "value": 0.01656131685486136,
+          "ci": [
+            -0.0514703906027069,
+            0.08459302431242961
+          ],
+          "annual": [
+            -0.04726615137211185,
+            0.06820007356406182,
+            0.028750028372634094
+          ],
+          "omit": [
+            -0.005136456783627006,
+            0.026908408185482745
+          ],
+          "p": 0.622699596454297
+        }
+      }
+    },
+    "Grassland": {
+      "support": {
+        "edges": 455,
+        "cells": 395,
+        "blocks": 37,
+        "continents": {
+          "North America": 242,
+          "Europe": 102,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 21,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 27,
+          "0active_1inactive": 23,
+          "1active_0inactive": 116,
+          "1active_1inactive": 289
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 23,
+          "cross_inactive_normal": 32
+        },
+        "informative_blocks": 37
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.004396091063770068,
+          "ci": [
+            -0.014475555494177294,
+            0.023267737621717428
+          ],
+          "annual": [
+            0.0010079907811567112,
+            0.018794012279708356,
+            -0.0066137298695548635
+          ],
+          "omit": [
+            0.0018228948244718487,
+            0.009339022499341607
+          ],
+          "p": 0.6394656463696193
+        },
+        "Grassland": {
+          "value": 0.02834798083469726,
+          "ci": [
+            -0.010424856683059803,
+            0.06712081835245433
+          ],
+          "annual": [
+            -0.0025177151333250856,
+            0.02956934054787539,
+            0.05799231708954147
+          ],
+          "omit": [
+            0.022080506248990484,
+            0.035884527548086534
+          ],
+          "p": 0.14682967394890417
+        }
+      }
+    },
+    "Woodland": {
+      "support": {
+        "edges": 400,
+        "cells": 348,
+        "blocks": 35,
+        "continents": {
+          "North America": 197,
+          "Europe": 102,
+          "Africa": 31,
+          "South America": 28,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 19,
+          "0active_1inactive": 18,
+          "1active_0inactive": 99,
+          "1active_1inactive": 264
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 20,
+          "cross_inactive_normal": 29
+        },
+        "informative_blocks": 35
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.001542542749048732,
+          "ci": [
+            -0.0199538547280134,
+            0.023038940226110867
+          ],
+          "annual": [
+            0.0009205201927016786,
+            0.014252773431774127,
+            -0.01054566537732961
+          ],
+          "omit": [
+            -0.0022784137810319557,
+            0.0073161489085044685
+          ],
+          "p": 0.8849166012212712
+        },
+        "Woodland": {
+          "value": -0.029189387634209835,
+          "ci": [
+            -0.13478346602229996,
+            0.07640469075388027
+          ],
+          "annual": [
+            0.028531851639385167,
+            -0.04599806936543062,
+            -0.07010194517658405
+          ],
+          "omit": [
+            -0.055159169597972346,
+            -0.003938710881608884
+          ],
+          "p": 0.5779549860605414
+        }
+      }
+    },
+    "refs1": {
+      "support": {
+        "edges": 517,
+        "cells": 458,
+        "blocks": 52,
+        "continents": {
+          "North America": 263,
+          "Europe": 107,
+          "South America": 53,
+          "Asia": 34,
+          "Africa": 32,
+          "Oceania": 28
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 32,
+          "0active_1inactive": 28,
+          "1active_0inactive": 142,
+          "1active_1inactive": 315
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 29,
+          "cross_inactive_normal": 37
+        },
+        "informative_blocks": 52
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.0012988995163656257,
+          "ci": [
+            -0.012760121423434287,
+            0.01535792045616554
+          ],
+          "annual": [
+            -3.1925474530441176e-05,
+            0.00892488027896075,
+            -0.004996256255333432
+          ],
+          "omit": [
+            -0.0006454224204160353,
+            0.004384992315131261
+          ],
+          "p": 0.853589256754538
+        }
+      }
+    },
+    "refs3": {
+      "support": {
+        "edges": 492,
+        "cells": 421,
+        "blocks": 41,
+        "continents": {
+          "North America": 258,
+          "Europe": 103,
+          "South America": 49,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 22
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 29,
+          "0active_1inactive": 27,
+          "1active_0inactive": 130,
+          "1active_1inactive": 306
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 27,
+          "cross_inactive_normal": 34
+        },
+        "informative_blocks": 41
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": -0.00035799122034482246,
+          "ci": [
+            -0.014912376044043291,
+            0.014196393603353646
+          ],
+          "annual": [
+            -0.002369445759455059,
+            0.010110059555851807,
+            -0.008814587457431215
+          ],
+          "omit": [
+            -0.002509512239747599,
+            0.0027383139426192735
+          ],
+          "p": 0.9605993193179317
+        }
+      }
+    },
+    "refs5": {
+      "support": {
+        "edges": 433,
+        "cells": 353,
+        "blocks": 29,
+        "continents": {
+          "North America": 248,
+          "Europe": 78,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 22,
+          "Asia": 9
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 24,
+          "0active_1inactive": 23,
+          "1active_0inactive": 107,
+          "1active_1inactive": 279
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 19,
+          "cross_inactive_normal": 26
+        },
+        "informative_blocks": 29
+      },
+      "gate20": false,
+      "fit": {
+        "main": {
+          "value": 0.001138876238415096,
+          "ci": [
+            -0.012343979274872094,
+            0.014621731751702284
+          ],
+          "annual": [
+            0.0010224339320311954,
+            0.012630678652158766,
+            -0.010236483868944673
+          ],
+          "omit": [
+            -0.0018485813129005225,
+            0.003525037433147124
+          ],
+          "p": 0.8638758547059358
+        }
+      }
+    },
+    "refs8": {
+      "support": {
+        "edges": 327,
+        "cells": 256,
+        "blocks": 17,
+        "continents": {
+          "North America": 217,
+          "Europe": 71,
+          "Africa": 14,
+          "South America": 13,
+          "Oceania": 12
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 14,
+          "0active_1inactive": 14,
+          "1active_0inactive": 79,
+          "1active_1inactive": 220
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 12,
+          "cross_inactive_normal": 17
+        },
+        "informative_blocks": 17
+      },
+      "gate20": false,
+      "fit": {
+        "main": {
+          "value": 0.007720878761821065,
+          "ci": [
+            -0.008476593258710804,
+            0.023918350782352934
+          ],
+          "annual": [
+            0.008183075562555198,
+            0.021750579178267875,
+            -0.006771018455359877
+          ],
+          "omit": [
+            0.0025962974358633498,
+            0.010039126171520722
+          ],
+          "p": 0.3272945779705103
+        }
+      }
+    }
+  },
+  "drop_continent": {
+    "Africa": {
+      "support": {
+        "edges": 443,
+        "cells": 372,
+        "blocks": 34,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 22,
+          "0active_1inactive": 23,
+          "1active_0inactive": 105,
+          "1active_1inactive": 293
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 21,
+          "cross_inactive_normal": 29
+        },
+        "informative_blocks": 34
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.0030392711058148717,
+          "ci": [
+            -0.01670672971805523,
+            0.02278527192968497
+          ],
+          "annual": [
+            -0.002288186243032654,
+            0.017677658330932204,
+            -0.0062716587704549345
+          ],
+          "omit": [
+            -0.0003747988791885758,
+            0.008039096114631097
+          ],
+          "p": 0.7561380139700647
+        }
+      }
+    },
+    "Asia": {
+      "support": {
+        "edges": 461,
+        "cells": 387,
+        "blocks": 35,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 27,
+          "0active_1inactive": 24,
+          "1active_0inactive": 109,
+          "1active_1inactive": 301
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 23,
+          "cross_inactive_normal": 31
+        },
+        "informative_blocks": 35
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.004616888446198271,
+          "ci": [
+            -0.013069390238741858,
+            0.022303167131138397
+          ],
+          "annual": [
+            0.0029813423462038235,
+            0.015505137563756842,
+            -0.004635814571365854
+          ],
+          "omit": [
+            0.001988650456470922,
+            0.008844216511056291
+          ],
+          "p": 0.5992105372259763
+        }
+      }
+    },
+    "Europe": {
+      "support": {
+        "edges": 372,
+        "cells": 313,
+        "blocks": 28,
+        "continents": {
+          "North America": 254,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 25,
+          "0active_1inactive": 22,
+          "1active_0inactive": 96,
+          "1active_1inactive": 229
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 20,
+          "cross_inactive_normal": 23
+        },
+        "informative_blocks": 28
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": -0.0024311109173477553,
+          "ci": [
+            -0.019853059994678367,
+            0.014990838159982854
+          ],
+          "annual": [
+            -0.0015175152404713961,
+            0.007080763330804723,
+            -0.012856580842376593
+          ],
+          "omit": [
+            -0.006079991936396067,
+            0.0017481700837482129
+          ],
+          "p": 0.7768196357339852
+        }
+      }
+    },
+    "North America": {
+      "support": {
+        "edges": 221,
+        "cells": 200,
+        "blocks": 22,
+        "continents": {
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 16,
+          "0active_1inactive": 19,
+          "1active_0inactive": 60,
+          "1active_1inactive": 126
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 15,
+          "cross_inactive_normal": 18
+        },
+        "informative_blocks": 22
+      },
+      "gate20": false,
+      "fit": {
+        "main": {
+          "value": 0.00605969254625049,
+          "ci": [
+            -0.015526016012102586,
+            0.02764540110460357
+          ],
+          "annual": [
+            0.00666619123451923,
+            0.017359359716888123,
+            -0.005846473312655883
+          ],
+          "omit": [
+            0.002909291428211552,
+            0.01283005617509872
+          ],
+          "p": 0.5655708930701603
+        }
+      }
+    },
+    "Oceania": {
+      "support": {
+        "edges": 447,
+        "cells": 376,
+        "blocks": 34,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "South America": 44,
+          "Africa": 32,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 25,
+          "0active_1inactive": 21,
+          "1active_0inactive": 115,
+          "1active_1inactive": 286
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 21,
+          "cross_inactive_normal": 30
+        },
+        "informative_blocks": 34
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.005845168444724827,
+          "ci": [
+            -0.010648478255709488,
+            0.022338815145159143
+          ],
+          "annual": [
+            0.004504134490366015,
+            0.020359702741756754,
+            -0.007328331897948291
+          ],
+          "omit": [
+            0.0030643910154939933,
+            0.008616311009177912
+          ],
+          "p": 0.475980603004958
+        }
+      }
+    },
+    "South America": {
+      "support": {
+        "edges": 431,
+        "cells": 357,
+        "blocks": 32,
+        "continents": {
+          "North America": 254,
+          "Europe": 103,
+          "Africa": 32,
+          "Oceania": 28,
+          "Asia": 14
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 25,
+          "0active_1inactive": 11,
+          "1active_0inactive": 115,
+          "1active_1inactive": 280
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 20,
+          "cross_inactive_normal": 29
+        },
+        "informative_blocks": 32
+      },
+      "gate20": true,
+      "fit": {
+        "main": {
+          "value": 0.0047543555464519575,
+          "ci": [
+            -0.01848811239548349,
+            0.027996823488387407
+          ],
+          "annual": [
+            0.002090829036342188,
+            0.015515561934009547,
+            -0.003343324330995864
+          ],
+          "omit": [
+            0.0015726078506897976,
+            0.011472526598535116
+          ],
+          "p": 0.6794131039007059
+        }
+      }
+    }
+  },
+  "matched": {
+    "support": {
+      "edges": 177,
+      "cells": 149,
+      "blocks": 13,
+      "continents": {
+        "North America": 177
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 6,
+        "0active_1inactive": 3,
+        "1active_0inactive": 25,
+        "1active_1inactive": 143
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 7,
+        "cross_inactive_normal": 11
+      },
+      "informative_blocks": 13
+    },
+    "gate20": false,
+    "fit": {
+      "main": {
+        "value": -0.0015876919095130176,
+        "ci": [
+          -0.04519148341683525,
+          0.04201609959780922
+        ],
+        "annual": [
+          -0.0070575499749925205,
+          -0.004170620965188882,
+          0.006465095211642349
+        ],
+        "omit": [
+          -0.00921757087695295,
+          0.010074512153111769
+        ],
+        "p": 0.938074244574622
+      },
+      "two": {
+        "value": -0.03251728401522023,
+        "ci": [
+          -0.09056735661349158,
+          0.025532788583051122
+        ],
+        "annual": [
+          -0.05036726572722123,
+          -0.03030857626356105,
+          -0.016876010054878387
+        ],
+        "omit": [
+          -0.043440603423323905,
+          -0.011477107158583855
+        ],
+        "p": 0.24572317143314137
+      },
+      "all_routes": {
+        "value": -0.04001160439795481,
+        "ci": [
+          -0.11273468611830695,
+          0.03271147732239733
+        ],
+        "annual": [
+          -0.03902030949666338,
+          -0.04217891023586741,
+          -0.038835593461333626
+        ],
+        "omit": [
+          -0.05460639593494004,
+          -0.016733546468879163
+        ],
+        "p": 0.25375752626133063
+      },
+      "two_minus_photo": {
+        "value": -0.030929592105707202,
+        "ci": [
+          -0.09200701868842945,
+          0.03014783447701504
+        ],
+        "annual": [
+          -0.043309715752228736,
+          -0.026137955298372127,
+          -0.023341105266520747
+        ],
+        "omit": [
+          -0.047444103901190395,
+          -0.02019137152963658
+        ],
+        "p": 0.2915101579088773
+      },
+      "all_minus_photo": {
+        "value": -0.038423912488441764,
+        "ci": [
+          -0.10631279151348282,
+          0.029464966536599288
+        ],
+        "annual": [
+          -0.03196275952167086,
+          -0.03800828927067848,
+          -0.045300688672975965
+        ],
+        "omit": [
+          -0.05846748709707117,
+          -0.02350670351104499
+        ],
+        "p": 0.24112348931979646
+      }
+    }
+  }
+}
