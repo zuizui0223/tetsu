@@ -1,0 +1,931 @@
+{
+  "accessed": "2026-12-02",
+  "matched_gbif_counts": [
+    {
+      "area": "ES",
+      "cell": [
+        83,
+        59
+      ],
+      "year": 2019,
+      "source_count": 901,
+      "eligible_low_hwi": 901,
+      "sha256_sorted_low_records": "5c5a8679123c1f43e0114cfd40052f188291a6064457cc6713d5fd3afd4bd2ba"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        83,
+        59
+      ],
+      "year": 2020,
+      "source_count": 993,
+      "eligible_low_hwi": 993,
+      "sha256_sorted_low_records": "d6a2ae3a401a9e6f616084e92a7f1d288db27c115b159868481d156cda18410a"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        83,
+        59
+      ],
+      "year": 2021,
+      "source_count": 1084,
+      "eligible_low_hwi": 1084,
+      "sha256_sorted_low_records": "93db000f5fd22f84d11b7d828e9a523185d7040bee6acd5c8562aab34c81c37e"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        83,
+        59
+      ],
+      "year": 2022,
+      "source_count": 1237,
+      "eligible_low_hwi": 1237,
+      "sha256_sorted_low_records": "4989c196e23a8159cdc9f5c5cae40a6436dc97a5dcf8b14cd8b7a00ae473964f"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        83,
+        59
+      ],
+      "year": 2023,
+      "source_count": 1206,
+      "eligible_low_hwi": 1206,
+      "sha256_sorted_low_records": "50ee5b87ae3e3c74543388c3b108a956feef4abcf7ed9b665e031b96c22bc02c"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        83,
+        59
+      ],
+      "year": 2024,
+      "source_count": 1244,
+      "eligible_low_hwi": 1244,
+      "sha256_sorted_low_records": "94b41d86a6ae0c72252ef6e34bcdaea27c1b9849015a02e607c789382c110660"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        83,
+        59
+      ],
+      "year": 2025,
+      "source_count": 1289,
+      "eligible_low_hwi": 1289,
+      "sha256_sorted_low_records": "f78f6d5e8da6a0644c8a7f2b88511b6e8ecf4da46c8d0e586007badc5197ee49"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        84,
+        59
+      ],
+      "year": 2019,
+      "source_count": 300,
+      "eligible_low_hwi": 300,
+      "sha256_sorted_low_records": "48ee52886a93373d80c3e07b3f0a0a14b482d42fd949e0b5d8dc488ce97eec97"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        84,
+        59
+      ],
+      "year": 2020,
+      "source_count": 262,
+      "eligible_low_hwi": 262,
+      "sha256_sorted_low_records": "8cd7a2616d512616c75eafaa78f4cc5d7162bfb6f650207ab076e464d957881c"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        84,
+        59
+      ],
+      "year": 2021,
+      "source_count": 205,
+      "eligible_low_hwi": 205,
+      "sha256_sorted_low_records": "0200aa4dc718cfb3aa8cd1c192381068e4e7bc358be13f6c67863eca7f7196d4"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        84,
+        59
+      ],
+      "year": 2022,
+      "source_count": 520,
+      "eligible_low_hwi": 520,
+      "sha256_sorted_low_records": "6ffa8cbb8397359a29760d2c788eedbafcbc573d64bf80129521d1b2aadfa52f"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        84,
+        59
+      ],
+      "year": 2023,
+      "source_count": 423,
+      "eligible_low_hwi": 423,
+      "sha256_sorted_low_records": "61b7260ff3fe1d7aa378be1d34cf6ba575673d648ba8d34a77b13f2e51eb1216"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        84,
+        59
+      ],
+      "year": 2024,
+      "source_count": 297,
+      "eligible_low_hwi": 297,
+      "sha256_sorted_low_records": "23fe8887722cf8057078992f548b1fa31e55156cafdf0467b228fc262e12e573"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        84,
+        59
+      ],
+      "year": 2025,
+      "source_count": 659,
+      "eligible_low_hwi": 659,
+      "sha256_sorted_low_records": "4402eebed7406fb25f02f4b40a1d36c332a795a9b0f8d2f64a6ff6de3161010c"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        85,
+        60
+      ],
+      "year": 2019,
+      "source_count": 873,
+      "eligible_low_hwi": 873,
+      "sha256_sorted_low_records": "daf5fcd7002815cd0421fd2c47e243ae81bbfad6f9e3d0eb5c3783a63149b149"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        85,
+        60
+      ],
+      "year": 2020,
+      "source_count": 1131,
+      "eligible_low_hwi": 1131,
+      "sha256_sorted_low_records": "2e48defe8f0f5bc7547a642b71bda8a1a92c81ffd0a3c3f343e1c3fa44d4cf31"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        85,
+        60
+      ],
+      "year": 2021,
+      "source_count": 1145,
+      "eligible_low_hwi": 1145,
+      "sha256_sorted_low_records": "ff907d0501fdc84a6acd1447a99180cd23e375db9b8c56ec76898daebd2d42ea"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        85,
+        60
+      ],
+      "year": 2022,
+      "source_count": 1446,
+      "eligible_low_hwi": 1446,
+      "sha256_sorted_low_records": "c7022657890620e1ea66522f5c05d7fc62637eb647af7130cfddee1b60da08da"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        85,
+        60
+      ],
+      "year": 2023,
+      "source_count": 2155,
+      "eligible_low_hwi": 2155,
+      "sha256_sorted_low_records": "9dc4ac31bc153ab748d868a7bd4e2fd4dcfd9f20e8743248bd74816e255b2feb"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        85,
+        60
+      ],
+      "year": 2024,
+      "source_count": 1896,
+      "eligible_low_hwi": 1896,
+      "sha256_sorted_low_records": "9f856823e767abd87fc68d22cb3ce8ba620f838b6f6231588432f561e695ee2e"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        85,
+        60
+      ],
+      "year": 2025,
+      "source_count": 2183,
+      "eligible_low_hwi": 2183,
+      "sha256_sorted_low_records": "ce4039e418889846e50827628aaf8b5a393c4bb92c3bc3c8542a92d25019908e"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        86,
+        60
+      ],
+      "year": 2019,
+      "source_count": 210,
+      "eligible_low_hwi": 210,
+      "sha256_sorted_low_records": "6fbf37059afda994be0758ca4c3730e43deff7c809d6ead3311cdccd042d4b22"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        86,
+        60
+      ],
+      "year": 2020,
+      "source_count": 344,
+      "eligible_low_hwi": 344,
+      "sha256_sorted_low_records": "9af85a349b180bc16f6d5145272a3aa9eb5499593db5e998ebe0df90c2ab896c"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        86,
+        60
+      ],
+      "year": 2021,
+      "source_count": 468,
+      "eligible_low_hwi": 468,
+      "sha256_sorted_low_records": "3989d41c363469a85ff07a6a53d4e07cdc92852a25ebf107a655c15959d51757"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        86,
+        60
+      ],
+      "year": 2022,
+      "source_count": 564,
+      "eligible_low_hwi": 564,
+      "sha256_sorted_low_records": "4d40bed0b6fb85d1e170b832cce5429341a7437518f7566044393a0b151e6915"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        86,
+        60
+      ],
+      "year": 2023,
+      "source_count": 495,
+      "eligible_low_hwi": 495,
+      "sha256_sorted_low_records": "ad8524ee545b8a5a56781e45ceaa2ed02971dd9e59c985993d9cbaa23b9fd771"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        86,
+        60
+      ],
+      "year": 2024,
+      "source_count": 585,
+      "eligible_low_hwi": 585,
+      "sha256_sorted_low_records": "5632d37a3ebc3478b54c03b57e68a122e8472caa2cf4ec4dfc3da251728e1116"
+    },
+    {
+      "area": "ES",
+      "cell": [
+        86,
+        60
+      ],
+      "year": 2025,
+      "source_count": 1118,
+      "eligible_low_hwi": 1118,
+      "sha256_sorted_low_records": "0eaaafa56f80e1a4d6c3c0d369e234816c242ccd70ed96070526fa7f30a2b398"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        61
+      ],
+      "year": 2017,
+      "source_count": 766,
+      "eligible_low_hwi": 53,
+      "sha256_sorted_low_records": "82e5f5ea0054e815ffb55f4768c15f955758d2f6ab3fdb99d6dd6e9fdc5251ab"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        61
+      ],
+      "year": 2018,
+      "source_count": 1294,
+      "eligible_low_hwi": 110,
+      "sha256_sorted_low_records": "64ccbb37a9073b3a822449b21086654f09995a9ccc96528d7391027b964c816f"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        61
+      ],
+      "year": 2019,
+      "source_count": 1753,
+      "eligible_low_hwi": 178,
+      "sha256_sorted_low_records": "3af3021b221746b39c806bbf8e5fd61cc9f52929eb860edfd6a703f5c16863ac"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        61
+      ],
+      "year": 2020,
+      "source_count": 2949,
+      "eligible_low_hwi": 156,
+      "sha256_sorted_low_records": "0721320603098c962706098d25277d1c4670d41845b809104f56b3d50b24276f"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        61
+      ],
+      "year": 2021,
+      "source_count": 3155,
+      "eligible_low_hwi": 219,
+      "sha256_sorted_low_records": "b2bb7a9d890809e6e02e3a202d6c87e83e90ecbc2d9d4c410663b3ecc93feb70"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        61
+      ],
+      "year": 2022,
+      "source_count": 3977,
+      "eligible_low_hwi": 391,
+      "sha256_sorted_low_records": "16e6d2d7c2e203123c667437ec2af2a71977967b3f693f586c984bb3d5f764ff"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        61
+      ],
+      "year": 2023,
+      "source_count": 7366,
+      "eligible_low_hwi": 799,
+      "sha256_sorted_low_records": "1604790b4cf7ef25ef94dc3507ac41aa3b8e2ba5dce40d519ed59cc7b6fa560e"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        62
+      ],
+      "year": 2017,
+      "source_count": 856,
+      "eligible_low_hwi": 66,
+      "sha256_sorted_low_records": "16e5a9e04a009849da0cb7133153069f5e7bcc303a4ec6f2cdf12e45fe918761"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        62
+      ],
+      "year": 2018,
+      "source_count": 971,
+      "eligible_low_hwi": 74,
+      "sha256_sorted_low_records": "2f95f6f5c9a5a1a4d34ae1f68f9be2f10c225a9df8cfec8fa08c06e5666d8f17"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        62
+      ],
+      "year": 2019,
+      "source_count": 2383,
+      "eligible_low_hwi": 185,
+      "sha256_sorted_low_records": "4870b791553b9ef2b38cd3318afb0d13129a298751056e5988fb4e19229f2990"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        62
+      ],
+      "year": 2020,
+      "source_count": 2850,
+      "eligible_low_hwi": 265,
+      "sha256_sorted_low_records": "7ad3d29215bb3c57262994071c491d60e7d44c7d571ed1bf7faa6c2c8be4193b"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        62
+      ],
+      "year": 2021,
+      "source_count": 3839,
+      "eligible_low_hwi": 383,
+      "sha256_sorted_low_records": "f25a571764999197de2bc9b5c80102d27fc098fe66e6cfd2507f06e4e9af9db9"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        62
+      ],
+      "year": 2022,
+      "source_count": 8603,
+      "eligible_low_hwi": 1019,
+      "sha256_sorted_low_records": "78a01e7be79c2f9bdb11dde1905a5b893c39822791345d29828050e0a965dacf"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        155,
+        62
+      ],
+      "year": 2023,
+      "source_count": 12716,
+      "eligible_low_hwi": 1461,
+      "sha256_sorted_low_records": "678aea5558a4145246d628ea7683b17fc34326fdce4091aad4df1a6b6914c455"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        61
+      ],
+      "year": 2017,
+      "source_count": 267,
+      "eligible_low_hwi": 9,
+      "sha256_sorted_low_records": "77b712327517e5c9dfdcfc0c55b9b3bc0899f03047e22656ff69cf30c2538ece"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        61
+      ],
+      "year": 2018,
+      "source_count": 761,
+      "eligible_low_hwi": 30,
+      "sha256_sorted_low_records": "ad257537b849d2494ba5086a046476cf70dfe5f0d466849546c1b844c152bc1e"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        61
+      ],
+      "year": 2019,
+      "source_count": 633,
+      "eligible_low_hwi": 39,
+      "sha256_sorted_low_records": "8d257196cb0a093481d71f8e9292ab78bd1df916abc500d73e00e7dd48d5b9db"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        61
+      ],
+      "year": 2020,
+      "source_count": 425,
+      "eligible_low_hwi": 11,
+      "sha256_sorted_low_records": "0f338a375c78e0b1ccfb4836f4cbfa7fb40b9a26bc4b73cd6cc522e40d4f7689"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        61
+      ],
+      "year": 2021,
+      "source_count": 721,
+      "eligible_low_hwi": 57,
+      "sha256_sorted_low_records": "2f8c5df0fec0c57baa5894db062f9826fb73572819f99ad417c6c2ac88630f9d"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        61
+      ],
+      "year": 2022,
+      "source_count": 1330,
+      "eligible_low_hwi": 136,
+      "sha256_sorted_low_records": "364cadaa4523032b828865f0cd5a8eb4db65caa0ceaef1013e7920060c3d71c9"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        61
+      ],
+      "year": 2023,
+      "source_count": 2597,
+      "eligible_low_hwi": 221,
+      "sha256_sorted_low_records": "9a4a97506c0faad13f7483bc33863c330eb96fddaf20b30daf5be0961447f962"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        62
+      ],
+      "year": 2017,
+      "source_count": 1800,
+      "eligible_low_hwi": 155,
+      "sha256_sorted_low_records": "3af33c11d67ef8cf1f199be26cd7915eb44735deb794412fc1931e69b65bdedf"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        62
+      ],
+      "year": 2018,
+      "source_count": 3291,
+      "eligible_low_hwi": 342,
+      "sha256_sorted_low_records": "16898c9bbc6395616892d7a510b0971d97c55aed43cc975c089503d1d78719ee"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        62
+      ],
+      "year": 2019,
+      "source_count": 3845,
+      "eligible_low_hwi": 405,
+      "sha256_sorted_low_records": "1fde754f99399a82470a6196cde4f49176be8d7d9250106f3b93c0b40ab27bcc"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        62
+      ],
+      "year": 2020,
+      "source_count": 2058,
+      "eligible_low_hwi": 149,
+      "sha256_sorted_low_records": "31a8f277f65440f72c07ac2eb292de93d870b62cbc45fc9647c75752ad45b06f"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        62
+      ],
+      "year": 2021,
+      "source_count": 1510,
+      "eligible_low_hwi": 96,
+      "sha256_sorted_low_records": "e3c81b9cde4afaffb3d337ee775bfd05df8fc7c843c2f7150f48acfc33485a9c"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        62
+      ],
+      "year": 2022,
+      "source_count": 3507,
+      "eligible_low_hwi": 278,
+      "sha256_sorted_low_records": "dcca062b24fbc2dd24b60a48fcab842b1854eb7f2018fbc5b7057b5571ac31b4"
+    },
+    {
+      "area": "JP",
+      "cell": [
+        156,
+        62
+      ],
+      "year": 2023,
+      "source_count": 12353,
+      "eligible_low_hwi": 1272,
+      "sha256_sorted_low_records": "46fbca43d0a1310e6e2bd0d9e78acd0c4318dc63340a1999172a745926b9c754"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        150,
+        57
+      ],
+      "year": 2016,
+      "source_count": 641,
+      "eligible_low_hwi": 42,
+      "sha256_sorted_low_records": "6295d8a9f2cb6255200dbfe73373ce4e307a949b3024994bd8e51cff2ac7b1be"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        150,
+        57
+      ],
+      "year": 2017,
+      "source_count": 1197,
+      "eligible_low_hwi": 60,
+      "sha256_sorted_low_records": "162c0e1ca5c9b09a56d8d3d36b0fb7b238a5e19947da9cd51dda7e959c1afabe"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        150,
+        57
+      ],
+      "year": 2018,
+      "source_count": 1356,
+      "eligible_low_hwi": 120,
+      "sha256_sorted_low_records": "d5a3def54fd6a75a95b58273151cb5551b1918bd60831499e795ae197c397eef"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        150,
+        57
+      ],
+      "year": 2019,
+      "source_count": 2278,
+      "eligible_low_hwi": 145,
+      "sha256_sorted_low_records": "21ef622fc4cc2583f41f553e58cb5a8481fe5907a3a927c47f0c20a771e281c4"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        150,
+        57
+      ],
+      "year": 2020,
+      "source_count": 1560,
+      "eligible_low_hwi": 172,
+      "sha256_sorted_low_records": "b5cd08353fa82d43e4f7ca7dc7137427878fc8ff33a84aa24bc282f2e4dd07ec"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        150,
+        57
+      ],
+      "year": 2021,
+      "source_count": 3276,
+      "eligible_low_hwi": 232,
+      "sha256_sorted_low_records": "c01ff96ead3f0532495fe33bf7f260cacb256b4e17406c6d1a11c1c87850d956"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        150,
+        57
+      ],
+      "year": 2022,
+      "source_count": 7308,
+      "eligible_low_hwi": 671,
+      "sha256_sorted_low_records": "311992e5d5688e86e2686576d13b9ee554372e96fb05080bb6477c401b162ef8"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        151,
+        57
+      ],
+      "year": 2016,
+      "source_count": 1808,
+      "eligible_low_hwi": 152,
+      "sha256_sorted_low_records": "2f8275ac1772fa67dd418bf24248199466e3c58619605fafeadcefee604d76d2"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        151,
+        57
+      ],
+      "year": 2017,
+      "source_count": 1925,
+      "eligible_low_hwi": 148,
+      "sha256_sorted_low_records": "3dc58a581f2f930e2482f782d68e6c87aeb362cd04075377596eacf69a21df56"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        151,
+        57
+      ],
+      "year": 2018,
+      "source_count": 2181,
+      "eligible_low_hwi": 174,
+      "sha256_sorted_low_records": "ee9f699f831b2aa0a4970af1f680849a06c1cd295b68f9c4e0de5dd8ac905f21"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        151,
+        57
+      ],
+      "year": 2019,
+      "source_count": 2458,
+      "eligible_low_hwi": 164,
+      "sha256_sorted_low_records": "199fbd09f5e39c84928a3aa939a1bb884cdfd10d43676f8d03e10a26f280d198"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        151,
+        57
+      ],
+      "year": 2020,
+      "source_count": 1888,
+      "eligible_low_hwi": 173,
+      "sha256_sorted_low_records": "74de8ba065edcead701f9729314e32c939363e008360d7a13a49d5150ca8e6dc"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        151,
+        57
+      ],
+      "year": 2021,
+      "source_count": 4525,
+      "eligible_low_hwi": 427,
+      "sha256_sorted_low_records": "4f089916e756d0b7cff2eabaddea83c5cfc73d071943917e527e02f32fe8ed7b"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        151,
+        57
+      ],
+      "year": 2022,
+      "source_count": 7473,
+      "eligible_low_hwi": 757,
+      "sha256_sorted_low_records": "b49f5ee3d84a0affd853d109e1673a080cd104403b011e08db990e3b30368cf5"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        152,
+        58
+      ],
+      "year": 2016,
+      "source_count": 2444,
+      "eligible_low_hwi": 163,
+      "sha256_sorted_low_records": "19dda35e3ec4a7e12c154e57713d14c7b7f30c73d1083ccf488915ff14b2fa66"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        152,
+        58
+      ],
+      "year": 2017,
+      "source_count": 3760,
+      "eligible_low_hwi": 219,
+      "sha256_sorted_low_records": "c96c64fa41987e2089f0e64b7428614b19a4830f8c310eca76de6f3f7938fce8"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        152,
+        58
+      ],
+      "year": 2018,
+      "source_count": 5427,
+      "eligible_low_hwi": 323,
+      "sha256_sorted_low_records": "442e29ed1b71679ceaec97177d0ad90086aa6dcaf0b578ab0ba67af3d9956bd5"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        152,
+        58
+      ],
+      "year": 2019,
+      "source_count": 5630,
+      "eligible_low_hwi": 307,
+      "sha256_sorted_low_records": "8d5f6e0416a35252f38c5fb9020877ea2ef4e4a58529a47d91179effb6ea7b51"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        152,
+        58
+      ],
+      "year": 2020,
+      "source_count": 4587,
+      "eligible_low_hwi": 269,
+      "sha256_sorted_low_records": "f8b60ef189d7cff2676be43dbd64f088ee83a493d12b0073ab196e23b708d744"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        152,
+        58
+      ],
+      "year": 2021,
+      "source_count": 5352,
+      "eligible_low_hwi": 402,
+      "sha256_sorted_low_records": "0810c8851c4f1a396750a8d144b78e830ffe304fe4fd9736d1753fe0d65cb509"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        152,
+        58
+      ],
+      "year": 2022,
+      "source_count": 20475,
+      "eligible_low_hwi": 1530,
+      "sha256_sorted_low_records": "2e5efa2538945a9a0a612b8a7f774befd712aba4109b91432124be0819c28956"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        153,
+        58
+      ],
+      "year": 2016,
+      "source_count": 8962,
+      "eligible_low_hwi": 727,
+      "sha256_sorted_low_records": "bf098b25c0e26043433da5a840075656ac03a00dbe063bb07b6beee255df4c3d"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        153,
+        58
+      ],
+      "year": 2017,
+      "source_count": 6964,
+      "eligible_low_hwi": 788,
+      "sha256_sorted_low_records": "bd3dd6fe349c0443255eb423b29fd36f52af3d8fe33829155c2446a8d1a875c6"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        153,
+        58
+      ],
+      "year": 2018,
+      "source_count": 8878,
+      "eligible_low_hwi": 853,
+      "sha256_sorted_low_records": "9c74803b49899081152092f552a5ee719ff88777d135c5916f138870c7dced27"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        153,
+        58
+      ],
+      "year": 2019,
+      "source_count": 10271,
+      "eligible_low_hwi": 1159,
+      "sha256_sorted_low_records": "0526ab1c4479c214bc3489b646b9f55b662a8d68f1d95fe260ffc976a448fc13"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        153,
+        58
+      ],
+      "year": 2020,
+      "source_count": 5153,
+      "eligible_low_hwi": 613,
+      "sha256_sorted_low_records": "be40ab6835883aa028bd35c9648f82e30179bc63a6db358e98bc347dacc6f8bd"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        153,
+        58
+      ],
+      "year": 2021,
+      "source_count": 4749,
+      "eligible_low_hwi": 636,
+      "sha256_sorted_low_records": "e989f0f0c6cbba3b59caf2da272f1f47217275252c641a94876f3828e4d0a6ef"
+    },
+    {
+      "area": "SK",
+      "cell": [
+        153,
+        58
+      ],
+      "year": 2022,
+      "source_count": 39862,
+      "eligible_low_hwi": 4019,
+      "sha256_sorted_low_records": "0e542f1630a304bc2d78f5add9440ec1f6ed1d25f8dbc623d94ed664943f2061"
+    }
+  ],
+  "spanish_archived_bird_jaccards_replayed": 4,
+  "verified_100m_transects": 8273
+}

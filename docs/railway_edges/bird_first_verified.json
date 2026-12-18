@@ -1,0 +1,533 @@
+{
+  "tw": {
+    "visits": 9168,
+    "positions": 4007,
+    "cells": 5,
+    "teams_or_effort": {
+      "same_team": 9121
+    },
+    "near_visits": 1413,
+    "selected_triplets": {
+      "other_former": 4,
+      "active": 2,
+      "temporary_suspension": 1
+    },
+    "estimated": {
+      "active / 6min point": {
+        "n_rows": 2,
+        "n_routes": 1,
+        "n_cells": 1,
+        "estimates": {
+          "low": {
+            "estimate": -0.3660714285714286,
+            "interval": null
+          },
+          "high": {
+            "estimate": 0.0513888888888889,
+            "interval": null
+          },
+          "difference": {
+            "estimate": -0.41746031746031753,
+            "interval": null
+          }
+        }
+      },
+      "other_former / 6min point": {
+        "n_rows": 2,
+        "n_routes": 2,
+        "n_cells": 1,
+        "estimates": {
+          "low": {
+            "estimate": -0.5,
+            "interval": null
+          },
+          "high": {
+            "estimate": -0.024999999999999967,
+            "interval": null
+          },
+          "difference": {
+            "estimate": -0.47500000000000003,
+            "interval": null
+          }
+        }
+      },
+      "temporary_suspension / 6min point": {
+        "n_rows": 1,
+        "n_routes": 1,
+        "n_cells": 1,
+        "estimates": {
+          "low": {
+            "estimate": -0.31746031746031744,
+            "interval": null
+          },
+          "high": {
+            "estimate": 0.0,
+            "interval": null
+          },
+          "difference": {
+            "estimate": -0.31746031746031744,
+            "interval": null
+          }
+        }
+      }
+    },
+    "matched_status_pairs": {},
+    "windows": {
+      "other_former": 270,
+      "open_former": 42
+    },
+    "three_statuses_near_visits": [],
+    "whole_cell_screen": [
+      {
+        "cell": [
+          145,
+          51
+        ],
+        "positions": 2182,
+        "year": 2022,
+        "screened": 1321,
+        "closed": 0
+      },
+      {
+        "cell": [
+          145,
+          52
+        ],
+        "positions": 1579,
+        "year": 2022,
+        "screened": 149,
+        "closed": 0
+      },
+      {
+        "cell": [
+          145,
+          50
+        ],
+        "positions": 159,
+        "year": 2022,
+        "screened": 68,
+        "closed": 0
+      },
+      {
+        "cell": [
+          144,
+          52
+        ],
+        "positions": 50,
+        "year": 2022,
+        "screened": 0,
+        "closed": 0
+      },
+      {
+        "cell": [
+          144,
+          51
+        ],
+        "positions": 37,
+        "year": 2022,
+        "screened": 121,
+        "closed": 0
+      }
+    ],
+    "three_statuses_in_cell": []
+  },
+  "au": {
+    "visits": 16216,
+    "positions": 7384,
+    "cells": 71,
+    "teams_or_effort": {
+      "same_team": 0,
+      "single_observer_effort": 13519
+    },
+    "near_visits": 1945,
+    "selected_triplets": {
+      "active": 5,
+      "other_former": 1
+    },
+    "estimated": {
+      "active / 5 minute point search": {
+        "n_rows": 2,
+        "n_routes": 2,
+        "n_cells": 2,
+        "estimates": {
+          "low": {
+            "estimate": 0.25,
+            "interval": null
+          },
+          "high": {
+            "estimate": 0.00972222222222223,
+            "interval": null
+          },
+          "difference": {
+            "estimate": 0.24027777777777778,
+            "interval": null
+          }
+        }
+      },
+      "other_former / 2ha, 20 minute search": {
+        "n_rows": 1,
+        "n_routes": 1,
+        "n_cells": 1,
+        "estimates": {
+          "low": {
+            "estimate": -0.16666666666666669,
+            "interval": null
+          },
+          "high": {
+            "estimate": -0.09774436090225563,
+            "interval": null
+          },
+          "difference": {
+            "estimate": -0.06892230576441105,
+            "interval": null
+          }
+        }
+      }
+    },
+    "matched_status_pairs": {},
+    "windows": {
+      "other_former": 161,
+      "open_former": 49
+    },
+    "three_statuses_near_visits": [],
+    "whole_cell_screen": [
+      {
+        "cell": [
+          156,
+          14
+        ],
+        "positions": 445,
+        "year": 2024,
+        "screened": 933,
+        "closed": 0
+      },
+      {
+        "cell": [
+          157,
+          14
+        ],
+        "positions": 406,
+        "year": 2024,
+        "screened": 1003,
+        "closed": 2
+      },
+      {
+        "cell": [
+          159,
+          16
+        ],
+        "positions": 405,
+        "year": 2024,
+        "screened": 33,
+        "closed": 0
+      },
+      {
+        "cell": [
+          154,
+          15
+        ],
+        "positions": 338,
+        "year": 2024,
+        "screened": 103,
+        "closed": 0
+      },
+      {
+        "cell": [
+          160,
+          17
+        ],
+        "positions": 294,
+        "year": 2024,
+        "screened": 7,
+        "closed": 0
+      },
+      {
+        "cell": [
+          153,
+          15
+        ],
+        "positions": 244,
+        "year": 2024,
+        "screened": 20,
+        "closed": 0
+      },
+      {
+        "cell": [
+          157,
+          15
+        ],
+        "positions": 200,
+        "year": 2024,
+        "screened": 421,
+        "closed": 0
+      },
+      {
+        "cell": [
+          156,
+          13
+        ],
+        "positions": 169,
+        "year": 2021,
+        "screened": 0,
+        "closed": 0
+      },
+      {
+        "cell": [
+          156,
+          14
+        ],
+        "positions": 131,
+        "year": 2024,
+        "screened": 933,
+        "closed": 0
+      },
+      {
+        "cell": [
+          155,
+          15
+        ],
+        "positions": 109,
+        "year": 2024,
+        "screened": 688,
+        "closed": 0
+      },
+      {
+        "cell": [
+          158,
+          16
+        ],
+        "positions": 105,
+        "year": 2021,
+        "screened": 154,
+        "closed": 0
+      },
+      {
+        "cell": [
+          142,
+          17
+        ],
+        "positions": 89,
+        "year": 2024,
+        "screened": 23,
+        "closed": 0
+      }
+    ],
+    "three_statuses_in_cell": [
+      [
+        157,
+        14,
+        2024
+      ]
+    ]
+  },
+  "us": {
+    "visits": 719,
+    "positions": 223,
+    "cells": 5,
+    "teams_or_effort": {
+      "same_team": 719
+    },
+    "near_visits": 190,
+    "selected_triplets": {
+      "other_former": 1
+    },
+    "estimated": {
+      "other_former / 5min first half of 10min point, 50m": {
+        "n_rows": 1,
+        "n_routes": 1,
+        "n_cells": 1,
+        "estimates": {
+          "low": {
+            "estimate": 0.0,
+            "interval": null
+          },
+          "high": {
+            "estimate": -0.5,
+            "interval": null
+          },
+          "difference": {
+            "estimate": 0.5,
+            "interval": null
+          }
+        }
+      }
+    },
+    "matched_status_pairs": {},
+    "windows": {
+      "other_former": 30
+    },
+    "three_statuses_near_visits": [],
+    "whole_cell_screen": [
+      {
+        "cell": [
+          50,
+          60
+        ],
+        "positions": 104,
+        "year": 2024,
+        "screened": 270,
+        "closed": 0
+      },
+      {
+        "cell": [
+          49,
+          59
+        ],
+        "positions": 84,
+        "year": 2024,
+        "screened": 17,
+        "closed": 0
+      }
+    ],
+    "three_statuses_in_cell": []
+  },
+  "jiji": {
+    "same_sites_and_team": true,
+    "rows": [
+      {
+        "year": 2020,
+        "day": "2020-03-01",
+        "status": "active",
+        "distance_m": [
+          754.6,
+          837.2
+        ],
+        "shared_union": [
+          [
+            [
+              1,
+              7
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              9
+            ]
+          ]
+        ],
+        "low": -0.6071428571428572,
+        "high": 0.02777777777777779,
+        "difference": -0.634920634920635,
+        "corridor": {
+          "n": 10,
+          "valid": 10,
+          "stable_open": 0,
+          "recent_trees": 0,
+          "open_to_trees": 0
+        }
+      },
+      {
+        "year": 2021,
+        "day": "2021-03-06",
+        "status": "active",
+        "distance_m": [
+          754.6,
+          837.2
+        ],
+        "shared_union": [
+          [
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              10
+            ]
+          ]
+        ],
+        "low": -0.125,
+        "high": 0.07500000000000001,
+        "difference": -0.2,
+        "corridor": {
+          "n": 10,
+          "valid": 10,
+          "stable_open": 0,
+          "recent_trees": 0,
+          "open_to_trees": 0
+        }
+      },
+      {
+        "year": 2022,
+        "day": "2022-03-11",
+        "status": "temporary_suspension",
+        "distance_m": [
+          754.6,
+          837.2
+        ],
+        "shared_union": [
+          [
+            [
+              1,
+              9
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        ],
+        "low": -0.31746031746031744,
+        "high": 0.0,
+        "difference": -0.31746031746031744,
+        "corridor": {
+          "n": 10,
+          "valid": 10,
+          "stable_open": 0,
+          "recent_trees": 0,
+          "open_to_trees": 0
+        }
+      }
+    ],
+    "between_year_eligibility": [
+      {
+        "pre_year": 2020,
+        "post_year": 2022,
+        "calendar_day_gap": 10,
+        "largest_cover_fraction_gap": 0.15384615384615385,
+        "matched": false
+      },
+      {
+        "pre_year": 2021,
+        "post_year": 2022,
+        "calendar_day_gap": 5,
+        "largest_cover_fraction_gap": 0.4615384615384615,
+        "matched": false
+      }
+    ]
+  },
+  "federal_centerline_check": {
+    "selected": 3,
+    "computable": 2,
+    "passes_state_assignment": 0
+  }
+}

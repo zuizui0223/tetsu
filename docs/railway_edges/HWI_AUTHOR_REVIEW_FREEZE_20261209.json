@@ -1,0 +1,113 @@
+{
+  "version": "tetsu-hwi-line-numbered-author-review-freeze-v1",
+  "audit_date_jst": "2026-12-09",
+  "manuscript_revision": "6fe576dd7d0689984a67f2e838b746937dedbcd8",
+  "workflow_run": 48066724370,
+  "job": 147478559068,
+  "workflow_conclusion": "success",
+  "figure_export_run": 48066724355,
+  "documents": {
+    "Manuscript": {
+      "source_numeric_tokens": 826,
+      "missing_numeric_tokens": {},
+      "extra_numeric_tokens": {},
+      "numeric_paragraph_order": "pass",
+      "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+      "tables": 4,
+      "docx_sha256": "5c24d9d9966cc089c8263744101994a2716a8080a4d8d8ce410022b0bca2c979",
+      "pages": 20,
+      "pdf_sha256": "b744560389c644a2c13c9e52c77b03bccb97cd23535d2e9c99faa62ce143d13b",
+      "all_pages_rasterized": true,
+      "text_extraction_nonblank": true,
+      "continuous_line_numbering": "Word section properties and PDF margin labels verified",
+      "rendered_margin_number_count": 716
+    },
+    "Online_Resource_1": {
+      "source_numeric_tokens": 1058,
+      "missing_numeric_tokens": {},
+      "extra_numeric_tokens": {},
+      "numeric_paragraph_order": "pass",
+      "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+      "tables": 9,
+      "docx_sha256": "7aa77fc89a628b8c9363f14423cfafdb6a4a3cc34494f6de876b5c9fcd742cde",
+      "pages": 21,
+      "pdf_sha256": "072b445b3501b136ef3af2a18944db45e77d72d7d8051774882760f0dcb66965",
+      "all_pages_rasterized": true,
+      "text_extraction_nonblank": true,
+      "continuous_line_numbering": "Word section properties and PDF margin labels verified",
+      "rendered_margin_number_count": 718
+    },
+    "Cover_letter_draft": {
+      "pages": 1,
+      "pdf_sha256": "6310db1a51b488a5f756a4cb3eba398455c67fb9ae63ac43d6072ce9a353cdac",
+      "all_pages_rasterized": true,
+      "text_extraction_nonblank": true
+    }
+  },
+  "source_hashes": {
+    "railway_landscape_manuscript_en.md": "1df305126ad5f18b4efff7156a8001b6a5fcffe5ea256300b72537bafce5fb3b",
+    "railway_landscape_supplement_en.md": "5899c3b95f844ec135a731db55211f4bce0bd4c6874b76faba70626e08b187f8"
+  },
+  "artifacts": {
+    "package": {
+      "id": 16169904675,
+      "bytes": 14226051,
+      "sha256": "2a792f2d6c45ee93205943d2254de82158bfc22d8f4ce6d419af8e0e014e3ff8",
+      "expires_at": "2027-03-08T13:07:23Z"
+    },
+    "previews": {
+      "id": 16169824835,
+      "bytes": 12135421,
+      "sha256": "74712bafb45ca7ceb6c17b852fdfc9885ca13056acfa3ee6491b25666294d8c0",
+      "expires_at": "2027-03-08T13:07:23Z"
+    }
+  },
+  "independent_download_checks": {
+    "actual_zip_sha256": "2a792f2d6c45ee93205943d2254de82158bfc22d8f4ce6d419af8e0e014e3ff8",
+    "actual_zip_bytes": 14226051,
+    "zip_crc": "pass",
+    "manifest_file_hashes_verified": 57,
+    "manuscript_word_whitespace_count": {
+      "introduction_through_data_reproducibility_including_captions_and_tables": 8150,
+      "declarations": 177,
+      "front_title_and_placeholders": 46,
+      "keywords_line": 13,
+      "abstract_including_labels": 210
+    },
+    "docx_main_figures": 5,
+    "docx_main_tables": 4,
+    "docx_supp_figures": 4,
+    "docx_supp_tables": 9,
+    "numbered_supp_tables": 7,
+    "tiff_files": 9,
+    "tiff_dpi": [
+      600,
+      600
+    ],
+    "tiff_color_mode": "RGB",
+    "pdf_main_and_supp_pages": 41,
+    "pdf_text_boxes_outside_pages": 0,
+    "pdf_all_main_and_supp_pages_reviewed_as_contact_sheets": true,
+    "full_size_line_by_line_proofreading": false,
+    "cover_letter_reviewed_as_contact_sheet": true
+  },
+  "private_preservation": {
+    "provider": "Google Drive",
+    "metadata_readback": {
+      "bytes": 14226051,
+      "sha256": "2a792f2d6c45ee93205943d2254de82158bfc22d8f4ce6d419af8e0e014e3ff8",
+      "shared": false,
+      "permissions": [
+        "owner"
+      ]
+    },
+    "scope": "Existing owner-only backup folder. Private Drive identifiers are not published."
+  },
+  "format_remaining": [
+    "Main Methods mentions Table 4 before Tables 1–3; move first Table 4 textual citation to its Results context before submission.",
+    "Holland et al. (2017) is listed in the main references but not matched by the first-author/year citation heuristic in main text; confirm relation to the Savannah River tracking dataset and cite explicitly or place it in supplement as appropriate.",
+    "Two supporting supplement tables are not numbered; if treated as formal tables, number all nine sequentially and update manuscript references to former S6–S7. Check figure-panel label casing and figure lettering at actual publication size.",
+    "Contact-sheet inspection is not original-size proofreading; whitespace and split tables remain visible but no out-of-page text detected."
+  ],
+  "scientific_scope": "No manuscript, model, numerical result or figure source changed during the December 9 audit. This is a frozen author-review snapshot, not an assertion of submission readiness, completed bibliography/license clearance, a new model replay or an actual submission."
+}

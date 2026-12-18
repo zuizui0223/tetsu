@@ -1,0 +1,166 @@
+{
+  "target_cell": [
+    161,
+    19
+  ],
+  "case_reaches": 1,
+  "active_lines": {
+    "AU_casino_kyogle": {
+      "km": 28.374169779174423,
+      "cells": [
+        [
+          160,
+          19
+        ]
+      ]
+    },
+    "AU_byron": {
+      "km": 2.980685276836944,
+      "cells": [
+        [
+          161,
+          19
+        ]
+      ]
+    }
+  },
+  "open_controls": [
+    {
+      "start_index": 171,
+      "end_index": 178,
+      "distance_to_case_m": 3242.1,
+      "span_m": 698.8,
+      "birdata_visits": 0,
+      "fixed_visits": 0,
+      "fixed_sites": 0,
+      "public_survey_geometry": [
+        {
+          "route": "AU_nsw",
+          "reach": 171,
+          "year": 2024,
+          "source_sha256": "790e047ba87eb4585fabf799c1820fe9231da222e4120d801a12a2e45f400c69",
+          "query": {
+            "taxonKey": 212,
+            "year": 2024,
+            "hasCoordinate": "true",
+            "hasGeospatialIssue": "false",
+            "decimalLongitude": "153.38293,153.42999",
+            "decimalLatitude": "-28.76728,-28.74079"
+          },
+          "n_survey_ids": 2,
+          "sites": 2,
+          "positions_in_span": 0,
+          "geometry_all": 0,
+          "geometry_in_span": 0,
+          "anchor_in_span": false,
+          "anchor_as_focal": 0
+        },
+        {
+          "route": "AU_nsw",
+          "reach": 171,
+          "year": 2025,
+          "source_sha256": "a2a53eba96dd07e731f8e95b853eb8bbf0ffabceddc0b5aa6059394ab0f5a97a",
+          "query": {
+            "taxonKey": 212,
+            "year": 2025,
+            "hasCoordinate": "true",
+            "hasGeospatialIssue": "false",
+            "decimalLongitude": "153.38293,153.42999",
+            "decimalLatitude": "-28.76728,-28.74079"
+          },
+          "n_survey_ids": 5,
+          "sites": 3,
+          "positions_in_span": 1,
+          "geometry_all": 0,
+          "geometry_in_span": 0,
+          "anchor_in_span": false,
+          "anchor_as_focal": 0
+        }
+      ]
+    },
+    {
+      "start_index": 295,
+      "end_index": 300,
+      "distance_to_case_m": 5216.1,
+      "span_m": 496.8,
+      "birdata_visits": 0,
+      "fixed_visits": 0,
+      "fixed_sites": 0,
+      "public_survey_geometry": [
+        {
+          "route": "AU_nsw",
+          "reach": 295,
+          "year": 2024,
+          "source_sha256": "38d66115ef9a5f76c2af8e8164276ed6412aae714cc6154d8a526b558801e890",
+          "query": {
+            "taxonKey": 212,
+            "year": 2024,
+            "hasCoordinate": "true",
+            "hasGeospatialIssue": "false",
+            "decimalLongitude": "153.46603,153.50886",
+            "decimalLatitude": "-28.72712,-28.69775"
+          },
+          "n_survey_ids": 1,
+          "sites": 1,
+          "positions_in_span": 0,
+          "geometry_all": 0,
+          "geometry_in_span": 0,
+          "anchor_in_span": false,
+          "anchor_as_focal": 0
+        },
+        {
+          "route": "AU_nsw",
+          "reach": 295,
+          "year": 2025,
+          "source_sha256": "5dcace8778b0d0616ec05537f11ec73efec959095c6db2ea9808f942dcc47906",
+          "query": {
+            "taxonKey": 212,
+            "year": 2025,
+            "hasCoordinate": "true",
+            "hasGeospatialIssue": "false",
+            "decimalLongitude": "153.46603,153.50886",
+            "decimalLatitude": "-28.72712,-28.69775"
+          },
+          "n_survey_ids": 11,
+          "sites": 3,
+          "positions_in_span": 1,
+          "geometry_all": 0,
+          "geometry_in_span": 0,
+          "anchor_in_span": false,
+          "anchor_as_focal": 0
+        }
+      ]
+    }
+  ],
+  "classes_2025_by_index": {
+    "158": 11,
+    "159": 11,
+    "160": 11,
+    "172": 11,
+    "173": 11,
+    "174": 11,
+    "175": 11,
+    "176": 11,
+    "177": 11,
+    "189": 11,
+    "190": 11,
+    "191": 11,
+    "192": 11,
+    "193": 11,
+    "201": 11,
+    "230": 11,
+    "232": 11,
+    "233": 11,
+    "234": 11,
+    "235": 11,
+    "287": 2,
+    "288": 2,
+    "296": 11,
+    "297": 11,
+    "298": 11,
+    "299": 11,
+    "314": 11,
+    "329": 11,
+    "330": 5
+  }
+}

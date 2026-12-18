@@ -1,0 +1,96 @@
+{
+  "version": "tetsu-hwi-historical-replay-receipt-v1",
+  "status": "pass",
+  "original_estimator": "0fe20bdba8863572e526757a5754904805309d2a",
+  "original_run": 45590411848,
+  "original_external_sha256": {
+    "ne": "718ac51d68ed2bf5de4f563fff2e2e045db706c1d3222805f3e317140a64213b",
+    "climate": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf"
+  },
+  "tolerance": 1e-8,
+  "scope": "Archive-input computational replay of already reported native land50 historical 693 and 396 boundary fits, including endpoint sensitivity, same-support standardization comparison and AGB addition. No raw rescan, road-crossing adjusted replay, new hypothesis or independent biological validation. Original artifacts metadata observed nonexpired.",
+  "native_status_low_minus_high": {
+    "estimate": 0.0033123124659032764,
+    "interval95_approx": [
+      -0.02364162679148655,
+      0.0302662517232931
+    ]
+  },
+  "summary_low_minus_high": {
+    "raw_status": {
+      "estimate": 0.03169389662195074,
+      "interval95_approx": [
+        0.004846846523397341,
+        0.05854094672050414
+      ]
+    },
+    "raw_endpoint_status": {
+      "estimate": -0.019992449594354318,
+      "interval95_approx": [
+        -0.04826870133319699,
+        0.008283802144488352
+      ]
+    },
+    "conditional_status": {
+      "estimate": 0.0033123124659032764,
+      "interval95_approx": [
+        -0.02364162679148655,
+        0.0302662517232931
+      ]
+    },
+    "conditional_active": {
+      "estimate": 0.004312983999114984,
+      "interval95_approx": [
+        -0.018456872609496223,
+        0.027082840607726193
+      ]
+    },
+    "same_support_raw_active": {
+      "estimate": 0.018992028420473105,
+      "interval95_approx": [
+        -0.0009715368951456263,
+        0.03895559373609184
+      ]
+    },
+    "standardization_change_active": {
+      "estimate": -0.014679044421358126,
+      "interval95_approx": [
+        -0.041066344115762245,
+        0.011708255273045995
+      ]
+    }
+  },
+  "agb_comparison": {
+    "actual": {
+      "estimate": 0.004361057725654026,
+      "interval95_approx": [
+        -0.023345139917571915,
+        0.032067255368879964
+      ]
+    },
+    "expected": {
+      "estimate": 0.004361057725655031,
+      "interval95_approx": [
+        -0.023345139917570305,
+        0.03206725536888037
+      ]
+    },
+    "n": 396,
+    "residual_active_blocks": 23,
+    "matched": true
+  },
+  "model_checks": 20,
+  "original_source_assertions": "passed through first native land50 panel",
+  "verified_revision": "039a1ba56d482489e36edeaf94d182b3d51a9d59",
+  "workflow_run": 47861564630,
+  "job": 146776732988,
+  "workflow_conclusion": "success",
+  "input_archives_verified": 15,
+  "receipt_artifact": {
+    "id": 16078034213,
+    "bytes": 5004,
+    "digest_metadata": "sha256:8a3d062f74298d49ca0b918ea71cf8f31c3eb3156f0d0cf2b78dd3977be84956",
+    "expires_at": "2027-03-07T16:03:07Z"
+  },
+  "receipt_provenance": "Summary transcribed from actual successful job stdout; full model-specific comparisons and input digest checks are in the uploaded receipt. The output ZIP digest is GitHub metadata, not separately downloaded."
+}

@@ -1,0 +1,82 @@
+{
+  "raw_fixes": 2606258,
+  "grid_boundaries": [],
+  "boundary_passages": {
+    "Coragyps atratus": {
+      "steps": 0,
+      "birds": 0,
+      "boundaries": 0
+    },
+    "Cathartes aura": {
+      "steps": 0,
+      "birds": 0,
+      "boundaries": 0
+    }
+  },
+  "common_reach_quarters": {
+    "alignment": {
+      "reach_quarters": 138,
+      "reaches": 43,
+      "year_quarters": 9,
+      "species": {
+        "Coragyps atratus": {
+          "birds": 8,
+          "bird_reach_quarters": 217,
+          "rail": 0.006187491613348578,
+          "reference": -0.014182288768086438,
+          "difference": 0.02036978038143502,
+          "bouts_by_side": {
+            "rail": 2177,
+            "left": 1808,
+            "right": 2207
+          }
+        },
+        "Cathartes aura": {
+          "birds": 8,
+          "bird_reach_quarters": 294,
+          "rail": -0.13399979017972136,
+          "reference": -0.10534732602524387,
+          "difference": -0.028652464154477527,
+          "bouts_by_side": {
+            "rail": 1612,
+            "left": 1595,
+            "right": 1551
+          }
+        }
+      },
+      "black_minus_turkey_excess": 0.04902224453591254
+    },
+    "crossing": {
+      "reach_quarters": 136,
+      "reaches": 43,
+      "year_quarters": 9,
+      "species": {
+        "Coragyps atratus": {
+          "birds": 8,
+          "bird_reach_quarters": 212,
+          "rail": 0.5076040464734062,
+          "reference": 0.4809559651354391,
+          "difference": 0.026648081337967124,
+          "bouts_by_side": {
+            "rail": 2116,
+            "left": 1753,
+            "right": 2146
+          }
+        },
+        "Cathartes aura": {
+          "birds": 8,
+          "bird_reach_quarters": 285,
+          "rail": 0.5066188164494615,
+          "reference": 0.5141319459545428,
+          "difference": -0.007513129505081079,
+          "bouts_by_side": {
+            "rail": 1570,
+            "left": 1555,
+            "right": 1515
+          }
+        }
+      },
+      "black_minus_turkey_excess": 0.034161210843048205
+    }
+  }
+}

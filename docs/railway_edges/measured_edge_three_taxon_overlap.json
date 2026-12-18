@@ -1,0 +1,14 @@
+{
+  "1": {
+    "parent_cells": 134,
+    "hwi_pairs": 48,
+    "plant_hwi_pairs": 38,
+    "spatial_blocks": 15
+  },
+  "4": {
+    "parent_cells": 2,
+    "hwi_pairs": 0,
+    "plant_hwi_pairs": 0,
+    "spatial_blocks": 0
+  }
+}

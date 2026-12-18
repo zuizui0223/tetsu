@@ -1,0 +1,153 @@
+{
+  "version": "tetsu-hwi-road-frame-replay-receipt-v1",
+  "status": "pass",
+  "original_estimator": "b9aa1271bef2b564fc3f1672d82c9aa75d4a0d9a",
+  "original_run": 46084409163,
+  "n_pairs": 537,
+  "model_checks": 12,
+  "output_leaf_checks": 212,
+  "input_archives": [
+    {
+      "role": "historical",
+      "artifact": 15011869442,
+      "bytes": 2205023,
+      "sha256": "681453283b716226eec4ff0b3bfaeca42b3c57173e16ca6382bb269e96840702",
+      "crc": "pass"
+    },
+    {
+      "role": "road_reference",
+      "artifact": 15239295154,
+      "bytes": 9409,
+      "sha256": "44d560a355c225c16b6a3c75a571df5fd41e06d363bb1bea663bd0874bc42133",
+      "crc": "pass"
+    },
+    {
+      "role": "road_region_1",
+      "artifact": 15238673803,
+      "bytes": 4320,
+      "sha256": "95f205faa3d6c4242d00b3c28952e71cd354c088e9255826c4bbbab3d56c8c3b",
+      "crc": "pass"
+    },
+    {
+      "role": "road_region_2",
+      "artifact": 15238662075,
+      "bytes": 2344,
+      "sha256": "36441df6a68aacab1023403123e33b3ef8de0d23a856ac965727c059de3f91db",
+      "crc": "pass"
+    },
+    {
+      "role": "road_region_3",
+      "artifact": 15238526996,
+      "bytes": 1211,
+      "sha256": "a32ebe335f0d7d6d0378eb496d170655109b5e3a6ba83753bf52cb1b32352778",
+      "crc": "pass"
+    },
+    {
+      "role": "road_region_4",
+      "artifact": 15238930917,
+      "bytes": 3290,
+      "sha256": "e195f14ac3fcfd82bcc2e31592e04cab0738e4005389ea56b956ba4da8a97d15",
+      "crc": "pass"
+    },
+    {
+      "role": "road_region_5",
+      "artifact": 15237673490,
+      "bytes": 1429,
+      "sha256": "362aff2abef30490eca34640762466d8c814f313fc6ca2f0c9ab680d18431eba",
+      "crc": "pass"
+    },
+    {
+      "role": "road_region_6",
+      "artifact": 15238624000,
+      "bytes": 1591,
+      "sha256": "bfd0bc6d64dab102739b631370210ebf17f2912738b4213e09a96c714c1d17bc",
+      "crc": "pass"
+    },
+    {
+      "role": "road_region_7",
+      "artifact": 15238019039,
+      "bytes": 1189,
+      "sha256": "d7e75e355a157e552eeecfa391c1b4866cf358bc290534e5f92291c3a472e121",
+      "crc": "pass"
+    },
+    {
+      "role": "frame",
+      "artifact": 15469412617,
+      "bytes": 748184,
+      "sha256": "808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f",
+      "crc": "pass"
+    },
+    {
+      "role": "guild",
+      "artifact": 15006167870,
+      "bytes": 1955365,
+      "sha256": "27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2",
+      "crc": "pass"
+    }
+  ],
+  "tolerance": 1e-8,
+  "summary": {
+    "prior_same_support": {
+      "status": "estimated",
+      "n_pairs": 537,
+      "n_blocks_residual_active": 29,
+      "n_blocks_residual_road": null,
+      "active_minus_inactive": {
+        "estimate": 0.028993117653880573,
+        "interval95_approx": [
+          0.002406113087260891,
+          0.05558012222050025
+        ]
+      },
+      "active_minus_road": null
+    },
+    "cross_highway": {
+      "status": "estimated",
+      "n_pairs": 537,
+      "n_blocks_residual_active": 29,
+      "n_blocks_residual_road": 32,
+      "active_minus_inactive": {
+        "estimate": 0.02844741520106763,
+        "interval95_approx": [
+          0.001996543116919873,
+          0.05489828728521539
+        ]
+      },
+      "active_minus_road": {
+        "estimate": 0.015417786012478084,
+        "interval95_approx": [
+          -0.012549315817565503,
+          0.043384887842521674
+        ]
+      }
+    },
+    "cross_primary_road": {
+      "status": "estimated",
+      "n_pairs": 537,
+      "n_blocks_residual_active": 29,
+      "n_blocks_residual_road": 17,
+      "active_minus_inactive": {
+        "estimate": 0.02774207725890781,
+        "interval95_approx": [
+          0.0017182967382762641,
+          0.05376585777953935
+        ]
+      },
+      "active_minus_road": null
+    }
+  },
+  "scope": "Existing raw 2025 land50 537-boundary benchmark only, fixed archived environmental frame plus original guild and GRIP4 boundary crossing aggregates. Twelve existing model specifications, no new fit specification, no full WorldClim extraction, no historical 693/396-road replay.",
+  "provenance": {
+    "source_revision": "12294a29758dd7702584ff980bd0c72177e3d754",
+    "workflow_run": 48021301960,
+    "job": 147322775639,
+    "conclusion": "success",
+    "artifact": {
+      "id": 16149901365,
+      "bytes": 1557,
+      "digest_metadata": "sha256:77ab423b678b7bfd903958cb74938f9a302a6dc57a70b4284ef4fa92680ea29d",
+      "expires_at": "2027-03-08T08:37:10Z"
+    },
+    "source": "Actual successful stdout and artifact metadata."
+  }
+}

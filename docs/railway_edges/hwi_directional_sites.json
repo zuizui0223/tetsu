@@ -1,0 +1,1821 @@
+{
+  "years": [
+    2020,
+    2021
+  ],
+  "sources_sha256": {
+    "stoc": "85ede3c89c94a6cda93b86517480d2b98fd8eb796f5e8b9f881993b62023bbf4",
+    "avonet": "eb645e83dddb40f1654a3e8d721998dbca76eff540231b7b809267c1e96f8d3e",
+    "before": "4194bff8b044d43c112062be197eef353a7f74d7c81398eab855a0761b2bca48",
+    "after": "a4132c9b58d47f7f50a8d6684d18c0d50ff6b3f97b8bfddf7a11ed0614ab873b"
+  },
+  "annual_cover_etag": {
+    "31T_2017": "\"9aeb1358aaacf186404ce3cb507ed97d-24\"",
+    "31U_2017": "\"d9fce70ec63fe4e6ab9f0a6a8f39bf05-13\"",
+    "31T_2018": "\"b6f370632ce215dcbf232bc66b93f975-24\"",
+    "31U_2018": "\"5f404769ec98ff082895d6356a5aa19b-13\"",
+    "31T_2019": "\"1062098cc289ccfe99f308a964105567-24\"",
+    "31U_2019": "\"432ab08a99cd480b75ee0fd943398469-13\"",
+    "30T_2020": "\"d02d16f072d42cfb677c82059b20c4b2-17\"",
+    "31T_2020": "\"395fc72f445159b3bdd7f82b6eb0b50a-24\"",
+    "31U_2020": "\"6536125b6a099691b3571e5926f49487-13\"",
+    "32T_2020": "\"893f27c94f057c8e9f2250b0b95b5754-20\"",
+    "32U_2020": "\"437a25418d839d0115f2b5bad1e23957-19\"",
+    "30T_2021": "\"72be41957b774af85f4be0fb8bf23323-17\"",
+    "30U_2021": "\"c0ff3450d91540d17a8c064a769e70d9-15\"",
+    "31T_2021": "\"09fd088fe595cd670c2cbfd4a67b617f-24\"",
+    "31U_2021": "\"169b35ade6516702e12fc89c3561b467-13\"",
+    "32T_2021": "\"98e3fbd81d7d9d163f18bd0d4f1edb2a-20\"",
+    "32U_2021": "\"314dd5fd8c90675bdfb25daed883313f-20\""
+  },
+  "support": {
+    "point_years": 12349,
+    "points_near_stable_rail": 1623,
+    "angle_distance_effort_candidates": 194,
+    "along_entire_reach": {
+      "active": 173,
+      "former": 21
+    },
+    "canopy_class_before_vegetation": {
+      "active": 173,
+      "other_former": 7,
+      "open_former": 14
+    },
+    "after_vegetation": {
+      "active": 60,
+      "other_former": 1,
+      "open_former": 12
+    },
+    "disjoint": {
+      "active": 27,
+      "open_former": 4,
+      "other_former": 1
+    },
+    "former_candidate_cover": [
+      {
+        "year": 2021,
+        "route": "572000",
+        "classification": "other_former",
+        "n": 9,
+        "valid": 9,
+        "stable_open": 2,
+        "recent_trees": 5,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "552000",
+        "classification": "other_former",
+        "n": 14,
+        "valid": 14,
+        "stable_open": 0,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "749000",
+        "classification": "other_former",
+        "n": 10,
+        "valid": 10,
+        "stable_open": 5,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "006000",
+        "classification": "other_former",
+        "n": 12,
+        "valid": 12,
+        "stable_open": 1,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "006000",
+        "classification": "other_former",
+        "n": 8,
+        "valid": 8,
+        "stable_open": 1,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "006000",
+        "classification": "other_former",
+        "n": 8,
+        "valid": 8,
+        "stable_open": 1,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "006000",
+        "classification": "other_former",
+        "n": 12,
+        "valid": 12,
+        "stable_open": 1,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 9,
+        "valid": 9,
+        "stable_open": 7,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 13,
+        "valid": 13,
+        "stable_open": 10,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 9,
+        "valid": 9,
+        "stable_open": 6,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 12,
+        "valid": 12,
+        "stable_open": 9,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 15,
+        "valid": 15,
+        "stable_open": 12,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 9,
+        "valid": 9,
+        "stable_open": 7,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 13,
+        "valid": 13,
+        "stable_open": 10,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 9,
+        "valid": 9,
+        "stable_open": 6,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 12,
+        "valid": 12,
+        "stable_open": 9,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "769000",
+        "classification": "open_former",
+        "n": 15,
+        "valid": 15,
+        "stable_open": 12,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "890605",
+        "classification": "open_former",
+        "n": 15,
+        "valid": 15,
+        "stable_open": 13,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2020,
+        "route": "890605",
+        "classification": "open_former",
+        "n": 9,
+        "valid": 9,
+        "stable_open": 8,
+        "recent_trees": 1,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "890605",
+        "classification": "open_former",
+        "n": 15,
+        "valid": 15,
+        "stable_open": 13,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      },
+      {
+        "year": 2021,
+        "route": "890605",
+        "classification": "open_former",
+        "n": 9,
+        "valid": 9,
+        "stable_open": 8,
+        "recent_trees": 0,
+        "open_to_trees": 0
+      }
+    ]
+  },
+  "matched_species_names": 84,
+  "observed_species_names": 90,
+  "unmatched_species": [
+    "Carduelis cannabina",
+    "Carduelis chloris",
+    "Chroicocephalus ridibundus",
+    "Dendrocopos minor",
+    "Psittacula krameri",
+    "Saxicola rubicola"
+  ],
+  "groups": {
+    "active": {
+      "n_triples": 25,
+      "n_routes": 19,
+      "years": {
+        "2021": 22,
+        "2020": 3
+      },
+      "old_panel_cells": 12,
+      "distance_m": {
+        "da": 994.2479900435303,
+        "dc": 974.1864095233437,
+        "offset_gap": 100.42401053689409,
+        "max_veg_gap": 0.0953846153846154
+      },
+      "along_low": {
+        "n_cells": 13,
+        "estimate": 0.3917582417582418,
+        "interval95": [
+          0.19998234541223428,
+          0.5835341381042494
+        ]
+      },
+      "across_low": {
+        "n_cells": 13,
+        "estimate": 0.3145299145299145,
+        "interval95": [
+          0.14768327782872914,
+          0.4813765512310999
+        ]
+      },
+      "along_high": {
+        "n_cells": 13,
+        "estimate": 0.36468113642317906,
+        "interval95": [
+          0.3057017221152466,
+          0.42366055073111153
+        ]
+      },
+      "across_high": {
+        "n_cells": 13,
+        "estimate": 0.3676187019497927,
+        "interval95": [
+          0.3140159080312635,
+          0.42122149586832186
+        ]
+      },
+      "low": {
+        "n_cells": 13,
+        "estimate": 0.07722832722832725,
+        "interval95": [
+          -0.12189474714792152,
+          0.276351401604576
+        ]
+      },
+      "high": {
+        "n_cells": 13,
+        "estimate": -0.002937565526613644,
+        "interval95": [
+          -0.058593152399070904,
+          0.052718021345843614
+        ]
+      },
+      "difference": {
+        "n_cells": 13,
+        "estimate": 0.08016589275494085,
+        "interval95": [
+          -0.1068689084840409,
+          0.2672006939939226
+        ]
+      }
+    },
+    "open_former": {
+      "n_triples": 2,
+      "n_routes": 1,
+      "years": {
+        "2020": 1,
+        "2021": 1
+      },
+      "old_panel_cells": 1,
+      "distance_m": {
+        "da": 1079.4630498123224,
+        "dc": 1223.8463915891493,
+        "offset_gap": 83.52186064668899,
+        "max_veg_gap": 0.15384615384615385
+      },
+      "along_low": {
+        "n_cells": 1,
+        "estimate": 0.5833333333333333,
+        "interval95": null
+      },
+      "across_low": {
+        "n_cells": 1,
+        "estimate": 0.5333333333333333,
+        "interval95": null
+      },
+      "along_high": {
+        "n_cells": 1,
+        "estimate": 0.5776942355889725,
+        "interval95": null
+      },
+      "across_high": {
+        "n_cells": 1,
+        "estimate": 0.4554865424430642,
+        "interval95": null
+      },
+      "low": {
+        "n_cells": 1,
+        "estimate": 0.04999999999999999,
+        "interval95": null
+      },
+      "high": {
+        "n_cells": 1,
+        "estimate": 0.12220769314590826,
+        "interval95": null
+      },
+      "difference": {
+        "n_cells": 1,
+        "estimate": -0.07220769314590827,
+        "interval95": null
+      }
+    },
+    "closed_former": {
+      "n_triples": 0,
+      "n_routes": 0,
+      "years": {},
+      "old_panel_cells": 0,
+      "distance_m": {},
+      "along_low": {
+        "n_cells": 0,
+        "estimate": null,
+        "interval95": null
+      },
+      "across_low": {
+        "n_cells": 0,
+        "estimate": null,
+        "interval95": null
+      },
+      "along_high": {
+        "n_cells": 0,
+        "estimate": null,
+        "interval95": null
+      },
+      "across_high": {
+        "n_cells": 0,
+        "estimate": null,
+        "interval95": null
+      },
+      "low": {
+        "n_cells": 0,
+        "estimate": null,
+        "interval95": null
+      },
+      "high": {
+        "n_cells": 0,
+        "estimate": null,
+        "interval95": null
+      },
+      "difference": {
+        "n_cells": 0,
+        "estimate": null,
+        "interval95": null
+      }
+    },
+    "other_former": {
+      "n_triples": 1,
+      "n_routes": 1,
+      "years": {
+        "2021": 1
+      },
+      "old_panel_cells": 1,
+      "distance_m": {
+        "da": 983.2711759620721,
+        "dc": 881.6495056873431,
+        "offset_gap": 23.207346324946997,
+        "max_veg_gap": 0.07692307692307693
+      },
+      "along_low": {
+        "n_cells": 1,
+        "estimate": 0.6666666666666666,
+        "interval95": null
+      },
+      "across_low": {
+        "n_cells": 1,
+        "estimate": 0.16666666666666666,
+        "interval95": null
+      },
+      "along_high": {
+        "n_cells": 1,
+        "estimate": 0.42105263157894735,
+        "interval95": null
+      },
+      "across_high": {
+        "n_cells": 1,
+        "estimate": 0.5333333333333333,
+        "interval95": null
+      },
+      "low": {
+        "n_cells": 1,
+        "estimate": 0.5,
+        "interval95": null
+      },
+      "high": {
+        "n_cells": 1,
+        "estimate": -0.11228070175438598,
+        "interval95": null
+      },
+      "difference": {
+        "n_cells": 1,
+        "estimate": 0.612280701754386,
+        "interval95": null
+      }
+    },
+    "private_freight": {
+      "n_triples": 2,
+      "n_routes": 1,
+      "years": {
+        "2020": 1,
+        "2021": 1
+      },
+      "old_panel_cells": 1,
+      "distance_m": {
+        "da": 847.2510017829725,
+        "dc": 793.1353123914098,
+        "offset_gap": 44.396048436563945,
+        "max_veg_gap": 0.0
+      },
+      "along_low": {
+        "n_cells": 1,
+        "estimate": 1.0,
+        "interval95": null
+      },
+      "across_low": {
+        "n_cells": 1,
+        "estimate": 0.0,
+        "interval95": null
+      },
+      "along_high": {
+        "n_cells": 1,
+        "estimate": 0.35,
+        "interval95": null
+      },
+      "across_high": {
+        "n_cells": 1,
+        "estimate": 0.29166666666666663,
+        "interval95": null
+      },
+      "low": {
+        "n_cells": 1,
+        "estimate": 1.0,
+        "interval95": null
+      },
+      "high": {
+        "n_cells": 1,
+        "estimate": 0.05833333333333335,
+        "interval95": null
+      },
+      "difference": {
+        "n_cells": 1,
+        "estimate": 0.9416666666666667,
+        "interval95": null
+      }
+    },
+    "active_including_private": {
+      "n_triples": 27,
+      "n_routes": 20,
+      "years": {
+        "2021": 23,
+        "2020": 4
+      },
+      "old_panel_cells": 12,
+      "distance_m": {
+        "da": 983.3593242464519,
+        "dc": 960.7752171432004,
+        "offset_gap": 96.27379112205482,
+        "max_veg_gap": 0.08831908831908833
+      },
+      "along_low": {
+        "n_cells": 13,
+        "estimate": 0.4097069597069597,
+        "interval95": [
+          0.21734200524179104,
+          0.6020719141721284
+        ]
+      },
+      "across_low": {
+        "n_cells": 13,
+        "estimate": 0.3087606837606837,
+        "interval95": [
+          0.14022440058536237,
+          0.4772969669360051
+        ]
+      },
+      "along_high": {
+        "n_cells": 13,
+        "estimate": 0.3631854099274526,
+        "interval95": [
+          0.30455493417025425,
+          0.4218158856846509
+        ]
+      },
+      "across_high": {
+        "n_cells": 13,
+        "estimate": 0.3675296706107613,
+        "interval95": [
+          0.31387892256322514,
+          0.4211804186582975
+        ]
+      },
+      "low": {
+        "n_cells": 13,
+        "estimate": 0.10094627594627596,
+        "interval95": [
+          -0.10467155369046503,
+          0.30656410558301694
+        ]
+      },
+      "high": {
+        "n_cells": 13,
+        "estimate": -0.0043442606833088,
+        "interval95": [
+          -0.05891243041467113,
+          0.05022390904805353
+        ]
+      },
+      "difference": {
+        "n_cells": 13,
+        "estimate": 0.10529053662958474,
+        "interval95": [
+          -0.08345754833525956,
+          0.29403862159442906
+        ]
+      }
+    },
+    "mapped_open_before_history_check": {
+      "n_triples": 4,
+      "n_routes": 2,
+      "years": {
+        "2020": 2,
+        "2021": 2
+      },
+      "old_panel_cells": 2,
+      "distance_m": {
+        "da": 963.3570257976475,
+        "dc": 1008.4908519902796,
+        "offset_gap": 63.95895454162647,
+        "max_veg_gap": 0.07692307692307693
+      },
+      "along_low": {
+        "n_cells": 2,
+        "estimate": 0.7916666666666666,
+        "interval95": null
+      },
+      "across_low": {
+        "n_cells": 2,
+        "estimate": 0.26666666666666666,
+        "interval95": null
+      },
+      "along_high": {
+        "n_cells": 2,
+        "estimate": 0.46384711779448623,
+        "interval95": null
+      },
+      "across_high": {
+        "n_cells": 2,
+        "estimate": 0.3735766045548654,
+        "interval95": null
+      },
+      "low": {
+        "n_cells": 2,
+        "estimate": 0.525,
+        "interval95": null
+      },
+      "high": {
+        "n_cells": 2,
+        "estimate": 0.0902705132396208,
+        "interval95": null
+      },
+      "difference": {
+        "n_cells": 2,
+        "estimate": 0.4347294867603792,
+        "interval95": null
+      }
+    }
+  },
+  "between_classes_same_cells": {
+    "active_minus_open_former": {
+      "n_cells": 1,
+      "estimate": 0.3083188042570194,
+      "interval95": null
+    },
+    "active_minus_closed_former": {
+      "n_cells": 0,
+      "estimate": null,
+      "interval95": null
+    },
+    "open_former_minus_closed_former": {
+      "n_cells": 0,
+      "estimate": null,
+      "interval95": null
+    }
+  },
+  "triples": [
+    {
+      "cell": [
+        87,
+        62
+      ],
+      "route": "650000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 702.9583045211943,
+      "dc": 724.6664496543822,
+      "offset_gap": 22.585523091058235,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.0,
+      "across_low": 0.0,
+      "along_high": 0.35,
+      "across_high": 0.42105263157894735,
+      "along_low_counts": [
+        0,
+        1
+      ],
+      "across_low_counts": [
+        0,
+        1
+      ],
+      "along_high_counts": [
+        7,
+        20
+      ],
+      "across_high_counts": [
+        8,
+        19
+      ],
+      "low": 0.0,
+      "high": -0.07105263157894737,
+      "difference": 0.07105263157894737
+    },
+    {
+      "cell": [
+        89,
+        64
+      ],
+      "route": "001000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 576.3145856454119,
+      "dc": 552.7909769533321,
+      "offset_gap": 17.114222636859154,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.0,
+      "across_low": 0.0,
+      "along_high": 0.13043478260869565,
+      "across_high": 0.20833333333333334,
+      "along_low_counts": [
+        0,
+        2
+      ],
+      "across_low_counts": [
+        0,
+        3
+      ],
+      "along_high_counts": [
+        3,
+        23
+      ],
+      "across_high_counts": [
+        5,
+        24
+      ],
+      "low": 0.0,
+      "high": -0.0778985507246377,
+      "difference": 0.0778985507246377
+    },
+    {
+      "cell": [
+        89,
+        63
+      ],
+      "route": "890605",
+      "year": 2020,
+      "class": "private_freight",
+      "mapped_class": "open_former",
+      "da": 847.2510017829725,
+      "dc": 793.1353123914098,
+      "offset_gap": 44.396048436563945,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 1.0,
+      "across_low": 0.0,
+      "along_high": 0.3,
+      "across_high": 0.25,
+      "along_low_counts": [
+        1,
+        1
+      ],
+      "across_low_counts": [
+        0,
+        1
+      ],
+      "along_high_counts": [
+        3,
+        10
+      ],
+      "across_high_counts": [
+        3,
+        12
+      ],
+      "low": 1.0,
+      "high": 0.04999999999999999,
+      "difference": 0.95
+    },
+    {
+      "cell": [
+        89,
+        63
+      ],
+      "route": "890605",
+      "year": 2021,
+      "class": "private_freight",
+      "mapped_class": "open_former",
+      "da": 847.2510017829725,
+      "dc": 793.1353123914098,
+      "offset_gap": 44.396048436563945,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 1.0,
+      "across_low": 0.0,
+      "along_high": 0.4,
+      "across_high": 0.3333333333333333,
+      "along_low_counts": [
+        3,
+        3
+      ],
+      "across_low_counts": [
+        0,
+        3
+      ],
+      "along_high_counts": [
+        4,
+        10
+      ],
+      "across_high_counts": [
+        4,
+        12
+      ],
+      "low": 1.0,
+      "high": 0.06666666666666671,
+      "difference": 0.9333333333333333
+    },
+    {
+      "cell": [
+        86,
+        64
+      ],
+      "route": "519000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1272.1814179279882,
+      "dc": 1338.9372837755016,
+      "offset_gap": 62.28548886337251,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.14285714285714285,
+      "across_low": 0.0,
+      "along_high": 0.2777777777777778,
+      "across_high": 0.35714285714285715,
+      "along_low_counts": [
+        1,
+        7
+      ],
+      "across_low_counts": [
+        0,
+        7
+      ],
+      "along_high_counts": [
+        5,
+        18
+      ],
+      "across_high_counts": [
+        5,
+        14
+      ],
+      "low": 0.14285714285714285,
+      "high": -0.07936507936507936,
+      "difference": 0.2222222222222222
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "070000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 556.49860010492,
+      "dc": 532.1031552278773,
+      "offset_gap": 1.6065280254867957,
+      "max_veg_gap": 0.15384615384615385,
+      "old_cell": true,
+      "along_low": 0.0,
+      "across_low": 0.3333333333333333,
+      "along_high": 0.3076923076923077,
+      "across_high": 0.3157894736842105,
+      "along_low_counts": [
+        0,
+        3
+      ],
+      "across_low_counts": [
+        1,
+        3
+      ],
+      "along_high_counts": [
+        4,
+        13
+      ],
+      "across_high_counts": [
+        6,
+        19
+      ],
+      "low": -0.3333333333333333,
+      "high": -0.0080971659919028,
+      "difference": -0.3252361673414305
+    },
+    {
+      "cell": [
+        87,
+        64
+      ],
+      "route": "326000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1018.0484429291179,
+      "dc": 964.4586359397068,
+      "offset_gap": 80.98413912411462,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.8,
+      "across_low": 0.75,
+      "along_high": 0.42105263157894735,
+      "across_high": 0.4444444444444444,
+      "along_low_counts": [
+        4,
+        5
+      ],
+      "across_low_counts": [
+        3,
+        4
+      ],
+      "along_high_counts": [
+        8,
+        19
+      ],
+      "across_high_counts": [
+        8,
+        18
+      ],
+      "low": 0.050000000000000044,
+      "high": -0.023391812865497075,
+      "difference": 0.07339181286549712
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "005000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 669.0701936659402,
+      "dc": 628.9367639535762,
+      "offset_gap": 74.47859702727891,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.0,
+      "across_low": 0.0,
+      "along_high": 0.13333333333333333,
+      "across_high": 0.25,
+      "along_low_counts": [
+        0,
+        1
+      ],
+      "across_low_counts": [
+        0,
+        1
+      ],
+      "along_high_counts": [
+        2,
+        15
+      ],
+      "across_high_counts": [
+        4,
+        16
+      ],
+      "low": 0.0,
+      "high": -0.11666666666666667,
+      "difference": 0.11666666666666667
+    },
+    {
+      "cell": [
+        88,
+        63
+      ],
+      "route": "750000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1190.6048350809328,
+      "dc": 1155.788254055498,
+      "offset_gap": 145.219463421812,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.0,
+      "along_high": 0.3333333333333333,
+      "across_high": 0.25,
+      "along_low_counts": [
+        1,
+        2
+      ],
+      "across_low_counts": [
+        0,
+        2
+      ],
+      "along_high_counts": [
+        3,
+        9
+      ],
+      "across_high_counts": [
+        2,
+        8
+      ],
+      "low": 0.5,
+      "high": 0.08333333333333331,
+      "difference": 0.4166666666666667
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "749000",
+      "year": 2021,
+      "class": "other_former",
+      "mapped_class": "other_former",
+      "da": 983.2711759620721,
+      "dc": 881.6495056873431,
+      "offset_gap": 23.207346324946997,
+      "max_veg_gap": 0.07692307692307693,
+      "old_cell": true,
+      "along_low": 0.6666666666666666,
+      "across_low": 0.16666666666666666,
+      "along_high": 0.42105263157894735,
+      "across_high": 0.5333333333333333,
+      "along_low_counts": [
+        4,
+        6
+      ],
+      "across_low_counts": [
+        1,
+        6
+      ],
+      "along_high_counts": [
+        8,
+        19
+      ],
+      "across_high_counts": [
+        8,
+        15
+      ],
+      "low": 0.5,
+      "high": -0.11228070175438598,
+      "difference": 0.612280701754386
+    },
+    {
+      "cell": [
+        87,
+        65
+      ],
+      "route": "311000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 832.7431827433978,
+      "dc": 987.3539538152838,
+      "offset_gap": 3.667998712180463,
+      "max_veg_gap": 0.0,
+      "old_cell": false,
+      "along_low": 0.3333333333333333,
+      "across_low": 0.3333333333333333,
+      "along_high": 0.2631578947368421,
+      "across_high": 0.3333333333333333,
+      "along_low_counts": [
+        1,
+        3
+      ],
+      "across_low_counts": [
+        1,
+        3
+      ],
+      "along_high_counts": [
+        5,
+        19
+      ],
+      "across_high_counts": [
+        6,
+        18
+      ],
+      "low": 0.0,
+      "high": -0.07017543859649122,
+      "difference": 0.07017543859649122
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "001000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1011.2107790148631,
+      "dc": 1211.7568267362378,
+      "offset_gap": 1.386477583326723,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.25,
+      "along_high": 0.2727272727272727,
+      "across_high": 0.3333333333333333,
+      "along_low_counts": [
+        2,
+        4
+      ],
+      "across_low_counts": [
+        1,
+        4
+      ],
+      "along_high_counts": [
+        3,
+        11
+      ],
+      "across_high_counts": [
+        4,
+        12
+      ],
+      "low": 0.25,
+      "high": -0.06060606060606061,
+      "difference": 0.3106060606060606
+    },
+    {
+      "cell": [
+        86,
+        63
+      ],
+      "route": "530000",
+      "year": 2020,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 425.0886414710019,
+      "dc": 447.33787643945794,
+      "offset_gap": 140.56391054271614,
+      "max_veg_gap": 0.07692307692307698,
+      "old_cell": true,
+      "along_low": 1.0,
+      "across_low": 0.25,
+      "along_high": 0.4,
+      "across_high": 0.3684210526315789,
+      "along_low_counts": [
+        3,
+        3
+      ],
+      "across_low_counts": [
+        1,
+        4
+      ],
+      "along_high_counts": [
+        6,
+        15
+      ],
+      "across_high_counts": [
+        7,
+        19
+      ],
+      "low": 0.75,
+      "high": 0.031578947368421095,
+      "difference": 0.7184210526315788
+    },
+    {
+      "cell": [
+        90,
+        64
+      ],
+      "route": "145000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 617.8041230581957,
+      "dc": 613.5595712247965,
+      "offset_gap": 235.80963726139493,
+      "max_veg_gap": 0.07692307692307693,
+      "old_cell": true,
+      "along_low": 1.0,
+      "across_low": 1.0,
+      "along_high": 0.42105263157894735,
+      "across_high": 0.5333333333333333,
+      "along_low_counts": [
+        1,
+        1
+      ],
+      "across_low_counts": [
+        1,
+        1
+      ],
+      "along_high_counts": [
+        8,
+        19
+      ],
+      "across_high_counts": [
+        8,
+        15
+      ],
+      "low": 0.0,
+      "high": -0.11228070175438598,
+      "difference": 0.11228070175438598
+    },
+    {
+      "cell": [
+        88,
+        63
+      ],
+      "route": "769000",
+      "year": 2020,
+      "class": "open_former",
+      "mapped_class": "open_former",
+      "da": 1079.4630498123224,
+      "dc": 1223.8463915891493,
+      "offset_gap": 83.52186064668899,
+      "max_veg_gap": 0.15384615384615385,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.6666666666666666,
+      "along_high": 0.5238095238095238,
+      "across_high": 0.43478260869565216,
+      "along_low_counts": [
+        2,
+        4
+      ],
+      "across_low_counts": [
+        2,
+        3
+      ],
+      "along_high_counts": [
+        11,
+        21
+      ],
+      "across_high_counts": [
+        10,
+        23
+      ],
+      "low": -0.16666666666666663,
+      "high": 0.08902691511387167,
+      "difference": -0.2556935817805383
+    },
+    {
+      "cell": [
+        88,
+        63
+      ],
+      "route": "769000",
+      "year": 2021,
+      "class": "open_former",
+      "mapped_class": "open_former",
+      "da": 1079.4630498123224,
+      "dc": 1223.8463915891493,
+      "offset_gap": 83.52186064668899,
+      "max_veg_gap": 0.15384615384615385,
+      "old_cell": true,
+      "along_low": 0.6666666666666666,
+      "across_low": 0.4,
+      "along_high": 0.631578947368421,
+      "across_high": 0.47619047619047616,
+      "along_low_counts": [
+        2,
+        3
+      ],
+      "across_low_counts": [
+        2,
+        5
+      ],
+      "along_high_counts": [
+        12,
+        19
+      ],
+      "across_high_counts": [
+        10,
+        21
+      ],
+      "low": 0.2666666666666666,
+      "high": 0.15538847117794485,
+      "difference": 0.11127819548872175
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "990000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 652.4600402262682,
+      "dc": 782.6493022154598,
+      "offset_gap": 9.400460387945316,
+      "max_veg_gap": 0.23076923076923078,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.25,
+      "along_high": 0.25,
+      "across_high": 0.4,
+      "along_low_counts": [
+        1,
+        2
+      ],
+      "across_low_counts": [
+        1,
+        4
+      ],
+      "along_high_counts": [
+        3,
+        12
+      ],
+      "across_high_counts": [
+        4,
+        10
+      ],
+      "low": 0.25,
+      "high": -0.15000000000000002,
+      "difference": 0.4
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "753000",
+      "year": 2020,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1449.3474109095587,
+      "dc": 1337.9824013098448,
+      "offset_gap": 95.89784000944735,
+      "max_veg_gap": 0.15384615384615385,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.5,
+      "along_high": 0.6,
+      "across_high": 0.42857142857142855,
+      "along_low_counts": [
+        1,
+        2
+      ],
+      "across_low_counts": [
+        1,
+        2
+      ],
+      "along_high_counts": [
+        9,
+        15
+      ],
+      "across_high_counts": [
+        9,
+        21
+      ],
+      "low": 0.0,
+      "high": 0.17142857142857143,
+      "difference": -0.17142857142857143
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "753000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1449.3474109095587,
+      "dc": 1337.9824013098448,
+      "offset_gap": 95.89784000944735,
+      "max_veg_gap": 0.23076923076923078,
+      "old_cell": true,
+      "along_low": 0.0,
+      "across_low": 0.0,
+      "along_high": 0.3888888888888889,
+      "across_high": 0.45,
+      "along_low_counts": [
+        0,
+        3
+      ],
+      "across_low_counts": [
+        0,
+        2
+      ],
+      "along_high_counts": [
+        7,
+        18
+      ],
+      "across_high_counts": [
+        9,
+        20
+      ],
+      "low": 0.0,
+      "high": -0.061111111111111116,
+      "difference": 0.061111111111111116
+    },
+    {
+      "cell": [
+        87,
+        64
+      ],
+      "route": "326000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1047.956857778073,
+      "dc": 1283.8022804877594,
+      "offset_gap": 123.8777816965619,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.25,
+      "across_low": 0.16666666666666666,
+      "along_high": 0.3333333333333333,
+      "across_high": 0.55,
+      "along_low_counts": [
+        1,
+        4
+      ],
+      "across_low_counts": [
+        1,
+        6
+      ],
+      "along_high_counts": [
+        6,
+        18
+      ],
+      "across_high_counts": [
+        11,
+        20
+      ],
+      "low": 0.08333333333333334,
+      "high": -0.21666666666666673,
+      "difference": 0.30000000000000004
+    },
+    {
+      "cell": [
+        88,
+        64
+      ],
+      "route": "326000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 725.2972841704346,
+      "dc": 614.9759913310246,
+      "offset_gap": 178.22682691883546,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.0,
+      "across_low": 0.0,
+      "along_high": 0.6666666666666666,
+      "across_high": 0.5384615384615384,
+      "along_low_counts": [
+        0,
+        2
+      ],
+      "across_low_counts": [
+        0,
+        1
+      ],
+      "along_high_counts": [
+        8,
+        12
+      ],
+      "across_high_counts": [
+        7,
+        13
+      ],
+      "low": 0.0,
+      "high": 0.1282051282051282,
+      "difference": -0.1282051282051282
+    },
+    {
+      "cell": [
+        87,
+        62
+      ],
+      "route": "590000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 758.2319948896926,
+      "dc": 660.712129590817,
+      "offset_gap": 57.13313810285791,
+      "max_veg_gap": 0.23076923076923078,
+      "old_cell": true,
+      "along_low": 0.16666666666666666,
+      "across_low": 0.2,
+      "along_high": 0.3888888888888889,
+      "across_high": 0.25,
+      "along_low_counts": [
+        1,
+        6
+      ],
+      "across_low_counts": [
+        1,
+        5
+      ],
+      "along_high_counts": [
+        7,
+        18
+      ],
+      "across_high_counts": [
+        5,
+        20
+      ],
+      "low": -0.033333333333333354,
+      "high": 0.1388888888888889,
+      "difference": -0.17222222222222225
+    },
+    {
+      "cell": [
+        88,
+        63
+      ],
+      "route": "750000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1030.9607788379883,
+      "dc": 832.2713294145068,
+      "offset_gap": 52.03798629019536,
+      "max_veg_gap": 0.15384615384615385,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.3333333333333333,
+      "along_high": 0.3333333333333333,
+      "across_high": 0.2222222222222222,
+      "along_low_counts": [
+        1,
+        2
+      ],
+      "across_low_counts": [
+        1,
+        3
+      ],
+      "along_high_counts": [
+        5,
+        15
+      ],
+      "across_high_counts": [
+        4,
+        18
+      ],
+      "low": 0.16666666666666669,
+      "high": 0.1111111111111111,
+      "difference": 0.05555555555555558
+    },
+    {
+      "cell": [
+        90,
+        63
+      ],
+      "route": "899000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1910.1390678612386,
+      "dc": 1883.6357116745205,
+      "offset_gap": 215.3978313212092,
+      "max_veg_gap": 0.23076923076923078,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.0,
+      "along_high": 0.4375,
+      "across_high": 0.35294117647058826,
+      "along_low_counts": [
+        3,
+        6
+      ],
+      "across_low_counts": [
+        0,
+        4
+      ],
+      "along_high_counts": [
+        7,
+        16
+      ],
+      "across_high_counts": [
+        6,
+        17
+      ],
+      "low": 0.5,
+      "high": 0.08455882352941174,
+      "difference": 0.41544117647058826
+    },
+    {
+      "cell": [
+        86,
+        62
+      ],
+      "route": "570000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1442.427596403919,
+      "dc": 1161.2996039682635,
+      "offset_gap": 70.87417569743582,
+      "max_veg_gap": 0.15384615384615385,
+      "old_cell": true,
+      "along_low": 0.5,
+      "across_low": 0.3333333333333333,
+      "along_high": 0.5,
+      "across_high": 0.47619047619047616,
+      "along_low_counts": [
+        2,
+        4
+      ],
+      "across_low_counts": [
+        2,
+        6
+      ],
+      "along_high_counts": [
+        11,
+        22
+      ],
+      "across_high_counts": [
+        10,
+        21
+      ],
+      "low": 0.16666666666666669,
+      "high": 0.023809523809523836,
+      "difference": 0.14285714285714285
+    },
+    {
+      "cell": [
+        89,
+        63
+      ],
+      "route": "900000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1626.4946536895081,
+      "dc": 1769.9535842791693,
+      "offset_gap": 193.19600668073656,
+      "max_veg_gap": 0.15384615384615385,
+      "old_cell": true,
+      "along_low": 0.4,
+      "across_low": 0.25,
+      "along_high": 0.4166666666666667,
+      "across_high": 0.2777777777777778,
+      "along_low_counts": [
+        2,
+        5
+      ],
+      "across_low_counts": [
+        1,
+        4
+      ],
+      "along_high_counts": [
+        5,
+        12
+      ],
+      "across_high_counts": [
+        5,
+        18
+      ],
+      "low": 0.15000000000000002,
+      "high": 0.1388888888888889,
+      "difference": 0.011111111111111127
+    },
+    {
+      "cell": [
+        89,
+        64
+      ],
+      "route": "085000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 961.8834673890635,
+      "dc": 783.0063939436421,
+      "offset_gap": 193.23669361514783,
+      "max_veg_gap": 0.0,
+      "old_cell": true,
+      "along_low": 0.25,
+      "across_low": 0.75,
+      "along_high": 0.25,
+      "across_high": 0.3888888888888889,
+      "along_low_counts": [
+        1,
+        4
+      ],
+      "across_low_counts": [
+        3,
+        4
+      ],
+      "along_high_counts": [
+        3,
+        12
+      ],
+      "across_high_counts": [
+        7,
+        18
+      ],
+      "low": -0.5,
+      "high": -0.1388888888888889,
+      "difference": -0.3611111111111111
+    },
+    {
+      "cell": [
+        88,
+        65
+      ],
+      "route": "307000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 886.6927236793208,
+      "dc": 720.1998418819971,
+      "offset_gap": 156.05744824004088,
+      "max_veg_gap": 0.07692307692307698,
+      "old_cell": true,
+      "along_low": 0.0,
+      "across_low": 0.6666666666666666,
+      "along_high": 0.29411764705882354,
+      "across_high": 0.2777777777777778,
+      "along_low_counts": [
+        0,
+        3
+      ],
+      "across_low_counts": [
+        2,
+        3
+      ],
+      "along_high_counts": [
+        5,
+        17
+      ],
+      "across_high_counts": [
+        5,
+        18
+      ],
+      "low": -0.6666666666666666,
+      "high": 0.01633986928104575,
+      "difference": -0.6830065359477124
+    },
+    {
+      "cell": [
+        90,
+        63
+      ],
+      "route": "899000",
+      "year": 2020,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 1305.762346448471,
+      "dc": 1131.9792184374505,
+      "offset_gap": 98.95281277547372,
+      "max_veg_gap": 0.23076923076923084,
+      "old_cell": true,
+      "along_low": 0.25,
+      "across_low": 0.0,
+      "along_high": 0.6666666666666666,
+      "across_high": 0.42857142857142855,
+      "along_low_counts": [
+        1,
+        4
+      ],
+      "across_low_counts": [
+        0,
+        4
+      ],
+      "along_high_counts": [
+        8,
+        12
+      ],
+      "across_high_counts": [
+        6,
+        14
+      ],
+      "low": 0.25,
+      "high": 0.23809523809523808,
+      "difference": 0.011904761904761918
+    },
+    {
+      "cell": [
+        89,
+        63
+      ],
+      "route": "856000",
+      "year": 2021,
+      "class": "active",
+      "mapped_class": "active",
+      "da": 736.6750117321975,
+      "dc": 896.5203004636423,
+      "offset_gap": 184.71143538741737,
+      "max_veg_gap": 0.23076923076923078,
+      "old_cell": true,
+      "along_low": 0.2,
+      "across_low": 0.2,
+      "along_high": 0.4,
+      "across_high": 0.3125,
+      "along_low_counts": [
+        1,
+        5
+      ],
+      "across_low_counts": [
+        1,
+        5
+      ],
+      "along_high_counts": [
+        6,
+        15
+      ],
+      "across_high_counts": [
+        5,
+        16
+      ],
+      "low": 0.0,
+      "high": 0.08750000000000002,
+      "difference": -0.08750000000000002
+    }
+  ]
+}

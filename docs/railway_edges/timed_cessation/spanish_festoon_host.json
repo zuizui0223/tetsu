@@ -1,0 +1,384 @@
+[
+  {
+    "route": "ES_stop",
+    "phase": "before",
+    "cell": [
+      85,
+      60
+    ],
+    "years": [
+      2019,
+      2020
+    ],
+    "larvae": 0,
+    "host_records": 0,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_stop",
+    "phase": "before",
+    "cell": [
+      86,
+      60
+    ],
+    "years": [
+      2019,
+      2020
+    ],
+    "larvae": 0,
+    "host_records": 0,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_stop",
+    "phase": "early",
+    "cell": [
+      85,
+      60
+    ],
+    "years": [
+      2022,
+      2023
+    ],
+    "larvae": 3,
+    "host_records": 21,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_stop",
+    "phase": "early",
+    "cell": [
+      86,
+      60
+    ],
+    "years": [
+      2022,
+      2023
+    ],
+    "larvae": 1,
+    "host_records": 1,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_stop",
+    "phase": "late",
+    "cell": [
+      85,
+      60
+    ],
+    "years": [
+      2024,
+      2025
+    ],
+    "larvae": 1,
+    "host_records": 22,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": [
+      [
+        "https://www.inaturalist.org/observations/258088297",
+        "https://www.inaturalist.org/observations/258088231",
+        0,
+        4
+      ],
+      [
+        "https://www.inaturalist.org/observations/258088297",
+        "https://www.inaturalist.org/observations/258088173",
+        0,
+        34
+      ]
+    ],
+    "pair_support": {
+      "larval_records": 1,
+      "host_records": 2,
+      "observers": 1,
+      "same_observer_pairs": 2,
+      "route_distance_km": [
+        141.4,
+        141.5
+      ]
+    }
+  },
+  {
+    "route": "ES_stop",
+    "phase": "late",
+    "cell": [
+      86,
+      60
+    ],
+    "years": [
+      2024,
+      2025
+    ],
+    "larvae": 0,
+    "host_records": 4,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_live",
+    "phase": "before",
+    "cell": [
+      83,
+      59
+    ],
+    "years": [
+      2019,
+      2020
+    ],
+    "larvae": 2,
+    "host_records": 1,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_live",
+    "phase": "before",
+    "cell": [
+      84,
+      59
+    ],
+    "years": [
+      2019,
+      2020
+    ],
+    "larvae": 0,
+    "host_records": 0,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_live",
+    "phase": "early",
+    "cell": [
+      83,
+      59
+    ],
+    "years": [
+      2022,
+      2023
+    ],
+    "larvae": 9,
+    "host_records": 15,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": [
+      [
+        "https://www.inaturalist.org/observations/160022795",
+        "https://www.inaturalist.org/observations/160029456",
+        0,
+        394
+      ],
+      [
+        "https://www.inaturalist.org/observations/160022795",
+        "https://www.inaturalist.org/observations/160044871",
+        0,
+        498
+      ],
+      [
+        "https://www.inaturalist.org/observations/160022795",
+        "https://www.inaturalist.org/observations/160368814",
+        0,
+        392
+      ],
+      [
+        "https://www.inaturalist.org/observations/160022795",
+        "https://www.inaturalist.org/observations/160045601",
+        0,
+        505
+      ],
+      [
+        "https://www.inaturalist.org/observations/160065880",
+        "https://www.inaturalist.org/observations/160029456",
+        0,
+        43
+      ],
+      [
+        "https://www.inaturalist.org/observations/160065880",
+        "https://www.inaturalist.org/observations/160044871",
+        0,
+        293
+      ],
+      [
+        "https://www.inaturalist.org/observations/160065880",
+        "https://www.inaturalist.org/observations/160368814",
+        0,
+        302
+      ],
+      [
+        "https://www.inaturalist.org/observations/160065880",
+        "https://www.inaturalist.org/observations/160045601",
+        0,
+        267
+      ],
+      [
+        "https://www.inaturalist.org/observations/160022496",
+        "https://www.inaturalist.org/observations/160029456",
+        0,
+        315
+      ],
+      [
+        "https://www.inaturalist.org/observations/160022496",
+        "https://www.inaturalist.org/observations/160044871",
+        0,
+        449
+      ],
+      [
+        "https://www.inaturalist.org/observations/160022496",
+        "https://www.inaturalist.org/observations/160368814",
+        0,
+        354
+      ],
+      [
+        "https://www.inaturalist.org/observations/160022496",
+        "https://www.inaturalist.org/observations/160045601",
+        0,
+        450
+      ],
+      [
+        "https://www.inaturalist.org/observations/160135000",
+        "https://www.inaturalist.org/observations/160029456",
+        0,
+        350
+      ],
+      [
+        "https://www.inaturalist.org/observations/160135000",
+        "https://www.inaturalist.org/observations/160044871",
+        0,
+        447
+      ],
+      [
+        "https://www.inaturalist.org/observations/160135000",
+        "https://www.inaturalist.org/observations/160368814",
+        0,
+        343
+      ],
+      [
+        "https://www.inaturalist.org/observations/160135000",
+        "https://www.inaturalist.org/observations/160045601",
+        0,
+        453
+      ],
+      [
+        "https://www.inaturalist.org/observations/159967657",
+        "https://www.inaturalist.org/observations/160029456",
+        1,
+        406
+      ],
+      [
+        "https://www.inaturalist.org/observations/159967657",
+        "https://www.inaturalist.org/observations/160044871",
+        1,
+        506
+      ],
+      [
+        "https://www.inaturalist.org/observations/159967657",
+        "https://www.inaturalist.org/observations/160368814",
+        1,
+        398
+      ],
+      [
+        "https://www.inaturalist.org/observations/159967657",
+        "https://www.inaturalist.org/observations/160045601",
+        1,
+        513
+      ],
+      [
+        "https://www.inaturalist.org/observations/160024105",
+        "https://www.inaturalist.org/observations/160029456",
+        0,
+        273
+      ],
+      [
+        "https://www.inaturalist.org/observations/160024105",
+        "https://www.inaturalist.org/observations/160044871",
+        0,
+        419
+      ],
+      [
+        "https://www.inaturalist.org/observations/160024105",
+        "https://www.inaturalist.org/observations/160368814",
+        0,
+        331
+      ],
+      [
+        "https://www.inaturalist.org/observations/160024105",
+        "https://www.inaturalist.org/observations/160045601",
+        0,
+        418
+      ]
+    ],
+    "pair_support": {
+      "larval_records": 6,
+      "host_records": 4,
+      "observers": 8,
+      "same_observer_pairs": 2,
+      "route_distance_km": [
+        86.3,
+        86.8
+      ]
+    }
+  },
+  {
+    "route": "ES_live",
+    "phase": "early",
+    "cell": [
+      84,
+      59
+    ],
+    "years": [
+      2022,
+      2023
+    ],
+    "larvae": 4,
+    "host_records": 8,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_live",
+    "phase": "late",
+    "cell": [
+      83,
+      59
+    ],
+    "years": [
+      2024,
+      2025
+    ],
+    "larvae": 14,
+    "host_records": 20,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  },
+  {
+    "route": "ES_live",
+    "phase": "late",
+    "cell": [
+      84,
+      59
+    ],
+    "years": [
+      2024,
+      2025
+    ],
+    "larvae": 14,
+    "host_records": 6,
+    "within_500m_host": 0,
+    "within_500m_larva": 0,
+    "same_cell_near_dates": []
+  }
+]

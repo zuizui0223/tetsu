@@ -1,0 +1,1429 @@
+{
+  "events": {
+    "ES": {
+      "land_cover": {
+        "stop": {
+          "transects": 1132,
+          "candidate_transects": 1135,
+          "km": 113.15237382054984,
+          "periods": {
+            "pre": {
+              "years": [
+                2019,
+                2020
+              ],
+              "center": 0.23365724381625605,
+              "flanks": 0.23917844522968382,
+              "center_minus_flanks": -0.005521201413427768
+            },
+            "early": {
+              "years": [
+                2022,
+                2023
+              ],
+              "center": 0.22791519434629137,
+              "flanks": 0.2323321554770335,
+              "center_minus_flanks": -0.004416961130742136
+            },
+            "late": {
+              "years": [
+                2024,
+                2025
+              ],
+              "center": 0.2318904593639593,
+              "flanks": 0.24315371024735152,
+              "center_minus_flanks": -0.011263250883392223
+            }
+          }
+        },
+        "live": {
+          "transects": 5509,
+          "candidate_transects": 5606,
+          "km": 550.3304902003988,
+          "periods": {
+            "pre": {
+              "years": [
+                2019,
+                2020
+              ],
+              "center": 0.03296468926381792,
+              "flanks": 0.0471767165863792,
+              "center_minus_flanks": -0.014212027322561285
+            },
+            "early": {
+              "years": [
+                2022,
+                2023
+              ],
+              "center": 0.04286111405635582,
+              "flanks": 0.054076185258410576,
+              "center_minus_flanks": -0.011215071202054755
+            },
+            "late": {
+              "years": [
+                2024,
+                2025
+              ],
+              "center": 0.03305592239260225,
+              "flanks": 0.04399860211817873,
+              "center_minus_flanks": -0.010942679725576478
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "early": {
+          "cells": {
+            "stop": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 439,
+                    "after": 720,
+                    "shared": 396,
+                    "before_only": 43,
+                    "after_only": 324,
+                    "before_mean": -0.6356521216635972,
+                    "after_mean": -0.6764666137723566,
+                    "change": -0.040814492108759426,
+                    "after_only_contribution": -0.035115365167598805,
+                    "before_only_contribution": -0.005699126941160515
+                  },
+                  "observers": {
+                    "observers": 15,
+                    "observer_seasons": 24,
+                    "known": [
+                      90,
+                      72
+                    ],
+                    "change": 0.024451783591268077
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 684,
+                    "after": 1110,
+                    "shared": 616,
+                    "before_only": 68,
+                    "after_only": 494,
+                    "before_mean": 0.23830409356725146,
+                    "after_mean": 0.2072072072072072,
+                    "change": -0.031096886360044262,
+                    "after_only_contribution": -0.044416169416169965,
+                    "before_only_contribution": 0.013319283056125144
+                  },
+                  "observers": {
+                    "observers": 20,
+                    "observer_seasons": 31,
+                    "known": [
+                      138,
+                      124
+                    ],
+                    "change": -0.06181988301553519
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 218,
+                    "after": 544,
+                    "shared": 196,
+                    "before_only": 22,
+                    "after_only": 348,
+                    "before_mean": -0.5877908878111328,
+                    "after_mean": -0.6473634207145441,
+                    "change": -0.05957253290341136,
+                    "after_only_contribution": -0.050815846856574726,
+                    "before_only_contribution": -0.008756686046836796
+                  },
+                  "observers": {
+                    "observers": 3,
+                    "observer_seasons": 3,
+                    "known": [
+                      3,
+                      8
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 383,
+                    "after": 893,
+                    "shared": 344,
+                    "before_only": 39,
+                    "after_only": 549,
+                    "before_mean": 0.3289817232375979,
+                    "after_mean": 0.2609182530795073,
+                    "change": -0.06806347015809061,
+                    "after_only_contribution": -0.0850119794786324,
+                    "before_only_contribution": 0.01694850932054164
+                  },
+                  "observers": {
+                    "observers": 4,
+                    "observer_seasons": 4,
+                    "known": [
+                      8,
+                      15
+                    ],
+                    "change": -0.07386363636363637
+                  }
+                }
+              }
+            ],
+            "live": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 468,
+                    "after": 546,
+                    "shared": 404,
+                    "before_only": 64,
+                    "after_only": 142,
+                    "before_mean": -0.7106565958097851,
+                    "after_mean": -0.6810557857493426,
+                    "change": 0.029600810060442573,
+                    "after_only_contribution": 0.026362705872248975,
+                    "before_only_contribution": 0.003238104188193565
+                  },
+                  "observers": {
+                    "observers": 12,
+                    "observer_seasons": 17,
+                    "known": [
+                      94,
+                      97
+                    ],
+                    "change": -0.1328914648609241
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 770,
+                    "after": 959,
+                    "shared": 681,
+                    "before_only": 89,
+                    "after_only": 278,
+                    "before_mean": 0.18311688311688312,
+                    "after_mean": 0.20229405630865485,
+                    "change": 0.01917717319177173,
+                    "after_only_contribution": 0.004056170846099779,
+                    "before_only_contribution": 0.01512100234567198
+                  },
+                  "observers": {
+                    "observers": 13,
+                    "observer_seasons": 23,
+                    "known": [
+                      157,
+                      198
+                    ],
+                    "change": -0.011837571265205916
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 148,
+                    "after": 408,
+                    "shared": 135,
+                    "before_only": 13,
+                    "after_only": 273,
+                    "before_mean": -0.639366977321617,
+                    "after_mean": -0.6518673674309132,
+                    "change": -0.012500390109296267,
+                    "after_only_contribution": -0.005194114163519567,
+                    "before_only_contribution": -0.007306275945776624
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 1,
+                    "known": [
+                      2,
+                      2
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 291,
+                    "after": 684,
+                    "shared": 259,
+                    "before_only": 32,
+                    "after_only": 425,
+                    "before_mean": 0.30927835051546393,
+                    "after_mean": 0.21637426900584794,
+                    "change": -0.09290408150961599,
+                    "after_only_contribution": -0.09636704373546348,
+                    "before_only_contribution": 0.0034629622258488266
+                  },
+                  "observers": {
+                    "observers": 3,
+                    "observer_seasons": 3,
+                    "known": [
+                      6,
+                      14
+                    ],
+                    "change": -0.06481481481481481
+                  }
+                }
+              }
+            ]
+          },
+          "traits": {
+            "scaled_height_nonwoody": {
+              "change": -0.058743722481658545,
+              "after_only_contribution": -0.05354990186645147,
+              "before_only_contribution": -0.005193820615207126,
+              "matched_observer_season": null
+            },
+            "woody_fraction": {
+              "change": -0.012716724100145307,
+              "after_only_contribution": -0.018558638002719334,
+              "before_only_contribution": 0.0058419139025729875,
+              "matched_observer_season": -0.029515566649575414
+            }
+          },
+          "relative_tree_change": -0.0018927158378208991
+        },
+        "late": {
+          "cells": {
+            "stop": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 439,
+                    "after": 871,
+                    "shared": 403,
+                    "before_only": 36,
+                    "after_only": 468,
+                    "before_mean": -0.6356521216635972,
+                    "after_mean": -0.6843307021655174,
+                    "change": -0.0486785805019202,
+                    "after_only_contribution": -0.0458432627061262,
+                    "before_only_contribution": -0.002835317795793958
+                  },
+                  "observers": {
+                    "observers": 11,
+                    "observer_seasons": 17,
+                    "known": [
+                      77,
+                      89
+                    ],
+                    "change": 0.03752411456574113
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 684,
+                    "after": 1350,
+                    "shared": 627,
+                    "before_only": 57,
+                    "after_only": 723,
+                    "before_mean": 0.23830409356725146,
+                    "after_mean": 0.1837037037037037,
+                    "change": -0.05460038986354776,
+                    "after_only_contribution": -0.05712564238880076,
+                    "before_only_contribution": 0.0025252525252525237
+                  },
+                  "observers": {
+                    "observers": 20,
+                    "observer_seasons": 31,
+                    "known": [
+                      120,
+                      169
+                    ],
+                    "change": -0.045291845272961706
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 218,
+                    "after": 705,
+                    "shared": 201,
+                    "before_only": 17,
+                    "after_only": 504,
+                    "before_mean": -0.5877908878111328,
+                    "after_mean": -0.6649441133227614,
+                    "change": -0.07715322551162862,
+                    "after_only_contribution": -0.07389682797516647,
+                    "before_only_contribution": -0.0032563975364623154
+                  },
+                  "observers": {
+                    "observers": 5,
+                    "observer_seasons": 5,
+                    "known": [
+                      7,
+                      24
+                    ],
+                    "change": 0.12456942429417152
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 383,
+                    "after": 1164,
+                    "shared": 354,
+                    "before_only": 29,
+                    "after_only": 810,
+                    "before_mean": 0.3289817232375979,
+                    "after_mean": 0.24742268041237114,
+                    "change": -0.08155904282522675,
+                    "after_only_contribution": -0.10003494670627262,
+                    "before_only_contribution": 0.018475903881046165
+                  },
+                  "observers": {
+                    "observers": 5,
+                    "observer_seasons": 5,
+                    "known": [
+                      9,
+                      32
+                    ],
+                    "change": 0.08571428571428572
+                  }
+                }
+              }
+            ],
+            "live": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 468,
+                    "after": 643,
+                    "shared": 422,
+                    "before_only": 46,
+                    "after_only": 221,
+                    "before_mean": -0.7106565958097851,
+                    "after_mean": -0.7115547271386793,
+                    "change": -0.0008981313288941584,
+                    "after_only_contribution": 0.012826940560092811,
+                    "before_only_contribution": -0.013725071888986968
+                  },
+                  "observers": {
+                    "observers": 7,
+                    "observer_seasons": 12,
+                    "known": [
+                      37,
+                      108
+                    ],
+                    "change": -0.04982576122792645
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 770,
+                    "after": 1130,
+                    "shared": 704,
+                    "before_only": 66,
+                    "after_only": 426,
+                    "before_mean": 0.18311688311688312,
+                    "after_mean": 0.1902654867256637,
+                    "change": 0.007148603608780585,
+                    "after_only_contribution": -0.001495876910699856,
+                    "before_only_contribution": 0.008644480519480507
+                  },
+                  "observers": {
+                    "observers": 12,
+                    "observer_seasons": 20,
+                    "known": [
+                      71,
+                      215
+                    ],
+                    "change": -0.1321746426498054
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 148,
+                    "after": 504,
+                    "shared": 141,
+                    "before_only": 7,
+                    "after_only": 363,
+                    "before_mean": -0.639366977321617,
+                    "after_mean": -0.6826604694356299,
+                    "change": -0.0432934921140129,
+                    "after_only_contribution": -0.048053595403468895,
+                    "before_only_contribution": 0.004760103289456072
+                  },
+                  "observers": {
+                    "observers": 3,
+                    "observer_seasons": 3,
+                    "known": [
+                      11,
+                      8
+                    ],
+                    "change": -0.2855153933167166
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 291,
+                    "after": 849,
+                    "shared": 267,
+                    "before_only": 24,
+                    "after_only": 582,
+                    "before_mean": 0.30927835051546393,
+                    "after_mean": 0.2049469964664311,
+                    "change": -0.10433135404903282,
+                    "after_only_contribution": -0.0946784716983617,
+                    "before_only_contribution": -0.009652882350669908
+                  },
+                  "observers": {
+                    "observers": 3,
+                    "observer_seasons": 3,
+                    "known": [
+                      15,
+                      9
+                    ],
+                    "change": -0.047619047619047616
+                  }
+                }
+              }
+            ]
+          },
+          "traits": {
+            "scaled_height_nonwoody": {
+              "change": -0.04082009128532088,
+              "after_only_contribution": -0.0422567179189583,
+              "before_only_contribution": 0.001436626633637311,
+              "matched_observer_season": 0.24871734670227785
+            },
+            "woody_fraction": {
+              "change": -0.019488341124261135,
+              "after_only_contribution": -0.030493120243005913,
+              "before_only_contribution": 0.011004779118744045,
+              "matched_observer_season": 0.11010806535508852
+            }
+          },
+          "relative_tree_change": -0.009011397066949263
+        }
+      }
+    },
+    "JP": {
+      "land_cover": {
+        "stop": {
+          "transects": 84,
+          "candidate_transects": 157,
+          "km": 8.368278447308242,
+          "periods": {
+            "pre": {
+              "years": [
+                2017,
+                2018
+              ],
+              "center": 0.23809523809523817,
+              "flanks": 0.392857142857143,
+              "center_minus_flanks": -0.15476190476190485
+            },
+            "early": {
+              "years": [
+                2020,
+                2021
+              ],
+              "center": 0.23809523809523817,
+              "flanks": 0.386904761904762,
+              "center_minus_flanks": -0.1488095238095238
+            },
+            "late": {
+              "years": [
+                2022,
+                2023
+              ],
+              "center": 0.22619047619047625,
+              "flanks": 0.3958333333333335,
+              "center_minus_flanks": -0.16964285714285723
+            }
+          }
+        },
+        "live": {
+          "transects": 150,
+          "candidate_transects": 157,
+          "km": 14.943354370193168,
+          "periods": {
+            "pre": {
+              "years": [
+                2017,
+                2018
+              ],
+              "center": 0.04000000000000008,
+              "flanks": 0.08666666666666675,
+              "center_minus_flanks": -0.046666666666666676
+            },
+            "early": {
+              "years": [
+                2020,
+                2021
+              ],
+              "center": 0.1300000000000002,
+              "flanks": 0.16666666666666682,
+              "center_minus_flanks": -0.036666666666666625
+            },
+            "late": {
+              "years": [
+                2022,
+                2023
+              ],
+              "center": 0.1666666666666669,
+              "flanks": 0.1683333333333335,
+              "center_minus_flanks": -0.0016666666666665941
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "early": {
+          "cells": {
+            "stop": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 12,
+                    "after": 58,
+                    "shared": 4,
+                    "before_only": 8,
+                    "after_only": 54
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 1,
+                    "known": [
+                      1,
+                      1
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 25,
+                    "after": 125,
+                    "shared": 12,
+                    "before_only": 13,
+                    "after_only": 113,
+                    "before_mean": 0.28,
+                    "after_mean": 0.32,
+                    "change": 0.03999999999999998,
+                    "after_only_contribution": -0.09666666666666643,
+                    "before_only_contribution": 0.13666666666666666
+                  },
+                  "observers": {
+                    "observers": 2,
+                    "observer_seasons": 2,
+                    "known": [
+                      2,
+                      6
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 40,
+                    "after": 73,
+                    "shared": 12,
+                    "before_only": 28,
+                    "after_only": 61,
+                    "before_mean": -0.5999371170434805,
+                    "after_mean": -0.4404618041246531,
+                    "change": 0.15947531291882744,
+                    "after_only_contribution": -0.04855622754314817,
+                    "before_only_contribution": 0.20803154046197556
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 90,
+                    "after": 134,
+                    "shared": 24,
+                    "before_only": 66,
+                    "after_only": 110,
+                    "before_mean": 0.2,
+                    "after_mean": 0.27611940298507465,
+                    "change": 0.07611940298507464,
+                    "after_only_contribution": 0.026119402985074626,
+                    "before_only_contribution": 0.05
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              }
+            ],
+            "live": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 4,
+                    "after": 3,
+                    "shared": 1,
+                    "before_only": 3,
+                    "after_only": 2
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 10,
+                    "after": 6,
+                    "shared": 1,
+                    "before_only": 9,
+                    "after_only": 5
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 11,
+                    "after": 10,
+                    "shared": 1,
+                    "before_only": 10,
+                    "after_only": 9
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 28,
+                    "after": 26,
+                    "shared": 3,
+                    "before_only": 25,
+                    "after_only": 23,
+                    "before_mean": 0.2857142857142857,
+                    "after_mean": 0.11538461538461539,
+                    "change": -0.1703296703296703,
+                    "after_only_contribution": -0.21794871794871787,
+                    "before_only_contribution": 0.04761904761904757
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 1,
+                    "known": [
+                      1,
+                      2
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "traits": {
+            "scaled_height_nonwoody": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            },
+            "woody_fraction": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            }
+          },
+          "relative_tree_change": -0.004047619047619008
+        },
+        "late": {
+          "cells": {
+            "stop": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 12,
+                    "after": 56,
+                    "shared": 4,
+                    "before_only": 8,
+                    "after_only": 52
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 1,
+                    "known": [
+                      1,
+                      2
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 25,
+                    "after": 119,
+                    "shared": 10,
+                    "before_only": 15,
+                    "after_only": 109,
+                    "before_mean": 0.28,
+                    "after_mean": 0.20168067226890757,
+                    "change": -0.07831932773109246,
+                    "after_only_contribution": -0.1983193277310921,
+                    "before_only_contribution": 0.11999999999999997
+                  },
+                  "observers": {
+                    "observers": 2,
+                    "observer_seasons": 2,
+                    "known": [
+                      2,
+                      19
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 40,
+                    "after": 78,
+                    "shared": 21,
+                    "before_only": 19,
+                    "after_only": 57,
+                    "before_mean": -0.5999371170434805,
+                    "after_mean": -0.6182217462896581,
+                    "change": -0.018284629246177575,
+                    "after_only_contribution": -0.15213994142636902,
+                    "before_only_contribution": 0.13385531218019148
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 2,
+                    "known": [
+                      5,
+                      4
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 90,
+                    "after": 168,
+                    "shared": 43,
+                    "before_only": 47,
+                    "after_only": 125,
+                    "before_mean": 0.2,
+                    "after_mean": 0.20833333333333334,
+                    "change": 0.008333333333333331,
+                    "after_only_contribution": 0.06879844961240308,
+                    "before_only_contribution": -0.060465116279069746
+                  },
+                  "observers": {
+                    "observers": 4,
+                    "observer_seasons": 5,
+                    "known": [
+                      17,
+                      16
+                    ],
+                    "change": 0.1886904761904762
+                  }
+                }
+              }
+            ],
+            "live": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 4,
+                    "after": 21,
+                    "shared": 2,
+                    "before_only": 2,
+                    "after_only": 19
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 10,
+                    "after": 30,
+                    "shared": 3,
+                    "before_only": 7,
+                    "after_only": 27
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 11,
+                    "after": 84,
+                    "shared": 1,
+                    "before_only": 10,
+                    "after_only": 83
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 28,
+                    "after": 134,
+                    "shared": 7,
+                    "before_only": 21,
+                    "after_only": 127,
+                    "before_mean": 0.2857142857142857,
+                    "after_mean": 0.08955223880597014,
+                    "change": -0.19616204690831557,
+                    "after_only_contribution": -0.4818763326226006,
+                    "before_only_contribution": 0.2857142857142856
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 2,
+                    "known": [
+                      5,
+                      5
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "traits": {
+            "scaled_height_nonwoody": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            },
+            "woody_fraction": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            }
+          },
+          "relative_tree_change": -0.059880952380952465
+        }
+      }
+    },
+    "SK": {
+      "land_cover": {
+        "stop": {
+          "transects": 411,
+          "candidate_transects": 854,
+          "km": 41.07210065146289,
+          "periods": {
+            "pre": {
+              "years": [
+                2017
+              ],
+              "center": 0.7664233576642351,
+              "flanks": 0.7214111922141138,
+              "center_minus_flanks": 0.04501216545012132
+            },
+            "early": {
+              "years": [
+                2019,
+                2020
+              ],
+              "center": 0.7420924574209262,
+              "flanks": 0.6733576642335788,
+              "center_minus_flanks": 0.06873479318734743
+            },
+            "late": {
+              "years": [
+                2021,
+                2022
+              ],
+              "center": 0.7420924574209262,
+              "flanks": 0.672749391727496,
+              "center_minus_flanks": 0.06934306569343018
+            }
+          }
+        },
+        "live": {
+          "transects": 361,
+          "candidate_transects": 364,
+          "km": 36.05356503156108,
+          "periods": {
+            "pre": {
+              "years": [
+                2017
+              ],
+              "center": 0.0,
+              "flanks": 0.051246537396121665,
+              "center_minus_flanks": -0.051246537396121665
+            },
+            "early": {
+              "years": [
+                2019,
+                2020
+              ],
+              "center": 0.006925207756232659,
+              "flanks": 0.05747922437673106,
+              "center_minus_flanks": -0.050554016620498396
+            },
+            "late": {
+              "years": [
+                2021,
+                2022
+              ],
+              "center": 0.01523545706371185,
+              "flanks": 0.06024930747922413,
+              "center_minus_flanks": -0.04501385041551228
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "early": {
+          "cells": {
+            "stop": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 3,
+                    "after": 71,
+                    "shared": 3,
+                    "before_only": 0,
+                    "after_only": 68
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 6,
+                    "after": 221,
+                    "shared": 4,
+                    "before_only": 2,
+                    "after_only": 217
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 10,
+                    "after": 44,
+                    "shared": 5,
+                    "before_only": 5,
+                    "after_only": 39
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 61,
+                    "after": 159,
+                    "shared": 24,
+                    "before_only": 37,
+                    "after_only": 135,
+                    "before_mean": 0.26229508196721313,
+                    "after_mean": 0.33962264150943394,
+                    "change": 0.07732755954222081,
+                    "after_only_contribution": -0.07704402515723255,
+                    "before_only_contribution": 0.15437158469945358
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              }
+            ],
+            "live": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 12,
+                    "after": 97,
+                    "shared": 8,
+                    "before_only": 4,
+                    "after_only": 89
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 50,
+                    "after": 353,
+                    "shared": 31,
+                    "before_only": 19,
+                    "after_only": 322,
+                    "before_mean": 0.44,
+                    "after_mean": 0.34844192634560905,
+                    "change": -0.09155807365439095,
+                    "after_only_contribution": -0.1354290413963268,
+                    "before_only_contribution": 0.04387096774193549
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 33,
+                    "after": 170,
+                    "shared": 30,
+                    "before_only": 3,
+                    "after_only": 140
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 122,
+                    "after": 638,
+                    "shared": 108,
+                    "before_only": 14,
+                    "after_only": 530,
+                    "before_mean": 0.28688524590163933,
+                    "after_mean": 0.2836990595611285,
+                    "change": -0.0031861863405108215,
+                    "after_only_contribution": -0.0033379774759085537,
+                    "before_only_contribution": 0.0001517911353976898
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "traits": {
+            "scaled_height_nonwoody": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            },
+            "woody_fraction": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            }
+          },
+          "relative_tree_change": 0.02303010696160284
+        },
+        "late": {
+          "cells": {
+            "stop": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 3,
+                    "after": 33,
+                    "shared": 2,
+                    "before_only": 1,
+                    "after_only": 31
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 6,
+                    "after": 131,
+                    "shared": 3,
+                    "before_only": 3,
+                    "after_only": 128
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 10,
+                    "after": 47,
+                    "shared": 5,
+                    "before_only": 5,
+                    "after_only": 42
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 61,
+                    "after": 192,
+                    "shared": 22,
+                    "before_only": 39,
+                    "after_only": 170,
+                    "before_mean": 0.26229508196721313,
+                    "after_mean": 0.3385416666666667,
+                    "change": 0.07624658469945356,
+                    "after_only_contribution": -0.025094696969696944,
+                    "before_only_contribution": 0.10134128166915048
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              }
+            ],
+            "live": [
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 12,
+                    "after": 126,
+                    "shared": 11,
+                    "before_only": 1,
+                    "after_only": 115
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 50,
+                    "after": 530,
+                    "shared": 42,
+                    "before_only": 8,
+                    "after_only": 488,
+                    "before_mean": 0.44,
+                    "after_mean": 0.32264150943396225,
+                    "change": -0.11735849056603775,
+                    "after_only_contribution": -0.10592991913746676,
+                    "before_only_contribution": -0.011428571428571429
+                  },
+                  "observers": {
+                    "observers": 0,
+                    "observer_seasons": 0,
+                    "known": [
+                      0,
+                      0
+                    ]
+                  }
+                }
+              },
+              {
+                "scaled_height_nonwoody": {
+                  "turnover": {
+                    "before": 33,
+                    "after": 154,
+                    "shared": 26,
+                    "before_only": 7,
+                    "after_only": 128
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 1,
+                    "known": [
+                      1,
+                      1
+                    ]
+                  }
+                },
+                "woody_fraction": {
+                  "turnover": {
+                    "before": 122,
+                    "after": 602,
+                    "shared": 90,
+                    "before_only": 32,
+                    "after_only": 512,
+                    "before_mean": 0.28688524590163933,
+                    "after_mean": 0.24584717607973422,
+                    "change": -0.04103806982190511,
+                    "after_only_contribution": 0.0014027316352897728,
+                    "before_only_contribution": -0.04244080145719489
+                  },
+                  "observers": {
+                    "observers": 1,
+                    "observer_seasons": 1,
+                    "known": [
+                      4,
+                      1
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "traits": {
+            "scaled_height_nonwoody": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            },
+            "woody_fraction": {
+              "change": null,
+              "after_only_contribution": null,
+              "before_only_contribution": null,
+              "matched_observer_season": null
+            }
+          },
+          "relative_tree_change": 0.018098213262699475
+        }
+      }
+    }
+  },
+  "inventory_sha256": {
+    "85_60_2019_2020.json": "3dd6ba2a05347c390bedd42c0ef745462210102a57824b2470c8124afd0c986a",
+    "85_60_2022_2023.json": "b887e0c8fe375ad87919e4f88dddee3aeab051d4449d3884ad011f8c1935e5fd",
+    "86_60_2019_2020.json": "43797d3b2d2a65316c495fdcf854bb7b1f42012f3931fbd186c18928cb72179d",
+    "86_60_2022_2023.json": "7b921a5f6d23b2463f7f75dd43e7ec944a88a499a3c6b18ff7ba72ec1d501669",
+    "83_59_2019_2020.json": "c5910a7dc3916d8ff1e1b1556f458b7caedf0853538e837e4169e938b38d4421",
+    "83_59_2022_2023.json": "6261ddae6687973f737450db7af61985733e3f5e55268cc73964ab5a5c4635de",
+    "84_59_2019_2020.json": "ec26693feef0ca05efb2fba7784ee0cce60ab3530159835609eabd9c8df73a4c",
+    "84_59_2022_2023.json": "6333ededab75ddbf2ed6ad2228437bdd3e16767a4c98c9d7e6826710fad62141",
+    "85_60_2024_2025.json": "7a755e24d9c183a0975b8569935f2ee914211367e50ee93d4bf6e25c36e5a5a4",
+    "86_60_2024_2025.json": "57269c75a06f576566fe1341b68d4f2019d59dbe9c4f72bef2b3b29d98b2dd4f",
+    "83_59_2024_2025.json": "82600fd1135cf8ca0522ef1ae072623574b296b4fbfad6552d248eb8830d61c6",
+    "84_59_2024_2025.json": "773bf1e7458cab1500de6a3032f51a488508c2c786b724c03868d2f248bf8dc7",
+    "155_61_2017_2018.json": "020beab6b97e76a7c5ea4cf21c896cd4597f7853c3bbd6f4679c4759e03382af",
+    "155_61_2020_2021.json": "47f2700fa1d375d48c47c32a839e965a955727e32396e0073026791292374fee",
+    "155_62_2017_2018.json": "ae691ad74eaabcbee5703438a1e8ff90f5918cbbd00a7d1bcd8c605990d6f43e",
+    "155_62_2020_2021.json": "785389fd9f37ad823821b4ea61388990c0395cebd0dd4c46380c83a9e5826d85",
+    "156_61_2017_2018.json": "e27c682c6f71c2b7051d468b3e451178dbcb9cca28f748fd0ed0cd3214df9c00",
+    "156_61_2020_2021.json": "49bce8e2eaac9557bfe531622d5bcd78767c13510d136e230f9ac5d0294312b1",
+    "156_62_2017_2018.json": "3e9c1b1a4cf21936af8db85db7b0b6601a03a5b77cb50a605796f288456c6bba",
+    "156_62_2020_2021.json": "3d1597dde0092718024c34d94fd458a59bd40495915073f03207e539899e9965",
+    "155_61_2022_2023.json": "098a6a0dc9aa2811e2ec3543300a726310941287389a21ac4e55ab5922fd6cae",
+    "155_62_2022_2023.json": "5f4265de4a03bc59d1528c1dc734743fb62db07e411c801bf361540493e3b460",
+    "156_61_2022_2023.json": "2a8be0fa68da456e74129fd28fb94a58db0c225c0909551b58b46fd5e941aeb1",
+    "156_62_2022_2023.json": "d38ed1b6618e764b42e420247e1ffc999ea884b453e745fb5c18c7392c3fe676",
+    "150_57_2016_2017.json": "54287acd4fc752a7c851e2153d33aed3961c3d114e593cd8589a2cc61817adea",
+    "150_57_2019_2020.json": "c3e5fcc87dd378c641131fffef9e1d9543358a337d67e21b5c4c431bec07c50d",
+    "151_57_2016_2017.json": "40c987db740c8ce32ccb9026ef5e62b9224f81ca96d77b180264c26b09eeee38",
+    "151_57_2019_2020.json": "1ab070e892a01727782a26663aa8daf64e461209fbb5d1736105feeada7f4138",
+    "152_58_2016_2017.json": "b4154b54d5f26c3d103fd0fc1ea8882a50287470f6ca3a8a57d0ccb5c04999bb",
+    "152_58_2019_2020.json": "11622a4957cc59e7abf2945a631ddb8f20af1a04789b6d8f0823d9493e76faaf",
+    "153_58_2016_2017.json": "ea9c4d7b937d9e50d138ae66653308a384eec0f8865f6ae34cab74171b601c5c",
+    "153_58_2019_2020.json": "fb5700e9b6c7e24fee5bcc634890ea5fdb88d6f20aceda50f4052cd1247ec645",
+    "150_57_2021_2022.json": "1a86e6a4baa8869e87a08897e618ab47b8bd28612596f1aade05a1b41628b6b9",
+    "151_57_2021_2022.json": "8d386d32d4f2ae811d4390f3568f388652244467ffc2c44324b5e7f3303845e3",
+    "152_58_2021_2022.json": "bbf6cc5b29de4503c3c8395343cad5d004e97e348fbec5aa91c564bf5573e3e4",
+    "153_58_2021_2022.json": "ac60390b007d3d044b142f8f25bed8bc43892b03b3230ead868577103d86aaa6"
+  }
+}

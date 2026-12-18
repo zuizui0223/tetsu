@@ -1,0 +1,30 @@
+{
+  "version": "tetsu-hwi-dated-bundle-header-v1",
+  "archive_key": "metadata/inaturalist-open-data-20261027.tar.gz",
+  "archive_etag": "c7001b0a7766bd93f9128f542edb0243-71",
+  "archive_bytes": 36704646167,
+  "range_bytes": 1048576,
+  "inflated_prefix_bytes": 262144,
+  "headers": [
+    {
+      "member_basename": "[other]",
+      "size": 0,
+      "type": "non-file"
+    },
+    {
+      "member_basename": "observations.csv",
+      "size": 33573892556,
+      "type": "file"
+    }
+  ],
+  "status": "first_regular_member_is_plain_csv",
+  "scope": "Only leading member metadata, not all archive members or source hash equivalence; no file-body output or persistence.",
+  "provenance": {
+    "run": 47957424207,
+    "job": 147110831623,
+    "conclusion": "success",
+    "artifact": 16121608362,
+    "verified_revision": "8d6fb6c368b57c7aff2bf3822b1b7b086b4a9416",
+    "transcription": "Actual successful job stdout."
+  }
+}

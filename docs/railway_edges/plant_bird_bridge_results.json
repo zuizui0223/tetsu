@@ -1,0 +1,1351 @@
+{
+  "input_sha256": "234ac05db6ba1c90c34fe4052f12fe31a1d24fa891b70da007006e8614716261",
+  "panels": {
+    "full": {
+      "support": {
+        "pairs": 206,
+        "cells": 186,
+        "blocks": 25,
+        "continents": {
+          "North America": 114,
+          "Europe": 86,
+          "Asia": 4,
+          "Oceania": 2
+        },
+        "base_fields": [
+          "agb_gap",
+          "agb_mean",
+          "cross_active_normal",
+          "cross_inactive_normal",
+          "cross_subway",
+          "cross_tram_lightrail",
+          "diff_abs_lat",
+          "diff_abs_lat_sq",
+          "diff_bio1",
+          "diff_bio1_sq",
+          "diff_land_fraction",
+          "diff_log1p_1000_times_original_2020_builtup_fraction",
+          "diff_log_active_normal",
+          "diff_log_inactive_normal",
+          "diff_log_observations",
+          "diff_log_observers",
+          "diff_log_population_density",
+          "diff_log_road_density",
+          "diff_log_species",
+          "diff_log_subway",
+          "diff_log_tram_lightrail",
+          "diff_tree_consensus_fullcell",
+          "g0_diff_log_observations",
+          "g0_diff_log_observers",
+          "g0_diff_log_species",
+          "g0_mean_log_observations",
+          "g0_mean_log_observers",
+          "g0_mean_log_species",
+          "g1_diff_log_observations",
+          "g1_diff_log_observers",
+          "g1_diff_log_species",
+          "g1_mean_log_observations",
+          "g1_mean_log_observers",
+          "g1_mean_log_species",
+          "height_level",
+          "horizontal",
+          "log_BIO12_gap",
+          "log_BIO12_mean",
+          "log_BIO15_gap",
+          "log_BIO15_mean",
+          "log_BIO4_gap",
+          "log_BIO4_mean",
+          "mean_abs_lat",
+          "mean_abs_lat_sq",
+          "mean_bio1",
+          "mean_bio1_sq",
+          "mean_land_fraction",
+          "mean_log1p_1000_times_original_2020_builtup_fraction",
+          "mean_log_active_normal",
+          "mean_log_inactive_normal",
+          "mean_log_observations",
+          "mean_log_observers",
+          "mean_log_population_density",
+          "mean_log_road_density",
+          "mean_log_species",
+          "mean_log_subway",
+          "mean_log_tram_lightrail",
+          "mean_tree_consensus_fullcell",
+          "plant_coverage_gap",
+          "plant_coverage_mean",
+          "plant_observers_gap",
+          "plant_observers_mean",
+          "plant_records_gap",
+          "plant_records_mean",
+          "plant_species_gap",
+          "plant_species_mean"
+        ]
+      },
+      "associations": {
+        "informative_blocks": 20,
+        "models": {
+          "height": {
+            "height_similarity": {
+              "low": {
+                "estimate": 0.006190519901667816,
+                "interval": [
+                  -0.010583630786666378,
+                  0.02296467059000201
+                ]
+              },
+              "high": {
+                "estimate": 0.008799842615729048,
+                "interval": [
+                  -0.0013424153085874677,
+                  0.018942100540045564
+                ]
+              },
+              "low_minus_high": {
+                "estimate": -0.0026093227140612553,
+                "interval": [
+                  -0.013853310635131613,
+                  0.008634665207009102
+                ]
+              }
+            }
+          },
+          "flora": {
+            "plant_jaccard": {
+              "low": {
+                "estimate": 0.06699315413436117,
+                "interval": [
+                  0.030088759082340502,
+                  0.10389754918638185
+                ]
+              },
+              "high": {
+                "estimate": 0.03466352762066857,
+                "interval": [
+                  0.009596862991729006,
+                  0.05973019224960814
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.032329626513692665,
+                "interval": [
+                  -0.0064051164848477615,
+                  0.07106436951223309
+                ]
+              }
+            }
+          },
+          "both": {
+            "height_similarity": {
+              "low": {
+                "estimate": 0.0023935800579076905,
+                "interval": [
+                  -0.010968811514843716,
+                  0.0157559716306591
+                ]
+              },
+              "high": {
+                "estimate": 0.006937313981950944,
+                "interval": [
+                  -0.0014319452530940123,
+                  0.0153065732169959
+                ]
+              },
+              "low_minus_high": {
+                "estimate": -0.004543733924043293,
+                "interval": [
+                  -0.01570337508544689,
+                  0.0066159072373603075
+                ]
+              }
+            },
+            "plant_jaccard": {
+              "low": {
+                "estimate": 0.06624511716978208,
+                "interval": [
+                  0.028178896727245613,
+                  0.10431133761231856
+                ]
+              },
+              "high": {
+                "estimate": 0.03249549180492613,
+                "interval": [
+                  0.0070274236911744455,
+                  0.05796355991867781
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.03374962536485607,
+                "interval": [
+                  -0.006130900862399105,
+                  0.07363015159211124
+                ]
+              }
+            }
+          }
+        }
+      },
+      "prediction": {
+        "spatial": {
+          "mean_squared_error": {
+            "base": {
+              "low": 0.008198192431297635,
+              "high": 0.0014983465459327784,
+              "low_minus_high": 0.007955322557111108
+            },
+            "height": {
+              "low": 0.008465599077536962,
+              "high": 0.0014155580216223117,
+              "low_minus_high": 0.008116719633863533
+            },
+            "flora": {
+              "low": 0.008067885415362148,
+              "high": 0.0014363130376672073,
+              "low_minus_high": 0.007949619850239054
+            },
+            "both": {
+              "low": 0.008331684400427534,
+              "high": 0.0013722700942518482,
+              "low_minus_high": 0.00808790098221154
+            }
+          },
+          "comparisons": {
+            "height_vs_base": {
+              "low": {
+                "percent": -3.2617756716525568,
+                "range": [
+                  -6.802225937988049,
+                  0.25023831291866955
+                ],
+                "positive_blocks": 12
+              },
+              "high": {
+                "percent": 5.525325535350553,
+                "range": [
+                  -1.493652175318414,
+                  11.499293297156372
+                ],
+                "positive_blocks": 17
+              },
+              "low_minus_high": {
+                "percent": -2.0287936233101433,
+                "range": [
+                  -2.6843075788270223,
+                  -1.161638084934125
+                ],
+                "positive_blocks": 7
+              }
+            },
+            "flora_vs_base": {
+              "low": {
+                "percent": 1.5894603234491604,
+                "range": [
+                  -1.0282412081495413,
+                  4.365567489950545
+                ],
+                "positive_blocks": 14
+              },
+              "high": {
+                "percent": 4.140130895216441,
+                "range": [
+                  1.4149785138748643,
+                  6.915526177091995
+                ],
+                "positive_blocks": 20
+              },
+              "low_minus_high": {
+                "percent": 0.07168416907188725,
+                "range": [
+                  -1.4338744090876197,
+                  1.516588334363282
+                ],
+                "positive_blocks": 15
+              }
+            },
+            "height_given_flora": {
+              "low": {
+                "percent": -3.2697413446537777,
+                "range": [
+                  -6.209157133909875,
+                  -0.3803063369832965
+                ],
+                "positive_blocks": 12
+              },
+              "high": {
+                "percent": 4.458843005378177,
+                "range": [
+                  -2.09012673295239,
+                  10.164784791026914
+                ],
+                "positive_blocks": 15
+              },
+              "low_minus_high": {
+                "percent": -1.7394684850034214,
+                "range": [
+                  -2.354491591908217,
+                  -0.9626747833209004
+                ],
+                "positive_blocks": 7
+              }
+            },
+            "flora_given_height": {
+              "low": {
+                "percent": 1.5818688775938257,
+                "range": [
+                  -0.8435062525097216,
+                  4.053886602871126
+                ],
+                "positive_blocks": 14
+              },
+              "high": {
+                "percent": 3.0580115197859,
+                "range": [
+                  0.682253458400532,
+                  5.37749952104227
+                ],
+                "positive_blocks": 20
+              },
+              "low_minus_high": {
+                "percent": 0.3550529395121531,
+                "range": [
+                  -1.2599870401189026,
+                  1.7754075236163815
+                ],
+                "positive_blocks": 16
+              }
+            }
+          }
+        },
+        "forward_2025": {
+          "mean_squared_error": {
+            "base": {
+              "low": 0.009160957712125906,
+              "high": 0.0011800834961221036,
+              "low_minus_high": 0.008884167748344815
+            },
+            "height": {
+              "low": 0.009187258801760018,
+              "high": 0.0011017297564240814,
+              "low_minus_high": 0.008817907343044057
+            },
+            "flora": {
+              "low": 0.00892869386446357,
+              "high": 0.0011278917484397952,
+              "low_minus_high": 0.008848861615017363
+            },
+            "both": {
+              "low": 0.008972999525990994,
+              "high": 0.001069806833070059,
+              "low_minus_high": 0.008763188383973825
+            }
+          },
+          "comparisons": {
+            "height_vs_base": {
+              "low": {
+                "percent": -0.287099782147212,
+                "range": [
+                  -3.9630554242289966,
+                  3.5787029145049987
+                ],
+                "positive_blocks": 17
+              },
+              "high": {
+                "percent": 6.6396776122623296,
+                "range": [
+                  -1.6604773130295496,
+                  14.08203824453666
+                ],
+                "positive_blocks": 18
+              },
+              "low_minus_high": {
+                "percent": 0.7458256887720641,
+                "range": [
+                  -0.5753115288627945,
+                  2.2062610653338584
+                ],
+                "positive_blocks": 15
+              }
+            },
+            "flora_vs_base": {
+              "low": {
+                "percent": 2.5353664426908065,
+                "range": [
+                  -1.730334617759996,
+                  6.956716120656808
+                ],
+                "positive_blocks": 16
+              },
+              "high": {
+                "percent": 4.4227165157225645,
+                "range": [
+                  1.0112172123000465,
+                  7.473324784426522
+                ],
+                "positive_blocks": 19
+              },
+              "low_minus_high": {
+                "percent": 0.3974050730191273,
+                "range": [
+                  -2.3289527177595297,
+                  3.300686356523338
+                ],
+                "positive_blocks": 14
+              }
+            },
+            "height_given_flora": {
+              "low": {
+                "percent": -0.49621660457818517,
+                "range": [
+                  -3.369419047538098,
+                  2.685956025114007
+                ],
+                "positive_blocks": 15
+              },
+              "high": {
+                "percent": 5.149866150726277,
+                "range": [
+                  -2.612556909649158,
+                  12.249395997813183
+                ],
+                "positive_blocks": 18
+              },
+              "low_minus_high": {
+                "percent": 0.9681836463364109,
+                "range": [
+                  -0.540830792513176,
+                  2.730381894001192
+                ],
+                "positive_blocks": 15
+              }
+            },
+            "flora_given_height": {
+              "low": {
+                "percent": 2.3321349751024703,
+                "range": [
+                  -1.332929592782675,
+                  6.199831687245798
+                ],
+                "positive_blocks": 16
+              },
+              "high": {
+                "percent": 2.897527562261331,
+                "range": [
+                  0.009538906809899696,
+                  5.557786773674378
+                ],
+                "positive_blocks": 16
+              },
+              "low_minus_high": {
+                "percent": 0.6205435931847928,
+                "range": [
+                  -2.048518038153218,
+                  3.372948934569822
+                ],
+                "positive_blocks": 14
+              }
+            }
+          }
+        }
+      }
+    },
+    "plants0_birds1": {
+      "support": {
+        "pairs": 195,
+        "cells": 176,
+        "blocks": 23,
+        "continents": {
+          "North America": 106,
+          "Europe": 85,
+          "Asia": 4
+        },
+        "base_fields": [
+          "agb_gap",
+          "agb_mean",
+          "cross_active_normal",
+          "cross_inactive_normal",
+          "cross_subway",
+          "cross_tram_lightrail",
+          "diff_abs_lat",
+          "diff_abs_lat_sq",
+          "diff_bio1",
+          "diff_bio1_sq",
+          "diff_land_fraction",
+          "diff_log1p_1000_times_original_2020_builtup_fraction",
+          "diff_log_active_normal",
+          "diff_log_inactive_normal",
+          "diff_log_observations",
+          "diff_log_observers",
+          "diff_log_population_density",
+          "diff_log_road_density",
+          "diff_log_species",
+          "diff_log_subway",
+          "diff_log_tram_lightrail",
+          "diff_tree_consensus_fullcell",
+          "g0_diff_log_observations",
+          "g0_diff_log_observers",
+          "g0_diff_log_species",
+          "g0_mean_log_observations",
+          "g0_mean_log_observers",
+          "g0_mean_log_species",
+          "g1_diff_log_observations",
+          "g1_diff_log_observers",
+          "g1_diff_log_species",
+          "g1_mean_log_observations",
+          "g1_mean_log_observers",
+          "g1_mean_log_species",
+          "height_level",
+          "horizontal",
+          "log_BIO12_gap",
+          "log_BIO12_mean",
+          "log_BIO15_gap",
+          "log_BIO15_mean",
+          "log_BIO4_gap",
+          "log_BIO4_mean",
+          "mean_abs_lat",
+          "mean_abs_lat_sq",
+          "mean_bio1",
+          "mean_bio1_sq",
+          "mean_land_fraction",
+          "mean_log1p_1000_times_original_2020_builtup_fraction",
+          "mean_log_active_normal",
+          "mean_log_inactive_normal",
+          "mean_log_observations",
+          "mean_log_observers",
+          "mean_log_population_density",
+          "mean_log_road_density",
+          "mean_log_species",
+          "mean_log_subway",
+          "mean_log_tram_lightrail",
+          "mean_tree_consensus_fullcell",
+          "plant_coverage_gap",
+          "plant_coverage_mean",
+          "plant_observers_gap",
+          "plant_observers_mean",
+          "plant_records_gap",
+          "plant_records_mean",
+          "plant_species_gap",
+          "plant_species_mean"
+        ]
+      },
+      "associations": {
+        "informative_blocks": 20,
+        "models": {
+          "height": {
+            "height_similarity": {
+              "low": {
+                "estimate": 0.0074579243459122965,
+                "interval": [
+                  -0.008702080679521284,
+                  0.023617929371345877
+                ]
+              },
+              "high": {
+                "estimate": 0.008051948696556151,
+                "interval": [
+                  -0.0015623873284226018,
+                  0.017666284721534906
+                ]
+              },
+              "low_minus_high": {
+                "estimate": -0.0005940243506438171,
+                "interval": [
+                  -0.0151958170291667,
+                  0.014007768327879068
+                ]
+              }
+            }
+          },
+          "flora": {
+            "plant_jaccard": {
+              "low": {
+                "estimate": 0.07339109181574686,
+                "interval": [
+                  0.01305288887800514,
+                  0.1337292947534886
+                ]
+              },
+              "high": {
+                "estimate": 0.03060937498845187,
+                "interval": [
+                  0.002920442959264701,
+                  0.05829830701763904
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.042781716827294924,
+                "interval": [
+                  -0.019366316477498556,
+                  0.10492975013208841
+                ]
+              }
+            }
+          },
+          "both": {
+            "height_similarity": {
+              "low": {
+                "estimate": 0.002374695964726178,
+                "interval": [
+                  -0.013857906506339914,
+                  0.018607298435792268
+                ]
+              },
+              "high": {
+                "estimate": 0.006194985282271714,
+                "interval": [
+                  -0.0040883043149963745,
+                  0.016478274879539803
+                ]
+              },
+              "low_minus_high": {
+                "estimate": -0.0038202893175455464,
+                "interval": [
+                  -0.018517391758085797,
+                  0.010876813122994702
+                ]
+              }
+            },
+            "plant_jaccard": {
+              "low": {
+                "estimate": 0.07169782312376265,
+                "interval": [
+                  0.009589073321059759,
+                  0.13380657292646553
+                ]
+              },
+              "high": {
+                "estimate": 0.026192062295968894,
+                "interval": [
+                  -0.003388353856656135,
+                  0.055772478448593926
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.04550576082779375,
+                "interval": [
+                  -0.018512887421796485,
+                  0.10952440907738398
+                ]
+              }
+            }
+          }
+        }
+      },
+      "prediction": {
+        "spatial": {
+          "mean_squared_error": {
+            "base": {
+              "low": 0.011469763055803939,
+              "high": 0.002486292301361274,
+              "low_minus_high": 0.010357032145166157
+            },
+            "height": {
+              "low": 0.011763017687733985,
+              "high": 0.002512935817859581,
+              "low_minus_high": 0.010512280603245413
+            },
+            "flora": {
+              "low": 0.011478231495164113,
+              "high": 0.0024426854594368254,
+              "low_minus_high": 0.010451882884680585
+            },
+            "both": {
+              "low": 0.011780993459774848,
+              "high": 0.0024920020565950573,
+              "low_minus_high": 0.010591767171531182
+            }
+          },
+          "comparisons": {
+            "height_vs_base": {
+              "low": {
+                "percent": -2.55676277272053,
+                "range": [
+                  -6.385700391825036,
+                  0.902086908315487
+                ],
+                "positive_blocks": 9
+              },
+              "high": {
+                "percent": -1.0716164178974221,
+                "range": [
+                  -6.936578012074335,
+                  4.44842370270033
+                ],
+                "positive_blocks": 10
+              },
+              "low_minus_high": {
+                "percent": -1.4989666528332175,
+                "range": [
+                  -2.533064860047687,
+                  -0.6610619204051004
+                ],
+                "positive_blocks": 7
+              }
+            },
+            "flora_vs_base": {
+              "low": {
+                "percent": -0.07383273149563482,
+                "range": [
+                  -3.145487045004603,
+                  2.6992799054341163
+                ],
+                "positive_blocks": 13
+              },
+              "high": {
+                "percent": 1.7538903973829978,
+                "range": [
+                  -0.7609116338688627,
+                  4.214782206436883
+                ],
+                "positive_blocks": 15
+              },
+              "low_minus_high": {
+                "percent": -0.9158100330768826,
+                "range": [
+                  -2.6339611235751335,
+                  0.635772666220958
+                ],
+                "positive_blocks": 12
+              }
+            },
+            "height_given_flora": {
+              "low": {
+                "percent": -2.63770568434947,
+                "range": [
+                  -5.930615899654874,
+                  0.20147799533880226
+                ],
+                "positive_blocks": 9
+              },
+              "high": {
+                "percent": -2.0189499621290206,
+                "range": [
+                  -7.797440626911853,
+                  3.2171071318662863
+                ],
+                "positive_blocks": 10
+              },
+              "low_minus_high": {
+                "percent": -1.33836446881381,
+                "range": [
+                  -2.2676559050959324,
+                  -0.6087578645244093
+                ],
+                "positive_blocks": 7
+              }
+            },
+            "flora_given_height": {
+              "low": {
+                "percent": -0.1528159909136998,
+                "range": [
+                  -2.980713478328804,
+                  2.368148900417152
+                ],
+                "positive_blocks": 12
+              },
+              "high": {
+                "percent": 0.8330400289472918,
+                "range": [
+                  -1.3687475085320702,
+                  2.9353052554625396
+                ],
+                "positive_blocks": 15
+              },
+              "low_minus_high": {
+                "percent": -0.7561305798974706,
+                "range": [
+                  -2.449313236334666,
+                  0.7225585861121608
+                ],
+                "positive_blocks": 12
+              }
+            }
+          }
+        },
+        "forward_2025": {
+          "mean_squared_error": {
+            "base": {
+              "low": 0.008992293413198175,
+              "high": 0.0019474740809532595,
+              "low_minus_high": 0.00890424902901242
+            },
+            "height": {
+              "low": 0.00903038982349122,
+              "high": 0.0019780592156843652,
+              "low_minus_high": 0.00891411171498605
+            },
+            "flora": {
+              "low": 0.009035673551686427,
+              "high": 0.0018773206439699993,
+              "low_minus_high": 0.009025800053944086
+            },
+            "both": {
+              "low": 0.009067266066621588,
+              "high": 0.0019248948836916508,
+              "low_minus_high": 0.009035739088770523
+            }
+          },
+          "comparisons": {
+            "height_vs_base": {
+              "low": {
+                "percent": -0.4236562191924277,
+                "range": [
+                  -2.701634474736168,
+                  1.9659414115395597
+                ],
+                "positive_blocks": 11
+              },
+              "high": {
+                "percent": -1.5705027876999695,
+                "range": [
+                  -7.612465544777027,
+                  3.572337780247288
+                ],
+                "positive_blocks": 14
+              },
+              "low_minus_high": {
+                "percent": -0.11076381558392626,
+                "range": [
+                  -0.5860339641986707,
+                  0.20430672787190168
+                ],
+                "positive_blocks": 15
+              }
+            },
+            "flora_vs_base": {
+              "low": {
+                "percent": -0.48241462433357446,
+                "range": [
+                  -4.857219155677794,
+                  3.227075342476607
+                ],
+                "positive_blocks": 13
+              },
+              "high": {
+                "percent": 3.6022783393821403,
+                "range": [
+                  0.5028053968796173,
+                  7.106620625244555
+                ],
+                "positive_blocks": 16
+              },
+              "low_minus_high": {
+                "percent": -1.3650901332118872,
+                "range": [
+                  -3.619296154622093,
+                  0.6565529780239425
+                ],
+                "positive_blocks": 12
+              }
+            },
+            "height_given_flora": {
+              "low": {
+                "percent": -0.34964205772201185,
+                "range": [
+                  -1.936959964403117,
+                  1.407744195112175
+                ],
+                "positive_blocks": 10
+              },
+              "high": {
+                "percent": -2.5341563187120637,
+                "range": [
+                  -8.177140770582843,
+                  2.118875397728046
+                ],
+                "positive_blocks": 14
+              },
+              "low_minus_high": {
+                "percent": -0.11011804789642697,
+                "range": [
+                  -0.9280426056590546,
+                  0.48407870001603387
+                ],
+                "positive_blocks": 15
+              }
+            },
+            "flora_given_height": {
+              "low": {
+                "percent": -0.4083571567911674,
+                "range": [
+                  -4.311808930594348,
+                  2.9541375067861257
+                ],
+                "positive_blocks": 12
+              },
+              "high": {
+                "percent": 2.687701741745914,
+                "range": [
+                  0.3045319669573068,
+                  5.439004097136217
+                ],
+                "positive_blocks": 17
+              },
+              "low_minus_high": {
+                "percent": -1.3644362744523129,
+                "range": [
+                  -3.5567005109439185,
+                  0.6722604914796793
+                ],
+                "positive_blocks": 10
+              }
+            }
+          }
+        }
+      }
+    },
+    "plants1_birds0": {
+      "support": {
+        "pairs": 195,
+        "cells": 176,
+        "blocks": 23,
+        "continents": {
+          "North America": 106,
+          "Europe": 85,
+          "Asia": 4
+        },
+        "base_fields": [
+          "agb_gap",
+          "agb_mean",
+          "cross_active_normal",
+          "cross_inactive_normal",
+          "cross_subway",
+          "cross_tram_lightrail",
+          "diff_abs_lat",
+          "diff_abs_lat_sq",
+          "diff_bio1",
+          "diff_bio1_sq",
+          "diff_land_fraction",
+          "diff_log1p_1000_times_original_2020_builtup_fraction",
+          "diff_log_active_normal",
+          "diff_log_inactive_normal",
+          "diff_log_observations",
+          "diff_log_observers",
+          "diff_log_population_density",
+          "diff_log_road_density",
+          "diff_log_species",
+          "diff_log_subway",
+          "diff_log_tram_lightrail",
+          "diff_tree_consensus_fullcell",
+          "g0_diff_log_observations",
+          "g0_diff_log_observers",
+          "g0_diff_log_species",
+          "g0_mean_log_observations",
+          "g0_mean_log_observers",
+          "g0_mean_log_species",
+          "g1_diff_log_observations",
+          "g1_diff_log_observers",
+          "g1_diff_log_species",
+          "g1_mean_log_observations",
+          "g1_mean_log_observers",
+          "g1_mean_log_species",
+          "height_level",
+          "horizontal",
+          "log_BIO12_gap",
+          "log_BIO12_mean",
+          "log_BIO15_gap",
+          "log_BIO15_mean",
+          "log_BIO4_gap",
+          "log_BIO4_mean",
+          "mean_abs_lat",
+          "mean_abs_lat_sq",
+          "mean_bio1",
+          "mean_bio1_sq",
+          "mean_land_fraction",
+          "mean_log1p_1000_times_original_2020_builtup_fraction",
+          "mean_log_active_normal",
+          "mean_log_inactive_normal",
+          "mean_log_observations",
+          "mean_log_observers",
+          "mean_log_population_density",
+          "mean_log_road_density",
+          "mean_log_species",
+          "mean_log_subway",
+          "mean_log_tram_lightrail",
+          "mean_tree_consensus_fullcell",
+          "plant_coverage_gap",
+          "plant_coverage_mean",
+          "plant_observers_gap",
+          "plant_observers_mean",
+          "plant_records_gap",
+          "plant_records_mean",
+          "plant_species_gap",
+          "plant_species_mean"
+        ]
+      },
+      "associations": {
+        "informative_blocks": 20,
+        "models": {
+          "height": {
+            "height_similarity": {
+              "low": {
+                "estimate": 0.012339042880763712,
+                "interval": [
+                  0.00047548577268619746,
+                  0.024202599988841226
+                ]
+              },
+              "high": {
+                "estimate": 0.008403389511551004,
+                "interval": [
+                  0.0003114606546196063,
+                  0.0164953183684824
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.003935653369212705,
+                "interval": [
+                  -0.008574525150335757,
+                  0.016445831888761166
+                ]
+              }
+            }
+          },
+          "flora": {
+            "plant_jaccard": {
+              "low": {
+                "estimate": 0.08879926331341449,
+                "interval": [
+                  0.03401989432954671,
+                  0.14357863229728227
+                ]
+              },
+              "high": {
+                "estimate": 0.03654832890835201,
+                "interval": [
+                  0.009046120165314763,
+                  0.06405053765138925
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.05225093440506237,
+                "interval": [
+                  0.004658749788484254,
+                  0.09984311902164049
+                ]
+              }
+            }
+          },
+          "both": {
+            "height_similarity": {
+              "low": {
+                "estimate": 0.006407661662779115,
+                "interval": [
+                  -0.0064388826684834664,
+                  0.019254205994041696
+                ]
+              },
+              "high": {
+                "estimate": 0.006104462758048572,
+                "interval": [
+                  -0.0013005929987636566,
+                  0.013509518514860801
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.0003031989047305328,
+                "interval": [
+                  -0.013850377187892105,
+                  0.014456774997353171
+                ]
+              }
+            },
+            "plant_jaccard": {
+              "low": {
+                "estimate": 0.08502842418043485,
+                "interval": [
+                  0.027661460394761965,
+                  0.14239538796610773
+                ]
+              },
+              "high": {
+                "estimate": 0.03295591903009974,
+                "interval": [
+                  0.005776408748212721,
+                  0.06013542931198676
+                ]
+              },
+              "low_minus_high": {
+                "estimate": 0.052072505150335104,
+                "interval": [
+                  0.0007333176997572424,
+                  0.10341169260091296
+                ]
+              }
+            }
+          }
+        }
+      },
+      "prediction": {
+        "spatial": {
+          "mean_squared_error": {
+            "base": {
+              "low": 0.015368383342132167,
+              "high": 0.002351247475816313,
+              "low_minus_high": 0.015132902235877802
+            },
+            "height": {
+              "low": 0.015620025399068095,
+              "high": 0.0022668168826389763,
+              "low_minus_high": 0.015405491113629958
+            },
+            "flora": {
+              "low": 0.014671007616603516,
+              "high": 0.0023483393351296468,
+              "low_minus_high": 0.014755123289640973
+            },
+            "both": {
+              "low": 0.014920694599241552,
+              "high": 0.0022702079391626836,
+              "low_minus_high": 0.015008584605634628
+            }
+          },
+          "comparisons": {
+            "height_vs_base": {
+              "low": {
+                "percent": -1.6374009636137699,
+                "range": [
+                  -3.800333563245193,
+                  0.7339330314509225
+                ],
+                "positive_blocks": 10
+              },
+              "high": {
+                "percent": 3.590885010861021,
+                "range": [
+                  -0.428233444145146,
+                  6.804958236748681
+                ],
+                "positive_blocks": 17
+              },
+              "low_minus_high": {
+                "percent": -1.801299403797695,
+                "range": [
+                  -3.635783316767302,
+                  -0.1202089959376929
+                ],
+                "positive_blocks": 5
+              }
+            },
+            "flora_vs_base": {
+              "low": {
+                "percent": 4.537729896525992,
+                "range": [
+                  1.7164521795760277,
+                  7.503748238299736
+                ],
+                "positive_blocks": 18
+              },
+              "high": {
+                "percent": 0.12368501047113574,
+                "range": [
+                  -3.6686653674544916,
+                  3.4965686815240704
+                ],
+                "positive_blocks": 12
+              },
+              "low_minus_high": {
+                "percent": 2.4964077633513773,
+                "range": [
+                  0.6703059525200473,
+                  4.385143646770254
+                ],
+                "positive_blocks": 17
+              }
+            },
+            "height_given_flora": {
+              "low": {
+                "percent": -1.7019075251209037,
+                "range": [
+                  -3.198248501574054,
+                  0.03539205727964862
+                ],
+                "positive_blocks": 10
+              },
+              "high": {
+                "percent": 3.3270913959566397,
+                "range": [
+                  -0.26719656095091354,
+                  6.286070491472397
+                ],
+                "positive_blocks": 16
+              },
+              "low_minus_high": {
+                "percent": -1.7177851449848573,
+                "range": [
+                  -3.3263510185061835,
+                  -0.3294584024801771
+                ],
+                "positive_blocks": 7
+              }
+            },
+            "flora_given_height": {
+              "low": {
+                "percent": 4.477142526722579,
+                "range": [
+                  1.9793642237420623,
+                  7.007847256268566
+                ],
+                "positive_blocks": 17
+              },
+              "high": {
+                "percent": -0.14959552091207035,
+                "range": [
+                  -3.6783102451861853,
+                  2.955427863400806
+                ],
+                "positive_blocks": 11
+              },
+              "low_minus_high": {
+                "percent": 2.5763963321115235,
+                "range": [
+                  0.73429999931441,
+                  4.29207946061473
+                ],
+                "positive_blocks": 18
+              }
+            }
+          }
+        },
+        "forward_2025": {
+          "mean_squared_error": {
+            "base": {
+              "low": 0.015785302215057827,
+              "high": 0.0019980733699928063,
+              "low_minus_high": 0.015726905348178794
+            },
+            "height": {
+              "low": 0.01543182385573127,
+              "high": 0.0019111515410114252,
+              "low_minus_high": 0.015642186629922995
+            },
+            "flora": {
+              "low": 0.015252985565742703,
+              "high": 0.0020027483733993387,
+              "low_minus_high": 0.015400264789749304
+            },
+            "both": {
+              "low": 0.014972662709611272,
+              "high": 0.0019263534140314992,
+              "low_minus_high": 0.01533740802241437
+            }
+          },
+          "comparisons": {
+            "height_vs_base": {
+              "low": {
+                "percent": 2.239287880021525,
+                "range": [
+                  0.062342239208594365,
+                  4.2822800065030036
+                ],
+                "positive_blocks": 13
+              },
+              "high": {
+                "percent": 4.3502821411255,
+                "range": [
+                  -0.2287549556437717,
+                  7.8471067258187155
+                ],
+                "positive_blocks": 15
+              },
+              "low_minus_high": {
+                "percent": 0.5386865144808282,
+                "range": [
+                  -0.3772675345754875,
+                  1.636820185270067
+                ],
+                "positive_blocks": 12
+              }
+            },
+            "flora_vs_base": {
+              "low": {
+                "percent": 3.372229698632791,
+                "range": [
+                  -2.6389789263063435,
+                  9.008758687477485
+                ],
+                "positive_blocks": 14
+              },
+              "high": {
+                "percent": -0.23397556249647006,
+                "range": [
+                  -5.867076186786358,
+                  5.6827287149497305
+                ],
+                "positive_blocks": 13
+              },
+              "low_minus_high": {
+                "percent": 2.076953801132365,
+                "range": [
+                  -1.2107688049967777,
+                  5.150536978197863
+                ],
+                "positive_blocks": 14
+              }
+            },
+            "height_given_flora": {
+              "low": {
+                "percent": 1.8378228637482288,
+                "range": [
+                  -0.1658401656238776,
+                  3.749721426092547
+                ],
+                "positive_blocks": 14
+              },
+              "high": {
+                "percent": 3.8145061248094887,
+                "range": [
+                  -0.35464353130747933,
+                  6.861207139691403
+                ],
+                "positive_blocks": 15
+              },
+              "low_minus_high": {
+                "percent": 0.4081538089966564,
+                "range": [
+                  -0.32218112906673235,
+                  1.3584226907937471
+                ],
+                "positive_blocks": 12
+              }
+            },
+            "flora_given_height": {
+              "low": {
+                "percent": 2.975417231382328,
+                "range": [
+                  -2.8805266009587456,
+                  8.35335057498476
+                ],
+                "positive_blocks": 15
+              },
+              "high": {
+                "percent": -0.7954300166081509,
+                "range": [
+                  -6.332507395657482,
+                  4.759550916899027
+                ],
+                "positive_blocks": 13
+              },
+              "low_minus_high": {
+                "percent": 1.9484399126499778,
+                "range": [
+                  -1.2466147207279539,
+                  4.887080368912134
+                ],
+                "positive_blocks": 14
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "predictor_quartiles": {
+    "height_similarity": [
+      -0.047823780474686245,
+      -0.011607479009340477
+    ],
+    "plant_jaccard": [
+      0.3197496681289761,
+      0.4699580158050095
+    ]
+  }
+}

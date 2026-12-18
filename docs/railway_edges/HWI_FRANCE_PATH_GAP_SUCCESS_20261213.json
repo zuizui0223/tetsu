@@ -1,0 +1,159 @@
+{
+  "input_git_blob": "a68f03c6a10848e300c83047fe6e550b1fa13877",
+  "tiles": {
+    "30T_2019": "\"5ec11d5e40c507f1fcf706540de1e9f6-17\"",
+    "30T_2020": "\"d02d16f072d42cfb677c82059b20c4b2-17\"",
+    "30T_2021": "\"72be41957b774af85f4be0fb8bf23323-17\"",
+    "31T_2019": "\"1062098cc289ccfe99f308a964105567-24\"",
+    "31T_2020": "\"395fc72f445159b3bdd7f82b6eb0b50a-24\"",
+    "31T_2021": "\"09fd088fe595cd670c2cbfd4a67b617f-24\"",
+    "31U_2019": "\"432ab08a99cd480b75ee0fd943398469-13\"",
+    "31U_2020": "\"6536125b6a099691b3571e5926f49487-13\"",
+    "31U_2021": "\"169b35ade6516702e12fc89c3561b467-13\"",
+    "32T_2019": "\"9ee1b36230ce1a5ead23354d6dda65b4-21\"",
+    "32T_2020": "\"893f27c94f057c8e9f2250b0b95b5754-20\"",
+    "32T_2021": "\"98e3fbd81d7d9d163f18bd0d4f1edb2a-20\"",
+    "32U_2019": "\"8f3e86bdf717a0145188688c90f81332-19\"",
+    "32U_2020": "\"437a25418d839d0115f2b5bad1e23957-19\""
+  },
+  "metric": "across minus along normalized longest nonwood gap",
+  "trim_m": 50,
+  "step_max_m": 10,
+  "offsets_m": [
+    -10,
+    0,
+    10
+  ],
+  "valid_classes": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11
+  ],
+  "wood_class": 2,
+  "minimum_informative_cells": 10,
+  "minimum_valid_fraction": 0.9,
+  "models": {
+    "primary": {
+      "sets_total": 82,
+      "sets_valid": 82,
+      "cells": 14,
+      "model_cells": 10,
+      "informative_cells": 9,
+      "x_sign_cells": {
+        "positive": 7,
+        "negative": 8
+      },
+      "x_range": [
+        -0.48,
+        0.819672131147541
+      ],
+      "support_gate": false,
+      "status": "insufficient_support_no_fit"
+    },
+    "strict_single_band": {
+      "sets_total": 32,
+      "sets_valid": 32,
+      "cells": 9,
+      "model_cells": 5,
+      "informative_cells": 4,
+      "x_sign_cells": {
+        "positive": 5,
+        "negative": 4
+      },
+      "x_range": [
+        -0.45614035087719296,
+        0.819672131147541
+      ],
+      "support_gate": false,
+      "status": "insufficient_support_no_fit"
+    },
+    "same_anchor_team_feature": {
+      "sets_total": 52,
+      "sets_valid": 52,
+      "cells": 12,
+      "model_cells": 8,
+      "informative_cells": 8,
+      "x_sign_cells": {
+        "positive": 6,
+        "negative": 4
+      },
+      "x_range": [
+        -0.45614035087719296,
+        0.819672131147541
+      ],
+      "support_gate": false,
+      "status": "insufficient_support_no_fit"
+    },
+    "cell_season_year": {
+      "sets_total": 82,
+      "sets_valid": 82,
+      "cells": 14,
+      "model_cells": 8,
+      "informative_cells": 8,
+      "x_sign_cells": {
+        "positive": 7,
+        "negative": 8
+      },
+      "x_range": [
+        -0.48,
+        0.819672131147541
+      ],
+      "support_gate": false,
+      "status": "insufficient_support_no_fit"
+    },
+    "early": {
+      "sets_total": 42,
+      "sets_valid": 42,
+      "cells": 13,
+      "model_cells": 8,
+      "informative_cells": 8,
+      "x_sign_cells": {
+        "positive": 6,
+        "negative": 5
+      },
+      "x_range": [
+        -0.48,
+        0.6016949152542372
+      ],
+      "support_gate": false,
+      "status": "insufficient_support_no_fit"
+    },
+    "late": {
+      "sets_total": 40,
+      "sets_valid": 40,
+      "cells": 12,
+      "model_cells": 9,
+      "informative_cells": 8,
+      "x_sign_cells": {
+        "positive": 6,
+        "negative": 6
+      },
+      "x_range": [
+        -0.48,
+        0.819672131147541
+      ],
+      "support_gate": false,
+      "status": "insufficient_support_no_fit"
+    }
+  },
+  "scope": "archived French matched sets, exploratory symmetric path proxy, not bird trajectories or causal rail effect",
+  "execution": {
+    "run_id": 49068476787,
+    "job_id": 150936272618,
+    "head_sha": "c94a2cae3b15e0cf531bbab30e4d7a98924812ba",
+    "conclusion": "success",
+    "unique_sample_locations_years": 36069,
+    "all_tile_etags_matched": true,
+    "synthetic_tests_and_archive_replay": "passed",
+    "artifact_id": 16656912851,
+    "artifact_zip_sha256": "3d5063d0725226b2e4bd130bdf83fe55b86af6f0dc5456aa12237f93fa9cde77",
+    "receipt_origin": "JSON printed by successful job; artifact contents not independently downloaded for this receipt",
+    "initial_failed_run": 49068419182,
+    "initial_failure": "fsspec HTTP extra aiohttp absent; dependency-only repair"
+  }
+}

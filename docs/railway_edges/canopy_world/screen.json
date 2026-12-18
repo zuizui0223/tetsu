@@ -1,0 +1,1008 @@
+{
+ "AU_coast": {
+  "stop": 0,
+  "n": 5033,
+  "km_by_cell": {
+   "(160, 17)": 286.28,
+   "(160, 18)": 216.985
+  },
+  "env": [
+   {
+    "cell": [
+     160,
+     17
+    ],
+    "tree_share_total": 0.4377361731637476,
+    "land_share": 0.5298448699084484
+   },
+   {
+    "cell": [
+     160,
+     18
+    ],
+    "tree_share_total": 0.6042668680613021,
+    "land_share": 0.8740805970603492
+   }
+  ],
+  "baseline_open_centres": 2096,
+  "transitions": {
+   "2019": {
+    "tree": 45,
+    "still_open": 1865,
+    "run_start": 2911,
+    "run_length": 3
+   },
+   "2020": {
+    "tree": 106,
+    "still_open": 1833,
+    "run_start": 2911,
+    "run_length": 4
+   },
+   "2021": {
+    "tree": 135,
+    "still_open": 1780,
+    "run_start": 3206,
+    "run_length": 7
+   },
+   "2022": {
+    "tree": 138,
+    "still_open": 1758,
+    "run_start": 3206,
+    "run_length": 9
+   },
+   "2023": {
+    "tree": 154,
+    "still_open": 1745,
+    "run_start": 3210,
+    "run_length": 5
+   }
+  }
+ },
+ "AU_nsw": {
+  "stop": 2004,
+  "n": 351,
+  "km_by_cell": {
+   "(160, 19)": 15.783,
+   "(161, 19)": 19.279
+  },
+  "env": [
+   {
+    "cell": [
+     160,
+     19
+    ],
+    "tree_share_total": 0.7071239758484177,
+    "land_share": 0.9942401387997887
+   },
+   {
+    "cell": [
+     161,
+     19
+    ],
+    "tree_share_total": 0.03444261564640349,
+    "land_share": 0.050167913379541455
+   }
+  ],
+  "baseline_open_centres": 143,
+  "transitions": {
+   "2019": {
+    "tree": 13,
+    "still_open": 119,
+    "run_start": 212,
+    "run_length": 3
+   },
+   "2020": {
+    "tree": 18,
+    "still_open": 116,
+    "run_start": 212,
+    "run_length": 5
+   },
+   "2021": {
+    "tree": 16,
+    "still_open": 112,
+    "run_start": 212,
+    "run_length": 5
+   },
+   "2022": {
+    "tree": 18,
+    "still_open": 102,
+    "run_start": 212,
+    "run_length": 5
+   },
+   "2023": {
+    "tree": 28,
+    "still_open": 94,
+    "run_start": 212,
+    "run_length": 5
+   }
+  }
+ },
+ "AU_tas": {
+  "stop": null,
+  "n": 530,
+  "km_by_cell": {
+   "(157, 12)": 4.795,
+   "(158, 12)": 48.146
+  },
+  "env": [
+   {
+    "cell": [
+     157,
+     12
+    ],
+    "tree_share_total": 0.7520818066714575,
+    "land_share": 0.8592324879930431
+   },
+   {
+    "cell": [
+     158,
+     12
+    ],
+    "tree_share_total": 0.32582409819374936,
+    "land_share": 0.44277964303388184
+   }
+  ],
+  "baseline_open_centres": 189,
+  "transitions": {
+   "2019": {
+    "tree": 3,
+    "still_open": 182,
+    "run_start": 93,
+    "run_length": 2
+   },
+   "2020": {
+    "tree": 3,
+    "still_open": 180,
+    "run_start": 93,
+    "run_length": 2
+   },
+   "2021": {
+    "tree": 6,
+    "still_open": 177,
+    "run_start": 91,
+    "run_length": 4
+   },
+   "2022": {
+    "tree": 6,
+    "still_open": 174,
+    "run_start": 93,
+    "run_length": 2
+   },
+   "2023": {
+    "tree": 5,
+    "still_open": 172,
+    "run_start": 53,
+    "run_length": 1
+   }
+  }
+ },
+ "CA_alberni": {
+  "stop": 2002,
+  "n": 533,
+  "km_by_cell": {
+   "(27, 64)": 3.498,
+   "(26, 64)": 49.77
+  },
+  "env": [
+   {
+    "cell": [
+     26,
+     64
+    ],
+    "tree_share_total": 0.33128131967813673,
+    "land_share": 0.3314639715822304
+   },
+   {
+    "cell": [
+     27,
+     64
+    ],
+    "tree_share_total": 0.570015922169872,
+    "land_share": 0.6471990389630246
+   }
+  ],
+  "baseline_open_centres": 11,
+  "transitions": {
+   "2019": {
+    "tree": 1,
+    "still_open": 8,
+    "run_start": 522,
+    "run_length": 1
+   },
+   "2020": {
+    "tree": 1,
+    "still_open": 7,
+    "run_start": 522,
+    "run_length": 1
+   },
+   "2021": {
+    "tree": 0,
+    "still_open": 3,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2022": {
+    "tree": 1,
+    "still_open": 5,
+    "run_start": 528,
+    "run_length": 1
+   },
+   "2023": {
+    "tree": 1,
+    "still_open": 5,
+    "run_start": 528,
+    "run_length": 1
+   }
+  }
+ },
+ "CA_courtenay": {
+  "stop": 2011,
+  "n": 722,
+  "km_by_cell": {
+   "(27, 64)": 5.598,
+   "(26, 64)": 66.575
+  },
+  "env": [
+   {
+    "cell": [
+     26,
+     64
+    ],
+    "tree_share_total": 0.33128131967813673,
+    "land_share": 0.3314639715822304
+   },
+   {
+    "cell": [
+     27,
+     64
+    ],
+    "tree_share_total": 0.570015922169872,
+    "land_share": 0.6471990389630246
+   }
+  ],
+  "baseline_open_centres": 13,
+  "transitions": {
+   "2019": {
+    "tree": 0,
+    "still_open": 10,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2020": {
+    "tree": 0,
+    "still_open": 11,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2021": {
+    "tree": 0,
+    "still_open": 12,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2022": {
+    "tree": 0,
+    "still_open": 10,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2023": {
+    "tree": 0,
+    "still_open": 10,
+    "run_start": null,
+    "run_length": 0
+   }
+  }
+ },
+ "CA_yale": {
+  "stop": 0,
+  "n": 1338,
+  "km_by_cell": {
+   "(28, 64)": 131.5,
+   "(28, 65)": 2.3
+  },
+  "env": [
+   {
+    "cell": [
+     28,
+     64
+    ],
+    "tree_share_total": 0.8243875068406572,
+    "land_share": 0.9787962171681887
+   },
+   {
+    "cell": [
+     28,
+     65
+    ],
+    "tree_share_total": 0.8324190239816873,
+    "land_share": 0.9570466200732982
+   }
+  ],
+  "baseline_open_centres": 145,
+  "transitions": {
+   "2019": {
+    "tree": 1,
+    "still_open": 132,
+    "run_start": 1337,
+    "run_length": 1
+   },
+   "2020": {
+    "tree": 3,
+    "still_open": 129,
+    "run_start": 24,
+    "run_length": 2
+   },
+   "2021": {
+    "tree": 3,
+    "still_open": 126,
+    "run_start": 25,
+    "run_length": 1
+   },
+   "2022": {
+    "tree": 6,
+    "still_open": 122,
+    "run_start": 592,
+    "run_length": 2
+   },
+   "2023": {
+    "tree": 11,
+    "still_open": 121,
+    "run_start": 727,
+    "run_length": 2
+   }
+  }
+ },
+ "JP_ginga": {
+  "stop": 2006,
+  "n": 771,
+  "km_by_cell": {
+   "(156, 61)": 14.896,
+   "(156, 62)": 62.185
+  },
+  "env": [
+   {
+    "cell": [
+     156,
+     61
+    ],
+    "tree_share_total": 0.07247178668954501,
+    "land_share": 0.1768299540929627
+   },
+   {
+    "cell": [
+     156,
+     62
+    ],
+    "tree_share_total": 0.30435231998518897,
+    "land_share": 0.5256364861530868
+   }
+  ],
+  "baseline_open_centres": 451,
+  "transitions": {
+   "2019": {
+    "tree": 2,
+    "still_open": 439,
+    "run_start": 506,
+    "run_length": 1
+   },
+   "2020": {
+    "tree": 3,
+    "still_open": 424,
+    "run_start": 85,
+    "run_length": 1
+   },
+   "2021": {
+    "tree": 10,
+    "still_open": 404,
+    "run_start": 506,
+    "run_length": 2
+   },
+   "2022": {
+    "tree": 17,
+    "still_open": 395,
+    "run_start": 524,
+    "run_length": 3
+   },
+   "2023": {
+    "tree": 11,
+    "still_open": 403,
+    "run_start": 506,
+    "run_length": 2
+   }
+  }
+ },
+ "NZ_dargaville": {
+  "stop": 2014,
+  "n": 496,
+  "km_by_cell": {
+   "(170, 15)": 41.271,
+   "(171, 15)": 8.294
+  },
+  "env": [
+   {
+    "cell": [
+     170,
+     15
+    ],
+    "tree_share_total": 0.09574431698734912,
+    "land_share": 0.19618900839801243
+   },
+   {
+    "cell": [
+     171,
+     15
+    ],
+    "tree_share_total": 0.09719138672706111,
+    "land_share": 0.21510681139756926
+   }
+  ],
+  "baseline_open_centres": 351,
+  "transitions": {
+   "2019": {
+    "tree": 5,
+    "still_open": 343,
+    "run_start": 442,
+    "run_length": 2
+   },
+   "2020": {
+    "tree": 3,
+    "still_open": 335,
+    "run_start": 266,
+    "run_length": 1
+   },
+   "2021": {
+    "tree": 5,
+    "still_open": 335,
+    "run_start": 252,
+    "run_length": 1
+   },
+   "2022": {
+    "tree": 9,
+    "still_open": 328,
+    "run_start": 439,
+    "run_length": 4
+   },
+   "2023": {
+    "tree": 10,
+    "still_open": 321,
+    "run_start": 439,
+    "run_length": 4
+   }
+  }
+ },
+ "NZ_north": {
+  "stop": 0,
+  "n": 1872,
+  "km_by_cell": {
+   "(170, 11)": 61.486,
+   "(170, 12)": 125.671
+  },
+  "env": [
+   {
+    "cell": [
+     170,
+     11
+    ],
+    "tree_share_total": 0.02481788925465087,
+    "land_share": 0.14800333648709293
+   },
+   {
+    "cell": [
+     170,
+     12
+    ],
+    "tree_share_total": 0.4141801775335441,
+    "land_share": 0.8099754761862773
+   }
+  ],
+  "baseline_open_centres": 1221,
+  "transitions": {
+   "2019": {
+    "tree": 6,
+    "still_open": 1188,
+    "run_start": 737,
+    "run_length": 1
+   },
+   "2020": {
+    "tree": 6,
+    "still_open": 1184,
+    "run_start": 737,
+    "run_length": 1
+   },
+   "2021": {
+    "tree": 8,
+    "still_open": 1171,
+    "run_start": 737,
+    "run_length": 1
+   },
+   "2022": {
+    "tree": 9,
+    "still_open": 1152,
+    "run_start": 737,
+    "run_length": 1
+   },
+   "2023": {
+    "tree": 10,
+    "still_open": 1135,
+    "run_start": 737,
+    "run_length": 1
+   }
+  }
+ },
+ "NZ_otago": {
+  "stop": 1990,
+  "n": 1075,
+  "km_by_cell": {
+   "(168, 11)": 67.381,
+   "(168, 10)": 9.697,
+   "(169, 11)": 40.089,
+   "(169, 10)": 39.989
+  },
+  "env": [
+   {
+    "cell": [
+     168,
+     11
+    ],
+    "tree_share_total": 0.18718677367107048,
+    "land_share": 0.6119839465040885
+   },
+   {
+    "cell": [
+     169,
+     11
+    ],
+    "tree_share_total": 0.08753744435280303,
+    "land_share": 0.7687981523026994
+   }
+  ],
+  "baseline_open_centres": 968,
+  "transitions": {
+   "2019": {
+    "tree": 0,
+    "still_open": 954,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2020": {
+    "tree": 0,
+    "still_open": 951,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2021": {
+    "tree": 0,
+    "still_open": 951,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2022": {
+    "tree": 1,
+    "still_open": 946,
+    "run_start": 14,
+    "run_length": 1
+   },
+   "2023": {
+    "tree": 1,
+    "still_open": 943,
+    "run_start": 505,
+    "run_length": 1
+   }
+  }
+ },
+ "NZ_south": {
+  "stop": 0,
+  "n": 3142,
+  "km_by_cell": {
+   "(170, 11)": 52.3,
+   "(169, 11)": 211.299,
+   "(169, 10)": 102.9
+  },
+  "env": [
+   {
+    "cell": [
+     169,
+     10
+    ],
+    "tree_share_total": 0.02212128484473889,
+    "land_share": 0.13487610310920722
+   },
+   {
+    "cell": [
+     169,
+     11
+    ],
+    "tree_share_total": 0.08753744435280303,
+    "land_share": 0.7687981523026994
+   }
+  ],
+  "baseline_open_centres": 2091,
+  "transitions": {
+   "2019": {
+    "tree": 6,
+    "still_open": 1998,
+    "run_start": 1349,
+    "run_length": 1
+   },
+   "2020": {
+    "tree": 7,
+    "still_open": 1996,
+    "run_start": 2944,
+    "run_length": 3
+   },
+   "2021": {
+    "tree": 13,
+    "still_open": 1982,
+    "run_start": 2944,
+    "run_length": 4
+   },
+   "2022": {
+    "tree": 19,
+    "still_open": 1949,
+    "run_start": 2656,
+    "run_length": 3
+   },
+   "2023": {
+    "tree": 22,
+    "still_open": 1921,
+    "run_start": 2656,
+    "run_length": 3
+   }
+  }
+ },
+ "NZ_stratford": {
+  "stop": 2009,
+  "n": 1428,
+  "km_by_cell": {
+   "(171, 13)": 103.669,
+   "(171, 14)": 39.088
+  },
+  "env": [
+   {
+    "cell": [
+     171,
+     13
+    ],
+    "tree_share_total": 0.363098625273121,
+    "land_share": 0.7152475588617274
+   },
+   {
+    "cell": [
+     171,
+     14
+    ],
+    "tree_share_total": 0.27134202913184197,
+    "land_share": 0.6542315968770853
+   }
+  ],
+  "baseline_open_centres": 1081,
+  "transitions": {
+   "2019": {
+    "tree": 3,
+    "still_open": 1055,
+    "run_start": 527,
+    "run_length": 1
+   },
+   "2020": {
+    "tree": 5,
+    "still_open": 1048,
+    "run_start": 583,
+    "run_length": 2
+   },
+   "2021": {
+    "tree": 6,
+    "still_open": 1053,
+    "run_start": 583,
+    "run_length": 2
+   },
+   "2022": {
+    "tree": 10,
+    "still_open": 1017,
+    "run_start": 570,
+    "run_length": 4
+   },
+   "2023": {
+    "tree": 38,
+    "still_open": 991,
+    "run_start": 578,
+    "run_length": 7
+   }
+  }
+ },
+ "NZ_wairarapa": {
+  "stop": 0,
+  "n": 1530,
+  "km_by_cell": {
+   "(171, 12)": 86.687,
+   "(171, 13)": 66.29
+  },
+  "env": [
+   {
+    "cell": [
+     171,
+     12
+    ],
+    "tree_share_total": 0.07594583446651094,
+    "land_share": 0.15449422267457338
+   },
+   {
+    "cell": [
+     171,
+     13
+    ],
+    "tree_share_total": 0.363098625273121,
+    "land_share": 0.7152475588617274
+   }
+  ],
+  "baseline_open_centres": 782,
+  "transitions": {
+   "2019": {
+    "tree": 2,
+    "still_open": 761,
+    "run_start": 1189,
+    "run_length": 2
+   },
+   "2020": {
+    "tree": 5,
+    "still_open": 745,
+    "run_start": 1189,
+    "run_length": 2
+   },
+   "2021": {
+    "tree": 8,
+    "still_open": 736,
+    "run_start": 1188,
+    "run_length": 6
+   },
+   "2022": {
+    "tree": 7,
+    "still_open": 742,
+    "run_start": 1188,
+    "run_length": 6
+   },
+   "2023": {
+    "tree": 4,
+    "still_open": 743,
+    "run_start": 1188,
+    "run_length": 4
+   }
+  }
+ },
+ "NZ_wairoa": {
+  "stop": 2012,
+  "n": 727,
+  "km_by_cell": {
+   "(172, 13)": 58.65,
+   "(172, 14)": 13.988
+  },
+  "env": [
+   {
+    "cell": [
+     172,
+     13
+    ],
+    "tree_share_total": 0.1307855600424446,
+    "land_share": 0.3263764236880676
+   },
+   {
+    "cell": [
+     172,
+     14
+    ],
+    "tree_share_total": 0.3649020825071833,
+    "land_share": 0.5413020543593975
+   }
+  ],
+  "baseline_open_centres": 428,
+  "transitions": {
+   "2019": {
+    "tree": 2,
+    "still_open": 415,
+    "run_start": 339,
+    "run_length": 1
+   },
+   "2020": {
+    "tree": 2,
+    "still_open": 410,
+    "run_start": 339,
+    "run_length": 1
+   },
+   "2021": {
+    "tree": 10,
+    "still_open": 398,
+    "run_start": 712,
+    "run_length": 5
+   },
+   "2022": {
+    "tree": 17,
+    "still_open": 395,
+    "run_start": 711,
+    "run_length": 7
+   },
+   "2023": {
+    "tree": 16,
+    "still_open": 391,
+    "run_start": 710,
+    "run_length": 7
+   }
+  }
+ },
+ "ZA_barkly": {
+  "stop": 2001,
+  "n": 426,
+  "km_by_cell": {
+   "(99, 18)": 36.98,
+   "(100, 18)": 5.597
+  },
+  "env": [
+   {
+    "cell": [
+     99,
+     18
+    ],
+    "tree_share_total": 0.0325440886881654,
+    "land_share": 0.9888145013969978
+   },
+   {
+    "cell": [
+     100,
+     18
+    ],
+    "tree_share_total": 0.19867753857035503,
+    "land_share": 0.9999115866085817
+   }
+  ],
+  "baseline_open_centres": 406,
+  "transitions": {
+   "2019": {
+    "tree": 0,
+    "still_open": 401,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2020": {
+    "tree": 0,
+    "still_open": 395,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2021": {
+    "tree": 0,
+    "still_open": 393,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2022": {
+    "tree": 0,
+    "still_open": 386,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2023": {
+    "tree": 0,
+    "still_open": 385,
+    "run_start": null,
+    "run_length": 0
+   }
+  }
+ },
+ "ZA_bellville": {
+  "stop": 0,
+  "n": 512,
+  "km_by_cell": {
+   "(95, 16)": 1.8,
+   "(96, 16)": 49.397
+  },
+  "env": [
+   {
+    "cell": [
+     95,
+     16
+    ],
+    "tree_share_total": 0.010426557919273492,
+    "land_share": 0.08555402898918277
+   },
+   {
+    "cell": [
+     96,
+     16
+    ],
+    "tree_share_total": 0.13685085509521422,
+    "land_share": 0.7351491644198107
+   }
+  ],
+  "baseline_open_centres": 205,
+  "transitions": {
+   "2019": {
+    "tree": 0,
+    "still_open": 185,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2020": {
+    "tree": 0,
+    "still_open": 179,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2021": {
+    "tree": 0,
+    "still_open": 181,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2022": {
+    "tree": 0,
+    "still_open": 175,
+    "run_start": null,
+    "run_length": 0
+   },
+   "2023": {
+    "tree": 0,
+    "still_open": 162,
+    "run_start": null,
+    "run_length": 0
+   }
+  }
+ },
+ "ZA_knysna": {
+  "stop": 2006,
+  "n": 595,
+  "km_by_cell": {
+   "(97, 16)": 37.066,
+   "(98, 16)": 22.379
+  },
+  "env": [
+   {
+    "cell": [
+     97,
+     16
+    ],
+    "tree_share_total": 0.11687295583784518,
+    "land_share": 0.5977918337742727
+   },
+   {
+    "cell": [
+     98,
+     16
+    ],
+    "tree_share_total": 0.14591353530641563,
+    "land_share": 0.4951624876622817
+   }
+  ],
+  "baseline_open_centres": 142,
+  "transitions": {
+   "2019": {
+    "tree": 18,
+    "still_open": 113,
+    "run_start": 587,
+    "run_length": 6
+   },
+   "2020": {
+    "tree": 24,
+    "still_open": 99,
+    "run_start": 587,
+    "run_length": 6
+   },
+   "2021": {
+    "tree": 32,
+    "still_open": 93,
+    "run_start": 588,
+    "run_length": 6
+   },
+   "2022": {
+    "tree": 42,
+    "still_open": 79,
+    "run_start": 588,
+    "run_length": 6
+   },
+   "2023": {
+    "tree": 52,
+    "still_open": 73,
+    "run_start": 571,
+    "run_length": 15
+   }
+  }
+ }
+}

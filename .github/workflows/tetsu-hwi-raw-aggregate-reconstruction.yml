@@ -1,0 +1,55 @@
+name: Reconstruct HWI scientific aggregates from exact dated iNaturalist bundle
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/reconstruct_hwi_dated_archive_aggregates.py
+      - docs/railway_edges/HWI_RAW_AGGREGATE_RECONSTRUCTION_MANIFEST_20261208.json
+      - .github/workflows/tetsu-hwi-raw-aggregate-reconstruction.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 0fe20bdba8863572e526757a5754904805309d2a
+          path: frozen-hwi-raw
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'boto3>=1.35,<2' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'openpyxl>=3.1,<4' 'pyproj>=3.6,<4' 'rasterio>=1.4,<2' 'shapely>=2,<3'
+      - name: Retrieve exact previously executed trait CSV
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$RUNNER_TEMP/hwi_raw/work"
+          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/BrentPease1/alan/contents/data/traits/avonet.csv?ref=34baf9b9241d3c2d55b92287412294cc128b0f72' > "$RUNNER_TEMP/hwi_raw/work/avonet.csv"
+          echo 'a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe  '"$RUNNER_TEMP/hwi_raw/work/avonet.csv" | sha256sum -c -
+      - name: Stream dated source once and compare all original scientific aggregates
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          umask 077
+          trap 'rm -rf "$RUNNER_TEMP/hwi_raw"' EXIT
+          python -u scripts/reconstruct_hwi_dated_archive_aggregates.py --fetch \
+            --archives "$RUNNER_TEMP/hwi_raw/archives" \
+            --work "$RUNNER_TEMP/hwi_raw/work" --helpers frozen-hwi-raw \
+            --out results/hwi_raw_aggregate_reconstruction_receipt.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hwi-raw-aggregate-reconstruction-receipt
+          path: results/hwi_raw_aggregate_reconstruction_receipt.json
+          if-no-files-found: warn

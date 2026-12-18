@@ -1,0 +1,844 @@
+{
+  "surveys": {
+    "au": {
+      "data": "hwi_transfer_au.json",
+      "sha256": "d314a7a8755871bbecca1aba3ef10691cc7cb694b8e2da2e7806c2142751eb98",
+      "within": {},
+      "between": {
+        "active_vs_open_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "active_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "open_former_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        }
+      }
+    },
+    "nz": {
+      "data": "hwi_transfer_nz.json",
+      "sha256": "86c997acc1b02a71c058f2f401e4fa2a7d16857d786214a0dcde7292534f4bb5",
+      "within": {},
+      "between": {
+        "active_vs_open_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "active_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "open_former_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        }
+      }
+    },
+    "fi": {
+      "data": "hwi_transfer_fi.json",
+      "sha256": "d5122282752dff56fb8e630e5ffc11ece1e94871e310dcda0a0000a7d8dd88be",
+      "within": {
+        "active": {
+          "n_rows": 3,
+          "n_routes": 2,
+          "n_cells": 2,
+          "estimates": {
+            "low": {
+              "estimate": 0.0,
+              "interval": null
+            },
+            "high": {
+              "estimate": -0.036327030812324926,
+              "interval": null
+            },
+            "difference": {
+              "estimate": 0.036327030812324926,
+              "interval": null
+            }
+          }
+        }
+      },
+      "between": {
+        "active_vs_open_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "active_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "open_former_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        }
+      }
+    },
+    "fr_early": {
+      "data": "hwi_transfer_fr_early.json",
+      "sha256": "5e3cb811681dea447442d0a383c285345a32525a896086f725594e42bf9ab3b1",
+      "within": {
+        "active": {
+          "n_rows": 27,
+          "n_routes": 20,
+          "n_cells": 14,
+          "estimates": {
+            "low": {
+              "estimate": 0.09387755102040815,
+              "interval": [
+                -0.037690184806782906,
+                0.2254452868475992
+              ]
+            },
+            "high": {
+              "estimate": -0.03838469905199228,
+              "interval": [
+                -0.10771772456806637,
+                0.030948326464081813
+              ]
+            },
+            "difference": {
+              "estimate": 0.13226225007240044,
+              "interval": [
+                0.010089972674221653,
+                0.25443452747057926
+              ]
+            }
+          }
+        },
+        "open_former": {
+          "n_rows": 2,
+          "n_routes": 1,
+          "n_cells": 1,
+          "estimates": {
+            "low": {
+              "estimate": -0.20833333333333331,
+              "interval": null
+            },
+            "high": {
+              "estimate": 0.07720588235294118,
+              "interval": null
+            },
+            "difference": {
+              "estimate": -0.2855392156862745,
+              "interval": null
+            }
+          }
+        },
+        "other_former": {
+          "n_rows": 1,
+          "n_routes": 1,
+          "n_cells": 1,
+          "estimates": {
+            "low": {
+              "estimate": 0.2,
+              "interval": null
+            },
+            "high": {
+              "estimate": -0.16666666666666669,
+              "interval": null
+            },
+            "difference": {
+              "estimate": 0.3666666666666667,
+              "interval": null
+            }
+          }
+        },
+        "private_freight": {
+          "n_rows": 1,
+          "n_routes": 1,
+          "n_cells": 1,
+          "estimates": {
+            "low": {
+              "estimate": 1.0,
+              "interval": null
+            },
+            "high": {
+              "estimate": -0.2857142857142857,
+              "interval": null
+            },
+            "difference": {
+              "estimate": 1.2857142857142856,
+              "interval": null
+            }
+          }
+        }
+      },
+      "between": {
+        "active_vs_open_former": {
+          "same_cell_year_pairs": 2,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "active_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "open_former_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        }
+      }
+    },
+    "fr": {
+      "data": "hwi_transfer_fr.json",
+      "sha256": "954c3febb4b61767cd6ac4ed9ab5a9e2d68e3784b72c35702aabd76af01853e3",
+      "within": {
+        "active": {
+          "n_rows": 30,
+          "n_routes": 19,
+          "n_cells": 13,
+          "estimates": {
+            "low": {
+              "estimate": 0.045192307692307705,
+              "interval": [
+                -0.2115170818246624,
+                0.3019016972092778
+              ]
+            },
+            "high": {
+              "estimate": 0.03912488919484634,
+              "interval": [
+                -0.03157824469451488,
+                0.10982802308420757
+              ]
+            },
+            "difference": {
+              "estimate": 0.006067418497461372,
+              "interval": [
+                -0.2681165762183295,
+                0.2802514132132523
+              ]
+            }
+          }
+        },
+        "open_former": {
+          "n_rows": 2,
+          "n_routes": 1,
+          "n_cells": 1,
+          "estimates": {
+            "low": {
+              "estimate": -0.16666666666666666,
+              "interval": null
+            },
+            "high": {
+              "estimate": 0.15993589743589745,
+              "interval": null
+            },
+            "difference": {
+              "estimate": -0.3266025641025641,
+              "interval": null
+            }
+          }
+        },
+        "other_former": {
+          "n_rows": 2,
+          "n_routes": 1,
+          "n_cells": 1,
+          "estimates": {
+            "low": {
+              "estimate": -0.16666666666666666,
+              "interval": null
+            },
+            "high": {
+              "estimate": 0.0623015873015873,
+              "interval": null
+            },
+            "difference": {
+              "estimate": -0.22896825396825396,
+              "interval": null
+            }
+          }
+        },
+        "private_freight": {
+          "n_rows": 2,
+          "n_routes": 1,
+          "n_cells": 1,
+          "estimates": {
+            "low": {
+              "estimate": 1.0,
+              "interval": null
+            },
+            "high": {
+              "estimate": 0.19004329004329001,
+              "interval": null
+            },
+            "difference": {
+              "estimate": 0.80995670995671,
+              "interval": null
+            }
+          }
+        }
+      },
+      "between": {
+        "active_vs_open_former": {
+          "same_cell_year_pairs": 4,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "active_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        },
+        "open_former_vs_closed_former": {
+          "same_cell_year_pairs": 0,
+          "matched_pairs": 0,
+          "matched_cells": 0
+        }
+      }
+    }
+  },
+  "fintraffic": [
+    {
+      "date": "2020-05-25",
+      "stations": [
+        "TL",
+        "VI"
+      ],
+      "actual_at_both": [
+        65861,
+        65862,
+        65867,
+        65868,
+        65869,
+        65870
+      ],
+      "sha256": "11423343c42752326a1ce8e9fc8006e1f933fdb50c109c5272fe371f90116fd5",
+      "url": "https://rata.digitraffic.fi/api/v1/trains/2020-05-25"
+    },
+    {
+      "date": "2022-06-22",
+      "stations": [
+        "\u00c4KI",
+        "SRJ"
+      ],
+      "actual_at_both": [
+        3343,
+        3344
+      ],
+      "sha256": "d490c4745c81230827059a5296101e83e44d8ba8c2d2e2563ce8d4d56d629816",
+      "url": "https://rata.digitraffic.fi/api/v1/trains/2022-06-22"
+    },
+    {
+      "date": "2023-06-21",
+      "stations": [
+        "\u00c4KI",
+        "SRJ"
+      ],
+      "actual_at_both": [
+        3343,
+        11263,
+        11828,
+        53364
+      ],
+      "sha256": "fc3f904d1f6d5bf03d212c751d99435b409c536b9d75a56fc53376645142ab75",
+      "url": "https://rata.digitraffic.fi/api/v1/trains/2023-06-21"
+    }
+  ],
+  "input_sha256": {
+    "fin261130.osm.pbf": "996f112607bef8748926421cdebe01303f2fe600b0c275b3b6d7d00d41ac18b2",
+    "fin_species.zip": "447d015396df1a3add22f3243fe4909ab3359bac8502361b8654104a5cd6c612",
+    "nz5.zip": "6c2775d0e12a302bfc88ad41cd46cc01eb6ce95a8328a9a1e6e374902a0a91ea",
+    "epoc.zip": "653a4b58bd1f5d9e484e041229e709e1b5b074f58fd2dbc201ba93f284ecce50",
+    "AU_nsw.geojson": "fae2546bb0d55f81dc6e84b975025793d12a4becd68cd68b86efb2108246dfdf",
+    "AU_casino_kyogle.geojson": "0563f1eeb95310b234ec8ebcd3c533885b87fb8b9718957b19974e6033946c17",
+    "AU_byron.geojson": "b3eb124da8514d3001a8b29cd23201680b56f5b8f6f0a6b3f17c2517cc7a1827"
+  },
+  "australia_queries": [
+    {
+      "route": "AU_nsw",
+      "part": 0,
+      "period": "2017,2018",
+      "file": "f602d63ba6262c6483.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.820922,-28.776076",
+        "decimalLongitude": "153.249949,153.305318"
+      },
+      "sha256": "320e06fbb11d9ed10619d9533691b7ebbb04a0595fdca0a9b66ff7ca78fb5d38"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 0,
+      "period": "2024,2025",
+      "file": "676af6b745e27ad986.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.820922,-28.776076",
+        "decimalLongitude": "153.249949,153.305318"
+      },
+      "sha256": "34f40e97551fa197eaa386be648ba1d48637f9c6451e208cea4e7f2c336e4d17"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 5000,
+      "period": "2017,2018",
+      "file": "915e7d7cce645657a4.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.795931,-28.760224",
+        "decimalLongitude": "153.282780,153.348409"
+      },
+      "sha256": "a9aa0939713072b406842079c21adc1af9c38763ca3b59dc9d0bf7810ebb40ff"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 5000,
+      "period": "2024,2025",
+      "file": "b03de43c52b7e87817.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.795931,-28.760224",
+        "decimalLongitude": "153.282780,153.348409"
+      },
+      "sha256": "f82423867b981267132b7831aa2f5614eb60d00f4fa26549cbb5bc7004ccde0d"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 10000,
+      "period": "2017,2018",
+      "file": "dca751dcc61478ef6f.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.780079,-28.744729",
+        "decimalLongitude": "153.325875,153.392795"
+      },
+      "sha256": "2068e8ac39024845c0bfad22919edf37e5c9f8bcca49a3b037db5aaf05d175b4"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 10000,
+      "period": "2024,2025",
+      "file": "018584e4735a48332d.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.780079,-28.744729",
+        "decimalLongitude": "153.325875,153.392795"
+      },
+      "sha256": "7c47925ab699b60e85ab499f2e6b1b674800f4de774888bb59235e85297515ed"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 15000,
+      "period": "2017,2018",
+      "file": "0924f31d023e765e80.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.765647,-28.739375",
+        "decimalLongitude": "153.370266,153.442681"
+      },
+      "sha256": "9176cb8c8854fb620614f8979a6ac3fc8e01d557cbed2eae9ba1c66f443b276f"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 15000,
+      "period": "2024,2025",
+      "file": "e5fcce4c09d5ac864c.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.765647,-28.739375",
+        "decimalLongitude": "153.370266,153.442681"
+      },
+      "sha256": "a3449f7b7307b76e9d80d7de26f7e14d52f69ca189e0925cfde2bb3f44e1c8f6"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 20000,
+      "period": "2017,2018",
+      "file": "123b419f2e7e49c3b8.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.759220,-28.724234",
+        "decimalLongitude": "153.420163,153.473183"
+      },
+      "sha256": "4a4183da1d5ed00acc5f86d3083d28e4aaf2c2d4346a7313086c6ef732564cf6"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 20000,
+      "period": "2024,2025",
+      "file": "c9b521d3dac4d0e875.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.759220,-28.724234",
+        "decimalLongitude": "153.420163,153.473183"
+      },
+      "sha256": "741d34891e8a77162de194d68748b005de419a5a01809b8a082aedb41ffccbb8"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 25000,
+      "period": "2017,2018",
+      "file": "7c452a444a33001549.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.746801,-28.700909",
+        "decimalLongitude": "153.450670,153.499972"
+      },
+      "sha256": "c80ca40d6e47ee738446be303f12c170bab4f8304b40e0ee71692ca2aaecb762"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 25000,
+      "period": "2024,2025",
+      "file": "cda85f450d316cd0cf.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.746801,-28.700909",
+        "decimalLongitude": "153.450670,153.499972"
+      },
+      "sha256": "fc44ec067e828919af34c87f97db1c2a033e97de62c2cc18977dae71adebd7fc"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 30000,
+      "period": "2017,2018",
+      "file": "554e67c06a402a2594.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.720766,-28.672380",
+        "decimalLongitude": "153.477448,153.537879"
+      },
+      "sha256": "98c676e282d90e2092f22e70faaf62736e04f457f1e8b5a27d8f4688af36313e"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 30000,
+      "period": "2024,2025",
+      "file": "63e9c83d7cdc44c98d.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.720766,-28.672380",
+        "decimalLongitude": "153.477448,153.537879"
+      },
+      "sha256": "37556aeb5317cfc23ffd7bb780a4745164da7e62615c52373f365375f1011bcc"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 35000,
+      "period": "2017,2018",
+      "file": "91c61016e6b521a6bf.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.692234,-28.672059",
+        "decimalLongitude": "153.515365,153.538399"
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "route": "AU_nsw",
+      "part": 35000,
+      "period": "2024,2025",
+      "file": "990103e135a1f20671.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.692234,-28.672059",
+        "decimalLongitude": "153.515365,153.538399"
+      },
+      "sha256": "37556aeb5317cfc23ffd7bb780a4745164da7e62615c52373f365375f1011bcc"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 0,
+      "period": "2017,2018",
+      "file": "ed2cba4a634c5634fc.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.867251,-28.808344",
+        "decimalLongitude": "153.010049,153.051039"
+      },
+      "sha256": "dbdb51d670cb3d78e697a22e919efd15537bb0182d20319b47c9dc2b1dfb7edd"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 0,
+      "period": "2024,2025",
+      "file": "5d34d40651228253ef.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.867251,-28.808344",
+        "decimalLongitude": "153.010049,153.051039"
+      },
+      "sha256": "3acf57e1d04bf8eeb6c20cdcb76dba0f3c12e54b42ed1454463ca498078b2b0c"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 5000,
+      "period": "2017,2018",
+      "file": "446eef50c4ea4bb468.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.828198,-28.765940",
+        "decimalLongitude": "152.996133,153.032594"
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 5000,
+      "period": "2024,2025",
+      "file": "4dc99e86334c208487.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.828198,-28.765940",
+        "decimalLongitude": "152.996133,153.032594"
+      },
+      "sha256": "e1f483fc46402cb04626f9f727acaff0402c4bdf0daa872b3fa7508be7c13611"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 10000,
+      "period": "2017,2018",
+      "file": "10dd406c226f659174.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.785780,-28.722656",
+        "decimalLongitude": "152.988452,153.020754"
+      },
+      "sha256": "f9228bd8c9e8e7f8c2b1d2e820d34503f110c017fa05a32166b1dbb86afa39e2"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 10000,
+      "period": "2024,2025",
+      "file": "6d16cb46ffffe61c8a.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.785780,-28.722656",
+        "decimalLongitude": "152.988452,153.020754"
+      },
+      "sha256": "1f55c835cbf5154850df8f664b3a5440cb8cc041c32666f3643651df91300ff7"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 15000,
+      "period": "2017,2018",
+      "file": "99fc4fb8f618649eb8.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.742498,-28.679582",
+        "decimalLongitude": "152.983238,153.011292"
+      },
+      "sha256": "6d32f56b81146e607df01b72faa7c01643c7057285713b0cae217261f458f0f8"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 15000,
+      "period": "2024,2025",
+      "file": "65182352ba733f30ff.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.742498,-28.679582",
+        "decimalLongitude": "152.983238,153.011292"
+      },
+      "sha256": "8919d879d2d82a922addb1abe477c88a43e204cfcff7f62a4b8d4db623f0921c"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 20000,
+      "period": "2017,2018",
+      "file": "af468016d435c91882.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.699440,-28.636359",
+        "decimalLongitude": "152.988488,153.015866"
+      },
+      "sha256": "6d32f56b81146e607df01b72faa7c01643c7057285713b0cae217261f458f0f8"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 20000,
+      "period": "2024,2025",
+      "file": "cc15b4a94a2e1b4d00.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.699440,-28.636359",
+        "decimalLongitude": "152.988488,153.015866"
+      },
+      "sha256": "1df20ff2b57a29bc5501789c4a95e8d59327795750c5337203585db09c2ebd6f"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 25000,
+      "period": "2017,2018",
+      "file": "5ee7e8e2fa8d05b29f.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.656204,-28.609257",
+        "decimalLongitude": "152.988431,153.016553"
+      },
+      "sha256": "b51b65a16144de8e8604439150cf2f8312f3e573e038d557cd19b7b454de1a72"
+    },
+    {
+      "route": "AU_casino_kyogle",
+      "part": 25000,
+      "period": "2024,2025",
+      "file": "c138a7a1976aecc4fd.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.656204,-28.609257",
+        "decimalLongitude": "152.988431,153.016553"
+      },
+      "sha256": "42dad138653fc000aac11ca0a600024459a95ec914a539596ebe15656373dde2"
+    },
+    {
+      "route": "AU_byron",
+      "part": 0,
+      "period": "2018",
+      "file": "cd2d27ae77e4eb8527.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.651708,-28.619290",
+        "decimalLongitude": "153.573113,153.622409"
+      },
+      "sha256": "d61e71b2b367381b0f94d3074eb91255bb5805db492d4469a69ebcbd4c858a82"
+    },
+    {
+      "route": "AU_byron",
+      "part": 0,
+      "period": "2024,2025",
+      "file": "033c0c170c3c2bf51c.json",
+      "query": {
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81",
+        "taxonKey": 212,
+        "year": "2024,2025",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLatitude": "-28.651708,-28.619290",
+        "decimalLongitude": "153.573113,153.622409"
+      },
+      "sha256": "0263dce1279e57f3093bd5f8375cd8a4252d01cfd10efa039490a91915cb6d83"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "candidate_boundaries": 456,
+  "held_spring_and_autumn_support": 440,
+  "quartiles": {
+    "spring": [
+      0.021390577507598783,
+      0.06627592048728566
+    ],
+    "autumn": [
+      0.0358491778300956,
+      0.14480059634737236
+    ]
+  },
+  "rail_before_adding_larvae": {
+    "boundaries": 440,
+    "blocks": 48,
+    "continents": {
+      "North America": 245,
+      "South America": 33,
+      "Europe": 107,
+      "Africa": 12,
+      "Asia": 16,
+      "Oceania": 27
+    },
+    "active_varying_blocks": 19,
+    "status": "exploratory: fewer than 20 active-varying blocks",
+    "estimate": 0.018441031432314996,
+    "ci95": [
+      -0.011214208217948659,
+      0.04809627108257865
+    ]
+  },
+  "rail_after_adding_larvae": {
+    "boundaries": 440,
+    "blocks": 48,
+    "continents": {
+      "North America": 245,
+      "South America": 33,
+      "Europe": 107,
+      "Africa": 12,
+      "Asia": 16,
+      "Oceania": 27
+    },
+    "active_varying_blocks": 19,
+    "status": "exploratory: fewer than 20 active-varying blocks",
+    "estimate": 0.018845639446922732,
+    "ci95": [
+      -0.011221972972885987,
+      0.048913251866731455
+    ]
+  },
+  "spring_per_iqr": {
+    "boundaries": 440,
+    "blocks": 48,
+    "continents": {
+      "North America": 245,
+      "South America": 33,
+      "Europe": 107,
+      "Africa": 12,
+      "Asia": 16,
+      "Oceania": 27
+    },
+    "active_varying_blocks": 19,
+    "status": "estimated",
+    "estimate": 0.0024248751548171838,
+    "ci95": [
+      -0.010093270622939675,
+      0.014943020932574042
+    ]
+  },
+  "autumn_per_iqr": {
+    "boundaries": 440,
+    "blocks": 48,
+    "continents": {
+      "North America": 245,
+      "South America": 33,
+      "Europe": 107,
+      "Africa": 12,
+      "Asia": 16,
+      "Oceania": 27
+    },
+    "active_varying_blocks": 19,
+    "status": "estimated",
+    "estimate": -0.0005274826993221739,
+    "ci95": [
+      -0.015676004838618817,
+      0.014621039439974469
+    ]
+  },
+  "all_latitudes_annual": {
+    "quartiles": [
+      0.021057707764025078,
+      0.07640067911714771
+    ],
+    "rail_before": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.03735510595761638,
+      "ci95": [
+        0.017552078581814227,
+        0.057158133333418536
+      ]
+    },
+    "rail_after": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.03841998787927005,
+      "ci95": [
+        0.017914246770599135,
+        0.05892572898794096
+      ]
+    },
+    "larvae_per_iqr": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.019146584571830508,
+      "ci95": [
+        0.0009307559435889796,
+        0.03736241320007204
+      ]
+    },
+    "rail_by_larvae_per_iqr": {
+      "boundaries": 537,
+      "blocks": 72,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 29,
+      "status": "estimated",
+      "estimate": 0.005028314691373138,
+      "ci95": [
+        -0.0307952387133279,
+        0.040851868096074176
+      ]
+    }
+  },
+  "annual_leave_continent_out": {
+    "Africa": {
+      "boundaries": 501,
+      "blocks": 65,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 26,
+      "status": "estimated",
+      "estimate": 0.016976301996467064,
+      "ci95": [
+        -0.0016999653324283326,
+        0.03565256932536246
+      ]
+    },
+    "Asia": {
+      "boundaries": 496,
+      "blocks": 56,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 26,
+      "status": "estimated",
+      "estimate": 0.017266810253728164,
+      "ci95": [
+        -0.0003183067172039325,
+        0.03485192722466026
+      ]
+    },
+    "Europe": {
+      "boundaries": 427,
+      "blocks": 58,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 25,
+      "status": "estimated",
+      "estimate": 0.0032016938934160775,
+      "ci95": [
+        -0.008480723871260344,
+        0.014884111658092499
+      ]
+    },
+    "North America": {
+      "boundaries": 273,
+      "blocks": 53,
+      "continents": {
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 19,
+      "status": "estimated",
+      "estimate": 0.07956639112846163,
+      "ci95": [
+        0.040951155029103486,
+        0.11818162722781977
+      ]
+    },
+    "Oceania": {
+      "boundaries": 506,
+      "blocks": 66,
+      "continents": {
+        "North America": 264,
+        "South America": 55,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41
+      },
+      "active_varying_blocks": 26,
+      "status": "estimated",
+      "estimate": 0.016464491026912366,
+      "ci95": [
+        -2.9489369524994535e-05,
+        0.032958471423349726
+      ]
+    },
+    "South America": {
+      "boundaries": 482,
+      "blocks": 62,
+      "continents": {
+        "North America": 264,
+        "Europe": 110,
+        "Africa": 36,
+        "Asia": 41,
+        "Oceania": 31
+      },
+      "active_varying_blocks": 23,
+      "status": "estimated",
+      "estimate": 0.024658370682932248,
+      "ci95": [
+        0.0035647583367437695,
+        0.04575198302912073
+      ]
+    }
+  }
+}

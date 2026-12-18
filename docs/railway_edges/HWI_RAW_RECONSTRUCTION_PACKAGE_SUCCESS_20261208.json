@@ -1,0 +1,60 @@
+{
+  "version": "tetsu-hwi-raw-reconstruction-package-receipt-v1",
+  "source_revision": "9f705edb9bd9cadc199a7ba6f1b75c2b95b897ac",
+  "workflow_run": 48021152408,
+  "job": 147322276266,
+  "conclusion": "success",
+  "documents": {
+    "Manuscript": {
+      "source_numeric_tokens": 742,
+      "missing_numeric_tokens": {},
+      "extra_numeric_tokens": {},
+      "numeric_paragraph_order": "pass",
+      "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+      "tables": 4,
+      "docx_sha256": "1cd8e62475bab3881571309916ac8714eb6d7b198d5b4a34bb72c40816b4c834",
+      "pages": 20,
+      "pdf_sha256": "053f2631a2e0522122c0e0a9e05c85fa0197141f6da02cf1d290ae80f7d575d1",
+      "all_pages_rasterized": true,
+      "text_extraction_nonblank": true
+    },
+    "Online_Resource_1": {
+      "source_numeric_tokens": 1022,
+      "missing_numeric_tokens": {},
+      "extra_numeric_tokens": {},
+      "numeric_paragraph_order": "pass",
+      "numeric_audit": "Pandoc source AST vs visible Word XML, including tables and hyperlinks",
+      "tables": 9,
+      "docx_sha256": "894a3e678c9e15c3ff682b3197eb28855947f25d17db8dc55fdd563130bf9c3a",
+      "pages": 20,
+      "pdf_sha256": "376f63fe650da7ce56e9c4514ddf017115874c46d51d28d0673d5ae79fda0673",
+      "all_pages_rasterized": true,
+      "text_extraction_nonblank": true
+    },
+    "Cover_letter_draft": {
+      "pages": 1,
+      "pdf_sha256": "146a78e48f68551f0644b35bdbcf720838aec565e27b370402afe4ec90c497ff",
+      "all_pages_rasterized": true,
+      "text_extraction_nonblank": true
+    }
+  },
+  "source_hashes": {
+    "railway_landscape_manuscript_en.md": "20c7cd593a226e90e0daeaff43754d4d4896a90fca0c0efe9316283ea915c528",
+    "railway_landscape_supplement_en.md": "ab6757cb6a290bf9728f6490ccf3aac360a9eac5719a2e5c6aac9f1a4a05a134"
+  },
+  "artifacts": {
+    "package": {
+      "id": 16148774819,
+      "bytes": 14195042,
+      "digest_metadata": "sha256:f1e785e1f40d693b4fa2d328018692698567076a6ce5307cd844e2a1f958378e",
+      "expires_at": "2027-03-08T08:36:13Z"
+    },
+    "previews": {
+      "id": 16148709696,
+      "bytes": 11069919,
+      "digest_metadata": "sha256:a84c0757e5aa376f04c6e6f9b49e0489bb9ab8c7db8e10a19f55eea42aad02d8",
+      "expires_at": "2027-03-08T08:36:13Z"
+    }
+  },
+  "scope": "Actual successful build with raw reconstruction receipt; selected contact sheets reviewed, not all pages at original size. Last main reference page is sparsely occupied. Contains the earlier road comparison and links, but not the subsequent separate 12-model replay receipt."
+}

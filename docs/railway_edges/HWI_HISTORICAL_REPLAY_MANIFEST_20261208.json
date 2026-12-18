@@ -1,0 +1,158 @@
+{
+  "version": "tetsu-hwi-historical-replay-v1",
+  "audit_date": "2026-12-08",
+  "input_revision": "e4392492a9532ff7ccca23757f2020c1aaf6afb7",
+  "original_estimator": "0fe20bdba8863572e526757a5754904805309d2a",
+  "original_run": 45590411848,
+  "original_job": 139122845520,
+  "original_decision": "https://github.com/zuizui0223/tetsu/blob/b6ea4835b247d4c78a60583e80fb01b975afc440/docs/railstatus_bird_hwi_final_historical_decision.md",
+  "archives": [
+    {
+      "role": "historical",
+      "id": 15011869442,
+      "run": 45590411848,
+      "bytes": 2205023,
+      "sha256": "681453283b716226eec4ff0b3bfaeca42b3c57173e16ca6382bb269e96840702",
+      "expires_at": "2027-02-23T09:58:02Z",
+      "member": "bird_historical_hwi_pairs.json"
+    },
+    {
+      "role": "reference",
+      "id": 15010704848,
+      "run": 45590411848,
+      "bytes": 16454,
+      "sha256": "ac318084f54eb9c03e1ff97d382fb44f3aa18104371f494991938bf490228fde",
+      "expires_at": "2027-02-23T09:58:02Z",
+      "member": "railstatus_bird_historical_hwi.json"
+    },
+    {
+      "role": "conditional",
+      "id": 15009137514,
+      "run": 45584474048,
+      "bytes": 1992591,
+      "sha256": "521562915f2ab60f5ea621125ba39bcb58e08b271d772fdd9f5c3e8096756044",
+      "expires_at": "2027-02-23T09:20:32Z",
+      "member": "bird_conditional_hwi_pairs.json"
+    },
+    {
+      "role": "annual",
+      "id": 15003628756,
+      "run": 45572306696,
+      "bytes": 1367244,
+      "sha256": "129513c8a95924d606680d60118c8f547910a05eb7c9d6c3738a9ca46dd5b34a",
+      "expires_at": "2027-02-23T07:58:24Z",
+      "member": "observer_annual_beta.json"
+    },
+    {
+      "role": "split",
+      "id": 15002455539,
+      "run": 45568727573,
+      "bytes": 4008469,
+      "sha256": "c6d17580aabe0e32faab1405853cefeaa7f9857ca7c665adbd5b09d6bdc453fc",
+      "expires_at": "2027-02-23T07:30:53Z",
+      "member": "observer_split_beta.json"
+    },
+    {
+      "role": "prior",
+      "id": 14998137806,
+      "run": 45560367041,
+      "bytes": 395928,
+      "sha256": "019bacb9ad924106c7453b2b7387473edf669f184dc0eaae9c6406379cf357fa",
+      "expires_at": "2027-02-23T06:24:29Z",
+      "member": "four_taxa_counts.json"
+    },
+    {
+      "role": "edges",
+      "id": 15000529074,
+      "run": 45568209801,
+      "bytes": 88247,
+      "sha256": "5fda63f30eb3c5e52dc50b7ebe7ba47592c63089fffa92cd943e4c726d95e3cd",
+      "expires_at": "2027-02-23T07:26:56Z",
+      "member": "direct_boundary_crossings.json"
+    },
+    {
+      "role": "plant",
+      "id": 14912667253,
+      "run": 45375453375,
+      "bytes": 617659,
+      "sha256": "717253e5c2fb6e2331f9b9f7c6c03f9872f82edf1668b2017c30769a5cc076e0",
+      "expires_at": "2027-02-22T10:30:37Z",
+      "member": "v369_original_fullworld_2025_plant_100km_200km_grid_counts.json"
+    },
+    {
+      "role": "rail",
+      "id": 14909598796,
+      "run": 45373985228,
+      "bytes": 117361,
+      "sha256": "214b25809e19ee474204982a290d77c16e652d86ba3c9846392a7e3728f12043",
+      "expires_at": "2027-02-22T10:21:16Z",
+      "member": "v370_original_fullworld_railkm_100km_200km_grid_counts.json"
+    },
+    {
+      "role": "status",
+      "id": 14995719075,
+      "run": 45556359068,
+      "bytes": 162568,
+      "sha256": "7338892461cac193d17460cdefd905de007c63384d49d16ce832c55f3631c3c0",
+      "expires_at": "2027-02-23T05:50:38Z",
+      "member": "world_rail_km_by_status_100km_200km.json"
+    },
+    {
+      "role": "built",
+      "id": 14914622910,
+      "run": 45382671629,
+      "bytes": 451934,
+      "sha256": "4d5ce1c05d0e426f4b0e6142848a9cc9dcb1c91a870b5bc7341b2a2d4df4c443",
+      "expires_at": "2027-02-22T11:16:31Z",
+      "member": "v376b_JRC_GHSL2020_real_world_builtup_m2_100km_200km.json"
+    },
+    {
+      "role": "tree",
+      "id": 14918744760,
+      "run": 45394188340,
+      "bytes": 951173,
+      "sha256": "235bca136a64103a9a5069fae16dba9f1e9830261fe8c548109c2c8897d7b9b2",
+      "expires_at": "2027-02-22T12:30:36Z",
+      "member": "v380a_original_global_EarthEnv_tree_consensus_100km_200km.json"
+    },
+    {
+      "role": "road",
+      "id": 14921115328,
+      "run": 45394776556,
+      "bytes": 943796,
+      "sha256": "61ddd23a12dcbdb1a4b85c9d9c329605a3c4051e9e1faa24cfa9a563ba6f380a",
+      "expires_at": "2027-02-22T12:34:13Z",
+      "member": "v381a_original_GRIP4_global_road_density_100km_200km.json"
+    },
+    {
+      "role": "population",
+      "id": 14936957987,
+      "run": 45425219960,
+      "bytes": 527509,
+      "sha256": "799342c4e94b8a41b0c4867162f62020cdff7eab722c6ff7dfaf48663ea03e19",
+      "expires_at": "2027-02-22T15:24:52Z",
+      "member": "v391_original_global_GHS_POP2020_100km_200km.json"
+    },
+    {
+      "role": "agb",
+      "id": 15014608778,
+      "run": 45600821930,
+      "bytes": 1326131,
+      "sha256": "4bb22b00236eae01332ba322519b4c8bafe0a4e37249d7810c51aa3eb065ea43",
+      "expires_at": "2027-02-23T11:03:29Z",
+      "member": "ESA_CCI_woody_AGB_2020_2024.json"
+    }
+  ],
+  "external_inputs": {
+    "ne": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_map_units.geojson",
+      "note": "Original pinned estimator verifies exact SHA256."
+    },
+    "climate": {
+      "url": "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip",
+      "note": "Original pinned estimator verifies exact SHA256; fail on source drift."
+    }
+  },
+  "tolerance": 1e-8,
+  "scope": "Archive-input computational replay of already reported native land50 historical 693 and 396 boundary fits, including endpoint sensitivity, same-support standardization comparison and AGB addition. No raw rescan, road-crossing adjusted replay, new hypothesis or independent biological validation. Original artifacts metadata observed nonexpired."
+}

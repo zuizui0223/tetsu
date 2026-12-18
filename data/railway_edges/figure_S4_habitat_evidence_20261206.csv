@@ -1,0 +1,12 @@
+panel,label,n,blocks,unit,estimate,lower,upper,family_size,source,field
+a,Whole-segment filter (pairs),123,45,pp,8.274238001803194,1.1004102966815699,15.448065706924819,3,scoped_pair_replay,old_full
+a,Point-scoped filter (pairs),254,66,pp,5.693502530492352,0.5973003901450967,10.789704670839606,3,scoped_pair_replay,scoped_full
+a,Cell-first (cells),297,40,pp,4.148187128752998,1.212293483523149,7.084080773982845,3,cell_first_results,physical.built
+b,Built center,208,61,pp,15.956934686442883,4.264730174729299,27.64913919815647,3,scoped_single_transect,built_center
+b,Natural-open edge,208,61,pp,-5.004043267632567,-14.215038746807288,4.206952211542153,3,scoped_single_transect,natural_edge
+b,All-open edge,208,61,pp,-0.012055100493409474,-15.466793946873672,15.442683745886852,3,scoped_single_transect,all_open_edge
+c,Direct (pairs),251,66,pp,9.989272404516905,2.7506441628230043,17.227900646210806,3,scoped_joint_scale,direct
+c,Background-referenced (pairs),207,61,pp,10.43934714873404,1.3789966881007434,19.499697609367338,3,scoped_joint_scale,background_adjusted
+d,Near TV (cells),250,37,TV x 100,-5.307776724436178,-13.772375542032561,3.156822093160204,3,habitat_heterogeneity,near_composition_tv
+d,Near minus background TV (cells),250,37,TV x 100,-3.2325653027551153,-11.143474703183234,4.678344097673004,3,habitat_heterogeneity,near_minus_background_tv
+d,Distance-band difference (cells),123,24,TV x 100,-1.725092643077412,-11.461381410523181,8.011196124368357,3,distance_matched_measurement,primary_adjusted_turnover_difference

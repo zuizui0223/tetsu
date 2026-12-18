@@ -1,0 +1,147 @@
+{
+  "gps_md5": "cc655eda8daca9ddd8c583ef87b44268",
+  "tiger2015_sha256": {
+    "13033": "8afff245734093416044222c7f114700f3ccf46533410c6a18d5ab72fbfb4e36",
+    "13245": "92154130381fb791f2729f4572d5c5c970f9d53bb8a52a1b46157995f9ea6c96",
+    "45003": "fab2682dc15b5a04fcc7d22cb4cf58fc4904196f101b169eb76358d66dbdbece",
+    "45005": "b87cc137416e2c019f207693fa869939d40aa047285cddc3e9f9056bcfb8c840",
+    "45011": "fd091c10f560f402b7b762664df5f62a048568fd18e9c7b09f36287ac1f8e40a"
+  },
+  "geometry": {
+    "input_edge_ids": 1427,
+    "network_km": 584.4241258468849,
+    "candidate_reaches": 298,
+    "eligible_reaches": 213,
+    "eligible_km": {
+      "rail": 382.5846106875814,
+      "left": 381.75184462025726,
+      "right": 378.90286068521016
+    }
+  },
+  "species": {
+    "Coragyps atratus": {
+      "hwi": 14.3,
+      "source": {
+        "raw_rows": 995361,
+        "deduplicated_timed_rows": 995361,
+        "birds_in_rows": 9,
+        "short_quality_pairs": 782433,
+        "flight_pairs": 224387,
+        "start": "2013-06-18",
+        "end": "2015-09-01"
+      },
+      "alignment": {
+        "birds": 9,
+        "bird_quarters": 58,
+        "reach_bird_quarters": 378,
+        "reaches": 82,
+        "positive_birds": 4,
+        "observed_bouts": {
+          "rail": 2913,
+          "left": 2585,
+          "right": 2912
+        },
+        "matched_bouts": {
+          "rail": 2656,
+          "left": 2295,
+          "right": 2658
+        },
+        "rail": -0.08025000187669472,
+        "reference": -0.0831408044675304,
+        "difference": 0.0028908025908356808,
+        "bird_bootstrap95": [
+          -0.06728795393003204,
+          0.07908274328794228
+        ]
+      },
+      "crossing": {
+        "birds": 9,
+        "bird_quarters": 58,
+        "reach_bird_quarters": 374,
+        "reaches": 82,
+        "positive_birds": 6,
+        "observed_bouts": {
+          "rail": 2857,
+          "left": 2532,
+          "right": 2863
+        },
+        "matched_bouts": {
+          "rail": 2602,
+          "left": 2245,
+          "right": 2613
+        },
+        "rail": 0.45593055175996244,
+        "reference": 0.46965404245702896,
+        "difference": -0.013723490697066607,
+        "bird_bootstrap95": [
+          -0.13017600816743552,
+          0.06011830611802976
+        ]
+      }
+    },
+    "Cathartes aura": {
+      "hwi": 26.9,
+      "source": {
+        "raw_rows": 1610897,
+        "deduplicated_timed_rows": 1610897,
+        "birds_in_rows": 9,
+        "short_quality_pairs": 1365779,
+        "flight_pairs": 597465,
+        "start": "2013-06-17",
+        "end": "2015-09-01"
+      },
+      "alignment": {
+        "birds": 8,
+        "bird_quarters": 64,
+        "reach_bird_quarters": 912,
+        "reaches": 92,
+        "positive_birds": 3,
+        "observed_bouts": {
+          "rail": 6862,
+          "left": 6301,
+          "right": 6966
+        },
+        "matched_bouts": {
+          "rail": 6354,
+          "left": 5731,
+          "right": 6498
+        },
+        "rail": -0.1564274518383985,
+        "reference": -0.10865451452856882,
+        "difference": -0.04777293730982968,
+        "bird_bootstrap95": [
+          -0.10982071361644694,
+          0.00864971639474611
+        ]
+      },
+      "crossing": {
+        "birds": 8,
+        "bird_quarters": 63,
+        "reach_bird_quarters": 890,
+        "reaches": 91,
+        "positive_birds": 6,
+        "observed_bouts": {
+          "rail": 6720,
+          "left": 6157,
+          "right": 6823
+        },
+        "matched_bouts": {
+          "rail": 6207,
+          "left": 5584,
+          "right": 6343
+        },
+        "rail": 0.5221708820632361,
+        "reference": 0.48847992763264025,
+        "difference": 0.033690954430595915,
+        "bird_bootstrap95": [
+          -0.013819390715484228,
+          0.08238024626620635
+        ]
+      }
+    }
+  },
+  "shared_reach_quarters": {
+    "alignment": 138,
+    "crossing": 136
+  }
+}

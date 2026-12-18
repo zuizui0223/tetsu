@@ -1,0 +1,1117 @@
+{
+  "states": [
+    "AL",
+    "AZ",
+    "AR",
+    "FL",
+    "GA",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KY",
+    "LA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "NE",
+    "NM",
+    "NY",
+    "NC",
+    "ND",
+    "OH",
+    "OR",
+    "PA",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "WV",
+    "WI"
+  ],
+  "pairs": [
+    {
+      "year": 2014,
+      "case": [
+        30,
+        62
+      ],
+      "control": [
+        28,
+        62
+      ],
+      "plots": [
+        0,
+        0
+      ],
+      "bird_surveys": [
+        10,
+        18
+      ],
+      "species": []
+    },
+    {
+      "year": 2019,
+      "case": [
+        34,
+        58
+      ],
+      "control": [
+        33,
+        58
+      ],
+      "plots": [
+        0,
+        0
+      ],
+      "bird_surveys": [
+        7,
+        5
+      ],
+      "species": []
+    },
+    {
+      "year": 2020,
+      "case": [
+        40,
+        55
+      ],
+      "control": [
+        39,
+        55
+      ],
+      "plots": [
+        45,
+        0
+      ],
+      "bird_surveys": [
+        20,
+        17
+      ],
+      "species": []
+    },
+    {
+      "year": 2020,
+      "case": [
+        40,
+        61
+      ],
+      "control": [
+        41,
+        62
+      ],
+      "plots": [
+        6,
+        36
+      ],
+      "bird_surveys": [
+        16,
+        13
+      ],
+      "species": []
+    },
+    {
+      "year": 2014,
+      "case": [
+        40,
+        64
+      ],
+      "control": [
+        40,
+        62
+      ],
+      "plots": [
+        86,
+        4
+      ],
+      "bird_surveys": [
+        18,
+        11
+      ],
+      "species": []
+    },
+    {
+      "year": 2019,
+      "case": [
+        41,
+        63
+      ],
+      "control": [
+        40,
+        63
+      ],
+      "plots": [
+        396,
+        102
+      ],
+      "bird_surveys": [
+        13,
+        14
+      ],
+      "species": [
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 29,
+            "post": 31,
+            "gains": 15,
+            "opportunities": 367,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 7,
+            "post": 4,
+            "gains": 2,
+            "opportunities": 95,
+            "bird_detection": 1.0
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        0.2828282828282828,
+        -0.10784313725490197
+      ]
+    },
+    {
+      "year": 2016,
+      "case": [
+        42,
+        57
+      ],
+      "control": [
+        42,
+        58
+      ],
+      "plots": [
+        383,
+        318
+      ],
+      "bird_surveys": [
+        14,
+        21
+      ],
+      "species": [
+        {
+          "tree": "Celtis laevigata",
+          "case": {
+            "pre": 20,
+            "post": 17,
+            "gains": 5,
+            "opportunities": 363,
+            "bird_detection": 0.8571428571428571
+          },
+          "control": {
+            "pre": 11,
+            "post": 18,
+            "gains": 11,
+            "opportunities": 307,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Cornus florida",
+          "case": {
+            "pre": 29,
+            "post": 16,
+            "gains": 6,
+            "opportunities": 354,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 87,
+            "post": 81,
+            "gains": 12,
+            "opportunities": 231,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Ilex opaca",
+          "case": {
+            "pre": 133,
+            "post": 120,
+            "gains": 14,
+            "opportunities": 250,
+            "bird_detection": 0.7857142857142857
+          },
+          "control": {
+            "pre": 1,
+            "post": 2,
+            "gains": 1,
+            "opportunities": 317,
+            "bird_detection": 0.7619047619047619
+          }
+        },
+        {
+          "tree": "Nyssa sylvatica",
+          "case": {
+            "pre": 50,
+            "post": 28,
+            "gains": 9,
+            "opportunities": 333,
+            "bird_detection": 0.7857142857142857
+          },
+          "control": {
+            "pre": 79,
+            "post": 69,
+            "gains": 19,
+            "opportunities": 239,
+            "bird_detection": 0.7619047619047619
+          }
+        },
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 32,
+            "post": 13,
+            "gains": 5,
+            "opportunities": 351,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 83,
+            "post": 65,
+            "gains": 18,
+            "opportunities": 235,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Sassafras albidum",
+          "case": {
+            "pre": 14,
+            "post": 5,
+            "gains": 3,
+            "opportunities": 369,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 63,
+            "post": 52,
+            "gains": 8,
+            "opportunities": 255,
+            "bird_detection": 1.0
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        -1.0391644908616189,
+        -0.36792452830188677
+      ],
+      "rho_case": -0.6789347398332044,
+      "rho_control": 0.0,
+      "contrast": -0.6789347398332044
+    },
+    {
+      "year": 2020,
+      "case": [
+        42,
+        63
+      ],
+      "control": [
+        44,
+        63
+      ],
+      "plots": [
+        332,
+        78
+      ],
+      "bird_surveys": [
+        24,
+        24
+      ],
+      "species": [
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 5,
+            "post": 7,
+            "gains": 4,
+            "opportunities": 327,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 31,
+            "post": 29,
+            "gains": 1,
+            "opportunities": 47,
+            "bird_detection": 1.0
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        0.3132530120481928,
+        0.4358974358974359
+      ]
+    },
+    {
+      "year": 2017,
+      "case": [
+        43,
+        55
+      ],
+      "control": [
+        42,
+        55
+      ],
+      "plots": [
+        63,
+        9
+      ],
+      "bird_surveys": [
+        22,
+        18
+      ],
+      "species": [
+        {
+          "tree": "Ilex opaca",
+          "case": {
+            "pre": 11,
+            "post": 10,
+            "gains": 3,
+            "opportunities": 52,
+            "bird_detection": 0.8181818181818182
+          },
+          "control": {
+            "pre": 3,
+            "post": 1,
+            "gains": 0,
+            "opportunities": 6,
+            "bird_detection": 0.6111111111111112
+          }
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "case": [
+        43,
+        56
+      ],
+      "control": [
+        44,
+        57
+      ],
+      "plots": [
+        111,
+        81
+      ],
+      "bird_surveys": [
+        5,
+        26
+      ],
+      "species": [
+        {
+          "tree": "Celtis laevigata",
+          "case": {
+            "pre": 4,
+            "post": 2,
+            "gains": 0,
+            "opportunities": 107,
+            "bird_detection": 0.8
+          },
+          "control": {
+            "pre": 3,
+            "post": 4,
+            "gains": 3,
+            "opportunities": 78,
+            "bird_detection": 0.8461538461538461
+          }
+        },
+        {
+          "tree": "Cornus florida",
+          "case": {
+            "pre": 2,
+            "post": 0,
+            "gains": 0,
+            "opportunities": 109,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 15,
+            "post": 9,
+            "gains": 3,
+            "opportunities": 66,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Ilex opaca",
+          "case": {
+            "pre": 11,
+            "post": 10,
+            "gains": 4,
+            "opportunities": 100,
+            "bird_detection": 0.8
+          },
+          "control": {
+            "pre": 9,
+            "post": 7,
+            "gains": 0,
+            "opportunities": 72,
+            "bird_detection": 0.6923076923076923
+          }
+        },
+        {
+          "tree": "Nyssa sylvatica",
+          "case": {
+            "pre": 15,
+            "post": 9,
+            "gains": 4,
+            "opportunities": 96,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 33,
+            "post": 25,
+            "gains": 5,
+            "opportunities": 48,
+            "bird_detection": 0.9230769230769231
+          }
+        },
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 18,
+            "post": 6,
+            "gains": 3,
+            "opportunities": 93,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 24,
+            "post": 18,
+            "gains": 7,
+            "opportunities": 57,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Sassafras albidum",
+          "case": {
+            "pre": 5,
+            "post": 3,
+            "gains": 2,
+            "opportunities": 106,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 5,
+            "post": 4,
+            "gains": 3,
+            "opportunities": 76,
+            "bird_detection": 0.9615384615384616
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        -0.8018018018018018,
+        -0.9382716049382716
+      ],
+      "rho_case": 0.10502100630210075,
+      "rho_control": 0.7826908981308054,
+      "contrast": -0.6776698918287046
+    },
+    {
+      "year": 2015,
+      "case": [
+        43,
+        61
+      ],
+      "control": [
+        42,
+        59
+      ],
+      "plots": [
+        12,
+        50
+      ],
+      "bird_surveys": [
+        37,
+        18
+      ],
+      "species": [
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 4,
+            "post": 4,
+            "gains": 3,
+            "opportunities": 8,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 15,
+            "post": 15,
+            "gains": 4,
+            "opportunities": 35,
+            "bird_detection": 1.0
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        -1.0,
+        0.16
+      ]
+    },
+    {
+      "year": 2020,
+      "case": [
+        43,
+        62
+      ],
+      "control": [
+        44,
+        62
+      ],
+      "plots": [
+        12,
+        8
+      ],
+      "bird_surveys": [
+        27,
+        28
+      ],
+      "species": [
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 5,
+            "post": 6,
+            "gains": 2,
+            "opportunities": 7,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 1,
+            "post": 1,
+            "gains": 0,
+            "opportunities": 7,
+            "bird_detection": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "case": [
+        45,
+        56
+      ],
+      "control": [
+        45,
+        55
+      ],
+      "plots": [
+        89,
+        45
+      ],
+      "bird_surveys": [
+        21,
+        12
+      ],
+      "species": [
+        {
+          "tree": "Cornus florida",
+          "case": {
+            "pre": 15,
+            "post": 7,
+            "gains": 3,
+            "opportunities": 74,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 2,
+            "post": 1,
+            "gains": 0,
+            "opportunities": 43,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Ilex opaca",
+          "case": {
+            "pre": 25,
+            "post": 22,
+            "gains": 5,
+            "opportunities": 64,
+            "bird_detection": 0.7619047619047619
+          },
+          "control": {
+            "pre": 4,
+            "post": 5,
+            "gains": 2,
+            "opportunities": 41,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Magnolia grandiflora",
+          "case": {
+            "pre": 5,
+            "post": 4,
+            "gains": 2,
+            "opportunities": 84,
+            "bird_detection": 0.7619047619047619
+          },
+          "control": {
+            "pre": 1,
+            "post": 2,
+            "gains": 1,
+            "opportunities": 44,
+            "bird_detection": 0.6666666666666666
+          }
+        },
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 16,
+            "post": 11,
+            "gains": 3,
+            "opportunities": 73,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 3,
+            "post": 0,
+            "gains": 0,
+            "opportunities": 42,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Sassafras albidum",
+          "case": {
+            "pre": 2,
+            "post": 2,
+            "gains": 2,
+            "opportunities": 87,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 2,
+            "post": 1,
+            "gains": 0,
+            "opportunities": 43,
+            "bird_detection": 0.75
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        -0.3146067415730337,
+        0.15555555555555556
+      ],
+      "rho_case": -0.28867513459481287,
+      "rho_control": -0.12499999999999999,
+      "contrast": -0.16367513459481287
+    },
+    {
+      "year": 2018,
+      "case": [
+        45,
+        59
+      ],
+      "control": [
+        46,
+        59
+      ],
+      "plots": [
+        0,
+        1
+      ],
+      "bird_surveys": [
+        29,
+        24
+      ],
+      "species": []
+    },
+    {
+      "year": 2014,
+      "case": [
+        47,
+        55
+      ],
+      "control": [
+        47,
+        56
+      ],
+      "plots": [
+        75,
+        235
+      ],
+      "bird_surveys": [
+        23,
+        27
+      ],
+      "species": [
+        {
+          "tree": "Celtis laevigata",
+          "case": {
+            "pre": 1,
+            "post": 1,
+            "gains": 1,
+            "opportunities": 74,
+            "bird_detection": 0.9565217391304348
+          },
+          "control": {
+            "pre": 2,
+            "post": 3,
+            "gains": 2,
+            "opportunities": 233,
+            "bird_detection": 0.8888888888888888
+          }
+        },
+        {
+          "tree": "Cornus florida",
+          "case": {
+            "pre": 1,
+            "post": 0,
+            "gains": 0,
+            "opportunities": 74,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 3,
+            "post": 1,
+            "gains": 0,
+            "opportunities": 232,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Ilex opaca",
+          "case": {
+            "pre": 2,
+            "post": 2,
+            "gains": 0,
+            "opportunities": 73,
+            "bird_detection": 0.9565217391304348
+          },
+          "control": {
+            "pre": 22,
+            "post": 24,
+            "gains": 7,
+            "opportunities": 213,
+            "bird_detection": 0.8148148148148148
+          }
+        },
+        {
+          "tree": "Magnolia grandiflora",
+          "case": {
+            "pre": 1,
+            "post": 1,
+            "gains": 0,
+            "opportunities": 74,
+            "bird_detection": 0.6521739130434783
+          },
+          "control": {
+            "pre": 2,
+            "post": 4,
+            "gains": 2,
+            "opportunities": 233,
+            "bird_detection": 0.5925925925925926
+          }
+        },
+        {
+          "tree": "Nyssa sylvatica",
+          "case": {
+            "pre": 1,
+            "post": 1,
+            "gains": 1,
+            "opportunities": 74,
+            "bird_detection": 0.9565217391304348
+          },
+          "control": {
+            "pre": 5,
+            "post": 6,
+            "gains": 5,
+            "opportunities": 230,
+            "bird_detection": 0.9629629629629629
+          }
+        },
+        {
+          "tree": "Persea borbonia",
+          "case": {
+            "pre": 40,
+            "post": 39,
+            "gains": 8,
+            "opportunities": 35,
+            "bird_detection": 0.9565217391304348
+          },
+          "control": {
+            "pre": 62,
+            "post": 56,
+            "gains": 8,
+            "opportunities": 173,
+            "bird_detection": 0.8148148148148148
+          }
+        },
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 3,
+            "post": 2,
+            "gains": 1,
+            "opportunities": 72,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 34,
+            "post": 16,
+            "gains": 3,
+            "opportunities": 201,
+            "bird_detection": 1.0
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        -0.06666666666666667,
+        -0.4553191489361702
+      ],
+      "rho_case": 0.20874143036171647,
+      "rho_control": -0.3486385256233476,
+      "contrast": 0.5573799559850641
+    },
+    {
+      "year": 2015,
+      "case": [
+        48,
+        57
+      ],
+      "control": [
+        47,
+        57
+      ],
+      "plots": [
+        271,
+        395
+      ],
+      "bird_surveys": [
+        15,
+        19
+      ],
+      "species": [
+        {
+          "tree": "Celtis laevigata",
+          "case": {
+            "pre": 6,
+            "post": 5,
+            "gains": 2,
+            "opportunities": 265,
+            "bird_detection": 0.9333333333333333
+          },
+          "control": {
+            "pre": 25,
+            "post": 26,
+            "gains": 16,
+            "opportunities": 370,
+            "bird_detection": 0.9473684210526315
+          }
+        },
+        {
+          "tree": "Cornus florida",
+          "case": {
+            "pre": 8,
+            "post": 4,
+            "gains": 2,
+            "opportunities": 263,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 72,
+            "post": 49,
+            "gains": 15,
+            "opportunities": 323,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Ilex opaca",
+          "case": {
+            "pre": 66,
+            "post": 65,
+            "gains": 11,
+            "opportunities": 205,
+            "bird_detection": 0.9333333333333333
+          },
+          "control": {
+            "pre": 79,
+            "post": 82,
+            "gains": 17,
+            "opportunities": 316,
+            "bird_detection": 0.9473684210526315
+          }
+        },
+        {
+          "tree": "Magnolia grandiflora",
+          "case": {
+            "pre": 1,
+            "post": 3,
+            "gains": 3,
+            "opportunities": 270,
+            "bird_detection": 0.6666666666666666
+          },
+          "control": {
+            "pre": 2,
+            "post": 3,
+            "gains": 1,
+            "opportunities": 393,
+            "bird_detection": 0.8947368421052632
+          }
+        },
+        {
+          "tree": "Nyssa sylvatica",
+          "case": {
+            "pre": 33,
+            "post": 21,
+            "gains": 7,
+            "opportunities": 238,
+            "bird_detection": 0.9333333333333333
+          },
+          "control": {
+            "pre": 59,
+            "post": 46,
+            "gains": 22,
+            "opportunities": 336,
+            "bird_detection": 0.9473684210526315
+          }
+        },
+        {
+          "tree": "Persea borbonia",
+          "case": {
+            "pre": 71,
+            "post": 74,
+            "gains": 17,
+            "opportunities": 200,
+            "bird_detection": 0.9333333333333333
+          },
+          "control": {
+            "pre": 13,
+            "post": 12,
+            "gains": 2,
+            "opportunities": 382,
+            "bird_detection": 0.9473684210526315
+          }
+        },
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 24,
+            "post": 14,
+            "gains": 7,
+            "opportunities": 247,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 104,
+            "post": 79,
+            "gains": 24,
+            "opportunities": 291,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Sassafras albidum",
+          "case": {
+            "pre": 21,
+            "post": 20,
+            "gains": 6,
+            "opportunities": 250,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 24,
+            "post": 21,
+            "gains": 8,
+            "opportunities": 371,
+            "bird_detection": 1.0
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        -0.15867158671586715,
+        -0.4177215189873418
+      ],
+      "rho_case": -0.13041013273932525,
+      "rho_control": 0.45643546458763845,
+      "contrast": -0.5868455973269637
+    },
+    {
+      "year": 2016,
+      "case": [
+        48,
+        61
+      ],
+      "control": [
+        47,
+        60
+      ],
+      "plots": [
+        25,
+        40
+      ],
+      "bird_surveys": [
+        32,
+        24
+      ],
+      "species": [
+        {
+          "tree": "Nyssa sylvatica",
+          "case": {
+            "pre": 1,
+            "post": 3,
+            "gains": 3,
+            "opportunities": 24,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 8,
+            "post": 4,
+            "gains": 1,
+            "opportunities": 32,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Prunus serotina",
+          "case": {
+            "pre": 10,
+            "post": 9,
+            "gains": 3,
+            "opportunities": 15,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 12,
+            "post": 14,
+            "gains": 4,
+            "opportunities": 28,
+            "bird_detection": 1.0
+          }
+        },
+        {
+          "tree": "Sassafras albidum",
+          "case": {
+            "pre": 1,
+            "post": 1,
+            "gains": 0,
+            "opportunities": 24,
+            "bird_detection": 1.0
+          },
+          "control": {
+            "pre": 9,
+            "post": 7,
+            "gains": 2,
+            "opportunities": 31,
+            "bird_detection": 1.0
+          }
+        }
+      ],
+      "seedling_richness_change": [
+        0.52,
+        -0.05
+      ]
+    }
+  ]
+}

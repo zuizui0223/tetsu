@@ -1,0 +1,218 @@
+{
+  "fruit": {
+    "all": {
+      "focal": {
+        "boundaries": 18,
+        "blocks": 10,
+        "continents": {
+          "North America": 1,
+          "South America": 9,
+          "Africa": 3,
+          "Asia": 5
+        },
+        "status": "insufficient support"
+      },
+      "comparison": {
+        "boundaries": 18,
+        "blocks": 10,
+        "continents": {
+          "North America": 1,
+          "South America": 9,
+          "Africa": 3,
+          "Asia": 5
+        },
+        "status": "insufficient support"
+      },
+      "contrast": {
+        "boundaries": 18,
+        "blocks": 10,
+        "continents": {
+          "North America": 1,
+          "South America": 9,
+          "Africa": 3,
+          "Asia": 5
+        },
+        "status": "insufficient support"
+      }
+    },
+    "outside_Europe": {
+      "focal": {
+        "boundaries": 18,
+        "blocks": 10,
+        "continents": {
+          "North America": 1,
+          "South America": 9,
+          "Africa": 3,
+          "Asia": 5
+        },
+        "status": "insufficient support"
+      },
+      "comparison": {
+        "boundaries": 18,
+        "blocks": 10,
+        "continents": {
+          "North America": 1,
+          "South America": 9,
+          "Africa": 3,
+          "Asia": 5
+        },
+        "status": "insufficient support"
+      },
+      "contrast": {
+        "boundaries": 18,
+        "blocks": 10,
+        "continents": {
+          "North America": 1,
+          "South America": 9,
+          "Africa": 3,
+          "Asia": 5
+        },
+        "status": "insufficient support"
+      }
+    }
+  },
+  "recorded": {
+    "all": {
+      "focal": {
+        "boundaries": 361,
+        "blocks": 57,
+        "continents": {
+          "North America": 214,
+          "South America": 52,
+          "Europe": 31,
+          "Africa": 26,
+          "Asia": 37,
+          "Oceania": 1
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.03653258609580953,
+        "ci95": [
+          -0.009354506537669068,
+          0.08241967872928813
+        ]
+      },
+      "comparison": {
+        "boundaries": 361,
+        "blocks": 57,
+        "continents": {
+          "North America": 214,
+          "South America": 52,
+          "Europe": 31,
+          "Africa": 26,
+          "Asia": 37,
+          "Oceania": 1
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.04017030353540679,
+        "ci95": [
+          -0.007781821131908347,
+          0.08812242820272193
+        ]
+      },
+      "contrast": {
+        "boundaries": 361,
+        "blocks": 57,
+        "continents": {
+          "North America": 214,
+          "South America": 52,
+          "Europe": 31,
+          "Africa": 26,
+          "Asia": 37,
+          "Oceania": 1
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.0036377174395972565,
+        "ci95": [
+          -0.07302740399760445,
+          0.06575196911840993
+        ]
+      }
+    },
+    "outside_Europe": {
+      "focal": {
+        "boundaries": 330,
+        "blocks": 48,
+        "continents": {
+          "North America": 214,
+          "South America": 52,
+          "Africa": 26,
+          "Asia": 37,
+          "Oceania": 1
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.043079212754362675,
+        "ci95": [
+          -0.001024294022933983,
+          0.08718271953165933
+        ]
+      },
+      "comparison": {
+        "boundaries": 330,
+        "blocks": 48,
+        "continents": {
+          "North America": 214,
+          "South America": 52,
+          "Africa": 26,
+          "Asia": 37,
+          "Oceania": 1
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.03023980963751431,
+        "ci95": [
+          -0.013535780566159221,
+          0.07401539984118785
+        ]
+      },
+      "contrast": {
+        "boundaries": 330,
+        "blocks": 48,
+        "continents": {
+          "North America": 214,
+          "South America": 52,
+          "Africa": 26,
+          "Asia": 37,
+          "Oceania": 1
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.012839403116848343,
+        "ci95": [
+          -0.04940252152503783,
+          0.07508132775873452
+        ]
+      }
+    }
+  },
+  "records": 6481202,
+  "coverage": [
+    {
+      "documented": false,
+      "low": false,
+      "records": 3807928,
+      "species": 2372
+    },
+    {
+      "documented": false,
+      "low": true,
+      "records": 528166,
+      "species": 1637
+    },
+    {
+      "documented": true,
+      "low": false,
+      "records": 1620335,
+      "species": 386
+    },
+    {
+      "documented": true,
+      "low": true,
+      "records": 524773,
+      "species": 401
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "ebcc": {
+    "audit": {
+      "units": 374,
+      "cells": 56,
+      "unit_year_species": 50868,
+      "matched_unit_year_species": 44320,
+      "species": 342,
+      "matched_species": 291,
+      "unmatched_species": [
+        "Alopochen aegyptiacus",
+        "Anas clypeata",
+        "Anas querquedula",
+        "Anthus spinoletta ssp",
+        "Apus melba",
+        "Aquila clanga",
+        "Aquila pomarina",
+        "Branta canadensis ssp",
+        "Calandrella rufescens",
+        "Carduelis cannabina",
+        "Carduelis flammea ssp",
+        "Carduelis spinus",
+        "Casmerodius albus",
+        "Charadrius morinellus",
+        "Chlidonias hybridus",
+        "Corvus corone ssp",
+        "Cyanopica cyana",
+        "Delichon urbica",
+        "Dendrocopos medius",
+        "Dendrocopos minor",
+        "Hieraaetus fasciatus",
+        "Hippolais caligatus",
+        "Hippolais pallida",
+        "Hirundo daurica",
+        "Lagopus mutus",
+        "Larus graellsii",
+        "Larus minutus",
+        "Luscinia svecica",
+        "Miliaria calandra",
+        "Motacilla alba ssp",
+        "Motacilla flava ssp",
+        "Parus ater",
+        "Parus caeruleus",
+        "Parus cristatus",
+        "Parus cyanus",
+        "Parus lugubris",
+        "Parus montanus",
+        "Parus palustris",
+        "Passer x italiae",
+        "Philomachus pugnax",
+        "Picoides leucotos",
+        "Picoides syriacus",
+        "Porzana parva",
+        "Porzana pusilla",
+        "Psittacula krameri",
+        "Regulus ignicapillus",
+        "Saxicola torquata",
+        "Serinus citrinella",
+        "Sterna albifrons",
+        "Sterna sandvicensis",
+        "Tetrao tetrix"
+      ],
+      "source_rows": 1339711,
+      "unique_50km_centers": 3921,
+      "years": "1972-1995",
+      "native_status": {
+        "absent": 983396,
+        "confirmed breeding": 272682,
+        "probable breeding": 48533,
+        "possible breeding": 31631,
+        "unclear breeding certaint": 3453,
+        "breeding in region": 12,
+        "present": 4
+      },
+      "native_effort": {
+        "good coverage": 1297400,
+        "incomplete coverage": 41200,
+        "poor coverage": 1038,
+        "no coverage": 73
+      },
+      "source": "https://orphans.gbif.org/NL/c779b049-28f3-4daf-bbf4-0a40830819b6.137.zip",
+      "sha256": "8b0ed734f23c16660ecba95aad8233e5d7bf89dab5a260cadef90430fce35d5b"
+    },
+    "edges": 61,
+    "cells": 45,
+    "blocks": 3,
+    "final_units": 348,
+    "units_per_used_cell_range": [
+      4,
+      12
+    ],
+    "informative_blocks": 3,
+    "block_sizes": {
+      "('Europe', -1, 4)": 15,
+      "('Europe', 0, 5)": 24,
+      "('Europe', 1, 5)": 22
+    },
+    "main": {
+      "estimable": true,
+      "terms": [
+        "flora",
+        "active_reach",
+        "inactive_reach"
+      ],
+      "targets": [
+        "bird_low",
+        "bird_high",
+        "bird_difference",
+        "photo_low",
+        "photo_high",
+        "photo_difference"
+      ],
+      "iqr": [
+        0.16063956452045391,
+        1.1989010045071025,
+        2.3356471991049768
+      ],
+      "estimates": [
+        [
+          0.04887456325715162,
+          0.027674399800992892,
+          0.021200163456158747,
+          0.12029926596690729,
+          0.07837288191276168,
+          0.04192638405414564
+        ],
+        [
+          0.012619011815486518,
+          0.032847024153963324,
+          -0.02022801233847683,
+          -0.051204067250770154,
+          0.024462973322312665,
+          -0.07566704057308277
+        ],
+        [
+          -0.02143723018695197,
+          0.010213079427323123,
+          -0.03165030961427506,
+          0.005838931159670811,
+          0.023420529234064014,
+          -0.017581598074393204
+        ]
+      ],
+      "intervals": [
+        [
+          [
+            -0.0788910976640819,
+            0.17664022417838512
+          ],
+          [
+            -0.186199588490705,
+            0.2415483880926908
+          ],
+          [
+            -0.20860860066968695,
+            0.25100892758200444
+          ],
+          [
+            0.019298878762808933,
+            0.22129965317100564
+          ],
+          [
+            -0.12307669103961927,
+            0.2798224548651426
+          ],
+          [
+            -0.19888485756574442,
+            0.2827376256740357
+          ]
+        ],
+        [
+          [
+            -0.11294333417972832,
+            0.13818135781070137
+          ],
+          [
+            -0.14689629441928817,
+            0.2125903427272148
+          ],
+          [
+            -0.0749181535148346,
+            0.034462128837880954
+          ],
+          [
+            -0.46548551751289097,
+            0.3630773830113507
+          ],
+          [
+            -0.24550822298477365,
+            0.294434169629399
+          ],
+          [
+            -0.2995462514833802,
+            0.14821217033721465
+          ]
+        ],
+        [
+          [
+            -0.17313841554995002,
+            0.1302639551760461
+          ],
+          [
+            -0.09363206248641207,
+            0.11405822134105831
+          ],
+          [
+            -0.12601400788494171,
+            0.0627133886563916
+          ],
+          [
+            -0.10347130711371037,
+            0.11514916943305199
+          ],
+          [
+            -0.1188799019579895,
+            0.16572096042611753
+          ],
+          [
+            -0.22053770485114216,
+            0.18537450870235578
+          ]
+        ]
+      ],
+      "estimable_omissions": 3
+    },
+    "effort": {
+      "estimable": true,
+      "terms": [
+        "flora",
+        "active_reach",
+        "inactive_reach"
+      ],
+      "targets": [
+        "bird_low",
+        "bird_high",
+        "bird_difference",
+        "photo_low",
+        "photo_high",
+        "photo_difference"
+      ],
+      "iqr": [
+        0.16063956452045391,
+        1.1989010045071025,
+        2.3356471991049768
+      ],
+      "estimates": [
+        [
+          0.04909947112625661,
+          0.04352167174370022,
+          0.005577799382556394,
+          0.18784847366121363,
+          0.03740726731763183,
+          0.1504412063435817
+        ],
+        [
+          -0.00694400006543519,
+          0.021436530202140227,
+          -0.02838053026757539,
+          -0.04907634934278773,
+          0.032276740560914036,
+          -0.08135308990370178
+        ],
+        [
+          -0.022791248533705545,
+          0.012631184515176204,
+          -0.035422433048881756,
+          0.010973183822170973,
+          0.021904379432526173,
+          -0.010931195610355207
+        ]
+      ],
+      "intervals": [
+        [
+          [
+            -0.0026299197847946057,
+            0.10082886203730781
+          ],
+          [
+            -0.20478900748099507,
+            0.2918323509683955
+          ],
+          [
+            -0.22409994154437923,
+            0.23525554030949203
+          ],
+          [
+            -0.1337227681960522,
+            0.5094197155184794
+          ],
+          [
+            -0.2705324429882799,
+            0.34534697762354355
+          ],
+          [
+            -0.24574629136832093,
+            0.5466287040554844
+          ]
+        ],
+        [
+          [
+            -0.45970221073510503,
+            0.4458142106042347
+          ],
+          [
+            -0.37304509418390375,
+            0.41591815458818415
+          ],
+          [
+            -0.09408582066159882,
+            0.03732476012644803
+          ],
+          [
+            -0.49092133359383866,
+            0.39276863490826325
+          ],
+          [
+            -0.25038205335090546,
+            0.3149355344727336
+          ],
+          [
+            -0.7776566837858025,
+            0.6149505039783989
+          ]
+        ],
+        [
+          [
+            -0.28141707139195044,
+            0.23583457432453933
+          ],
+          [
+            -0.22546790338929468,
+            0.25073027241964707
+          ],
+          [
+            -0.10343948212118517,
+            0.03259461602342167
+          ],
+          [
+            -0.21049124274050887,
+            0.2324376103848508
+          ],
+          [
+            -0.09177633180345089,
+            0.13558509066850324
+          ],
+          [
+            -0.33626909738747635,
+            0.3144067061667659
+          ]
+        ]
+      ],
+      "estimable_omissions": 3
+    },
+    "region_prediction": {
+      "estimable": true,
+      "blocks": [
+        [
+          "Europe",
+          -1,
+          4
+        ],
+        [
+          "Europe",
+          0,
+          5
+        ],
+        [
+          "Europe",
+          1,
+          5
+        ]
+      ],
+      "mse": {
+        "context": [
+          0.08127584212747821,
+          0.019438198968198848,
+          0.01722946866248308
+        ],
+        "context_flora": [
+          0.056435790147192647,
+          0.01749591074648595,
+          0.015340286028574518
+        ],
+        "context_reach": [
+          0.14894055318103877,
+          0.019052060405971995,
+          0.016569272398608153
+        ],
+        "context_flora_reach": [
+          0.1178866293915551,
+          0.01727133862154483,
+          0.014861188063443536
+        ]
+      },
+      "comparison": {
+        "flora": {
+          "mean_mse_improvement_pct": 24.309538434710987,
+          "improvements_by_block_pct": [
+            30.562651004372054,
+            9.992120282802475,
+            10.964833976698484
+          ],
+          "improved_blocks": 3
+        },
+        "reach_after_flora": {
+          "mean_mse_improvement_pct": -68.04729148371595,
+          "improvements_by_block_pct": [
+            -108.88629198614895,
+            1.283569219088665,
+            3.123135802282695
+          ],
+          "improved_blocks": 2
+        },
+        "flora_over_reach": {
+          "mean_mse_improvement_pct": 51.63032364699113,
+          "improvements_by_block_pct": [
+            62.108513133696796,
+            8.167881196714344,
+            7.417262149283466
+          ],
+          "improved_blocks": 3
+        }
+      }
+    },
+    "effort_region_prediction": {
+      "estimable": true,
+      "blocks": [
+        [
+          "Europe",
+          -1,
+          4
+        ],
+        [
+          "Europe",
+          0,
+          5
+        ],
+        [
+          "Europe",
+          1,
+          5
+        ]
+      ],
+      "mse": {
+        "context": [
+          0.05605487172175385,
+          0.021806738581911404,
+          0.015558980213007723
+        ],
+        "context_flora": [
+          0.04636137035076261,
+          0.021109142038028394,
+          0.014713721197234247
+        ],
+        "context_reach": [
+          0.12712872431163372,
+          0.021366843517517334,
+          0.01532266293423814
+        ],
+        "context_flora_reach": [
+          0.1048161838505393,
+          0.020690339164461617,
+          0.014421115772362153
+        ]
+      },
+      "comparison": {
+        "flora": {
+          "mean_mse_improvement_pct": 12.02770916829341,
+          "improvements_by_block_pct": [
+            17.29287941128116,
+            3.198995307173824,
+            5.432611933440324
+          ],
+          "improved_blocks": 3
+        },
+        "reach_after_flora": {
+          "mean_mse_improvement_pct": -70.2609280171673,
+          "improvements_by_block_pct": [
+            -126.08517189530217,
+            1.983988135625303,
+            1.9886568526736426
+          ],
+          "improved_blocks": 2
+        },
+        "flora_over_reach": {
+          "mean_mse_improvement_pct": 49.832058859964114,
+          "improvements_by_block_pct": [
+            63.53194716473685,
+            1.2060811849802122,
+            3.9741247302596983
+          ],
+          "improved_blocks": 3
+        }
+      }
+    }
+  },
+  "stoc": {
+    "audit": {
+      "units": 1867,
+      "cells": 11,
+      "unit_year_species": 87940,
+      "matched_unit_year_species": 84464,
+      "species": 187,
+      "matched_species": 174,
+      "unmatched_species": [
+        "Anas clypeata",
+        "Anas strepera",
+        "Apus melba",
+        "Carduelis cannabina",
+        "Carduelis chloris",
+        "Carduelis spinus",
+        "Chroicocephalus ridibundus",
+        "Dendrocopos medius",
+        "Dendrocopos minor",
+        "Ichthyaetus melanocephalus",
+        "Parus montanus",
+        "Saxicola rubicola",
+        "Serinus citrinella"
+      ],
+      "native_year_counts": {
+        "2001": 34119,
+        "2002": 123610,
+        "2003": 160774,
+        "2004": 189201,
+        "2005": 201803,
+        "2006": 200432,
+        "2007": 207659,
+        "2008": 243971,
+        "2009": 235107,
+        "2010": 241308,
+        "2011": 233520,
+        "2012": 233954,
+        "2013": 221172,
+        "2014": 204495,
+        "2015": 180646,
+        "2016": 172752,
+        "2017": 194776,
+        "2018": 199762,
+        "2019": 209651,
+        "2020": 130860,
+        "2021": 264853
+      },
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "coordinates_spring_candidates": 10678,
+      "source": "https://apt-inpn.gbif.fr/dataset/75444185-2A1C-4086-E053-2614A8C05C76",
+      "sha256": "85ede3c89c94a6cda93b86517480d2b98fd8eb796f5e8b9f881993b62023bbf4"
+    },
+    "edges": 15,
+    "cells": 11,
+    "blocks": 1,
+    "final_units": 1867,
+    "units_per_used_cell_range": [
+      7,
+      606
+    ],
+    "informative_blocks": 1,
+    "block_sizes": {
+      "('Europe', 0, 5)": 15
+    },
+    "main": {
+      "estimable": true,
+      "terms": [
+        "flora",
+        "active_reach",
+        "inactive_reach"
+      ],
+      "targets": [
+        "bird_low",
+        "bird_high",
+        "bird_difference",
+        "photo_low",
+        "photo_high",
+        "photo_difference"
+      ],
+      "iqr": [
+        0.10593353996450727,
+        0.8300458108097057,
+        1.2515085025294248
+      ],
+      "estimates": [
+        [
+          -0.03286009587494141,
+          -0.012147188503169511,
+          -0.02071290737177192,
+          0.127537429931054,
+          0.13508078727638032,
+          -0.007543357345326318
+        ],
+        [
+          0.06691109951333427,
+          0.010392707309152807,
+          0.05651839220418146,
+          -0.09486208759954927,
+          0.009157524388133144,
+          -0.10401961198768239
+        ],
+        [
+          0.000558673020874998,
+          -0.044589298430540825,
+          0.04514797145141581,
+          -0.19630649816908452,
+          -0.047832236640384225,
+          -0.14847426152870027
+        ]
+      ],
+      "intervals": null,
+      "estimable_omissions": 0
+    },
+    "effort": {
+      "estimable": false
+    },
+    "region_prediction": {
+      "estimable": false
+    },
+    "effort_region_prediction": {
+      "estimable": false
+    }
+  }
+}

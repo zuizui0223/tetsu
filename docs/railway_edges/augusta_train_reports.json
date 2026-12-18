@@ -1,0 +1,213 @@
+{
+  "form57_parameters": {
+    "$where": "date >= '2013-06-18' AND date < '2015-09-02' AND ((statecode='45' AND countyname='AIKEN') OR (statecode='13' AND countyname='RICHMOND')) AND trainspeed > 0 AND equipmentinvolved='Train (units pulling)'",
+    "$select": "gradecrossingid,railroadcode,date,countyname,trainspeed,equipmentinvolved",
+    "$order": "date,gradecrossingid"
+  },
+  "form71_parameters": {
+    "$where": "crossingid in ('279423Y','279428H','279462P','633742S','715749T','732969H','732972R','732980H','864837M','864849G','904859A') AND revisiondate < '2015-09-02' AND latitude IS NOT NULL AND longitude IS NOT NULL",
+    "$select": "crossingid,revisiondate,latitude,longitude",
+    "$order": "crossingid,revisiondate",
+    "$limit": 5000
+  },
+  "form57": "https://data.transportation.gov/resource/7wn6-i5b9.json",
+  "form71": "https://data.transportation.gov/resource/vhwz-raag.json",
+  "historical_inventory_rows": 94,
+  "records": [
+    {
+      "gradecrossingid": "732980H",
+      "railroadcode": "NS",
+      "date": "2013-09-17T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "47",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2013-03-08",
+      "locations": [
+        [
+          "-81.9510800",
+          "33.2433050"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "279462P",
+      "railroadcode": "CSX",
+      "date": "2013-11-19T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "10",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2013-01-01",
+      "locations": [
+        [
+          "-82.0211750",
+          "33.4551130"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "715749T",
+      "railroadcode": "AIKR",
+      "date": "2014-01-13T00:00:00.000",
+      "countyname": "AIKEN",
+      "trainspeed": "3",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-01-01",
+      "locations": [
+        [
+          "-81.7095180",
+          "33.5548170"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "279462P",
+      "railroadcode": "CSX",
+      "date": "2014-05-17T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "15",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2013-01-01",
+      "locations": [
+        [
+          "-82.0211750",
+          "33.4551130"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "904859A",
+      "railroadcode": "NS",
+      "date": "2014-08-18T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "6",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-01-01",
+      "locations": [
+        [
+          "-81.9490960",
+          "33.3342980"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "864837M",
+      "railroadcode": "NS",
+      "date": "2014-11-06T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "8",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2013-01-01",
+      "locations": [
+        [
+          "-81.9608990",
+          "33.4751010"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "864849G",
+      "railroadcode": "CSX",
+      "date": "2014-12-10T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "9",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-01-01",
+      "locations": [
+        [
+          "-81.9682710",
+          "33.4693710"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "279423Y",
+      "railroadcode": "CSX",
+      "date": "2014-12-27T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "8",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-07-10",
+      "locations": [
+        [
+          "-81.9760590",
+          "33.4710390"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "732969H",
+      "railroadcode": "NS",
+      "date": "2015-01-16T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "40",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-01-01",
+      "locations": [
+        [
+          "-81.9908980",
+          "33.3946000"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "864849G",
+      "railroadcode": "CSX",
+      "date": "2015-01-24T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "9",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-12-11",
+      "locations": [
+        [
+          "-81.9683580",
+          "33.4694080"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "633742S",
+      "railroadcode": "CSX",
+      "date": "2015-08-06T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "37",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-07-10",
+      "locations": [
+        [
+          "-82.0481410",
+          "33.5224350"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "279428H",
+      "railroadcode": "CSX",
+      "date": "2015-08-07T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "9",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-07-10",
+      "locations": [
+        [
+          "-81.9852940",
+          "33.4678750"
+        ]
+      ]
+    },
+    {
+      "gradecrossingid": "732972R",
+      "railroadcode": "NS",
+      "date": "2015-08-27T00:00:00.000",
+      "countyname": "RICHMOND",
+      "trainspeed": "6",
+      "equipmentinvolved": "Train (units pulling)",
+      "inventory_date": "2014-05-08",
+      "locations": [
+        [
+          "-81.9719090",
+          "33.3631170"
+        ]
+      ]
+    }
+  ]
+}

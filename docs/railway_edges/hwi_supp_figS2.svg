@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" width="980" height="490" role="img" aria-label="Mature woody plants on Polish tracks and nonwoody species stature around service interruption in Spain">
+<rect width="980" height="490" fill="white"/>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<text x="18" y="27" font-size="20" fill="#202833" font-weight="bold">a  Mature trees or shrubs on track</text>
+<text x="18" y="52" font-size="17" fill="#4d5762">NE Poland, 120 m² per plot</text>
+<text x="518" y="27" font-size="20" fill="#202833" font-weight="bold">b  Stature of recorded nonwoody species</text>
+<text x="518" y="52" font-size="17" fill="#4d5762">Spain, standardized log species mean</text>
+<line x1="85.000" y1="370.000" x2="465.000" y2="370.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="73" y="375" font-size="16" fill="#202833" text-anchor="end">0%</text>
+<line x1="85.000" y1="308.667" x2="465.000" y2="308.667" stroke="#d7dce0" stroke-width="1"/>
+<text x="73" y="313.6666666666667" font-size="16" fill="#202833" text-anchor="end">20%</text>
+<line x1="85.000" y1="247.333" x2="465.000" y2="247.333" stroke="#d7dce0" stroke-width="1"/>
+<text x="73" y="252.33333333333331" font-size="16" fill="#202833" text-anchor="end">40%</text>
+<line x1="85.000" y1="186.000" x2="465.000" y2="186.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="73" y="191" font-size="16" fill="#202833" text-anchor="end">60%</text>
+<line x1="85.000" y1="124.667" x2="465.000" y2="124.667" stroke="#d7dce0" stroke-width="1"/>
+<text x="73" y="129.66666666666666" font-size="16" fill="#202833" text-anchor="end">80%</text>
+<line x1="85.000" y1="94.000" x2="85.000" y2="370.000" stroke="#202833" stroke-width="1"/>
+<line x1="85.000" y1="370.000" x2="465.000" y2="370.000" stroke="#202833" stroke-width="1"/>
+<text x="21" y="232" font-size="17" fill="#202833" text-anchor="middle" transform="rotate(-90 21 232)">Plots with mature woody plants</text>
+<line x1="138.000" y1="370.000" x2="138.000" y2="370.000" stroke="#28745c" stroke-width="4"/>
+<circle cx="138.000" cy="370.000" r="6" fill="#28745c"/>
+<text x="138" y="356" font-size="17" fill="#202833" font-weight="bold" text-anchor="middle">0/11</text>
+<text x="138" y="396" font-size="17" fill="#202833" text-anchor="middle">Active</text>
+<line x1="275.000" y1="370.000" x2="275.000" y2="293.333" stroke="#28745c" stroke-width="4"/>
+<circle cx="275.000" cy="293.333" r="6" fill="#28745c"/>
+<text x="275" y="279.3333333333333" font-size="17" fill="#202833" font-weight="bold" text-anchor="middle">4/16</text>
+<text x="275" y="396" font-size="17" fill="#202833" text-anchor="middle">Closed</text>
+<text x="275" y="416" font-size="17" fill="#202833" text-anchor="middle">&lt;10 years</text>
+<line x1="412.000" y1="370.000" x2="412.000" y2="172.857" stroke="#28745c" stroke-width="4"/>
+<circle cx="412.000" cy="172.857" r="6" fill="#28745c"/>
+<text x="412" y="158.85714285714286" font-size="17" fill="#202833" font-weight="bold" text-anchor="middle">9/14</text>
+<text x="412" y="396" font-size="17" fill="#202833" text-anchor="middle">Closed</text>
+<text x="412" y="416" font-size="17" fill="#202833" text-anchor="middle">&gt;10 years</text>
+<text x="275" y="450" font-size="17" fill="#4d5762" text-anchor="middle">Railway status / time since closure</text>
+<line x1="592.000" y1="370.000" x2="952.000" y2="370.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="580" y="375" font-size="16" fill="#202833" text-anchor="end">−0.71</text>
+<line x1="592.000" y1="324.000" x2="952.000" y2="324.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="580" y="328.99999999999994" font-size="16" fill="#202833" text-anchor="end">−0.69</text>
+<line x1="592.000" y1="278.000" x2="952.000" y2="278.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="580" y="283.00000000000017" font-size="16" fill="#202833" text-anchor="end">−0.67</text>
+<line x1="592.000" y1="232.000" x2="952.000" y2="232.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="580" y="237.0000000000001" font-size="16" fill="#202833" text-anchor="end">−0.65</text>
+<line x1="592.000" y1="186.000" x2="952.000" y2="186.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="580" y="191.00000000000009" font-size="16" fill="#202833" text-anchor="end">−0.63</text>
+<line x1="592.000" y1="140.000" x2="952.000" y2="140.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="580" y="145.00000000000006" font-size="16" fill="#202833" text-anchor="end">−0.61</text>
+<line x1="592.000" y1="94.000" x2="952.000" y2="94.000" stroke="#d7dce0" stroke-width="1"/>
+<text x="580" y="99" font-size="16" fill="#202833" text-anchor="end">−0.59</text>
+<line x1="592.000" y1="94.000" x2="592.000" y2="370.000" stroke="#202833" stroke-width="1"/>
+<line x1="592.000" y1="370.000" x2="952.000" y2="370.000" stroke="#202833" stroke-width="1"/>
+<text x="523" y="232" font-size="17" fill="#202833" text-anchor="middle" transform="rotate(-90 523 232)">Species mean stature</text>
+<line x1="628.000" y1="143.959" x2="772.000" y2="259.405" stroke="#28745c" stroke-width="2.8"/>
+<line x1="772.000" y1="259.405" x2="916.000" y2="288.666" stroke="#28745c" stroke-width="2.8"/>
+<circle cx="628.000" cy="143.959" r="6" fill="#28745c"/>
+<circle cx="772.000" cy="259.405" r="6" fill="#28745c"/>
+<circle cx="916.000" cy="288.666" r="6" fill="#28745c"/>
+<line x1="628.000" y1="289.527" x2="772.000" y2="269.862" stroke="#386185" stroke-width="2.8" stroke-dasharray="8 5"/>
+<line x1="772.000" y1="269.862" x2="916.000" y2="340.347" stroke="#386185" stroke-width="2.8" stroke-dasharray="8 5"/>
+<rect x="622.500" y="284.027" width="11" height="11" fill="#386185"/>
+<rect x="766.500" y="264.362" width="11" height="11" fill="#386185"/>
+<rect x="910.500" y="334.847" width="11" height="11" fill="#386185"/>
+<text x="628" y="396" font-size="17" fill="#202833" text-anchor="middle">Before</text>
+<text x="772" y="396" font-size="17" fill="#202833" text-anchor="middle">1–2 years</text>
+<text x="916" y="396" font-size="17" fill="#202833" text-anchor="middle">3–4 years</text>
+<text x="772" y="421" font-size="17" fill="#4d5762" text-anchor="middle">Time relative to service interruption</text>
+<line x1="590.000" y1="450.000" x2="624.000" y2="450.000" stroke="#28745c" stroke-width="2.8"/>
+<circle cx="607.000" cy="450.000" r="6" fill="#28745c"/>
+<text x="634" y="455" font-size="16" fill="#202833">Service interrupted</text>
+<line x1="788.000" y1="450.000" x2="822.000" y2="450.000" stroke="#386185" stroke-width="2.8" stroke-dasharray="8 5"/>
+<rect x="799.500" y="444.500" width="11" height="11" fill="#386185"/>
+<text x="832" y="455" font-size="16" fill="#202833">Active reference</text>
+</g></svg>

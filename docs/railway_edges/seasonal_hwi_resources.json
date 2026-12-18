@@ -1,0 +1,639 @@
+{
+  "raw_records_on_full_537_frame": 6481202,
+  "temperate_sample": {
+    "records": 6009205,
+    "species": 3301,
+    "observers": 225502,
+    "cells": 407
+  },
+  "candidate_temperate_boundaries": 456,
+  "methods": "Pooled 2023-25. Within spatial block, equal block weight, cluster-t intervals. Paired season/guild contrasts use the same boundaries and a common symmetric effort design.",
+  "guilds": {
+    "all": {
+      "spring": {
+        "boundaries": 403,
+        "blocks": 47,
+        "continents": {
+          "North America": 227,
+          "South America": 22,
+          "Europe": 97,
+          "Africa": 14,
+          "Asia": 15,
+          "Oceania": 28
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.02721790190499103,
+        "ci95": [
+          -0.011386495569415372,
+          0.06582229937939743
+        ]
+      },
+      "autumn": {
+        "boundaries": 403,
+        "blocks": 47,
+        "continents": {
+          "North America": 227,
+          "South America": 22,
+          "Europe": 97,
+          "Africa": 14,
+          "Asia": 15,
+          "Oceania": 28
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.019876947801922798,
+        "ci95": [
+          -0.015020660843394075,
+          0.05477455644723967
+        ]
+      },
+      "spring_minus_autumn": {
+        "boundaries": 403,
+        "blocks": 47,
+        "continents": {
+          "North America": 227,
+          "South America": 22,
+          "Europe": 97,
+          "Africa": 14,
+          "Asia": 15,
+          "Oceania": 28
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.007340954103068216,
+        "ci95": [
+          -0.03997430134651147,
+          0.054656209552647904
+        ]
+      }
+    },
+    "invertivore": {
+      "spring": {
+        "boundaries": 275,
+        "blocks": 42,
+        "continents": {
+          "North America": 147,
+          "South America": 15,
+          "Europe": 65,
+          "Africa": 11,
+          "Asia": 10,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 14,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.01379617241456796,
+        "ci95": [
+          -0.053040822006991103,
+          0.08063316683612702
+        ]
+      },
+      "autumn": {
+        "boundaries": 275,
+        "blocks": 42,
+        "continents": {
+          "North America": 147,
+          "South America": 15,
+          "Europe": 65,
+          "Africa": 11,
+          "Asia": 10,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 14,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.024118954509987654,
+        "ci95": [
+          -0.05089404001863949,
+          0.0991319490386148
+        ]
+      },
+      "spring_minus_autumn": {
+        "boundaries": 275,
+        "blocks": 42,
+        "continents": {
+          "North America": 147,
+          "South America": 15,
+          "Europe": 65,
+          "Africa": 11,
+          "Asia": 10,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 14,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.010322782095419702,
+        "ci95": [
+          -0.10320127742054534,
+          0.08255571322970594
+        ]
+      }
+    },
+    "fruit_seed": {
+      "spring": {
+        "boundaries": 6,
+        "blocks": 4,
+        "continents": {
+          "South America": 2,
+          "Africa": 4
+        },
+        "status": "insufficient support"
+      },
+      "autumn": {
+        "boundaries": 6,
+        "blocks": 4,
+        "continents": {
+          "South America": 2,
+          "Africa": 4
+        },
+        "status": "insufficient support"
+      },
+      "spring_minus_autumn": {
+        "boundaries": 6,
+        "blocks": 4,
+        "continents": {
+          "South America": 2,
+          "Africa": 4
+        },
+        "status": "insufficient support"
+      }
+    },
+    "other_diet": {
+      "spring": {
+        "boundaries": 224,
+        "blocks": 27,
+        "continents": {
+          "North America": 175,
+          "South America": 16,
+          "Europe": 6,
+          "Africa": 13,
+          "Asia": 6,
+          "Oceania": 8
+        },
+        "active_varying_blocks": 10,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.04568590248190697,
+        "ci95": [
+          -0.100679188411737,
+          0.009307383447923048
+        ]
+      },
+      "autumn": {
+        "boundaries": 224,
+        "blocks": 27,
+        "continents": {
+          "North America": 175,
+          "South America": 16,
+          "Europe": 6,
+          "Africa": 13,
+          "Asia": 6,
+          "Oceania": 8
+        },
+        "active_varying_blocks": 10,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.021836316494666053,
+        "ci95": [
+          -0.03679379135260527,
+          0.08046642434193738
+        ]
+      },
+      "spring_minus_autumn": {
+        "boundaries": 224,
+        "blocks": 27,
+        "continents": {
+          "North America": 175,
+          "South America": 16,
+          "Europe": 6,
+          "Africa": 13,
+          "Asia": 6,
+          "Oceania": 8
+        },
+        "active_varying_blocks": 10,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.06752221897657305,
+        "ci95": [
+          -0.12761847404779914,
+          -0.007425963905346986
+        ]
+      }
+    },
+    "resident": {
+      "spring": {
+        "boundaries": 246,
+        "blocks": 35,
+        "continents": {
+          "North America": 153,
+          "South America": 20,
+          "Europe": 25,
+          "Africa": 13,
+          "Asia": 8,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 13,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.0002612961224745594,
+        "ci95": [
+          -0.04123597388455089,
+          0.040713381639601774
+        ]
+      },
+      "autumn": {
+        "boundaries": 246,
+        "blocks": 35,
+        "continents": {
+          "North America": 153,
+          "South America": 20,
+          "Europe": 25,
+          "Africa": 13,
+          "Asia": 8,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 13,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.023568466503880635,
+        "ci95": [
+          -0.026953698709098528,
+          0.0740906317168598
+        ]
+      },
+      "spring_minus_autumn": {
+        "boundaries": 246,
+        "blocks": 35,
+        "continents": {
+          "North America": 153,
+          "South America": 20,
+          "Europe": 25,
+          "Africa": 13,
+          "Asia": 8,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 13,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.02382976262635521,
+        "ci95": [
+          -0.08003413046002335,
+          0.03237460520731292
+        ]
+      }
+    },
+    "migrant": {
+      "spring": {
+        "boundaries": 116,
+        "blocks": 14,
+        "continents": {
+          "North America": 115,
+          "South America": 1
+        },
+        "status": "insufficient support"
+      },
+      "autumn": {
+        "boundaries": 116,
+        "blocks": 14,
+        "continents": {
+          "North America": 115,
+          "South America": 1
+        },
+        "status": "insufficient support"
+      },
+      "spring_minus_autumn": {
+        "boundaries": 116,
+        "blocks": 14,
+        "continents": {
+          "North America": 115,
+          "South America": 1
+        },
+        "status": "insufficient support"
+      }
+    }
+  },
+  "diet_season_interaction": {
+    "boundaries": 6,
+    "blocks": 4,
+    "continents": {
+      "South America": 2,
+      "Africa": 4
+    },
+    "status": "insufficient support"
+  },
+  "invertivore_vs_other_season_interaction": {
+    "boundaries": 173,
+    "blocks": 27,
+    "continents": {
+      "North America": 134,
+      "South America": 12,
+      "Europe": 2,
+      "Africa": 11,
+      "Asia": 6,
+      "Oceania": 8
+    },
+    "active_varying_blocks": 7,
+    "status": "exploratory: fewer than 20 active-varying blocks",
+    "estimate": 0.05358483756425926,
+    "ci95": [
+      -0.13128352455012798,
+      0.23845319967864648
+    ]
+  },
+  "migration_season_interaction": {
+    "boundaries": 99,
+    "blocks": 13,
+    "continents": {
+      "North America": 98,
+      "South America": 1
+    },
+    "status": "insufficient support"
+  },
+  "spring_larval_fraction": {
+    "quartiles": [
+      0.021352583586626138,
+      0.06643613849523247
+    ],
+    "lower_endpoint_fraction_per_iqr": {
+      "boundaries": 439,
+      "blocks": 49,
+      "continents": {
+        "North America": 241,
+        "South America": 31,
+        "Europe": 106,
+        "Africa": 14,
+        "Asia": 17,
+        "Oceania": 30
+      },
+      "active_varying_blocks": 20,
+      "status": "estimated",
+      "estimate": 0.008083298183142034,
+      "ci95": [
+        -0.006090122157587958,
+        0.022256718523872024
+      ]
+    }
+  },
+  "autumn_larval_fraction": {
+    "quartiles": [
+      0.03707994903647077,
+      0.14792299898682879
+    ],
+    "lower_endpoint_fraction_per_iqr": {
+      "boundaries": 404,
+      "blocks": 46,
+      "continents": {
+        "North America": 227,
+        "South America": 23,
+        "Europe": 99,
+        "Africa": 13,
+        "Asia": 17,
+        "Oceania": 25
+      },
+      "active_varying_blocks": 18,
+      "status": "estimated",
+      "estimate": 0.00015802998734467714,
+      "ci95": [
+        -0.03144181496737106,
+        0.03175787494206041
+      ]
+    }
+  },
+  "within_boundary_spring_minus_autumn_resource_change": {
+    "quartiles": [
+      -0.08964979026436445,
+      -0.005300082582240257
+    ],
+    "per_iqr": {
+      "boundaries": 397,
+      "blocks": 46,
+      "continents": {
+        "North America": 226,
+        "South America": 22,
+        "Europe": 97,
+        "Africa": 12,
+        "Asia": 15,
+        "Oceania": 25
+      },
+      "active_varying_blocks": 18,
+      "status": "estimated",
+      "estimate": -0.018517285294768156,
+      "ci95": [
+        -0.043754538109084085,
+        0.006719967519547773
+      ]
+    }
+  },
+  "spring_butterfly_composition": {
+    "quartiles": [
+      0.3198464295973041,
+      0.422884581361481
+    ],
+    "low": {
+      "boundaries": 364,
+      "blocks": 44,
+      "continents": {
+        "North America": 217,
+        "South America": 12,
+        "Europe": 97,
+        "Africa": 5,
+        "Asia": 17,
+        "Oceania": 16
+      },
+      "active_varying_blocks": 14,
+      "status": "estimated",
+      "estimate": 0.05372833137955945,
+      "ci95": [
+        0.028172744026695333,
+        0.07928391873242358
+      ]
+    },
+    "high": {
+      "boundaries": 364,
+      "blocks": 44,
+      "continents": {
+        "North America": 217,
+        "South America": 12,
+        "Europe": 97,
+        "Africa": 5,
+        "Asia": 17,
+        "Oceania": 16
+      },
+      "active_varying_blocks": 14,
+      "status": "estimated",
+      "estimate": 0.026517035840787545,
+      "ci95": [
+        0.016836387881463702,
+        0.03619768380011139
+      ]
+    },
+    "outcome": {
+      "boundaries": 364,
+      "blocks": 44,
+      "continents": {
+        "North America": 217,
+        "South America": 12,
+        "Europe": 97,
+        "Africa": 5,
+        "Asia": 17,
+        "Oceania": 16
+      },
+      "active_varying_blocks": 14,
+      "status": "estimated",
+      "estimate": 0.027211295538771916,
+      "ci95": [
+        0.0021077287012812793,
+        0.05231486237626255
+      ]
+    },
+    "rail_interaction": {
+      "boundaries": 364,
+      "blocks": 44,
+      "continents": {
+        "North America": 217,
+        "South America": 12,
+        "Europe": 97,
+        "Africa": 5,
+        "Asia": 17,
+        "Oceania": 16
+      },
+      "active_varying_blocks": 14,
+      "status": "exploratory: fewer than 20 active-varying blocks",
+      "estimate": 0.015482192256600344,
+      "ci95": [
+        -0.015056570969696682,
+        0.04602095548289737
+      ]
+    },
+    "on_floristic_subset": {
+      "before": {
+        "boundaries": 180,
+        "blocks": 23,
+        "continents": {
+          "North America": 97,
+          "Europe": 79,
+          "Asia": 4
+        },
+        "active_varying_blocks": 6,
+        "status": "estimated",
+        "estimate": 0.028820011139085017,
+        "ci95": [
+          -0.01599633010311372,
+          0.07363635238128376
+        ]
+      },
+      "with_flora": {
+        "boundaries": 180,
+        "blocks": 23,
+        "continents": {
+          "North America": 97,
+          "Europe": 79,
+          "Asia": 4
+        },
+        "active_varying_blocks": 6,
+        "status": "estimated",
+        "estimate": 0.033643357091139914,
+        "ci95": [
+          -0.008385539487180065,
+          0.0756722536694599
+        ]
+      }
+    }
+  },
+  "autumn_butterfly_composition": {
+    "quartiles": [
+      0.33537358515563515,
+      0.44480638386452226
+    ],
+    "low": {
+      "boundaries": 343,
+      "blocks": 37,
+      "continents": {
+        "North America": 210,
+        "South America": 15,
+        "Europe": 83,
+        "Africa": 11,
+        "Asia": 15,
+        "Oceania": 9
+      },
+      "active_varying_blocks": 12,
+      "status": "estimated",
+      "estimate": 0.05171072301096202,
+      "ci95": [
+        0.028114144783613623,
+        0.07530730123831042
+      ]
+    },
+    "high": {
+      "boundaries": 343,
+      "blocks": 37,
+      "continents": {
+        "North America": 210,
+        "South America": 15,
+        "Europe": 83,
+        "Africa": 11,
+        "Asia": 15,
+        "Oceania": 9
+      },
+      "active_varying_blocks": 12,
+      "status": "estimated",
+      "estimate": 0.02305095047036184,
+      "ci95": [
+        0.01197534277086098,
+        0.0341265581698627
+      ]
+    },
+    "outcome": {
+      "boundaries": 343,
+      "blocks": 37,
+      "continents": {
+        "North America": 210,
+        "South America": 15,
+        "Europe": 83,
+        "Africa": 11,
+        "Asia": 15,
+        "Oceania": 9
+      },
+      "active_varying_blocks": 12,
+      "status": "estimated",
+      "estimate": 0.028659772540600193,
+      "ci95": [
+        0.006060639024577281,
+        0.0512589060566231
+      ]
+    },
+    "rail_interaction": {
+      "boundaries": 343,
+      "blocks": 37,
+      "continents": {
+        "North America": 210,
+        "South America": 15,
+        "Europe": 83,
+        "Africa": 11,
+        "Asia": 15,
+        "Oceania": 9
+      },
+      "active_varying_blocks": 12,
+      "status": "exploratory: fewer than 20 active-varying blocks",
+      "estimate": 0.024909396389654236,
+      "ci95": [
+        -0.034256837097030854,
+        0.08407562987633932
+      ]
+    },
+    "on_floristic_subset": {
+      "before": {
+        "boundaries": 158,
+        "blocks": 17,
+        "continents": {
+          "North America": 90,
+          "Europe": 67,
+          "Asia": 1
+        },
+        "status": "insufficient support"
+      },
+      "with_flora": {
+        "boundaries": 158,
+        "blocks": 17,
+        "continents": {
+          "North America": 90,
+          "Europe": 67,
+          "Asia": 1
+        },
+        "status": "insufficient support"
+      }
+    }
+  }
+}

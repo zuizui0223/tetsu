@@ -1,0 +1,55 @@
+name: Reproduce archived HWI 537 partition
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/replay_archived_hwi_537_partition.py
+      - .github/workflows/tetsu-hwi-manuscript-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/replay_archived_hwi_537_partition.py --self-test
+      - run: python -m pip install 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'pyarrow>=18,<25' 'netCDF4>=1.6,<2'
+      - name: Retrieve exact archived model frame and guild aggregates
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p source/replay
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/replay/frame.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15006167870/zip > source/replay/guild.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/replay/frame.zip' | sha256sum -c -
+          echo '27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2  source/replay/guild.zip' | sha256sum -c -
+      - name: Retrieve original ESA woody AGB aggregate
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15014608778/zip > source/replay/agb.zip
+          echo '4bb22b00236eae01332ba322519b4c8bafe0a4e37249d7810c51aa3eb065ea43  source/replay/agb.zip' | sha256sum -c -
+      - name: Compare original effect estimates, intervals and annual covariance
+        run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/replay_archived_hwi_537_partition.py --frame source/replay/frame.zip --guild source/replay/guild.zip --out results/replay/hwi_537_partition_replay.json
+      - name: Replay archived biomass-adjusted estimates on the identical frame
+        run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/replay_archived_hwi_537_partition.py --frame source/replay/frame.zip --guild source/replay/guild.zip --agb source/replay/agb.zip --out results/replay/hwi_537_partition_agb_replay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tetsu-hwi-537-partition-replay
+          path: results/replay/hwi_537_partition*_replay.json
+          if-no-files-found: error
