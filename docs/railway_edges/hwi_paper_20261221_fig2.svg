@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="635" viewBox="0 0 1100 635">
+<rect width="1100" height="635" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#24303d" font-size="17">
+<text x="1010" y="20" text-anchor="middle" font-size="13" font-weight="bold">Boundaries</text>
+<rect x="12" y="30" width="1076" height="29" fill="#e9eef1" rx="3"/>
+<text x="24" y="50" font-weight="bold" font-size="17">A  Taxonomic conditioning (absolute threshold retained)</text>
+<line x1="641.5" y1="60" x2="641.5" y2="195" stroke="#657581" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="24" y="82" font-size="15">Whole assemblage (jackknife)</text>
+<line x1="647.3473333333334" y1="77" x2="723.2433333333333" y2="77" stroke="#244c73" stroke-width="2.5"/>
+<line x1="647.3473333333334" y1="73" x2="647.3473333333334" y2="81" stroke="#244c73" stroke-width="1.6"/>
+<line x1="723.2433333333333" y1="73" x2="723.2433333333333" y2="81" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="685.2953333333334" cy="77" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="82" text-anchor="middle" font-size="13">537</text>
+<text x="24" y="116" font-size="15">Within family</text>
+<line x1="655.8199999999999" y1="111" x2="772.9009166666667" y2="111" stroke="#244c73" stroke-width="2.5"/>
+<line x1="655.8199999999999" y1="107" x2="655.8199999999999" y2="115" stroke="#244c73" stroke-width="1.6"/>
+<line x1="772.9009166666667" y1="107" x2="772.9009166666667" y2="115" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="714.353" cy="111" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="116" text-anchor="middle" font-size="13">537</text>
+<text x="24" y="150" font-size="15">Within genus</text>
+<line x1="597.15275" y1="145" x2="876.0645833333333" y2="145" stroke="#244c73" stroke-width="2.5"/>
+<line x1="597.15275" y1="141" x2="597.15275" y2="149" stroke="#244c73" stroke-width="1.6"/>
+<line x1="876.0645833333333" y1="141" x2="876.0645833333333" y2="149" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="736.6086666666667" cy="145" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="150" text-anchor="middle" font-size="13">531</text>
+<text x="24" y="184" font-size="15">BirdTree matched</text>
+<line x1="647.9141666666667" y1="179" x2="734.8335833333333" y2="179" stroke="#244c73" stroke-width="2.5"/>
+<line x1="647.9141666666667" y1="175" x2="647.9141666666667" y2="183" stroke="#244c73" stroke-width="1.6"/>
+<line x1="734.8335833333333" y1="175" x2="734.8335833333333" y2="183" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="691.3664166666667" cy="179" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="184" text-anchor="middle" font-size="13">537</text>
+<rect x="12" y="211" width="1076" height="29" fill="#e9eef1" rx="3"/>
+<text x="24" y="231" font-weight="bold" font-size="17">B  Ecological conditioning, same trait-matched pool</text>
+<line x1="641.5" y1="241" x2="641.5" y2="410" stroke="#657581" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="24" y="263" font-size="15">Before adjustment</text>
+<line x1="645.57225" y1="258" x2="725.3764166666667" y2="258" stroke="#244c73" stroke-width="2.5"/>
+<line x1="645.57225" y1="254" x2="645.57225" y2="262" stroke="#244c73" stroke-width="1.6"/>
+<line x1="725.3764166666667" y1="254" x2="725.3764166666667" y2="262" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="685.4743333333333" cy="258" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="263" text-anchor="middle" font-size="13">537</text>
+<text x="24" y="297" font-size="15">Territoriality</text>
+<line x1="644.5280833333334" y1="292" x2="725.3913333333334" y2="292" stroke="#244c73" stroke-width="2.5"/>
+<line x1="644.5280833333334" y1="288" x2="644.5280833333334" y2="296" stroke="#244c73" stroke-width="1.6"/>
+<line x1="725.3913333333334" y1="288" x2="725.3913333333334" y2="296" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="684.9671666666667" cy="292" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="297" text-anchor="middle" font-size="13">537</text>
+<text x="24" y="331" font-size="15">Lifestyle and diet</text>
+<line x1="643.4391666666667" y1="326" x2="733.6551666666667" y2="326" stroke="#244c73" stroke-width="2.5"/>
+<line x1="643.4391666666667" y1="322" x2="643.4391666666667" y2="330" stroke="#244c73" stroke-width="1.6"/>
+<line x1="733.6551666666667" y1="322" x2="733.6551666666667" y2="330" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="688.5471666666667" cy="326" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="331" text-anchor="middle" font-size="13">537</text>
+<text x="24" y="365" font-size="15">Human-modified habitat / urban affinity</text>
+<line x1="648.6450833333333" y1="360" x2="726.0178333333333" y2="360" stroke="#244c73" stroke-width="2.5"/>
+<line x1="648.6450833333333" y1="356" x2="648.6450833333333" y2="364" stroke="#244c73" stroke-width="1.6"/>
+<line x1="726.0178333333333" y1="356" x2="726.0178333333333" y2="364" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="687.3389166666666" cy="360" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="365" text-anchor="middle" font-size="13">537</text>
+<text x="24" y="399" font-size="15">All ecological proxies</text>
+<line x1="646.0495833333333" y1="394" x2="737.5036666666667" y2="394" stroke="#244c73" stroke-width="2.5"/>
+<line x1="646.0495833333333" y1="390" x2="646.0495833333333" y2="398" stroke="#244c73" stroke-width="1.6"/>
+<line x1="737.5036666666667" y1="390" x2="737.5036666666667" y2="398" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="691.7691666666667" cy="394" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="399" text-anchor="middle" font-size="13">537</text>
+<rect x="12" y="426" width="1076" height="29" fill="#e9eef1" rx="3"/>
+<text x="24" y="446" font-weight="bold" font-size="17">C  Principal habitats (separate denominators)</text>
+<line x1="641.5" y1="456" x2="641.5" y2="557" stroke="#657581" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="24" y="478" font-size="15">Shrubland</text>
+<line x1="597.4958333333334" y1="473" x2="781.7166666666667" y2="473" stroke="#244c73" stroke-width="2.5"/>
+<line x1="597.4958333333334" y1="469" x2="597.4958333333334" y2="477" stroke="#244c73" stroke-width="1.6"/>
+<line x1="781.7166666666667" y1="469" x2="781.7166666666667" y2="477" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="689.5316666666666" cy="473" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="478" text-anchor="middle" font-size="13">435</text>
+<text x="24" y="512" font-size="15">Grassland</text>
+<line x1="396.8666666666667" y1="507" x2="895.3816666666667" y2="507" stroke="#244c73" stroke-width="2.5"/>
+<line x1="396.8666666666667" y1="503" x2="396.8666666666667" y2="511" stroke="#244c73" stroke-width="1.6"/>
+<line x1="895.3816666666667" y1="503" x2="895.3816666666667" y2="511" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="646.1241666666667" cy="507" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="512" text-anchor="middle" font-size="13">185</text>
+<text x="24" y="546" font-size="15">Woodland</text>
+<line x1="515.7525" y1="541" x2="777.8383333333334" y2="541" stroke="#244c73" stroke-width="2.5"/>
+<line x1="515.7525" y1="537" x2="515.7525" y2="545" stroke="#244c73" stroke-width="1.6"/>
+<line x1="777.8383333333334" y1="537" x2="777.8383333333334" y2="545" stroke="#244c73" stroke-width="1.6"/>
+<circle cx="646.87" cy="541" r="5.5" fill="#244c73" stroke="#fff" stroke-width="0.8"/>
+<text x="1010" y="546" text-anchor="middle" font-size="13">469</text>
+<line x1="373" y1="576" x2="910" y2="576" stroke="#3a4852" stroke-width="1.3"/>
+<line x1="417.74999999999994" y1="576" x2="417.74999999999994" y2="582" stroke="#3a4852"/>
+<text x="417.74999999999994" y="599" text-anchor="middle" font-size="13">-0.15</text>
+<line x1="492.3333333333333" y1="576" x2="492.3333333333333" y2="582" stroke="#3a4852"/>
+<text x="492.3333333333333" y="599" text-anchor="middle" font-size="13">-0.10</text>
+<line x1="566.9166666666667" y1="576" x2="566.9166666666667" y2="582" stroke="#3a4852"/>
+<text x="566.9166666666667" y="599" text-anchor="middle" font-size="13">-0.05</text>
+<line x1="641.5" y1="576" x2="641.5" y2="582" stroke="#3a4852"/>
+<text x="641.5" y="599" text-anchor="middle" font-size="13">0</text>
+<line x1="716.0833333333333" y1="576" x2="716.0833333333333" y2="582" stroke="#3a4852"/>
+<text x="716.0833333333333" y="599" text-anchor="middle" font-size="13">0.05</text>
+<line x1="790.6666666666667" y1="576" x2="790.6666666666667" y2="582" stroke="#3a4852"/>
+<text x="790.6666666666667" y="599" text-anchor="middle" font-size="13">0.10</text>
+<line x1="865.25" y1="576" x2="865.25" y2="582" stroke="#3a4852"/>
+<text x="865.25" y="599" text-anchor="middle" font-size="13">0.15</text>
+<text x="641.5" y="625" text-anchor="middle" font-size="14">Low − high HWI status contrast (Jaccard)</text>
+</g></svg>
