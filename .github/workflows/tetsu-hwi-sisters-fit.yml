@@ -1,0 +1,33 @@
+name: Matched HWI sister pair regressions
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths: ['.github/workflows/tetsu-hwi-sisters-fit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install 'numpy>=1.26,<3' 'pandas>=2.2,<3' 'scipy>=1.12,<2'
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > github-actions-artifact-15469412617.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/17353425773/zip > pairs.zip
+          unzip pairs.zip sisters.npz
+          echo '385ad0e918b089e7bf5f3a81278e00f5e1b3b6b7d883822e04f282edd7e607d9  sisters.npz' | sha256sum -c -
+          python scripts/hwi_sisters.py > sister_results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sister-fit
+          path: sister_results.json
+          if-no-files-found: error
