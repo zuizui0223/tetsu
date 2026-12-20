@@ -13,3 +13,7 @@
 - 投稿候補は従来の Landscape Ecology。投稿や公開リリースは行わない。今回は新たな原データ解析をしておらず、既存の実行結果を統合した。出版社の最新規定と著者情報・資金・データ許諾・図版最終校正は未確認。
 ## ファイル
 [本文](railway_landscape_manuscript_20261221_en.md) · [Online Resource 1](railway_landscape_supplement_20261221_en.md) · [Fig 1](hwi_paper_20261221_fig1.svg) · [Fig 2](hwi_paper_20261221_fig2.svg) · [Fig 3](hwi_paper_20261221_fig3.svg) · [数値台帳](hwi_paper_20261221_figure_ledger.json)
+
+## 出力検証
+[Actions 50676884900](https://github.com/zuizui0223/tetsu/actions/runs/50676884900) 正常終了。固定コミット 36b02a69c1edca744ef13a16cffae6891dcf837f。本文PDF17頁・図3枚、補遺PDF12頁・表11個、44件の相対パス解決と図再生成一致を確認。
+[著者確認用Word・PDF・図・数値台帳ZIP](https://github.com/zuizui0223/tetsu/actions/runs/50676884900/artifacts/17385628937)（SHA-256 20027014b8a55c784aa23cc18b09e261b53b87071e422f56bc0fb430ae14fa53）。全ページの目視校正、投稿規定・データ権利・著者承認は未完了。
