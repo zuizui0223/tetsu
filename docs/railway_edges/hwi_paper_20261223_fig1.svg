@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="694" viewBox="0 0 1100 694">
+<rect width="1100" height="694" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="18" fill="#233343">
+<rect x="12" y="12" width="1076" height="30" rx="2" fill="#e8eef1"/>
+<text x="24" y="33" font-weight="bold">A   Geographic coverage · 537 boundaries across six continents</text>
+<text x="24" y="74" font-size="17">North America</text>
+<rect x="176" y="58" width="270" height="20" rx="2" fill="#6794a1"/>
+<text x="456" y="74" font-size="17" font-weight="bold">264</text>
+<text x="24" y="113" font-size="17">Europe</text>
+<rect x="176" y="97" width="112.5" height="20" rx="2" fill="#6794a1"/>
+<text x="298.5" y="113" font-size="17" font-weight="bold">110</text>
+<text x="24" y="152" font-size="17">South America</text>
+<rect x="176" y="136" width="56.25" height="20" rx="2" fill="#6794a1"/>
+<text x="242.25" y="152" font-size="17" font-weight="bold">55</text>
+<text x="574" y="74" font-size="17">Asia</text>
+<rect x="726" y="58" width="41.93181818181818" height="20" rx="2" fill="#6794a1"/>
+<text x="777.9318181818181" y="74" font-size="17" font-weight="bold">41</text>
+<text x="574" y="113" font-size="17">Africa</text>
+<rect x="726" y="97" width="36.81818181818182" height="20" rx="2" fill="#6794a1"/>
+<text x="772.8181818181819" y="113" font-size="17" font-weight="bold">36</text>
+<text x="574" y="152" font-size="17">Oceania</text>
+<rect x="726" y="136" width="31.704545454545453" height="20" rx="2" fill="#6794a1"/>
+<text x="767.7045454545455" y="152" font-size="17" font-weight="bold">31</text>
+<text x="24" y="177" font-size="15" fill="#546571">Counts are sampled boundaries, not independent birds or continental replications.</text>
+<text x="996" y="215" text-anchor="middle" font-size="15" font-weight="bold">Boundaries</text>
+<rect x="12" y="225" width="1076" height="30" rx="2" fill="#e8eef1"/>
+<text x="24" y="246" font-weight="bold">B   Wing-shape contrast</text>
+<line x1="556.875" y1="259" x2="556.875" y2="386" stroke="#75858d" stroke-dasharray="5 4" stroke-width="1.4"/>
+<text x="24" y="285" font-size="17" >Low HWI</text>
+<line x1="545.5" y1="280" x2="757.25" y2="280" stroke="#007c83" stroke-width="2.5"/>
+<line x1="545.5" y1="275" x2="545.5" y2="285" stroke="#007c83" stroke-width="1.5"/>
+<line x1="757.25" y1="275" x2="757.25" y2="285" stroke="#007c83" stroke-width="1.5"/>
+<circle cx="651.375" cy="280" r="5.5" fill="#007c83" stroke="white" stroke-width="0.7"/>
+<text x="996" y="285" text-anchor="middle" font-size="16">537</text>
+<text x="24" y="328" font-size="17" >High HWI</text>
+<line x1="454.0625" y1="323" x2="591.4375" y2="323" stroke="#ad694c" stroke-width="2.5"/>
+<line x1="454.0625" y1="318" x2="454.0625" y2="328" stroke="#ad694c" stroke-width="1.5"/>
+<line x1="591.4375" y1="318" x2="591.4375" y2="328" stroke="#ad694c" stroke-width="1.5"/>
+<circle cx="522.75" cy="323" r="5.5" fill="#ad694c" stroke="white" stroke-width="0.7"/>
+<text x="996" y="328" text-anchor="middle" font-size="16">537</text>
+<text x="24" y="371" font-size="17" font-weight="bold">Low − high</text>
+<line x1="607.625" y1="366" x2="762.9375" y2="366" stroke="#254d73" stroke-width="2.5"/>
+<line x1="607.625" y1="361" x2="607.625" y2="371" stroke="#254d73" stroke-width="1.5"/>
+<line x1="762.9375" y1="361" x2="762.9375" y2="371" stroke="#254d73" stroke-width="1.5"/>
+<circle cx="685.5" cy="366" r="6.5" fill="#254d73" stroke="white" stroke-width="0.7"/>
+<text x="996" y="371" text-anchor="middle" font-size="16">537</text>
+<rect x="12" y="403" width="1076" height="30" rx="2" fill="#e8eef1"/>
+<text x="24" y="424" font-weight="bold">C   Robustness and composition</text>
+<line x1="556.875" y1="437" x2="556.875" y2="607" stroke="#75858d" stroke-dasharray="5 4" stroke-width="1.4"/>
+<text x="24" y="463" font-size="17" >Biomass adjusted</text>
+<line x1="612.875" y1="458" x2="766.4375" y2="458" stroke="#254d73" stroke-width="2.5"/>
+<line x1="612.875" y1="453" x2="612.875" y2="463" stroke="#254d73" stroke-width="1.5"/>
+<line x1="766.4375" y1="453" x2="766.4375" y2="463" stroke="#254d73" stroke-width="1.5"/>
+<circle cx="689.875" cy="458" r="5.5" fill="#254d73" stroke="white" stroke-width="0.7"/>
+<text x="996" y="463" text-anchor="middle" font-size="16">537</text>
+<text x="24" y="506" font-size="17" >Scoped map correction</text>
+<line x1="604.125" y1="501" x2="762.5" y2="501" stroke="#254d73" stroke-width="2.5"/>
+<line x1="604.125" y1="496" x2="604.125" y2="506" stroke="#254d73" stroke-width="1.5"/>
+<line x1="762.5" y1="496" x2="762.5" y2="506" stroke="#254d73" stroke-width="1.5"/>
+<circle cx="683.3125" cy="501" r="5.5" fill="#254d73" stroke="white" stroke-width="0.7"/>
+<text x="996" y="506" text-anchor="middle" font-size="16">537</text>
+<text x="24" y="549" font-size="17" >Balanced composition</text>
+<line x1="629.5" y1="544" x2="856.125" y2="544" stroke="#254d73" stroke-width="2.5"/>
+<line x1="629.5" y1="539" x2="629.5" y2="549" stroke="#254d73" stroke-width="1.5"/>
+<line x1="856.125" y1="539" x2="856.125" y2="549" stroke="#254d73" stroke-width="1.5"/>
+<circle cx="742.8125" cy="544" r="5.5" fill="#254d73" stroke="white" stroke-width="0.7"/>
+<text x="996" y="549" text-anchor="middle" font-size="16">537</text>
+<text x="24" y="592" font-size="17" >Richness imbalance</text>
+<line x1="418.1875" y1="587" x2="580.5" y2="587" stroke="#254d73" stroke-width="2.5"/>
+<line x1="418.1875" y1="582" x2="418.1875" y2="592" stroke="#254d73" stroke-width="1.5"/>
+<line x1="580.5" y1="582" x2="580.5" y2="592" stroke="#254d73" stroke-width="1.5"/>
+<circle cx="499.5625" cy="587" r="5.5" fill="#254d73" stroke="white" stroke-width="0.7"/>
+<text x="996" y="592" text-anchor="middle" font-size="16">537</text>
+<line x1="360" y1="624" x2="885" y2="624" stroke="#394954" stroke-width="1.2"/>
+<line x1="381.875" y1="624" x2="381.875" y2="630" stroke="#5c6871" />
+<text x="381.875" y="648" text-anchor="middle" font-size="15">-0.04</text>
+<line x1="469.375" y1="624" x2="469.375" y2="630" stroke="#5c6871" />
+<text x="469.375" y="648" text-anchor="middle" font-size="15">-0.02</text>
+<line x1="556.875" y1="624" x2="556.875" y2="630" stroke="#5c6871" />
+<text x="556.875" y="648" text-anchor="middle" font-size="15">0</text>
+<line x1="644.375" y1="624" x2="644.375" y2="630" stroke="#5c6871" />
+<text x="644.375" y="648" text-anchor="middle" font-size="15">0.02</text>
+<line x1="731.875" y1="624" x2="731.875" y2="630" stroke="#5c6871" />
+<text x="731.875" y="648" text-anchor="middle" font-size="15">0.04</text>
+<line x1="819.375" y1="624" x2="819.375" y2="630" stroke="#5c6871" />
+<text x="819.375" y="648" text-anchor="middle" font-size="15">0.06</text>
+<text x="622.5" y="676" text-anchor="middle" font-size="16">Active − inactive coefficient difference (Jaccard units)</text>
+</g></svg>

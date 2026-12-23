@@ -1,0 +1,33 @@
+name: Build HWI 2026-12-23 author review draft
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths: ['.github/workflows/tetsu-hwi-paper-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Install conversion tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc libreoffice-writer poppler-utils libcairo2 fonts-liberation
+          pip install cairosvg python-docx
+      - name: Reproduce figures and validate source links
+        run: |
+          python scripts/audit_hwi_paper_20261223_figures.py | tee /tmp/HWI_FIGURE_AUDIT.json
+          node scripts/build_hwi_paper_20261223_figures.mjs
+          git diff --exit-code -- docs/railway_edges/hwi_paper_20261223_fig*.svg
+          python scripts/build_hwi_paper_20261223_package.py
+          cp /tmp/HWI_FIGURE_AUDIT.json results/hwi_paper_20261223/FIGURE_AUDIT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HWI-20261223-author-review
+          path: results/hwi_paper_20261223
+          if-no-files-found: error
