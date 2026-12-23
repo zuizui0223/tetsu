@@ -2,7 +2,7 @@ name: Build HWI 2026-12-23 author review draft
 on:
   push:
     branches: [research/tetsu-manuscript-synthesis-20261120]
-    paths: ['.github/workflows/tetsu-hwi-paper-20261223.yml']
+    paths: ['.github/workflows/tetsu-hwi-paper-20261223.yml', 'docs/railway_edges/*20261223*', 'scripts/*hwi_paper_20261223*']
   workflow_dispatch:
 permissions:
   contents: read

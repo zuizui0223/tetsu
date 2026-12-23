@@ -64,7 +64,7 @@ Terrain and vegetation measurements targeted the same mapped crossings and backg
 
 ### 1. Wing shape distinguishes regional sharing across railway states
 
-Across six continents, the low-minus-high HWI difference in the crossing coefficient was +0.0300 at active crossings and +0.0006 at inactive crossings. The contrast C between these two coefficients was +0.0294 Jaccard units (approximate 95% interval +0.0116 to +0.0471; Fig. 1a). The group-specific active-minus-inactive differences were +0.0216 (−0.0026 to +0.0458) for lower HWI and −0.0078 (−0.0235 to +0.0079) for higher HWI. The difference between the two groups is more clearly identified than either group-specific contrast.
+Across six continents, the low-minus-high HWI difference in the crossing coefficient was +0.0300 at active crossings and +0.0006 at inactive crossings. The contrast C between these two coefficients was +0.0294 Jaccard units (approximate 95% interval +0.0116 to +0.0471; Fig. 1b). The group-specific active-minus-inactive differences were +0.0216 (−0.0026 to +0.0458) for lower HWI and −0.0078 (−0.0235 to +0.0079) for higher HWI. The difference between the two groups is more clearly identified than either group-specific contrast.
 
 The relative estimate remained positive in all three years (2023: +0.0375; 2024: +0.0216; 2025: +0.0290). With woody biomass the pooled contrast was +0.0304 (+0.0128 to +0.0479). Correcting scoped railway flags changed one binary status classification, giving +0.0289 (+0.0108 to +0.0470). The balanced composition component contributed +0.0425 (+0.0166 to +0.0684), partly offset by the richness-imbalance correction (−0.0131, −0.0317 to +0.0054). The composition contrast describes which species were shared, rather than a change attributable simply to unequal richness.
 
@@ -72,7 +72,7 @@ The historical comparison was positive under regional fixed effects (+0.0317, 95
 
 ![Regional status contrasts](hwi_paper_20261223_fig1.svg)
 
-**Figure 1.** A, field of inference: 537 adjacent-cell boundaries, with the number in each continent. B, group-specific active-minus-inactive crossing coefficient contrasts and their difference. C, sensitivity to map correction and woody biomass adjustment, and additive composition/richness partition. Points and bars show estimates and approximate 95% score intervals. Positive relative estimates do not necessarily imply increased low-HWI sharing.
+**Figure 1.** A, geographic coverage: 537 adjacent-cell boundaries, with the number in each continent. B, group-specific active-minus-inactive crossing coefficient contrasts and their difference. C, sensitivity to map correction and woody biomass adjustment, and additive composition/richness partition. Points and bars show estimates and approximate 95% score intervals. Positive relative estimates do not necessarily imply increased low-HWI sharing.
 
 ### 2. The association is distributed across lineages and is sensitive to the trait contrast
 
@@ -82,15 +82,15 @@ Shuffling HWI labels within families or genera yielded smaller relative contrast
 
 Adjusting for territoriality, lifestyle, trophic niche, principal human-modified habitat and historical built-land association did not appreciably reduce the contrast on the trait-matched sample (+0.0295 before, +0.0337 after adjustment). The paired change was +0.0042 (−0.0155 to +0.0239). The separate habitat estimates were largest in shrubland birds (+0.0322, −0.0295 to +0.0940), with wide intervals for grassland and woodland birds, and no supported direct habitat-specific difference after accounting for the tested comparisons. Results in forest birds were sensitive to independent-survey route sampling. Shrub/grass scarcity and connectivity showed no consistent interaction with railway status. The spline comparisons suggested a possible stronger association at low HWI, but a linear gradient after ecological adjustment and a unique discontinuity at 21 were unsupported. Figure 2 compares the lineage and ecological adjustments; habitat-specific results are in Online Resource 1.
 
-![Lineage, traits and frequency](hwi_paper_20261223_fig2.svg)
-
-**Figure 2.** Relative active-minus-inactive status contrasts under lineage conditioning (A), ecological adjustment within a common trait-matched sample (B), and past or contemporary reference-frequency adjustment within a common historical species pool (C). Points show estimates and approximate 95% block-deletion intervals. The panel-specific estimators and species subsets differ; the paired adjustments within B and C are the intended comparisons. The same 0.02936 estimate as in Fig. 1 has a different uncertainty estimator (Online Resource 1).
-
 ### 3. Measured regional commonness does not account for the sharing contrast
 
 The low-minus-high reference frequency was not detectably greater near active than inactive crossings (−0.00569, −0.01931 to +0.00793 for contemporary reference frequency; 475 boundaries). Results for historical frequency and its change were similarly uncertain. In the same fixed historical pool, the low-minus-high Jaccard contrast was +0.02809 (+0.00507 to +0.05110). Adjustment for contemporary species frequency gave +0.02892 (+0.00494 to +0.05291); adjusting for historical frequency gave +0.02923 (+0.00447 to +0.05399). The paired changes, +0.00084 (−0.01004 to +0.01171) and +0.00114 (−0.01216 to +0.01444), did not indicate reduction in the contrast. 
 
 There was no clear evidence that the continuous HWI–sharing slope changed differently between states as reference frequency increased from 25% to 75% (+0.00314, −0.01376 to +0.02004, per ten HWI units). The temporal model relating 2023–2024 frequency change to 2025 sharing showed little attenuation (+0.00014, −0.00361 to +0.00388); this is not evidence of absence of causal mediation. Thus on the tested regional reference pools, frequency adjustment did not account for the broad group association (Fig. 2c). The direct sister comparison and the fixed-pool analysis condition on different sets of species and are not inconsistent demonstrations of the same parameter.
+
+![Lineage, traits and frequency](hwi_paper_20261223_fig2.svg)
+
+**Figure 2.** Relative active-minus-inactive status contrasts under lineage conditioning (A), ecological adjustment within a common trait-matched sample (B), and past or contemporary reference-frequency adjustment within a common historical species pool (C). Points show estimates and approximate 95% block-deletion intervals. The panel-specific estimators and species subsets differ; the paired adjustments within B and C are the intended comparisons. The same 0.02936 estimate as in Fig. 1 has a different uncertainty estimator (Online Resource 1).
 
 ### 4. Environment-adjusted directional sharing remains suggestive, not uniquely attributable to railway alignment
 
