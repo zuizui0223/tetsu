@@ -1,0 +1,1074 @@
+{
+  "survey_audit": {
+    "official_run_years": 7759,
+    "interior_complete_route_years": 4536,
+    "observer_disjoint_complete_route_years": 3918,
+    "route_years_on_focal_cells": 2964,
+    "routes": 988,
+    "focal_cells": 158,
+    "observers": 859,
+    "all_detected_codes": 476,
+    "matched_codes": 420,
+    "matched_species": 420,
+    "low_species": 95,
+    "high_species": 325,
+    "detected_route_code_rows": 87050,
+    "matched_route_code_rows": 84350,
+    "unlinked_codes": [
+      {
+        "aou": 4050,
+        "label": "Pileated Woodpecker",
+        "route_year_records": 454
+      },
+      {
+        "aou": 4120,
+        "label": "(Yellow-shafted Flicker) Northern Flicker",
+        "route_year_records": 340
+      },
+      {
+        "aou": 3930,
+        "label": "Hairy Woodpecker",
+        "route_year_records": 198
+      },
+      {
+        "aou": 6560,
+        "label": "(Audubon's Warbler) Yellow-rumped Warbler",
+        "route_year_records": 166
+      },
+      {
+        "aou": 5080,
+        "label": "Bullock's Oriole",
+        "route_year_records": 160
+      },
+      {
+        "aou": 4130,
+        "label": "(Red-shafted Flicker) Northern Flicker",
+        "route_year_records": 151
+      },
+      {
+        "aou": 6550,
+        "label": "(Myrtle Warbler) Yellow-rumped Warbler",
+        "route_year_records": 143
+      },
+      {
+        "aou": 2001,
+        "label": "Western Cattle-Egret",
+        "route_year_records": 133
+      },
+      {
+        "aou": 5671,
+        "label": "(Oregon Junco) Dark-eyed Junco",
+        "route_year_records": 133
+      },
+      {
+        "aou": 5670,
+        "label": "(Slate-colored Junco) Dark-eyed Junco",
+        "route_year_records": 113
+      },
+      {
+        "aou": 7490,
+        "label": "Ruby-crowned Kinglet",
+        "route_year_records": 111
+      },
+      {
+        "aou": 2010,
+        "label": "Green Heron",
+        "route_year_records": 105
+      },
+      {
+        "aou": 4641,
+        "label": "(Pacific-slope Flycatcher) Western Flycatcher",
+        "route_year_records": 74
+      },
+      {
+        "aou": 3920,
+        "label": "unid. woodpecker",
+        "route_year_records": 41
+      },
+      {
+        "aou": 5690,
+        "label": "(Gray-headed Junco) Dark-eyed Junco",
+        "route_year_records": 40
+      },
+      {
+        "aou": 5140,
+        "label": "Evening Grosbeak",
+        "route_year_records": 33
+      },
+      {
+        "aou": 4813,
+        "label": "Woodhouse's Scrub-Jay",
+        "route_year_records": 31
+      },
+      {
+        "aou": 4640,
+        "label": "(Cordilleran Flycatcher) Western Flycatcher",
+        "route_year_records": 30
+      },
+      {
+        "aou": 1200,
+        "label": "Double-crested Cormorant",
+        "route_year_records": 28
+      },
+      {
+        "aou": 5009,
+        "label": "Chihuahuan Meadowlark",
+        "route_year_records": 25
+      },
+      {
+        "aou": 2260,
+        "label": "Black-necked Stilt",
+        "route_year_records": 21
+      },
+      {
+        "aou": 590,
+        "label": "Franklin's Gull",
+        "route_year_records": 20
+      },
+      {
+        "aou": 580,
+        "label": "Laughing Gull",
+        "route_year_records": 13
+      },
+      {
+        "aou": 2240,
+        "label": "Wilson's Phalarope",
+        "route_year_records": 11
+      },
+      {
+        "aou": 4760,
+        "label": "Yellow-billed Magpie",
+        "route_year_records": 11
+      },
+      {
+        "aou": 4881,
+        "label": "unid. American Crow / Fish Crow",
+        "route_year_records": 9
+      },
+      {
+        "aou": 534,
+        "label": "unid. gull",
+        "route_year_records": 9
+      },
+      {
+        "aou": 4865,
+        "label": "unid. Chihuahuan Raven / Common Raven",
+        "route_year_records": 9
+      },
+      {
+        "aou": 1210,
+        "label": "Neotropic Cormorant",
+        "route_year_records": 8
+      },
+      {
+        "aou": 4402,
+        "label": "unid. hummingbird",
+        "route_year_records": 7
+      },
+      {
+        "aou": 5470,
+        "label": "Henslow's Sparrow",
+        "route_year_records": 7
+      },
+      {
+        "aou": 6122,
+        "label": "unid. Cave Swallow / Cliff Swallow",
+        "route_year_records": 6
+      },
+      {
+        "aou": 5135,
+        "label": "unid. Boat-tailed Grackle / Great-tailed Grackle",
+        "route_year_records": 6
+      },
+      {
+        "aou": 5740,
+        "label": "unid. Sagebrush Sparrow / Bell's Sparrow",
+        "route_year_records": 6
+      },
+      {
+        "aou": 3950,
+        "label": "Red-cockaded Woodpecker",
+        "route_year_records": 5
+      },
+      {
+        "aou": 4022,
+        "label": "unid. sapsucker",
+        "route_year_records": 4
+      },
+      {
+        "aou": 7352,
+        "label": "unid. Carolina Chickadee / Black-capped Chickadee",
+        "route_year_records": 4
+      },
+      {
+        "aou": 5680,
+        "label": "(Pink-sided Junco) Dark-eyed Junco",
+        "route_year_records": 4
+      },
+      {
+        "aou": 1861,
+        "label": "unid. Glossy Ibis / White-faced Ibis",
+        "route_year_records": 3
+      },
+      {
+        "aou": 1331,
+        "label": "Mexican Duck",
+        "route_year_records": 3
+      },
+      {
+        "aou": 7315,
+        "label": "unid. Tufted Titmouse / Black-crested Titmouse",
+        "route_year_records": 3
+      },
+      {
+        "aou": 3451,
+        "label": "unid. Buteo hawk",
+        "route_year_records": 3
+      },
+      {
+        "aou": 5450,
+        "label": "Baird's Sparrow",
+        "route_year_records": 3
+      },
+      {
+        "aou": 3650,
+        "label": "American Barn Owl",
+        "route_year_records": 2
+      },
+      {
+        "aou": 4010,
+        "label": "American Three-toed Woodpecker",
+        "route_year_records": 2
+      },
+      {
+        "aou": 1910,
+        "label": "Least Bittern",
+        "route_year_records": 2
+      },
+      {
+        "aou": 600,
+        "label": "Bonaparte's Gull",
+        "route_year_records": 1
+      },
+      {
+        "aou": 1945,
+        "label": "unid. heron / egret",
+        "route_year_records": 1
+      },
+      {
+        "aou": 3990,
+        "label": "White-headed Woodpecker",
+        "route_year_records": 1
+      },
+      {
+        "aou": 3975,
+        "label": "Arizona Woodpecker",
+        "route_year_records": 1
+      },
+      {
+        "aou": 2980,
+        "label": "Spruce Grouse",
+        "route_year_records": 1
+      },
+      {
+        "aou": 2973,
+        "label": "unid. Dusky Grouse / Sooty Grouse",
+        "route_year_records": 1
+      },
+      {
+        "aou": 2800,
+        "label": "Wilson's Plover",
+        "route_year_records": 1
+      },
+      {
+        "aou": 4205,
+        "label": "unid. Lesser Nighthawk / Common Nighthawk",
+        "route_year_records": 1
+      },
+      {
+        "aou": 4679,
+        "label": "unid. Empidonax flycatcher",
+        "route_year_records": 1
+      },
+      {
+        "aou": 5195,
+        "label": "unid. Purple Finch / Cassin's Finch / House Finch",
+        "route_year_records": 1
+      }
+    ]
+  },
+  "primary": {
+    "support": {
+      "edges": 182,
+      "cells": 156,
+      "blocks": 15,
+      "continents": {
+        "North America": 182
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 6,
+        "0active_1inactive": 3,
+        "1active_0inactive": 25,
+        "1active_1inactive": 148
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 7,
+        "cross_inactive_normal": 11
+      },
+      "informative_blocks": 15
+    },
+    "coefficient_order": [
+      "active",
+      "inactive",
+      "active_minus_inactive"
+    ],
+    "associations": {
+      "estimable_omissions": 15,
+      "informative_blocks": 15,
+      "bbs_difference": [
+        {
+          "estimate": -0.011057906993777613,
+          "interval": [
+            -0.10883529068397733,
+            0.08671947669642212
+          ]
+        },
+        {
+          "estimate": -0.04370689641898979,
+          "interval": [
+            -0.10110300134935832,
+            0.013689208511378746
+          ]
+        },
+        {
+          "estimate": 0.032648989425212174,
+          "interval": [
+            -0.05677746159808689,
+            0.12207544044851124
+          ]
+        }
+      ],
+      "photo_difference": [
+        {
+          "estimate": 0.02045056131729865,
+          "interval": [
+            -0.05033458307117908,
+            0.09123570570577638
+          ]
+        },
+        {
+          "estimate": -0.0070583522319174145,
+          "interval": [
+            -0.05118016854520315,
+            0.037063464081368326
+          ]
+        },
+        {
+          "estimate": 0.027508913549216064,
+          "interval": [
+            -0.04828260683451991,
+            0.10330043393295205
+          ]
+        }
+      ],
+      "bbs_minus_photo": [
+        {
+          "estimate": -0.031508468311076294,
+          "interval": [
+            -0.16857973271116494,
+            0.10556279608901237
+          ]
+        },
+        {
+          "estimate": -0.036648544187072335,
+          "interval": [
+            -0.09196781344150813,
+            0.01867072506736346
+          ]
+        },
+        {
+          "estimate": 0.0051400758759960405,
+          "interval": [
+            -0.10821058383009086,
+            0.11849073558208292
+          ]
+        }
+      ],
+      "bbs_low": [
+        {
+          "estimate": -0.06963742005439627,
+          "interval": [
+            -0.1593094436306965,
+            0.02003460352190395
+          ]
+        },
+        {
+          "estimate": -0.03434000489441925,
+          "interval": [
+            -0.10240915261257921,
+            0.03372914282374071
+          ]
+        },
+        {
+          "estimate": -0.03529741515997702,
+          "interval": [
+            -0.15356180397257457,
+            0.08296697365262054
+          ]
+        }
+      ],
+      "bbs_high": [
+        {
+          "estimate": -0.05857951306061866,
+          "interval": [
+            -0.09333122297079002,
+            -0.023827803150447295
+          ]
+        },
+        {
+          "estimate": 0.00936689152457054,
+          "interval": [
+            -0.02959741065036587,
+            0.048331193699506954
+          ]
+        },
+        {
+          "estimate": -0.0679464045851892,
+          "interval": [
+            -0.12697832548496796,
+            -0.008914483685410458
+          ]
+        }
+      ],
+      "photo_low": [
+        {
+          "estimate": -0.02118976123676287,
+          "interval": [
+            -0.08001900414111046,
+            0.037639481667584726
+          ]
+        },
+        {
+          "estimate": -0.013448709456128232,
+          "interval": [
+            -0.0891744918741924,
+            0.06227707296193592
+          ]
+        },
+        {
+          "estimate": -0.007741051780634639,
+          "interval": [
+            -0.11670294291051905,
+            0.10122083934924977
+          ]
+        }
+      ],
+      "photo_high": [
+        {
+          "estimate": -0.041640322554061505,
+          "interval": [
+            -0.1033069129118886,
+            0.020026267803765575
+          ]
+        },
+        {
+          "estimate": -0.0063903572242107924,
+          "interval": [
+            -0.07416290664180673,
+            0.06138219219338515
+          ]
+        },
+        {
+          "estimate": -0.03524996532985071,
+          "interval": [
+            -0.1357186467593569,
+            0.0652187160996555
+          ]
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "photo_global": {
+      "support": {
+        "edges": 206,
+        "cells": 186,
+        "blocks": 25,
+        "continents": {
+          "North America": 114,
+          "Europe": 86,
+          "Asia": 4,
+          "Oceania": 2
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 8,
+          "0active_1inactive": 3,
+          "1active_0inactive": 47,
+          "1active_1inactive": 148
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 7,
+          "cross_inactive_normal": 16
+        },
+        "informative_blocks": 20
+      },
+      "term_order": [
+        "flora",
+        "active_reach",
+        "inactive_reach"
+      ],
+      "iqr": [
+        0.15020834767603342,
+        1.4925648466618622,
+        2.8987343957208473
+      ],
+      "association_per_iqr": {
+        "estimable_omissions": 20,
+        "informative_blocks": 20,
+        "photo_low": [
+          {
+            "estimate": 0.07396270424649803,
+            "interval": [
+              0.04621957602961182,
+              0.10170583246338424
+            ]
+          },
+          {
+            "estimate": -0.016230465820253077,
+            "interval": [
+              -0.047642587089536226,
+              0.015181655449030069
+            ]
+          },
+          {
+            "estimate": -0.029258470675777172,
+            "interval": [
+              -0.07058603267215321,
+              0.012069091320598864
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "region_equal_mse": {
+          "base": 0.01992301568832599,
+          "flora": 0.0159710041197209,
+          "reach": 0.020161986700341,
+          "both": 0.01585147873410231
+        },
+        "changes": {
+          "flora_over_base": {
+            "improvement_percent": 19.83641247103366,
+            "conditional_bootstrap_interval": [
+              8.6430847088664,
+              30.41955471378012
+            ],
+            "improved_blocks": 19
+          },
+          "reach_over_base": {
+            "improvement_percent": -1.1994720867234854,
+            "conditional_bootstrap_interval": [
+              -5.694087355428638,
+              2.4921857591216603
+            ],
+            "improved_blocks": 12
+          },
+          "both_over_base": {
+            "improvement_percent": 20.436348682942718,
+            "conditional_bootstrap_interval": [
+              9.901278437479867,
+              31.060322866252093
+            ],
+            "improved_blocks": 17
+          },
+          "both_over_flora": {
+            "improvement_percent": 0.7483899241563785,
+            "conditional_bootstrap_interval": [
+              -4.202604268094415,
+              4.9326768879909615
+            ],
+            "improved_blocks": 13
+          },
+          "both_over_reach": {
+            "improvement_percent": 21.37938106151904,
+            "conditional_bootstrap_interval": [
+              11.25040065657845,
+              31.152602621454893
+            ],
+            "improved_blocks": 19
+          },
+          "flora_over_reach": {
+            "improvement_percent": 20.78655562524112,
+            "conditional_bootstrap_interval": [
+              8.796907154576935,
+              31.2550709278263
+            ],
+            "improved_blocks": 18
+          }
+        }
+      }
+    },
+    "bbs_north_america": {
+      "support": {
+        "edges": 89,
+        "cells": 81,
+        "blocks": 10,
+        "continents": {
+          "North America": 89
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 1,
+          "0active_1inactive": 2,
+          "1active_0inactive": 15,
+          "1active_1inactive": 71
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 3,
+          "cross_inactive_normal": 6
+        },
+        "informative_blocks": 9
+      },
+      "term_order": [
+        "flora",
+        "active_reach",
+        "inactive_reach"
+      ],
+      "iqr": [
+        0.12928897802193245,
+        1.3752673305377598,
+        2.5628986194588363
+      ],
+      "association_per_iqr": {
+        "estimable_omissions": 9,
+        "informative_blocks": 9,
+        "bbs_low": [
+          {
+            "estimate": 0.03536730366242992,
+            "interval": [
+              0.004451891998105979,
+              0.06628271532675387
+            ]
+          },
+          {
+            "estimate": -0.025083508083017014,
+            "interval": [
+              -0.1355965915313836,
+              0.08542957536534955
+            ]
+          },
+          {
+            "estimate": -0.03518407364669664,
+            "interval": [
+              -0.1364103286609446,
+              0.06604218136755134
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "region_equal_mse": {
+          "base": 0.02852481479004832,
+          "flora": 0.025581116604669274,
+          "reach": 0.03188734653374386,
+          "both": 0.0281116096398596
+        },
+        "changes": {
+          "flora_over_base": {
+            "improvement_percent": 10.319780188041882,
+            "conditional_bootstrap_interval": [
+              -5.221312298188509,
+              20.39088772926632
+            ],
+            "improved_blocks": 5
+          },
+          "reach_over_base": {
+            "improvement_percent": -11.788093168859604,
+            "conditional_bootstrap_interval": [
+              -19.64111365268308,
+              -4.131851711619796
+            ],
+            "improved_blocks": 1
+          },
+          "both_over_base": {
+            "improvement_percent": 1.4485813605804032,
+            "conditional_bootstrap_interval": [
+              -13.321057117562676,
+              11.316556277618679
+            ],
+            "improved_blocks": 4
+          },
+          "both_over_flora": {
+            "improvement_percent": -9.892035106584984,
+            "conditional_bootstrap_interval": [
+              -16.970797756304343,
+              -3.69812752006698
+            ],
+            "improved_blocks": 1
+          },
+          "both_over_reach": {
+            "improvement_percent": 11.840862612662661,
+            "conditional_bootstrap_interval": [
+              -2.3349402351947255,
+              20.835347760686425
+            ],
+            "improved_blocks": 5
+          },
+          "flora_over_reach": {
+            "improvement_percent": 19.776590449133803,
+            "conditional_bootstrap_interval": [
+              2.966286270473595,
+              30.686476798559745
+            ],
+            "improved_blocks": 5
+          }
+        }
+      }
+    },
+    "photo_same_bbs": {
+      "support": {
+        "edges": 89,
+        "cells": 81,
+        "blocks": 10,
+        "continents": {
+          "North America": 89
+        },
+        "crossing_combinations": {
+          "0active_0inactive": 1,
+          "0active_1inactive": 2,
+          "1active_0inactive": 15,
+          "1active_1inactive": 71
+        },
+        "varying_crossing_blocks": {
+          "cross_active_normal": 3,
+          "cross_inactive_normal": 6
+        },
+        "informative_blocks": 9
+      },
+      "term_order": [
+        "flora",
+        "active_reach",
+        "inactive_reach"
+      ],
+      "iqr": [
+        0.12928897802193245,
+        1.3752673305377598,
+        2.5628986194588363
+      ],
+      "association_per_iqr": {
+        "estimable_omissions": 9,
+        "informative_blocks": 9,
+        "photo_low": [
+          {
+            "estimate": 0.09142870738893691,
+            "interval": [
+              0.07040881462686777,
+              0.11244860015100605
+            ]
+          },
+          {
+            "estimate": 0.005967216309351831,
+            "interval": [
+              -0.0512196619088656,
+              0.06315409452756926
+            ]
+          },
+          {
+            "estimate": -0.022496095764871254,
+            "interval": [
+              -0.11000677108768163,
+              0.06501457955793911
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "region_equal_mse": {
+          "base": 0.011946465176263778,
+          "flora": 0.008356234532818103,
+          "reach": 0.01278574722376625,
+          "both": 0.008685561014377478
+        },
+        "changes": {
+          "flora_over_base": {
+            "improvement_percent": 30.05266068643503,
+            "conditional_bootstrap_interval": [
+              15.57411465561833,
+              45.346903418996554
+            ],
+            "improved_blocks": 9
+          },
+          "reach_over_base": {
+            "improvement_percent": -7.025358841459051,
+            "conditional_bootstrap_interval": [
+              -14.628730592808637,
+              -2.1454751292262952
+            ],
+            "improved_blocks": 1
+          },
+          "both_over_base": {
+            "improvement_percent": 27.2959751171027,
+            "conditional_bootstrap_interval": [
+              12.586068910210477,
+              43.23429966454683
+            ],
+            "improved_blocks": 8
+          },
+          "both_over_flora": {
+            "improvement_percent": -3.941087104077634,
+            "conditional_bootstrap_interval": [
+              -9.689476739636863,
+              -0.8554474474270446
+            ],
+            "improved_blocks": 2
+          },
+          "both_over_reach": {
+            "improvement_percent": 32.068412879047955,
+            "conditional_bootstrap_interval": [
+              18.03412410897737,
+              46.32096656998113
+            ],
+            "improved_blocks": 9
+          },
+          "flora_over_reach": {
+            "improvement_percent": 34.64414408814945,
+            "conditional_bootstrap_interval": [
+              19.882660227199967,
+              49.514604547171324
+            ],
+            "improved_blocks": 9
+          }
+        }
+      }
+    }
+  },
+  "after_initial_estimation": {
+    "common_support": {
+      "edges": 89,
+      "cells": 81,
+      "blocks": 10,
+      "continents": {
+        "North America": 89
+      },
+      "crossing_combinations": {
+        "0active_0inactive": 1,
+        "0active_1inactive": 2,
+        "1active_0inactive": 15,
+        "1active_1inactive": 71
+      },
+      "varying_crossing_blocks": {
+        "cross_active_normal": 3,
+        "cross_inactive_normal": 6
+      },
+      "informative_blocks": 9
+    },
+    "extra_controls": [
+      "plant_records_mean",
+      "plant_records_gap",
+      "plant_observers_mean",
+      "plant_observers_gap",
+      "plant_species_mean",
+      "plant_species_gap"
+    ],
+    "term_order": [
+      "flora",
+      "active_reach",
+      "inactive_reach"
+    ],
+    "association_per_iqr": {
+      "estimable_omissions": 9,
+      "informative_blocks": 9,
+      "bbs_low": [
+        {
+          "estimate": 0.09394802882194943,
+          "interval": [
+            0.02438312499044061,
+            0.16351293265345823
+          ]
+        },
+        {
+          "estimate": -0.06230213076333656,
+          "interval": [
+            -0.18339673752724786,
+            0.058792476000574745
+          ]
+        },
+        {
+          "estimate": -0.01548258842535374,
+          "interval": [
+            -0.10169674223687468,
+            0.07073156538616719
+          ]
+        }
+      ],
+      "bbs_high": [
+        {
+          "estimate": 0.04390773539494081,
+          "interval": [
+            -0.04922177826278109,
+            0.1370372490526627
+          ]
+        },
+        {
+          "estimate": -0.033708741706822226,
+          "interval": [
+            -0.07497911963901563,
+            0.007561636225371184
+          ]
+        },
+        {
+          "estimate": 0.04544166814613732,
+          "interval": [
+            -0.037676237982648,
+            0.12855957427492265
+          ]
+        }
+      ],
+      "bbs_difference": [
+        {
+          "estimate": 0.050040293427008595,
+          "interval": [
+            -0.03165819696244933,
+            0.13173878381646653
+          ]
+        },
+        {
+          "estimate": -0.028593389056514353,
+          "interval": [
+            -0.15170004398862963,
+            0.09451326587560091
+          ]
+        },
+        {
+          "estimate": -0.06092425657149104,
+          "interval": [
+            -0.18540308003696526,
+            0.06355456689398317
+          ]
+        }
+      ]
+    },
+    "predictions": {
+      "bbs_low": {
+        "region_equal_mse": {
+          "base": 0.02907948972439182,
+          "flora": 0.02565951183624666,
+          "reach": 0.03260872623005882,
+          "both": 0.02817763173430784
+        },
+        "changes": {
+          "flora_over_base": {
+            "improvement_percent": 11.760790579748337,
+            "conditional_bootstrap_interval": [
+              -0.5688707766379995,
+              20.874053188718914
+            ],
+            "improved_blocks": 8
+          },
+          "reach_over_base": {
+            "improvement_percent": -12.136514564444646,
+            "conditional_bootstrap_interval": [
+              -19.665143356916126,
+              -4.601847270610145
+            ],
+            "improved_blocks": 0
+          },
+          "both_over_base": {
+            "improvement_percent": 3.101354248755972,
+            "conditional_bootstrap_interval": [
+              -11.636268043157799,
+              14.807827066486649
+            ],
+            "improved_blocks": 6
+          },
+          "both_over_flora": {
+            "improvement_percent": -9.81359237904158,
+            "conditional_bootstrap_interval": [
+              -15.620493691459851,
+              -4.035655170065885
+            ],
+            "improved_blocks": 1
+          },
+          "both_over_reach": {
+            "improvement_percent": 13.588677044570918,
+            "conditional_bootstrap_interval": [
+              1.5831036148659152,
+              22.06109012903006
+            ],
+            "improved_blocks": 8
+          },
+          "flora_over_reach": {
+            "improvement_percent": 21.31090415732446,
+            "conditional_bootstrap_interval": [
+              9.021525285805412,
+              30.18080744726789
+            ],
+            "improved_blocks": 8
+          }
+        }
+      },
+      "bbs_high": {
+        "region_equal_mse": {
+          "base": 0.0051032087546731796,
+          "flora": 0.004990952581519042,
+          "reach": 0.0055042456622204005,
+          "both": 0.005419325145430975
+        },
+        "changes": {
+          "flora_over_base": {
+            "improvement_percent": 2.199717443487703,
+            "conditional_bootstrap_interval": [
+              -7.723944159139619,
+              8.985165686476229
+            ],
+            "improved_blocks": 8
+          },
+          "reach_over_base": {
+            "improvement_percent": -7.858524446603865,
+            "conditional_bootstrap_interval": [
+              -28.09947572064957,
+              5.042404485588961
+            ],
+            "improved_blocks": 4
+          },
+          "both_over_base": {
+            "improvement_percent": -6.194463247624693,
+            "conditional_bootstrap_interval": [
+              -32.51202732833875,
+              8.130705454714265
+            ],
+            "improved_blocks": 5
+          },
+          "both_over_flora": {
+            "improvement_percent": -8.582982044312558,
+            "conditional_bootstrap_interval": [
+              -27.4771349166102,
+              4.651572307082213
+            ],
+            "improved_blocks": 4
+          },
+          "both_over_reach": {
+            "improvement_percent": 1.5428184350908536,
+            "conditional_bootstrap_interval": [
+              -8.562564141690856,
+              9.517438679918161
+            ],
+            "improved_blocks": 8
+          },
+          "flora_over_reach": {
+            "improvement_percent": 9.325402829028118,
+            "conditional_bootstrap_interval": [
+              -4.368671407046233,
+              23.295635448159448
+            ],
+            "improved_blocks": 8
+          }
+        }
+      }
+    }
+  },
+  "source_capsules_sha256": {
+    "bbs_landscape_frame.json.gz": "34f5659ee329daa2c9fce558c44897c425a74f1926d1aee4785518bebf462f21",
+    "bbs_cell_incidences.json.gz": "a0783f5a323a6b566efa19db592e46d64b523efb238f7f3b18e6832240a6fb81",
+    "plant_bird_bridge_inputs.json.gz": "234ac05db6ba1c90c34fe4052f12fe31a1d24fa891b70da007006e8614716261"
+  }
+}

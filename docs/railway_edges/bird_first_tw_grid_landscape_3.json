@@ -1,0 +1,39 @@
+{
+  "summary": [
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "positions": 159,
+      "year": 2022,
+      "screened": 68,
+      "closed": 0
+    },
+    {
+      "cell": [
+        144,
+        52
+      ],
+      "positions": 50,
+      "year": 2022,
+      "screened": 0,
+      "closed": 0
+    },
+    {
+      "cell": [
+        144,
+        51
+      ],
+      "positions": 37,
+      "year": 2022,
+      "screened": 121,
+      "closed": 0
+    }
+  ],
+  "transitions": [],
+  "tiles": {
+    "51Q_2022": "\"44d385756fe134dc2ad63130e5361185-10\"",
+    "51Q_2017": "\"70ffb137dd69bdff3476853a0582144a-11\""
+  }
+}

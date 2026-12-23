@@ -1,0 +1,282 @@
+{
+  "JP_stop": {
+    "total": 157,
+    "total_km": 15.640710907468915,
+    "complete": 84,
+    "baseline_contrast": 3,
+    "open_in_forest": 0,
+    "one_sided_wooded_margin": 2,
+    "baseline_years": [
+      2017,
+      2018
+    ],
+    "annual": {
+      "2017": {
+        "persist": 3,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2018": {
+        "persist": 3,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2019": {
+        "persist": 3,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2020": {
+        "persist": 3,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2021": {
+        "persist": 3,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2022": {
+        "persist": 2,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2023": {
+        "persist": 3,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      }
+    }
+  },
+  "JP_live": {
+    "total": 157,
+    "total_km": 15.640710907468849,
+    "complete": 150,
+    "baseline_contrast": 0,
+    "open_in_forest": 0,
+    "one_sided_wooded_margin": 2,
+    "baseline_years": [
+      2017,
+      2018
+    ],
+    "annual": {
+      "2017": {
+        "persist": 0,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2018": {
+        "persist": 0,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2019": {
+        "persist": 0,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2020": {
+        "persist": 0,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2021": {
+        "persist": 0,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2022": {
+        "persist": 0,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2023": {
+        "persist": 0,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 1,
+        "one_sided_sustained": 0
+      }
+    }
+  },
+  "ES_stop": {
+    "total": 1135,
+    "total_km": 113.45224760275977,
+    "complete": 1132,
+    "baseline_contrast": 21,
+    "open_in_forest": 9,
+    "one_sided_wooded_margin": 51,
+    "baseline_years": [
+      2019,
+      2020
+    ],
+    "annual": {
+      "2019": {
+        "persist": 21,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2020": {
+        "persist": 21,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2021": {
+        "persist": 14,
+        "flank_convergence": 4,
+        "forest_infill": 4,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 5,
+        "one_sided_sustained": 0
+      },
+      "2022": {
+        "persist": 11,
+        "flank_convergence": 1,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 2,
+        "one_sided_sustained": 2
+      },
+      "2023": {
+        "persist": 10,
+        "flank_convergence": 1,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 2,
+        "one_sided_sustained": 1
+      },
+      "2024": {
+        "persist": 11,
+        "flank_convergence": 4,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 1,
+        "one_sided_sustained": 1
+      },
+      "2025": {
+        "persist": 8,
+        "flank_convergence": 2,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 4,
+        "one_sided_sustained": 1
+      }
+    }
+  },
+  "ES_live": {
+    "total": 5606,
+    "total_km": 560.0122399835423,
+    "complete": 5509,
+    "baseline_contrast": 103,
+    "open_in_forest": 15,
+    "one_sided_wooded_margin": 154,
+    "baseline_years": [
+      2019,
+      2020
+    ],
+    "annual": {
+      "2019": {
+        "persist": 103,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2020": {
+        "persist": 103,
+        "flank_convergence": 0,
+        "forest_infill": 0,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 0,
+        "one_sided_sustained": 0
+      },
+      "2021": {
+        "persist": 77,
+        "flank_convergence": 14,
+        "forest_infill": 3,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 9,
+        "one_sided_sustained": 0
+      },
+      "2022": {
+        "persist": 69,
+        "flank_convergence": 21,
+        "forest_infill": 6,
+        "sustained_forest_infill": 3,
+        "one_sided_woody_advance": 12,
+        "one_sided_sustained": 5
+      },
+      "2023": {
+        "persist": 66,
+        "flank_convergence": 16,
+        "forest_infill": 3,
+        "sustained_forest_infill": 2,
+        "one_sided_woody_advance": 18,
+        "one_sided_sustained": 10
+      },
+      "2024": {
+        "persist": 61,
+        "flank_convergence": 20,
+        "forest_infill": 3,
+        "sustained_forest_infill": 2,
+        "one_sided_woody_advance": 9,
+        "one_sided_sustained": 6
+      },
+      "2025": {
+        "persist": 60,
+        "flank_convergence": 23,
+        "forest_infill": 1,
+        "sustained_forest_infill": 0,
+        "one_sided_woody_advance": 5,
+        "one_sided_sustained": 1
+      }
+    }
+  }
+}

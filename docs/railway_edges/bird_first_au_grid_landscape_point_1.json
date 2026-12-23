@@ -1,0 +1,79 @@
+{
+  "ranking_frame": "point",
+  "summary": [
+    {
+      "cell": [
+        157,
+        15
+      ],
+      "positions": 200,
+      "year": 2024,
+      "screened": 421,
+      "closed": 0
+    },
+    {
+      "cell": [
+        156,
+        13
+      ],
+      "positions": 169,
+      "year": 2021,
+      "screened": 0,
+      "closed": 0
+    },
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "positions": 131,
+      "year": 2024,
+      "screened": 933,
+      "closed": 0
+    },
+    {
+      "cell": [
+        155,
+        15
+      ],
+      "positions": 109,
+      "year": 2024,
+      "screened": 688,
+      "closed": 0
+    },
+    {
+      "cell": [
+        158,
+        16
+      ],
+      "positions": 105,
+      "year": 2021,
+      "screened": 154,
+      "closed": 0
+    },
+    {
+      "cell": [
+        142,
+        17
+      ],
+      "positions": 89,
+      "year": 2024,
+      "screened": 23,
+      "closed": 0
+    }
+  ],
+  "transitions": [],
+  "tiles": {
+    "55H_2024": "\"cf43f0074faf7a76a9a26f533f79be45-15\"",
+    "55H_2017": "\"0c91e4eae845d520778f61c0d2006537-18\"",
+    "55H_2018": "\"d6ce452e71e484bf544c2b5753f17f86-18\"",
+    "55H_2023": "\"d8ae1e9b071af63f2f6bfa94c57129f5-15\"",
+    "54H_2024": "\"fbc7172b536145259b34d419e48e742a-12\"",
+    "54H_2017": "\"1e52fbe77311b80c45ac63685c0a9713-15\"",
+    "54H_2018": "\"214d712fe7a620cad4c0527aa22d08f7-15\"",
+    "54H_2023": "\"e482020629db44054f7e3fe696491421-12\"",
+    "55H_2021": "\"d847abb7015b5a2a7315482395dd2c7f-18\"",
+    "50H_2024": "\"b12f1b86d8ddb22277f91c4e0ce08ce4-8\"",
+    "50H_2017": "\"b5b8be7b81b985c9a2f81c13a6621c10-12\""
+  }
+}

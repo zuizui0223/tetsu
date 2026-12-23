@@ -1,0 +1,3501 @@
+[
+ {
+  "route": "AU_coast",
+  "source": "esri",
+  "stop": 0,
+  "pair": [
+   [
+    160,
+    17
+   ],
+   [
+    160,
+    18
+   ]
+  ],
+  "n": 5033,
+  "cell_km": {
+   "(160, 17)": 286.28,
+   "(160, 18)": 216.985
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 51,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 51,
+    "closed": 2,
+    "open": 32,
+    "largest_run": 1,
+    "run_first": 3000,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 51,
+    "closed": 8,
+    "open": 28,
+    "largest_run": 1,
+    "run_first": 981,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 51,
+    "closed": 13,
+    "open": 23,
+    "largest_run": 2,
+    "run_first": 4030,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 51,
+    "closed": 10,
+    "open": 22,
+    "largest_run": 2,
+    "run_first": 4030,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 51,
+    "closed": 11,
+    "open": 22,
+    "largest_run": 2,
+    "run_first": 4030,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "AU_nsw",
+  "source": "esri",
+  "stop": 2004,
+  "pair": [
+   [
+    160,
+    19
+   ],
+   [
+    161,
+    19
+   ]
+  ],
+  "n": 351,
+  "cell_km": {
+   "(160, 19)": 15.783,
+   "(161, 19)": 19.279
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "AU_nsw",
+  "source": "glc",
+  "stop": 2004,
+  "pair": [
+   [
+    160,
+    19
+   ],
+   [
+    161,
+    19
+   ]
+  ],
+  "n": 351,
+  "cell_km": {
+   "(160, 19)": 15.783,
+   "(161, 19)": 19.279
+  },
+  "baseline": [
+   2002,
+   2003
+  ],
+  "baseline_open_flanked": 3,
+  "years": [
+   {
+    "year": 2005,
+    "valid": 3,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2006,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2007,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2008,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2009,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2010,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 3,
+    "closed": 1,
+    "open": 1,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 3,
+    "closed": 1,
+    "open": 1,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 3,
+    "closed": 1,
+    "open": 1,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 3,
+    "closed": 1,
+    "open": 1,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 3,
+    "closed": 1,
+    "open": 1,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 3,
+    "closed": 1,
+    "open": 1,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 3,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 330,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "AU_tas",
+  "source": "esri",
+  "stop": null,
+  "pair": [
+   [
+    157,
+    12
+   ],
+   [
+    158,
+    12
+   ]
+  ],
+  "n": 530,
+  "cell_km": {
+   "(157, 12)": 4.795,
+   "(158, 12)": 48.146
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 1,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "AU_tas",
+  "source": "glc",
+  "stop": null,
+  "pair": [
+   [
+    157,
+    12
+   ],
+   [
+    158,
+    12
+   ]
+  ],
+  "n": 530,
+  "cell_km": {
+   "(157, 12)": 4.795,
+   "(158, 12)": 48.146
+  },
+  "baseline": [
+   2000,
+   2001
+  ],
+  "baseline_open_flanked": 7,
+  "years": [
+   {
+    "year": 2002,
+    "valid": 7,
+    "closed": 0,
+    "open": 7,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2003,
+    "valid": 7,
+    "closed": 0,
+    "open": 7,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2004,
+    "valid": 7,
+    "closed": 0,
+    "open": 5,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2005,
+    "valid": 7,
+    "closed": 0,
+    "open": 5,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2006,
+    "valid": 7,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2007,
+    "valid": 7,
+    "closed": 1,
+    "open": 4,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2008,
+    "valid": 7,
+    "closed": 1,
+    "open": 4,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2009,
+    "valid": 7,
+    "closed": 1,
+    "open": 4,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2010,
+    "valid": 7,
+    "closed": 1,
+    "open": 4,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 7,
+    "closed": 1,
+    "open": 4,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 7,
+    "closed": 1,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 7,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 7,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 505,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "CA_alberni",
+  "source": "esri",
+  "stop": 2002,
+  "pair": [
+   [
+    26,
+    64
+   ],
+   [
+    27,
+    64
+   ]
+  ],
+  "n": 533,
+  "cell_km": {
+   "(27, 64)": 3.498,
+   "(26, 64)": 49.77
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "CA_alberni",
+  "source": "glc",
+  "stop": 2002,
+  "pair": [
+   [
+    26,
+    64
+   ],
+   [
+    27,
+    64
+   ]
+  ],
+  "n": 533,
+  "cell_km": {
+   "(27, 64)": 3.498,
+   "(26, 64)": 49.77
+  },
+  "baseline": [
+   2000,
+   2001
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2003,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2004,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2005,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2006,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2007,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2008,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2009,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2010,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "CA_courtenay",
+  "source": "esri",
+  "stop": 2011,
+  "pair": [
+   [
+    26,
+    64
+   ],
+   [
+    27,
+    64
+   ]
+  ],
+  "n": 722,
+  "cell_km": {
+   "(27, 64)": 5.598,
+   "(26, 64)": 66.575
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 1,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "CA_courtenay",
+  "source": "glc",
+  "stop": 2011,
+  "pair": [
+   [
+    26,
+    64
+   ],
+   [
+    27,
+    64
+   ]
+  ],
+  "n": 722,
+  "cell_km": {
+   "(27, 64)": 5.598,
+   "(26, 64)": 66.575
+  },
+  "baseline": [
+   2009,
+   2010
+  ],
+  "baseline_open_flanked": 2,
+  "years": [
+   {
+    "year": 2012,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "CA_yale",
+  "source": "esri",
+  "stop": 0,
+  "pair": [
+   [
+    28,
+    64
+   ],
+   [
+    28,
+    65
+   ]
+  ],
+  "n": 1338,
+  "cell_km": {
+   "(28, 64)": 131.5,
+   "(28, 65)": 2.3
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "JP_ginga",
+  "source": "esri",
+  "stop": 2006,
+  "pair": [
+   [
+    156,
+    61
+   ],
+   [
+    156,
+    62
+   ]
+  ],
+  "n": 771,
+  "cell_km": {
+   "(156, 61)": 14.896,
+   "(156, 62)": 62.185
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 1,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "JP_ginga",
+  "source": "glc",
+  "stop": 2006,
+  "pair": [
+   [
+    156,
+    61
+   ],
+   [
+    156,
+    62
+   ]
+  ],
+  "n": 771,
+  "cell_km": {
+   "(156, 61)": 14.896,
+   "(156, 62)": 62.185
+  },
+  "baseline": [
+   2004,
+   2005
+  ],
+  "baseline_open_flanked": 24,
+  "years": [
+   {
+    "year": 2007,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2008,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2009,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2010,
+    "valid": 24,
+    "closed": 0,
+    "open": 21,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 24,
+    "closed": 0,
+    "open": 20,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 24,
+    "closed": 0,
+    "open": 20,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 24,
+    "closed": 0,
+    "open": 21,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 24,
+    "closed": 0,
+    "open": 20,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 24,
+    "closed": 0,
+    "open": 20,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_dargaville",
+  "source": "esri",
+  "stop": 2014,
+  "pair": [
+   [
+    170,
+    15
+   ],
+   [
+    171,
+    15
+   ]
+  ],
+  "n": 496,
+  "cell_km": {
+   "(170, 15)": 41.271,
+   "(171, 15)": 8.294
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_dargaville",
+  "source": "glc",
+  "stop": 2014,
+  "pair": [
+   [
+    170,
+    15
+   ],
+   [
+    171,
+    15
+   ]
+  ],
+  "n": 496,
+  "cell_km": {
+   "(170, 15)": 41.271,
+   "(171, 15)": 8.294
+  },
+  "baseline": [
+   2012,
+   2013
+  ],
+  "baseline_open_flanked": 3,
+  "years": [
+   {
+    "year": 2015,
+    "valid": 3,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 3,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 3,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 3,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 3,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 3,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 3,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_north",
+  "source": "esri",
+  "stop": 0,
+  "pair": [
+   [
+    170,
+    11
+   ],
+   [
+    170,
+    12
+   ]
+  ],
+  "n": 1872,
+  "cell_km": {
+   "(170, 11)": 61.486,
+   "(170, 12)": 125.671
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 2,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 2,
+    "closed": 0,
+    "open": 2,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 2,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_otago",
+  "source": "esri",
+  "stop": 1990,
+  "pair": [
+   [
+    168,
+    11
+   ],
+   [
+    169,
+    11
+   ]
+  ],
+  "n": 1075,
+  "cell_km": {
+   "(168, 11)": 67.381,
+   "(168, 10)": 9.697,
+   "(169, 11)": 40.089,
+   "(169, 10)": 39.989
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_south",
+  "source": "esri",
+  "stop": 0,
+  "pair": [
+   [
+    169,
+    10
+   ],
+   [
+    169,
+    11
+   ]
+  ],
+  "n": 3142,
+  "cell_km": {
+   "(170, 11)": 52.3,
+   "(169, 11)": 211.299,
+   "(169, 10)": 102.9
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 1,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_south",
+  "source": "glc",
+  "stop": 0,
+  "pair": [
+   [
+    169,
+    10
+   ],
+   [
+    169,
+    11
+   ]
+  ],
+  "n": 3142,
+  "cell_km": {
+   "(170, 11)": 52.3,
+   "(169, 11)": 211.299,
+   "(169, 10)": 102.9
+  },
+  "baseline": [
+   2000,
+   2001
+  ],
+  "baseline_open_flanked": 12,
+  "years": [
+   {
+    "year": 2002,
+    "valid": 12,
+    "closed": 0,
+    "open": 9,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2003,
+    "valid": 12,
+    "closed": 1,
+    "open": 7,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2004,
+    "valid": 12,
+    "closed": 1,
+    "open": 7,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2005,
+    "valid": 12,
+    "closed": 1,
+    "open": 7,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2006,
+    "valid": 12,
+    "closed": 1,
+    "open": 7,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2007,
+    "valid": 12,
+    "closed": 1,
+    "open": 8,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2008,
+    "valid": 12,
+    "closed": 1,
+    "open": 7,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2009,
+    "valid": 12,
+    "closed": 1,
+    "open": 6,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2010,
+    "valid": 12,
+    "closed": 1,
+    "open": 6,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 12,
+    "closed": 1,
+    "open": 6,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 12,
+    "closed": 1,
+    "open": 5,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 12,
+    "closed": 1,
+    "open": 5,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 12,
+    "closed": 1,
+    "open": 6,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 12,
+    "closed": 1,
+    "open": 5,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 12,
+    "closed": 1,
+    "open": 6,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 12,
+    "closed": 1,
+    "open": 6,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 12,
+    "closed": 1,
+    "open": 6,
+    "largest_run": 1,
+    "run_first": 2702,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 12,
+    "closed": 0,
+    "open": 6,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 12,
+    "closed": 0,
+    "open": 7,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 12,
+    "closed": 0,
+    "open": 7,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_stratford",
+  "source": "esri",
+  "stop": 2009,
+  "pair": [
+   [
+    171,
+    13
+   ],
+   [
+    171,
+    14
+   ]
+  ],
+  "n": 1428,
+  "cell_km": {
+   "(171, 13)": 103.669,
+   "(171, 14)": 39.088
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 7,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 7,
+    "closed": 1,
+    "open": 4,
+    "largest_run": 1,
+    "run_first": 527,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 7,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 7,
+    "closed": 0,
+    "open": 5,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 7,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 7,
+    "closed": 4,
+    "open": 3,
+    "largest_run": 1,
+    "run_first": 436,
+    "closed_majority": true,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_stratford",
+  "source": "glc",
+  "stop": 2009,
+  "pair": [
+   [
+    171,
+    13
+   ],
+   [
+    171,
+    14
+   ]
+  ],
+  "n": 1428,
+  "cell_km": {
+   "(171, 13)": 103.669,
+   "(171, 14)": 39.088
+  },
+  "baseline": [
+   2007,
+   2008
+  ],
+  "baseline_open_flanked": 49,
+  "years": [
+   {
+    "year": 2010,
+    "valid": 49,
+    "closed": 0,
+    "open": 48,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 49,
+    "closed": 0,
+    "open": 49,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 49,
+    "closed": 0,
+    "open": 49,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 49,
+    "closed": 0,
+    "open": 49,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 49,
+    "closed": 0,
+    "open": 49,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 49,
+    "closed": 0,
+    "open": 49,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 49,
+    "closed": 0,
+    "open": 49,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 49,
+    "closed": 0,
+    "open": 47,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 49,
+    "closed": 0,
+    "open": 47,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 49,
+    "closed": 0,
+    "open": 47,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 49,
+    "closed": 0,
+    "open": 47,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 49,
+    "closed": 0,
+    "open": 47,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_wairarapa",
+  "source": "esri",
+  "stop": 0,
+  "pair": [
+   [
+    171,
+    12
+   ],
+   [
+    171,
+    13
+   ]
+  ],
+  "n": 1530,
+  "cell_km": {
+   "(171, 12)": 86.687,
+   "(171, 13)": 66.29
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 1,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 1,
+    "closed": 0,
+    "open": 1,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 1,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_wairarapa",
+  "source": "glc",
+  "stop": 0,
+  "pair": [
+   [
+    171,
+    12
+   ],
+   [
+    171,
+    13
+   ]
+  ],
+  "n": 1530,
+  "cell_km": {
+   "(171, 12)": 86.687,
+   "(171, 13)": 66.29
+  },
+  "baseline": [
+   2000,
+   2001
+  ],
+  "baseline_open_flanked": 13,
+  "years": [
+   {
+    "year": 2002,
+    "valid": 13,
+    "closed": 0,
+    "open": 13,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2003,
+    "valid": 13,
+    "closed": 0,
+    "open": 13,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2004,
+    "valid": 13,
+    "closed": 0,
+    "open": 13,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2005,
+    "valid": 13,
+    "closed": 0,
+    "open": 13,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2006,
+    "valid": 13,
+    "closed": 0,
+    "open": 12,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2007,
+    "valid": 13,
+    "closed": 0,
+    "open": 12,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2008,
+    "valid": 13,
+    "closed": 0,
+    "open": 12,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2009,
+    "valid": 13,
+    "closed": 0,
+    "open": 11,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2010,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 13,
+    "closed": 1,
+    "open": 11,
+    "largest_run": 1,
+    "run_first": 405,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_wairoa",
+  "source": "esri",
+  "stop": 2012,
+  "pair": [
+   [
+    172,
+    13
+   ],
+   [
+    172,
+    14
+   ]
+  ],
+  "n": 727,
+  "cell_km": {
+   "(172, 13)": 58.65,
+   "(172, 14)": 13.988
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 6,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 6,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 6,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 6,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 6,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 6,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "NZ_wairoa",
+  "source": "glc",
+  "stop": 2012,
+  "pair": [
+   [
+    172,
+    13
+   ],
+   [
+    172,
+    14
+   ]
+  ],
+  "n": 727,
+  "cell_km": {
+   "(172, 13)": 58.65,
+   "(172, 14)": 13.988
+  },
+  "baseline": [
+   2010,
+   2011
+  ],
+  "baseline_open_flanked": 24,
+  "years": [
+   {
+    "year": 2013,
+    "valid": 24,
+    "closed": 0,
+    "open": 23,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 24,
+    "closed": 0,
+    "open": 22,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 24,
+    "closed": 0,
+    "open": 20,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 24,
+    "closed": 0,
+    "open": 20,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 24,
+    "closed": 0,
+    "open": 20,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": true,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 24,
+    "closed": 0,
+    "open": 18,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 24,
+    "closed": 0,
+    "open": 16,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 24,
+    "closed": 0,
+    "open": 16,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 24,
+    "closed": 0,
+    "open": 16,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "ZA_barkly",
+  "source": "esri",
+  "stop": 2001,
+  "pair": [
+   [
+    99,
+    18
+   ],
+   [
+    100,
+    18
+   ]
+  ],
+  "n": 426,
+  "cell_km": {
+   "(99, 18)": 36.98,
+   "(100, 18)": 5.597
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "ZA_bellville",
+  "source": "esri",
+  "stop": 0,
+  "pair": [
+   [
+    95,
+    16
+   ],
+   [
+    96,
+    16
+   ]
+  ],
+  "n": 512,
+  "cell_km": {
+   "(95, 16)": 1.8,
+   "(96, 16)": 49.397
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "ZA_knysna",
+  "source": "esri",
+  "stop": 2006,
+  "pair": [
+   [
+    97,
+    16
+   ],
+   [
+    98,
+    16
+   ]
+  ],
+  "n": 595,
+  "cell_km": {
+   "(97, 16)": 37.066,
+   "(98, 16)": 22.379
+  },
+  "baseline": [
+   2017,
+   2018
+  ],
+  "baseline_open_flanked": 0,
+  "years": [
+   {
+    "year": 2019,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2022,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2023,
+    "valid": 0,
+    "closed": 0,
+    "open": 0,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ },
+ {
+  "route": "ZA_knysna",
+  "source": "glc",
+  "stop": 2006,
+  "pair": [
+   [
+    97,
+    16
+   ],
+   [
+    98,
+    16
+   ]
+  ],
+  "n": 595,
+  "cell_km": {
+   "(97, 16)": 37.066,
+   "(98, 16)": 22.379
+  },
+  "baseline": [
+   2004,
+   2005
+  ],
+  "baseline_open_flanked": 4,
+  "years": [
+   {
+    "year": 2007,
+    "valid": 4,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2008,
+    "valid": 4,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2009,
+    "valid": 4,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2010,
+    "valid": 4,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2011,
+    "valid": 4,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2012,
+    "valid": 4,
+    "closed": 0,
+    "open": 4,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2013,
+    "valid": 4,
+    "closed": 0,
+    "open": 3,
+    "largest_run": 0,
+    "run_first": null,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2014,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2015,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2016,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2017,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2018,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2019,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2020,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   },
+   {
+    "year": 2021,
+    "valid": 4,
+    "closed": 1,
+    "open": 2,
+    "largest_run": 1,
+    "run_first": 222,
+    "closed_majority": false,
+    "open_majority": false,
+    "local_patch": false
+   }
+  ]
+ }
+]

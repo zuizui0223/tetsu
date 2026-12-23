@@ -1,0 +1,24 @@
+{
+ "plants": {
+  "scaled_height_nonwoody": {
+   "per_half": 19,
+   "draws": 1000,
+   "complete": 0
+  },
+  "woody_fraction": {
+   "per_half": 19,
+   "draws": 1000,
+   "complete": 1000,
+   "partial_regrowth": 0.18538763064635744,
+   "active": 0.10367511026447752,
+   "relative": 0.08171252038187991
+  }
+ },
+ "butterflies": {
+  "edge_fraction": {
+   "per_half": 24,
+   "draws": 1000,
+   "complete": 1
+  }
+ }
+}

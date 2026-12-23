@@ -1,0 +1,2333 @@
+{
+  "ES": {
+    "eBird": {
+      "limits": [
+        "2019-01-08",
+        "2020-01-08",
+        "2021-01-08",
+        "2022-01-08"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                454,
+                71,
+                19
+              ],
+              [
+                419,
+                73,
+                16
+              ],
+              [
+                84,
+                19,
+                11
+              ],
+              [
+                126,
+                25,
+                15
+              ]
+            ],
+            "jaccard": 0.6888544891640866,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                590,
+                108,
+                16
+              ],
+              [
+                541,
+                100,
+                15
+              ],
+              [
+                178,
+                33,
+                17
+              ],
+              [
+                166,
+                27,
+                18
+              ]
+            ],
+            "jaccard": 0.6921052631578948,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                536,
+                110,
+                16
+              ],
+              [
+                609,
+                113,
+                16
+              ],
+              [
+                234,
+                38,
+                16
+              ],
+              [
+                234,
+                42,
+                17
+              ]
+            ],
+            "jaccard": 0.7573099415204678,
+            "traits": {}
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                300,
+                52,
+                19
+              ],
+              [
+                601,
+                66,
+                19
+              ],
+              [
+                123,
+                22,
+                16
+              ],
+              [
+                177,
+                31,
+                17
+              ]
+            ],
+            "jaccard": 0.868421052631579,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                446,
+                53,
+                19
+              ],
+              [
+                547,
+                64,
+                20
+              ],
+              [
+                113,
+                23,
+                15
+              ],
+              [
+                149,
+                21,
+                19
+              ]
+            ],
+            "jaccard": 0.875,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                492,
+                69,
+                20
+              ],
+              [
+                592,
+                67,
+                20
+              ],
+              [
+                113,
+                27,
+                19
+              ],
+              [
+                92,
+                22,
+                15
+              ]
+            ],
+            "jaccard": 0.85,
+            "traits": {}
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": -0.003328173374612886
+      },
+      "before_to_first12": {
+        "jaccard": 0.09020467836257307
+      },
+      "equal_record_jaccard": {
+        "n_per_half": 92,
+        "change": 0.07406630544592645
+      }
+    },
+    "plants": {
+      "limits": [
+        "2019-01-08",
+        "2020-01-08",
+        "2021-01-08",
+        "2022-01-08"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                111,
+                22,
+                88
+              ],
+              [
+                17,
+                13,
+                15
+              ],
+              [
+                19,
+                9,
+                18
+              ],
+              [
+                18,
+                8,
+                15
+              ]
+            ],
+            "jaccard": 0.025525990099009903,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  51,
+                  10,
+                  7,
+                  6
+                ],
+                "value": -0.6294427729167807
+              },
+              "woody_fraction": {
+                "n_known": [
+                  78,
+                  15,
+                  16,
+                  11
+                ],
+                "value": 0.40490238927738925
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                495,
+                75,
+                210
+              ],
+              [
+                270,
+                67,
+                145
+              ],
+              [
+                40,
+                12,
+                36
+              ],
+              [
+                25,
+                8,
+                23
+              ]
+            ],
+            "jaccard": 0.047017543859649125,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  123,
+                  85,
+                  15,
+                  7
+                ],
+                "value": -0.5259251858229606
+              },
+              "woody_fraction": {
+                "n_known": [
+                  193,
+                  134,
+                  33,
+                  20
+                ],
+                "value": 0.4209685205625195
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                618,
+                79,
+                311
+              ],
+              [
+                291,
+                80,
+                177
+              ],
+              [
+                93,
+                24,
+                80
+              ],
+              [
+                48,
+                17,
+                44
+              ]
+            ],
+            "jaccard": 0.07204483909566094,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  175,
+                  108,
+                  28,
+                  23
+                ],
+                "value": -0.6845724821199379
+              },
+              "woody_fraction": {
+                "n_known": [
+                  270,
+                  158,
+                  66,
+                  40
+                ],
+                "value": 0.331852810808507
+              }
+            }
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                48,
+                23,
+                44
+              ],
+              [
+                272,
+                23,
+                195
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                12,
+                6,
+                10
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  18,
+                  100,
+                  1,
+                  5
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  38,
+                  150,
+                  2,
+                  9
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                77,
+                23,
+                69
+              ],
+              [
+                180,
+                28,
+                134
+              ],
+              [
+                12,
+                8,
+                10
+              ],
+              [
+                25,
+                9,
+                25
+              ]
+            ],
+            "jaccard": 0.023525770004643246,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  29,
+                  54,
+                  2,
+                  10
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  57,
+                  115,
+                  9,
+                  24
+                ],
+                "value": 0.4263968344774981
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                167,
+                44,
+                128
+              ],
+              [
+                411,
+                46,
+                243
+              ],
+              [
+                157,
+                20,
+                120
+              ],
+              [
+                70,
+                20,
+                58
+              ]
+            ],
+            "jaccard": 0.1350648608491914,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  62,
+                  115,
+                  73,
+                  26
+                ],
+                "value": -0.6721122217349338
+              },
+              "woody_fraction": {
+                "n_known": [
+                  112,
+                  210,
+                  108,
+                  50
+                ],
+                "value": 0.291739417989418
+              }
+            }
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": null,
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      },
+      "before_to_first12": {
+        "jaccard": -0.08651179560853633,
+        "scaled_height_nonwoody": null,
+        "woody_fraction": 0.0455417067340676
+      },
+      "equal_record_jaccard": {
+        "n_per_half": 12,
+        "change": -0.0059548656720854005
+      }
+    },
+    "butterflies": {
+      "limits": [
+        "2019-01-08",
+        "2020-01-08",
+        "2021-01-08",
+        "2022-01-08"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                236,
+                46,
+                64
+              ],
+              [
+                113,
+                43,
+                43
+              ],
+              [
+                92,
+                20,
+                48
+              ],
+              [
+                60,
+                24,
+                31
+              ]
+            ],
+            "jaccard": 0.30972222222222223,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  35,
+                  19,
+                  24,
+                  15
+                ],
+                "value": 0.8775532581453634
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                453,
+                69,
+                70
+              ],
+              [
+                342,
+                69,
+                60
+              ],
+              [
+                79,
+                21,
+                41
+              ],
+              [
+                171,
+                31,
+                53
+              ]
+            ],
+            "jaccard": 0.4151034151034151,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  36,
+                  32,
+                  14,
+                  26
+                ],
+                "value": 0.8694673382173382
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                1062,
+                138,
+                95
+              ],
+              [
+                843,
+                131,
+                85
+              ],
+              [
+                321,
+                55,
+                85
+              ],
+              [
+                258,
+                59,
+                68
+              ]
+            ],
+            "jaccard": 0.49983766233766236,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  51,
+                  43,
+                  45,
+                  31
+                ],
+                "value": 0.8789736649848736
+              }
+            }
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                80,
+                26,
+                31
+              ],
+              [
+                142,
+                49,
+                34
+              ],
+              [
+                47,
+                14,
+                25
+              ],
+              [
+                101,
+                11,
+                39
+              ]
+            ],
+            "jaccard": 0.48038176033934255,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  12,
+                  15,
+                  11,
+                  15
+                ],
+                "value": 0.8068181818181819
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                117,
+                30,
+                30
+              ],
+              [
+                97,
+                35,
+                28
+              ],
+              [
+                33,
+                18,
+                15
+              ],
+              [
+                80,
+                8,
+                29
+              ]
+            ],
+            "jaccard": 0.4691722972972973,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  13,
+                  12,
+                  4,
+                  10
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                153,
+                68,
+                34
+              ],
+              [
+                367,
+                70,
+                45
+              ],
+              [
+                103,
+                37,
+                25
+              ],
+              [
+                376,
+                42,
+                48
+              ]
+            ],
+            "jaccard": 0.4746212121212121,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  14,
+                  18,
+                  11,
+                  20
+                ],
+                "value": 0.7829184704184704
+              }
+            }
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": 0.11659065592323808,
+        "edge_fraction": null
+      },
+      "before_to_first12": {
+        "jaccard": 0.07928533241033248,
+        "edge_fraction": null
+      },
+      "equal_record_jaccard": {
+        "n_per_half": 33,
+        "change": -0.03343265469707626
+      }
+    },
+    "low": {
+      "limits": [
+        "2019-01-08",
+        "2020-01-08",
+        "2021-01-08",
+        "2022-01-08"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                125,
+                22,
+                13
+              ],
+              [
+                57,
+                25,
+                12
+              ],
+              [
+                3,
+                3,
+                1
+              ],
+              [
+                33,
+                10,
+                8
+              ]
+            ],
+            "jaccard": null,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                406,
+                40,
+                13
+              ],
+              [
+                215,
+                36,
+                14
+              ],
+              [
+                10,
+                7,
+                6
+              ],
+              [
+                20,
+                9,
+                7
+              ]
+            ],
+            "jaccard": 0.38095238095238093,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                625,
+                79,
+                12
+              ],
+              [
+                333,
+                56,
+                11
+              ],
+              [
+                20,
+                11,
+                7
+              ],
+              [
+                55,
+                16,
+                11
+              ]
+            ],
+            "jaccard": 0.6346153846153846,
+            "traits": {}
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                35,
+                24,
+                12
+              ],
+              [
+                45,
+                20,
+                15
+              ],
+              [
+                20,
+                8,
+                9
+              ],
+              [
+                14,
+                8,
+                7
+              ]
+            ],
+            "jaccard": 0.5416666666666667,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                51,
+                24,
+                14
+              ],
+              [
+                47,
+                20,
+                12
+              ],
+              [
+                9,
+                6,
+                5
+              ],
+              [
+                33,
+                6,
+                10
+              ]
+            ],
+            "jaccard": null,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                53,
+                26,
+                13
+              ],
+              [
+                130,
+                36,
+                15
+              ],
+              [
+                23,
+                14,
+                9
+              ],
+              [
+                132,
+                28,
+                14
+              ]
+            ],
+            "jaccard": 0.64375,
+            "traits": {}
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": null
+      },
+      "before_to_first12": {
+        "jaccard": null
+      },
+      "equal_record_jaccard": null
+    }
+  },
+  "JP": {
+    "eBird": {
+      "limits": [
+        "2017-04-01",
+        "2018-04-01",
+        "2019-04-01",
+        "2020-04-01"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                30,
+                9,
+                9
+              ],
+              [
+                43,
+                12,
+                7
+              ],
+              [
+                25,
+                8,
+                8
+              ],
+              [
+                42,
+                14,
+                10
+              ]
+            ],
+            "jaccard": 0.6136363636363636,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                68,
+                13,
+                11
+              ],
+              [
+                39,
+                10,
+                9
+              ],
+              [
+                33,
+                15,
+                9
+              ],
+              [
+                45,
+                15,
+                8
+              ]
+            ],
+            "jaccard": 0.6818181818181819,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                129,
+                15,
+                10
+              ],
+              [
+                44,
+                12,
+                12
+              ],
+              [
+                77,
+                20,
+                12
+              ],
+              [
+                123,
+                16,
+                10
+              ]
+            ],
+            "jaccard": 0.8321678321678322,
+            "traits": {}
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                5,
+                5,
+                4
+              ],
+              [
+                7,
+                4,
+                5
+              ],
+              [
+                97,
+                22,
+                8
+              ],
+              [
+                119,
+                25,
+                10
+              ]
+            ],
+            "jaccard": null,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                20,
+                5,
+                7
+              ],
+              [
+                13,
+                8,
+                6
+              ],
+              [
+                147,
+                34,
+                11
+              ],
+              [
+                164,
+                41,
+                11
+              ]
+            ],
+            "jaccard": 0.5227272727272727,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                14,
+                8,
+                8
+              ],
+              [
+                22,
+                9,
+                6
+              ],
+              [
+                233,
+                45,
+                10
+              ],
+              [
+                184,
+                39,
+                12
+              ]
+            ],
+            "jaccard": 0.5606060606060606,
+            "traits": {}
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": null
+      },
+      "before_to_first12": {
+        "jaccard": 0.11247086247086246
+      },
+      "equal_record_jaccard": {
+        "n_per_half": 13,
+        "change": -0.038716724247974524
+      }
+    },
+    "plants": {
+      "limits": [
+        "2017-04-01",
+        "2018-04-01",
+        "2019-04-01",
+        "2020-04-01"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                8,
+                4,
+                8
+              ],
+              [
+                3,
+                2,
+                3
+              ],
+              [
+                39,
+                7,
+                35
+              ],
+              [
+                21,
+                11,
+                19
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  3,
+                  2,
+                  21,
+                  7
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  6,
+                  3,
+                  32,
+                  15
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                18,
+                4,
+                17
+              ],
+              [
+                6,
+                4,
+                4
+              ],
+              [
+                61,
+                12,
+                56
+              ],
+              [
+                21,
+                12,
+                20
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  6,
+                  1,
+                  16,
+                  7
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  15,
+                  4,
+                  46,
+                  15
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                12,
+                7,
+                10
+              ],
+              [
+                6,
+                4,
+                6
+              ],
+              [
+                40,
+                12,
+                34
+              ],
+              [
+                49,
+                15,
+                41
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  1,
+                  2,
+                  12,
+                  17
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  9,
+                  5,
+                  25,
+                  34
+                ],
+                "value": null
+              }
+            }
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                9,
+                2,
+                9
+              ],
+              [
+                2,
+                2,
+                2
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  0,
+                  1,
+                  4,
+                  1
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  0,
+                  1,
+                  7,
+                  2
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                9,
+                1,
+                9
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                2,
+                23
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  3,
+                  0,
+                  7,
+                  1
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  9,
+                  0,
+                  19,
+                  3
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                24,
+                12,
+                20
+              ],
+              [
+                24,
+                11,
+                22
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  1,
+                  1,
+                  7,
+                  12
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  1,
+                  1,
+                  16,
+                  20
+                ],
+                "value": null
+              }
+            }
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": null,
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      },
+      "before_to_first12": {
+        "jaccard": null,
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      },
+      "equal_record_jaccard": null
+    },
+    "butterflies": {
+      "limits": [
+        "2017-04-01",
+        "2018-04-01",
+        "2019-04-01",
+        "2020-04-01"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                3,
+                4
+              ],
+              [
+                2,
+                2,
+                2
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4
+              ],
+              [
+                5,
+                3,
+                5
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  0,
+                  1,
+                  3,
+                  0
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                7,
+                2,
+                6
+              ],
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                29,
+                5,
+                21
+              ],
+              [
+                4,
+                4,
+                4
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  1,
+                  0,
+                  9,
+                  1
+                ],
+                "value": null
+              }
+            }
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                24,
+                4,
+                12
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  0,
+                  0,
+                  4,
+                  0
+                ],
+                "value": null
+              }
+            }
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": null,
+        "edge_fraction": null
+      },
+      "before_to_first12": {
+        "jaccard": null,
+        "edge_fraction": null
+      },
+      "equal_record_jaccard": null
+    }
+  },
+  "SK": {
+    "eBird": {
+      "limits": [
+        "2016-04-01",
+        "2017-04-01",
+        "2018-04-01",
+        "2019-04-01"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                30,
+                10,
+                9
+              ],
+              [
+                30,
+                8,
+                7
+              ],
+              [
+                14,
+                5,
+                8
+              ],
+              [
+                121,
+                4,
+                7
+              ]
+            ],
+            "jaccard": 0.55,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                20,
+                8,
+                7
+              ],
+              [
+                63,
+                7,
+                8
+              ],
+              [
+                21,
+                6,
+                5
+              ],
+              [
+                135,
+                6,
+                12
+              ]
+            ],
+            "jaccard": 0.452991452991453,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                39,
+                10,
+                10
+              ],
+              [
+                67,
+                9,
+                8
+              ],
+              [
+                26,
+                11,
+                7
+              ],
+              [
+                127,
+                7,
+                10
+              ]
+            ],
+            "jaccard": 0.45104895104895104,
+            "traits": {}
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                70,
+                26,
+                13
+              ],
+              [
+                132,
+                32,
+                13
+              ],
+              [
+                309,
+                41,
+                16
+              ],
+              [
+                377,
+                33,
+                16
+              ]
+            ],
+            "jaccard": 0.7058823529411765,
+            "traits": {}
+          },
+          "before": {
+            "counts": [
+              [
+                132,
+                40,
+                11
+              ],
+              [
+                99,
+                33,
+                13
+              ],
+              [
+                356,
+                42,
+                15
+              ],
+              [
+                528,
+                53,
+                16
+              ]
+            ],
+            "jaccard": 0.71875,
+            "traits": {}
+          },
+          "first12": {
+            "counts": [
+              [
+                180,
+                35,
+                15
+              ],
+              [
+                121,
+                40,
+                14
+              ],
+              [
+                372,
+                55,
+                16
+              ],
+              [
+                526,
+                62,
+                16
+              ]
+            ],
+            "jaccard": 0.90625,
+            "traits": {}
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": -0.10987619406737054
+      },
+      "before_to_first12": {
+        "jaccard": -0.18944250194250195
+      },
+      "equal_record_jaccard": {
+        "n_per_half": 20,
+        "change": -0.09211501484626688
+      }
+    },
+    "plants": {
+      "limits": [
+        "2016-04-01",
+        "2017-04-01",
+        "2018-04-01",
+        "2019-04-01"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                11,
+                5,
+                11
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  0,
+                  0,
+                  3,
+                  0
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  0,
+                  0,
+                  11,
+                  1
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                4,
+                2,
+                4
+              ],
+              [
+                6,
+                2,
+                6
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  0,
+                  0,
+                  1,
+                  2
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  3,
+                  1,
+                  4,
+                  4
+                ],
+                "value": null
+              }
+            }
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                3,
+                6
+              ],
+              [
+                7,
+                3,
+                7
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  1,
+                  0,
+                  6,
+                  6
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                3,
+                5
+              ],
+              [
+                4,
+                4,
+                4
+              ],
+              [
+                10,
+                3,
+                10
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  0,
+                  4,
+                  3,
+                  8
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                12,
+                8,
+                11
+              ],
+              [
+                14,
+                7,
+                12
+              ],
+              [
+                10,
+                5,
+                8
+              ],
+              [
+                55,
+                10,
+                48
+              ]
+            ],
+            "jaccard": 0.0,
+            "traits": {
+              "scaled_height_nonwoody": {
+                "n_known": [
+                  2,
+                  6,
+                  4,
+                  19
+                ],
+                "value": null
+              },
+              "woody_fraction": {
+                "n_known": [
+                  9,
+                  9,
+                  6,
+                  41
+                ],
+                "value": 0.2632113821138211
+              }
+            }
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": null,
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      },
+      "before_to_first12": {
+        "jaccard": null,
+        "scaled_height_nonwoody": null,
+        "woody_fraction": null
+      },
+      "equal_record_jaccard": null
+    },
+    "butterflies": {
+      "limits": [
+        "2016-04-01",
+        "2017-04-01",
+        "2018-04-01",
+        "2019-04-01"
+      ],
+      "periods": {
+        "stop": {
+          "previous": {
+            "counts": [
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                32,
+                2,
+                12
+              ],
+              [
+                8,
+                5,
+                8
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  0,
+                  0,
+                  4,
+                  3
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                8,
+                8,
+                6
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                23,
+                5,
+                15
+              ],
+              [
+                32,
+                7,
+                16
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  2,
+                  0,
+                  5,
+                  6
+                ],
+                "value": null
+              }
+            }
+          }
+        },
+        "live": {
+          "previous": {
+            "counts": [
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                9,
+                4,
+                7
+              ],
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                24,
+                6,
+                12
+              ]
+            ],
+            "jaccard": null,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  0,
+                  3,
+                  1,
+                  5
+                ],
+                "value": null
+              }
+            }
+          },
+          "before": {
+            "counts": [
+              [
+                12,
+                6,
+                11
+              ],
+              [
+                16,
+                6,
+                15
+              ],
+              [
+                27,
+                7,
+                22
+              ],
+              [
+                15,
+                11,
+                12
+              ]
+            ],
+            "jaccard": 0.16586921850079744,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  7,
+                  8,
+                  13,
+                  3
+                ],
+                "value": null
+              }
+            }
+          },
+          "first12": {
+            "counts": [
+              [
+                19,
+                11,
+                13
+              ],
+              [
+                13,
+                8,
+                9
+              ],
+              [
+                44,
+                10,
+                29
+              ],
+              [
+                60,
+                17,
+                37
+              ]
+            ],
+            "jaccard": 0.15406162464985995,
+            "traits": {
+              "edge_fraction": {
+                "n_known": [
+                  6,
+                  6,
+                  11,
+                  18
+                ],
+                "value": 1
+              }
+            }
+          }
+        }
+      },
+      "previous_to_before": {
+        "jaccard": null,
+        "edge_fraction": null
+      },
+      "before_to_first12": {
+        "jaccard": null,
+        "edge_fraction": null
+      },
+      "equal_record_jaccard": null
+    }
+  }
+}

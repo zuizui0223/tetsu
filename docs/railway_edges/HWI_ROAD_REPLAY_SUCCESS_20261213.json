@@ -1,0 +1,657 @@
+{
+  "version": "tetsu-hwi-road-replay-receipt-v1",
+  "status": "pass",
+  "original_estimator": "b9aa1271bef2b564fc3f1672d82c9aa75d4a0d9a",
+  "original_run": 46084409163,
+  "tolerance": 1e-8,
+  "model_checks": 96,
+  "output_leaf_checks": 1577,
+  "panels": [
+    {
+      "land": 0.5,
+      "historical_native": {
+        "raw": {
+          "n": 693,
+          "models": {
+            "prior_same_support": {
+              "status": "estimated",
+              "n_pairs": 693,
+              "n_blocks": 81,
+              "n_blocks_residual_active": 36,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": {
+                "estimate": 0.03169389662196441,
+                "interval95_approx": [
+                  0.0048468465234109935,
+                  0.05854094672051782
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.03170300624904425,
+                "interval95_approx": [
+                  0.006725421216514801,
+                  0.0566805912815737
+                ]
+              },
+              "road": null
+            },
+            "cross_highway": {
+              "status": "estimated",
+              "n_pairs": 693,
+              "n_blocks": 81,
+              "n_blocks_residual_active": 36,
+              "n_blocks_residual_road": 36,
+              "active_minus_inactive": {
+                "estimate": 0.03205359590798049,
+                "interval95_approx": [
+                  0.004983154299241961,
+                  0.05912403751671901
+                ]
+              },
+              "active_minus_road": {
+                "estimate": 0.02014889746207508,
+                "interval95_approx": [
+                  -0.005233494846705197,
+                  0.045531289770855354
+                ]
+              },
+              "inactive_minus_road": {
+                "estimate": -0.011904698445905408,
+                "interval95_approx": [
+                  -0.037134775997805985,
+                  0.013325379105995166
+                ]
+              },
+              "active": {
+                "estimate": 0.030863746798457516,
+                "interval95_approx": [
+                  0.006748969714238311,
+                  0.054978523882676725
+                ]
+              },
+              "road": {
+                "estimate": 0.010714849336382438,
+                "interval95_approx": [
+                  -0.01049108314894548,
+                  0.031920781821710355
+                ]
+              }
+            },
+            "cross_primary_road": {
+              "status": "estimated",
+              "n_pairs": 693,
+              "n_blocks": 81,
+              "n_blocks_residual_active": 36,
+              "n_blocks_residual_road": 21,
+              "active_minus_inactive": {
+                "estimate": 0.03247801408684829,
+                "interval95_approx": [
+                  0.005121844695352141,
+                  0.059834183478344447
+                ]
+              },
+              "active_minus_road": {
+                "estimate": 0.04002671656207528,
+                "interval95_approx": [
+                  -0.00007346236239005877,
+                  0.08012689548654062
+                ]
+              },
+              "inactive_minus_road": {
+                "estimate": 0.007548702475226991,
+                "interval95_approx": [
+                  -0.023756756118371,
+                  0.038854161068824986
+                ]
+              },
+              "active": {
+                "estimate": 0.03249053278768478,
+                "interval95_approx": [
+                  0.007373324984939488,
+                  0.05760774059043007
+                ]
+              },
+              "road": {
+                "estimate": -0.007536183774390498,
+                "interval95_approx": [
+                  -0.03664816381246137,
+                  0.021575796263680377
+                ]
+              }
+            }
+          }
+        },
+        "habitat_migration_standardized": {
+          "n": 396,
+          "models": {
+            "prior_same_support": {
+              "status": "estimated",
+              "n_pairs": 396,
+              "n_blocks": 51,
+              "n_blocks_residual_active": 23,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": {
+                "estimate": 0.0033123124659026624,
+                "interval95_approx": [
+                  -0.02364162679148741,
+                  0.030266251723292732
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.004312983999114644,
+                "interval95_approx": [
+                  -0.01845687260949678,
+                  0.027082840607726068
+                ]
+              },
+              "road": null
+            },
+            "cross_highway": {
+              "status": "estimated",
+              "n_pairs": 396,
+              "n_blocks": 51,
+              "n_blocks_residual_active": 23,
+              "n_blocks_residual_road": 26,
+              "active_minus_inactive": {
+                "estimate": 0.0027168767978409682,
+                "interval95_approx": [
+                  -0.024155537789161144,
+                  0.029589291384843078
+                ]
+              },
+              "active_minus_road": {
+                "estimate": -0.007063798312608536,
+                "interval95_approx": [
+                  -0.03591472996746753,
+                  0.02178713334225046
+                ]
+              },
+              "inactive_minus_road": {
+                "estimate": -0.009780675110449505,
+                "interval95_approx": [
+                  -0.04384651087200128,
+                  0.02428516065110227
+                ]
+              },
+              "active": {
+                "estimate": 0.0034095629786567265,
+                "interval95_approx": [
+                  -0.019055698584841543,
+                  0.025874824542154996
+                ]
+              },
+              "road": {
+                "estimate": 0.010473361291265262,
+                "interval95_approx": [
+                  -0.009381217981856649,
+                  0.030327940564387174
+                ]
+              }
+            },
+            "cross_primary_road": {
+              "status": "estimated",
+              "n_pairs": 396,
+              "n_blocks": 51,
+              "n_blocks_residual_active": 23,
+              "n_blocks_residual_road": 8,
+              "active_minus_inactive": {
+                "estimate": 0.003374819058480713,
+                "interval95_approx": [
+                  -0.02359491763060025,
+                  0.030344555747561678
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.004568029391350527,
+                "interval95_approx": [
+                  -0.01937250249922419,
+                  0.028508561281925242
+                ]
+              },
+              "road": null
+            }
+          }
+        }
+      },
+      "benchmark_2025_original_hwi_geography": {
+        "raw": {
+          "n": 537,
+          "models": {
+            "prior_same_support": {
+              "status": "estimated",
+              "n_pairs": 537,
+              "n_blocks": 72,
+              "n_blocks_residual_active": 29,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": {
+                "estimate": 0.028993117653880573,
+                "interval95_approx": [
+                  0.002406113087260891,
+                  0.05558012222050025
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.02039421041806581,
+                "interval95_approx": [
+                  -0.0022238418715327495,
+                  0.04301226270766437
+                ]
+              },
+              "road": null
+            },
+            "cross_highway": {
+              "status": "estimated",
+              "n_pairs": 537,
+              "n_blocks": 72,
+              "n_blocks_residual_active": 29,
+              "n_blocks_residual_road": 32,
+              "active_minus_inactive": {
+                "estimate": 0.02844741520106763,
+                "interval95_approx": [
+                  0.001996543116919873,
+                  0.05489828728521539
+                ]
+              },
+              "active_minus_road": {
+                "estimate": 0.015417786012478084,
+                "interval95_approx": [
+                  -0.012549315817565503,
+                  0.043384887842521674
+                ]
+              },
+              "inactive_minus_road": {
+                "estimate": -0.013029629188589548,
+                "interval95_approx": [
+                  -0.03626752140205443,
+                  0.01020826302487533
+                ]
+              },
+              "active": {
+                "estimate": 0.01975952896894528,
+                "interval95_approx": [
+                  -0.0025685590524131864,
+                  0.04208761699030375
+                ]
+              },
+              "road": {
+                "estimate": 0.004341742956467195,
+                "interval95_approx": [
+                  -0.012798379929363356,
+                  0.021481865842297748
+                ]
+              }
+            },
+            "cross_primary_road": {
+              "status": "estimated",
+              "n_pairs": 537,
+              "n_blocks": 72,
+              "n_blocks_residual_active": 29,
+              "n_blocks_residual_road": 17,
+              "active_minus_inactive": {
+                "estimate": 0.02774207725890781,
+                "interval95_approx": [
+                  0.0017182967382762641,
+                  0.05376585777953935
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.019248634509555478,
+                "interval95_approx": [
+                  -0.002952008698332835,
+                  0.04144927771744379
+                ]
+              },
+              "road": null
+            }
+          }
+        },
+        "habitat_migration_standardized": {
+          "n": 291,
+          "models": {
+            "prior_same_support": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 291,
+              "n_blocks": 48,
+              "n_blocks_residual_active": 19,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            },
+            "cross_highway": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 291,
+              "n_blocks": 48,
+              "n_blocks_residual_active": 19,
+              "n_blocks_residual_road": 20,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            },
+            "cross_primary_road": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 291,
+              "n_blocks": 48,
+              "n_blocks_residual_active": 19,
+              "n_blocks_residual_road": 7,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "land": 0.8,
+      "historical_native": {
+        "raw": {
+          "n": 551,
+          "models": {
+            "prior_same_support": {
+              "status": "estimated",
+              "n_pairs": 551,
+              "n_blocks": 64,
+              "n_blocks_residual_active": 29,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": {
+                "estimate": 0.010987902292278594,
+                "interval95_approx": [
+                  -0.014329928876946701,
+                  0.03630573346150389
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.0047068772672913435,
+                "interval95_approx": [
+                  -0.0125531359606534,
+                  0.021966890495236088
+                ]
+              },
+              "road": null
+            },
+            "cross_highway": {
+              "status": "estimated",
+              "n_pairs": 551,
+              "n_blocks": 64,
+              "n_blocks_residual_active": 29,
+              "n_blocks_residual_road": 25,
+              "active_minus_inactive": {
+                "estimate": 0.010855904191928094,
+                "interval95_approx": [
+                  -0.014593336908191958,
+                  0.03630514529204815
+                ]
+              },
+              "active_minus_road": {
+                "estimate": 0.008791004156626987,
+                "interval95_approx": [
+                  -0.016537148423074587,
+                  0.034119156736328565
+                ]
+              },
+              "inactive_minus_road": {
+                "estimate": -0.0020649000353011064,
+                "interval95_approx": [
+                  -0.028111529320174647,
+                  0.023981729249572432
+                ]
+              },
+              "active": {
+                "estimate": 0.004795312832519265,
+                "interval95_approx": [
+                  -0.012452525630489632,
+                  0.02204315129552816
+                ]
+              },
+              "road": {
+                "estimate": -0.003995691324107723,
+                "interval95_approx": [
+                  -0.024573962025559972,
+                  0.016582579377344527
+                ]
+              }
+            },
+            "cross_primary_road": {
+              "status": "estimated",
+              "n_pairs": 551,
+              "n_blocks": 64,
+              "n_blocks_residual_active": 29,
+              "n_blocks_residual_road": 13,
+              "active_minus_inactive": {
+                "estimate": 0.012931451178511993,
+                "interval95_approx": [
+                  -0.01216005199709947,
+                  0.03802295435412346
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.006375935554236955,
+                "interval95_approx": [
+                  -0.011178949709121078,
+                  0.023930820817594987
+                ]
+              },
+              "road": null
+            }
+          }
+        },
+        "habitat_migration_standardized": {
+          "n": 317,
+          "models": {
+            "prior_same_support": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 317,
+              "n_blocks": 43,
+              "n_blocks_residual_active": 18,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            },
+            "cross_highway": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 317,
+              "n_blocks": 43,
+              "n_blocks_residual_active": 18,
+              "n_blocks_residual_road": 15,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            },
+            "cross_primary_road": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 317,
+              "n_blocks": 43,
+              "n_blocks_residual_active": 18,
+              "n_blocks_residual_road": 6,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            }
+          }
+        }
+      },
+      "benchmark_2025_original_hwi_geography": {
+        "raw": {
+          "n": 424,
+          "models": {
+            "prior_same_support": {
+              "status": "estimated",
+              "n_pairs": 424,
+              "n_blocks": 57,
+              "n_blocks_residual_active": 24,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": {
+                "estimate": 0.016101302206310175,
+                "interval95_approx": [
+                  -0.0071487977245601325,
+                  0.03935140213718048
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": 0.0010014545921946557,
+                "interval95_approx": [
+                  -0.01645669316424895,
+                  0.018459602348638263
+                ]
+              },
+              "road": null
+            },
+            "cross_highway": {
+              "status": "estimated",
+              "n_pairs": 424,
+              "n_blocks": 57,
+              "n_blocks_residual_active": 24,
+              "n_blocks_residual_road": 20,
+              "active_minus_inactive": {
+                "estimate": 0.0158603737595114,
+                "interval95_approx": [
+                  -0.007196755454740689,
+                  0.038917502973763486
+                ]
+              },
+              "active_minus_road": {
+                "estimate": 0.006259713425655627,
+                "interval95_approx": [
+                  -0.020381805363715304,
+                  0.03290123221502656
+                ]
+              },
+              "inactive_minus_road": {
+                "estimate": -0.009600660333855773,
+                "interval95_approx": [
+                  -0.03174793259574872,
+                  0.012546611928037174
+                ]
+              },
+              "active": {
+                "estimate": 0.0009139161774282096,
+                "interval95_approx": [
+                  -0.016481748135735597,
+                  0.018309580490592014
+                ]
+              },
+              "road": {
+                "estimate": -0.005345797248227417,
+                "interval95_approx": [
+                  -0.026283271141683606,
+                  0.015591676645228772
+                ]
+              }
+            },
+            "cross_primary_road": {
+              "status": "estimated",
+              "n_pairs": 424,
+              "n_blocks": 57,
+              "n_blocks_residual_active": 24,
+              "n_blocks_residual_road": 12,
+              "active_minus_inactive": {
+                "estimate": 0.013619587531178713,
+                "interval95_approx": [
+                  -0.009092068399206123,
+                  0.03633124346156355
+                ]
+              },
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": {
+                "estimate": -0.0008272825680823785,
+                "interval95_approx": [
+                  -0.018388618719698532,
+                  0.016734053583533776
+                ]
+              },
+              "road": null
+            }
+          }
+        },
+        "habitat_migration_standardized": {
+          "n": 227,
+          "models": {
+            "prior_same_support": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 227,
+              "n_blocks": 39,
+              "n_blocks_residual_active": 15,
+              "n_blocks_residual_road": null,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            },
+            "cross_highway": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 227,
+              "n_blocks": 39,
+              "n_blocks_residual_active": 15,
+              "n_blocks_residual_road": 14,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            },
+            "cross_primary_road": {
+              "status": "insufficient residual crossing support",
+              "n_pairs": 227,
+              "n_blocks": 39,
+              "n_blocks_residual_active": 15,
+              "n_blocks_residual_road": 6,
+              "active_minus_inactive": null,
+              "active_minus_road": null,
+              "inactive_minus_road": null,
+              "active": null,
+              "road": null
+            }
+          }
+        }
+      }
+    }
+  ],
+  "scope": "Replay archived GRIP4 type-1 and type-2 crossing comparisons on original historical and 2025 benchmark panels, with both land thresholds and FE definitions, preserving support gates; no raw observation/road geometry scan or new model selection.",
+  "execution": {
+    "date_jst": "2026-12-13",
+    "run_id": 49085716623,
+    "job_id": 150990562384,
+    "head_sha": "3e26c9a0f1e654dadc8a0a9b02cbe7a49bd157c8",
+    "conclusion": "success",
+    "artifact_id": 16663129750,
+    "artifact_zip_sha256": "8316a6f8c93f596b401d428125ee07fd358ddbf31afc161b65af39ee10f5895f",
+    "input_archives_verified": 21,
+    "external_source_sha256": {
+      "ne": "718ac51d68ed2bf5de4f563fff2e2e045db706c1d3222805f3e317140a64213b",
+      "climate": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf"
+    },
+    "receipt_origin": "Successful job stdout and artifact metadata; detailed ZIP has not been downloaded independently in this session."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "version": "tetsu-hwi-raw-source-preflight-v1",
+  "checked_at_utc": "2026-12-08T00:49:18.145899+00:00",
+  "bucket": "inaturalist-open-data",
+  "root_objects": [
+    {
+      "status": "accessible",
+      "key": "observations.csv.gz",
+      "etag": "402c6f958d082b143c57ded2fdf89fd9-27",
+      "bytes": 13930099036,
+      "last_modified": "2026-11-27T22:53:40+00:00",
+      "version_id": "null",
+      "expected_bytes": 13697505636,
+      "expected_etag": "4539360677c8190d9aa12dbf6982ee72-27",
+      "expected_sha256": "1c48a9646f3bf6d56ffdfdc91a1a176c173c98014830ad48fa162b2803c3b279",
+      "metadata_match": false
+    },
+    {
+      "status": "accessible",
+      "key": "taxa.csv.gz",
+      "etag": "cb790c5b804ca6f5327f09b0fa705bb7",
+      "bytes": 40348764,
+      "last_modified": "2026-11-27T23:32:26+00:00",
+      "version_id": "null",
+      "expected_bytes": 40184871,
+      "expected_etag": "0a6a162c57bb2f24ea4f00c76c20080d",
+      "expected_sha256": "011d8480747419b1bbbd1ba85d2d0bcd24681c5a72487e384df4f45ba8951117",
+      "metadata_match": false
+    }
+  ],
+  "dated_candidate": {
+    "status": "accessible",
+    "key": "metadata/inaturalist-open-data-20261027.tar.gz",
+    "etag": "c7001b0a7766bd93f9128f542edb0243-71",
+    "bytes": 36704646167,
+    "last_modified": "2026-10-27T22:15:09+00:00",
+    "version_id": "null"
+  },
+  "public_listing": {
+    "status": "accessible",
+    "keys": [
+      {
+        "key": "metadata/inaturalist-open-data-20260127.tar.gz",
+        "bytes": 29299568652,
+        "last_modified": "2026-01-27T15:00:38+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260227.tar.gz",
+        "bytes": 29704314326,
+        "last_modified": "2026-03-04T19:30:42+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260408.tar.gz",
+        "bytes": 30503406508,
+        "last_modified": "2026-04-09T18:56:47+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260427.tar.gz",
+        "bytes": 31136502672,
+        "last_modified": "2026-04-27T13:21:48+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260527.tar.gz",
+        "bytes": 32173442446,
+        "last_modified": "2026-05-27T15:56:25+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260627.tar.gz",
+        "bytes": 33185347069,
+        "last_modified": "2026-06-27T15:26:46+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260727.tar.gz",
+        "bytes": 34188092886,
+        "last_modified": "2026-07-27T16:17:20+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260827.tar.gz",
+        "bytes": 35093052336,
+        "last_modified": "2026-08-27T17:04:06+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20260927.tar.gz",
+        "bytes": 35966549880,
+        "last_modified": "2026-09-27T17:31:41+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20261027.tar.gz",
+        "bytes": 36704646167,
+        "last_modified": "2026-10-27T22:15:09+00:00"
+      },
+      {
+        "key": "metadata/inaturalist-open-data-20261127.tar.gz",
+        "bytes": 37387411602,
+        "last_modified": "2026-11-28T00:15:40+00:00"
+      }
+    ]
+  },
+  "decision": "dated_bundle_accessible_members_and_sha256_unverified",
+  "scope": "Public object metadata only; no byte hash of source bodies, no raw scan, no retrieval of personal data. A 403, 404 or connection error does not establish permanent loss of an old source.",
+  "required_next": "Only exact compressed input SHA256 matches can authorize the original scanner. If a dated bundle exists, inspect its member format and hashes in a separate authorized workflow. Do not silently substitute a newer monthly snapshot.",
+  "provenance": {
+    "verified_revision": "c84d26e5c5dc99f35dcd63889a980e40b3e22645",
+    "run": 47957154850,
+    "job": 147109922762,
+    "conclusion": "success",
+    "artifact": {
+      "id": 16121274084,
+      "bytes": 1352,
+      "digest_metadata": "sha256:97e684678923f98101931cd86f7fbe9385f650cff69e346c0d80591d44d4a4db",
+      "expires_at": "2027-03-08T00:49:07Z"
+    },
+    "transcription": "Actual successful stdout and artifact metadata; archive body not downloaded."
+  }
+}

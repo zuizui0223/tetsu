@@ -1,0 +1,22 @@
+{
+  "global.RData": {
+    "bytes": 3279542,
+    "sha256": "d550c11c7c869e33e897af1f03b5dc01b274acb8b6cbc86ef3ed8c3a469a95ed"
+  },
+  "global_modes.csv": {
+    "bytes": 22260165,
+    "sha256": "87f46f60fe62c784a8e644eb7b1546f4f4e50d8021d8b87aab3fdb1cd2e505ee"
+  },
+  "global_trees.zip": {
+    "bytes": 1554425,
+    "sha256": "754b982bcd1197b60797487703e16172438167efcf7519db02d1b12f97c141c7"
+  },
+  "global_links.csv": {
+    "bytes": 1343093,
+    "sha256": "e7e6ede6c81b517d5b1ea9b084c0bce504a04fdcb8cab29d8f6b6f37c7069495"
+  },
+  "global_counts.csv.gz": {
+    "bytes": 757161,
+    "sha256": "66990a90a5663c13263befa8d24021cc02c92a57279bf8a795f9121c5cfcd367"
+  }
+}

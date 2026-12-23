@@ -1,0 +1,884 @@
+{
+  "diet_file_sha256": "d08be3be4fda9dfc36a7b8dea8e35031643ee29a702122708c9f5371de3043ce",
+  "original_avian_links": 4459,
+  "datasets_with_named_avian_prey": 1094,
+  "same_continent": {
+    "regions": {
+      "Africa": {
+        "candidate_boundaries": 28,
+        "samples": 48,
+        "low": {
+          "prey_species": 15,
+          "predators": 9,
+          "links": 21,
+          "boundaries": 28,
+          "excess": 0.02311012417670045,
+          "p_negative": 0.646
+        },
+        "high": {
+          "prey_species": 73,
+          "predators": 9,
+          "links": 110,
+          "boundaries": 28,
+          "excess": 0.015110838524447567,
+          "p_negative": 0.734
+        }
+      },
+      "Asia": {
+        "candidate_boundaries": 30,
+        "samples": 89,
+        "low": {
+          "prey_species": 10,
+          "predators": 8,
+          "links": 12,
+          "boundaries": 30,
+          "excess": -0.07162751578916303,
+          "p_negative": 0.142
+        },
+        "high": {
+          "prey_species": 37,
+          "predators": 13,
+          "links": 54,
+          "boundaries": 30,
+          "excess": -0.07778785217774133,
+          "p_negative": 0.004
+        }
+      },
+      "Europe": {
+        "candidate_boundaries": 106,
+        "samples": 335,
+        "low": {
+          "prey_species": 16,
+          "predators": 22,
+          "links": 78,
+          "boundaries": 106,
+          "excess": -0.10659435661617062,
+          "p_negative": 0.01
+        },
+        "high": {
+          "prey_species": 222,
+          "predators": 29,
+          "links": 973,
+          "boundaries": 106,
+          "excess": 0.001865336564842616,
+          "p_negative": 0.612
+        }
+      },
+      "North America": {
+        "candidate_boundaries": 264,
+        "samples": 478,
+        "low": {
+          "prey_species": 66,
+          "predators": 27,
+          "links": 185,
+          "boundaries": 264,
+          "excess": -0.00022281529381354854,
+          "p_negative": 0.478
+        },
+        "high": {
+          "prey_species": 286,
+          "predators": 29,
+          "links": 963,
+          "boundaries": 264,
+          "excess": -0.003891407685059832,
+          "p_negative": 0.24
+        }
+      },
+      "Oceania": {
+        "candidate_boundaries": 29,
+        "samples": 87,
+        "low": {
+          "prey_species": 17,
+          "predators": 8,
+          "links": 21,
+          "boundaries": 29,
+          "excess": 0.025245816124229385,
+          "p_negative": 0.646
+        },
+        "high": {
+          "prey_species": 108,
+          "predators": 14,
+          "links": 273,
+          "boundaries": 29,
+          "excess": 0.02318023789822134,
+          "p_negative": 0.892
+        }
+      },
+      "South America": {
+        "candidate_boundaries": 36,
+        "samples": 57,
+        "low": {
+          "prey_species": 25,
+          "predators": 10,
+          "links": 36,
+          "boundaries": 36,
+          "excess": -0.0355016039611804,
+          "p_negative": 0.164
+        },
+        "high": {
+          "prey_species": 35,
+          "predators": 12,
+          "links": 67,
+          "boundaries": 36,
+          "excess": -0.0628717750136897,
+          "p_negative": 0.026
+        }
+      }
+    },
+    "rail_contrast": {
+      "low": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.022023812667111637,
+        "ci95": [
+          -0.04820576802446938,
+          0.09225339335869265
+        ]
+      },
+      "high": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": -0.02900967193367479,
+        "ci95": [
+          -0.07531182309781068,
+          0.017292479230461087
+        ]
+      },
+      "difference": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.05103348460078644,
+        "ci95": [
+          -0.03973929488408694,
+          0.14180626408565983
+        ]
+      }
+    },
+    "omit_continent": {
+      "Africa": {
+        "boundaries": 465,
+        "blocks": 61,
+        "continents": {
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": 0.028323785399148947,
+        "ci95": [
+          -0.07094693120549753,
+          0.1275945020037954
+        ]
+      },
+      "Asia": {
+        "boundaries": 463,
+        "blocks": 53,
+        "continents": {
+          "Africa": 28,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.051196694362555535,
+        "ci95": [
+          -0.0377934950572917,
+          0.14018688378240277
+        ]
+      },
+      "Europe": {
+        "boundaries": 387,
+        "blocks": 52,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 20,
+        "status": "estimated",
+        "estimate": 0.02986312256534832,
+        "ci95": [
+          -0.05905354612995607,
+          0.1187797912606527
+        ]
+      },
+      "North America": {
+        "boundaries": 229,
+        "blocks": 47,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 14,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.10538023990174994,
+        "ci95": [
+          -0.026568180238575823,
+          0.2373286600420757
+        ]
+      },
+      "Oceania": {
+        "boundaries": 464,
+        "blocks": 60,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "South America": 36
+        },
+        "active_varying_blocks": 22,
+        "status": "estimated",
+        "estimate": 0.057758269168839194,
+        "ci95": [
+          -0.03850144574174684,
+          0.15401798407942524
+        ]
+      },
+      "South America": {
+        "boundaries": 457,
+        "blocks": 57,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.03364963627311749,
+        "ci95": [
+          -0.05651678973283083,
+          0.1238160622790658
+        ]
+      }
+    }
+  },
+  "worldwide_transfer": {
+    "regions": {
+      "Africa": {
+        "candidate_boundaries": 28,
+        "samples": 1094,
+        "low": {
+          "prey_species": 15,
+          "predators": 9,
+          "links": 22,
+          "boundaries": 28,
+          "excess": 0.022403893046942687,
+          "p_negative": 0.636
+        },
+        "high": {
+          "prey_species": 110,
+          "predators": 15,
+          "links": 212,
+          "boundaries": 28,
+          "excess": 0.015920057520788046,
+          "p_negative": 0.734
+        }
+      },
+      "Asia": {
+        "candidate_boundaries": 30,
+        "samples": 1094,
+        "low": {
+          "prey_species": 20,
+          "predators": 22,
+          "links": 77,
+          "boundaries": 30,
+          "excess": -0.04711805791709535,
+          "p_negative": 0.16
+        },
+        "high": {
+          "prey_species": 207,
+          "predators": 27,
+          "links": 852,
+          "boundaries": 30,
+          "excess": -0.004765714698967588,
+          "p_negative": 0.378
+        }
+      },
+      "Europe": {
+        "candidate_boundaries": 106,
+        "samples": 1094,
+        "low": {
+          "prey_species": 18,
+          "predators": 25,
+          "links": 89,
+          "boundaries": 106,
+          "excess": -0.07242445865427882,
+          "p_negative": 0.04
+        },
+        "high": {
+          "prey_species": 275,
+          "predators": 31,
+          "links": 1178,
+          "boundaries": 106,
+          "excess": 0.0027344562136960896,
+          "p_negative": 0.656
+        }
+      },
+      "North America": {
+        "candidate_boundaries": 264,
+        "samples": 1094,
+        "low": {
+          "prey_species": 69,
+          "predators": 28,
+          "links": 189,
+          "boundaries": 264,
+          "excess": 0.0035084102183547757,
+          "p_negative": 0.626
+        },
+        "high": {
+          "prey_species": 328,
+          "predators": 30,
+          "links": 1089,
+          "boundaries": 264,
+          "excess": -0.005630365581954145,
+          "p_negative": 0.146
+        }
+      },
+      "Oceania": {
+        "candidate_boundaries": 29,
+        "samples": 1094,
+        "low": {
+          "prey_species": 17,
+          "predators": 8,
+          "links": 21,
+          "boundaries": 29,
+          "excess": 0.02290131050902891,
+          "p_negative": 0.626
+        },
+        "high": {
+          "prey_species": 132,
+          "predators": 15,
+          "links": 313,
+          "boundaries": 29,
+          "excess": 0.029218243027830645,
+          "p_negative": 0.948
+        }
+      },
+      "South America": {
+        "candidate_boundaries": 36,
+        "samples": 1094,
+        "low": {
+          "prey_species": 38,
+          "predators": 16,
+          "links": 50,
+          "boundaries": 36,
+          "excess": -0.03171584649991554,
+          "p_negative": 0.104
+        },
+        "high": {
+          "prey_species": 105,
+          "predators": 18,
+          "links": 211,
+          "boundaries": 36,
+          "excess": -0.027828765577743653,
+          "p_negative": 0.128
+        }
+      }
+    },
+    "rail_contrast": {
+      "low": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.012853204932455953,
+        "ci95": [
+          -0.0407643814975646,
+          0.06647079136247651
+        ]
+      },
+      "high": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": -0.017635067784370295,
+        "ci95": [
+          -0.051227194414466604,
+          0.015957058845726013
+        ]
+      },
+      "difference": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.03048827271682621,
+        "ci95": [
+          -0.03743207807532779,
+          0.0984086235089802
+        ]
+      }
+    },
+    "omit_continent": {
+      "Africa": {
+        "boundaries": 465,
+        "blocks": 61,
+        "continents": {
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": 0.007927850489785672,
+        "ci95": [
+          -0.06323242541561817,
+          0.07908812639518951
+        ]
+      },
+      "Asia": {
+        "boundaries": 463,
+        "blocks": 53,
+        "continents": {
+          "Africa": 28,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.031439867135351,
+        "ci95": [
+          -0.0367728630608112,
+          0.09965259733151319
+        ]
+      },
+      "Europe": {
+        "boundaries": 387,
+        "blocks": 52,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 20,
+        "status": "estimated",
+        "estimate": -0.001935880498377075,
+        "ci95": [
+          -0.07011980718145158,
+          0.06624804618469743
+        ]
+      },
+      "North America": {
+        "boundaries": 229,
+        "blocks": 47,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 14,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.06842977966902802,
+        "ci95": [
+          -0.031136122445571374,
+          0.16799568178362742
+        ]
+      },
+      "Oceania": {
+        "boundaries": 464,
+        "blocks": 60,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "South America": 36
+        },
+        "active_varying_blocks": 22,
+        "status": "estimated",
+        "estimate": 0.03710155747770771,
+        "ci95": [
+          -0.0336787858896968,
+          0.1078819008451122
+        ]
+      },
+      "South America": {
+        "boundaries": 457,
+        "blocks": 57,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.042532159194067505,
+        "ci95": [
+          -0.034449388490301054,
+          0.11951370687843607
+        ]
+      }
+    }
+  },
+  "post_only": {
+    "regions": {
+      "Africa": {
+        "candidate_boundaries": 28,
+        "samples": 48,
+        "low": {
+          "prey_species": 15,
+          "predators": 9,
+          "links": 21,
+          "boundaries": 28,
+          "excess": 0.05642858362446225,
+          "p_negative": 0.854
+        },
+        "high": {
+          "prey_species": 73,
+          "predators": 9,
+          "links": 110,
+          "boundaries": 28,
+          "excess": 0.012062501300794212,
+          "p_negative": 0.648
+        }
+      },
+      "Asia": {
+        "candidate_boundaries": 30,
+        "samples": 89,
+        "low": {
+          "prey_species": 10,
+          "predators": 8,
+          "links": 12,
+          "boundaries": 30,
+          "excess": -0.021123919035957388,
+          "p_negative": 0.348
+        },
+        "high": {
+          "prey_species": 37,
+          "predators": 13,
+          "links": 54,
+          "boundaries": 30,
+          "excess": -0.0073586123073042095,
+          "p_negative": 0.464
+        }
+      },
+      "Europe": {
+        "candidate_boundaries": 106,
+        "samples": 335,
+        "low": {
+          "prey_species": 16,
+          "predators": 22,
+          "links": 78,
+          "boundaries": 106,
+          "excess": -0.05536069886237203,
+          "p_negative": 0.074
+        },
+        "high": {
+          "prey_species": 222,
+          "predators": 29,
+          "links": 973,
+          "boundaries": 106,
+          "excess": 0.003425084195144521,
+          "p_negative": 0.626
+        }
+      },
+      "North America": {
+        "candidate_boundaries": 264,
+        "samples": 478,
+        "low": {
+          "prey_species": 66,
+          "predators": 27,
+          "links": 185,
+          "boundaries": 264,
+          "excess": -0.023064361566541517,
+          "p_negative": 0.034
+        },
+        "high": {
+          "prey_species": 286,
+          "predators": 29,
+          "links": 963,
+          "boundaries": 264,
+          "excess": 0.0014308691636074444,
+          "p_negative": 0.614
+        }
+      },
+      "Oceania": {
+        "candidate_boundaries": 29,
+        "samples": 87,
+        "low": {
+          "prey_species": 17,
+          "predators": 8,
+          "links": 21,
+          "boundaries": 29,
+          "excess": 0.0440180795985328,
+          "p_negative": 0.738
+        },
+        "high": {
+          "prey_species": 108,
+          "predators": 14,
+          "links": 273,
+          "boundaries": 29,
+          "excess": 0.010604886325935913,
+          "p_negative": 0.732
+        }
+      },
+      "South America": {
+        "candidate_boundaries": 36,
+        "samples": 57,
+        "low": {
+          "prey_species": 25,
+          "predators": 10,
+          "links": 36,
+          "boundaries": 36,
+          "excess": -0.026858898821468136,
+          "p_negative": 0.166
+        },
+        "high": {
+          "prey_species": 35,
+          "predators": 12,
+          "links": 67,
+          "boundaries": 36,
+          "excess": -0.007762790785954395,
+          "p_negative": 0.394
+        }
+      }
+    },
+    "rail_contrast": {
+      "low": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.05574239864816853,
+        "ci95": [
+          -0.01049258295827532,
+          0.12197738025461238
+        ]
+      },
+      "high": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": -0.037489300736157444,
+        "ci95": [
+          -0.08641484532411967,
+          0.011436243851804785
+        ]
+      },
+      "difference": {
+        "boundaries": 493,
+        "blocks": 66,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.09323169938432595,
+        "ci95": [
+          0.014141001161591449,
+          0.17232239760706045
+        ]
+      }
+    },
+    "omit_continent": {
+      "Africa": {
+        "boundaries": 465,
+        "blocks": 61,
+        "continents": {
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": 0.09470364527081375,
+        "ci95": [
+          0.006565495041110092,
+          0.1828417955005174
+        ]
+      },
+      "Asia": {
+        "boundaries": 463,
+        "blocks": 53,
+        "continents": {
+          "Africa": 28,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 24,
+        "status": "estimated",
+        "estimate": 0.10073214621664893,
+        "ci95": [
+          0.020367963483597235,
+          0.18109632894970062
+        ]
+      },
+      "Europe": {
+        "boundaries": 387,
+        "blocks": 52,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "North America": 264,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 20,
+        "status": "estimated",
+        "estimate": 0.08219464097706239,
+        "ci95": [
+          0.0034065406370710344,
+          0.16098274131705376
+        ]
+      },
+      "North America": {
+        "boundaries": 229,
+        "blocks": 47,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "Oceania": 29,
+          "South America": 36
+        },
+        "active_varying_blocks": 14,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.12651458921448236,
+        "ci95": [
+          0.03437816754611532,
+          0.21865101088284938
+        ]
+      },
+      "Oceania": {
+        "boundaries": 464,
+        "blocks": 60,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "South America": 36
+        },
+        "active_varying_blocks": 22,
+        "status": "estimated",
+        "estimate": 0.07516966067991578,
+        "ci95": [
+          -0.008105891219225517,
+          0.15844521257905708
+        ]
+      },
+      "South America": {
+        "boundaries": 457,
+        "blocks": 57,
+        "continents": {
+          "Africa": 28,
+          "Asia": 30,
+          "Europe": 106,
+          "North America": 264,
+          "Oceania": 29
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": 0.08309833175736091,
+        "ci95": [
+          -0.004429348146150425,
+          0.17062601166087224
+        ]
+      }
+    }
+  }
+}

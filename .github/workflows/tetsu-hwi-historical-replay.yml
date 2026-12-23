@@ -1,0 +1,52 @@
+name: Replay historical HWI 396-boundary sensitivity
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/replay_archived_hwi_historical.py
+      - docs/railway_edges/HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json
+      - .github/workflows/tetsu-hwi-historical-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 0fe20bdba8863572e526757a5754904805309d2a
+          path: frozen-historical
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install original estimator dependencies
+        run: python -m pip install 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4'
+      - name: Retrieve frozen Natural Earth and climate inputs
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/hwi_historical"
+          curl -LfsS --retry 3 --connect-timeout 30 --max-time 300 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_map_units.geojson' -o "$RUNNER_TEMP/hwi_historical/ne.geojson"
+          curl -LfsS --retry 3 --connect-timeout 30 --max-time 780 'https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_10m_bio.zip' -o "$RUNNER_TEMP/hwi_historical/climate.zip"
+      - name: Replay original native land50 historical fits and biomass sensitivity
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -u scripts/replay_archived_hwi_historical.py --fetch \
+            --archives "$RUNNER_TEMP/hwi_historical/archives" \
+            --work "$RUNNER_TEMP/hwi_historical/work" --helpers frozen-historical \
+            --ne "$RUNNER_TEMP/hwi_historical/ne.geojson" \
+            --climate "$RUNNER_TEMP/hwi_historical/climate.zip" \
+            --out results/hwi_historical_replay_receipt.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hwi-historical-replay-receipt
+          path: results/hwi_historical_replay_receipt.json
+          if-no-files-found: warn

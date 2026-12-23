@@ -1,0 +1,305 @@
+{
+  "support": {
+    "features": 530,
+    "active_frame_cells": 156,
+    "eligible_case_cells": 17,
+    "control_cells": 139
+  },
+  "pairs": [
+    {
+      "case": [
+        30,
+        62
+      ],
+      "control": [
+        28,
+        62
+      ],
+      "docket": [
+        "AB 33 (Sub-No. 294X)"
+      ],
+      "year": 2014,
+      "distance_km": 331.77685857325986,
+      "depth": 1
+    },
+    {
+      "case": [
+        34,
+        58
+      ],
+      "control": [
+        33,
+        58
+      ],
+      "docket": [
+        "AB 6 (Sub-No. 485X)"
+      ],
+      "year": 2019,
+      "distance_km": 186.95908606445497,
+      "depth": 2
+    },
+    {
+      "case": [
+        40,
+        55
+      ],
+      "control": [
+        39,
+        55
+      ],
+      "docket": [
+        "AB 1291X"
+      ],
+      "year": 2020,
+      "distance_km": 199.24616775667934,
+      "depth": 1526,
+      "bird": 0.038931178906589224,
+      "wind": 0.003711622698167972,
+      "difference": 0.03521955620842125
+    },
+    {
+      "case": [
+        40,
+        61
+      ],
+      "control": [
+        41,
+        62
+      ],
+      "docket": [
+        "AB 33 (Sub-No. 336X)"
+      ],
+      "year": 2020,
+      "distance_km": 290.89524213243595,
+      "depth": 26,
+      "bird": -0.015588740298733646,
+      "wind": 0.0234246936944465,
+      "difference": -0.03901343399318015
+    },
+    {
+      "case": [
+        40,
+        64
+      ],
+      "control": [
+        40,
+        62
+      ],
+      "docket": [
+        "AB 6 (Sub-No. 481X)"
+      ],
+      "year": 2014,
+      "distance_km": 501.8246867235142,
+      "depth": 0
+    },
+    {
+      "case": [
+        41,
+        63
+      ],
+      "control": [
+        40,
+        63
+      ],
+      "docket": [
+        "AB 6 (Sub-No. 497X)"
+      ],
+      "year": 2019,
+      "distance_km": 159.5900722188345,
+      "depth": 7
+    },
+    {
+      "case": [
+        42,
+        57
+      ],
+      "control": [
+        42,
+        58
+      ],
+      "docket": [
+        "AB 33 (Sub-No. 290X)"
+      ],
+      "year": 2016,
+      "distance_km": 211.44479208576547,
+      "depth": 21,
+      "bird": -0.01588695829819098,
+      "wind": 0.027105405658347695,
+      "difference": -0.04299236395653867
+    },
+    {
+      "case": [
+        42,
+        63
+      ],
+      "control": [
+        44,
+        63
+      ],
+      "docket": [
+        "AB 303 (Sub-No. 18X)"
+      ],
+      "year": 2020,
+      "distance_km": 319.1528097843907,
+      "depth": 285,
+      "bird": 0.0,
+      "wind": 0.060600414797682245,
+      "difference": -0.060600414797682245
+    },
+    {
+      "case": [
+        43,
+        55
+      ],
+      "control": [
+        42,
+        55
+      ],
+      "docket": [
+        "AB 43 (Sub-No. 154X)"
+      ],
+      "year": 2017,
+      "distance_km": 199.24616775668065,
+      "depth": 12
+    },
+    {
+      "case": [
+        43,
+        56
+      ],
+      "control": [
+        44,
+        57
+      ],
+      "docket": [
+        "AB 43 (Sub-No. 186X)"
+      ],
+      "year": 2014,
+      "distance_km": 283.15027391138267,
+      "depth": 1
+    },
+    {
+      "case": [
+        43,
+        61
+      ],
+      "control": [
+        42,
+        59
+      ],
+      "docket": [
+        "AB 337 (Sub-No. 7X)"
+      ],
+      "year": 2015,
+      "distance_km": 485.2118691701706,
+      "depth": 4
+    },
+    {
+      "case": [
+        43,
+        62
+      ],
+      "control": [
+        44,
+        62
+      ],
+      "docket": [
+        "AB 303 (Sub-No. 52X)"
+      ],
+      "year": 2020,
+      "distance_km": 165.901589971693,
+      "depth": 165,
+      "bird": -0.008215356357159184,
+      "wind": 0.023405602758095202,
+      "difference": -0.031620959115254386
+    },
+    {
+      "case": [
+        45,
+        56
+      ],
+      "control": [
+        45,
+        55
+      ],
+      "docket": [
+        "AB 290 (Sub-No. 278X); AB 55 (Sub-No. 728X)"
+      ],
+      "year": 2014,
+      "distance_km": 202.6734689756492,
+      "depth": 1
+    },
+    {
+      "case": [
+        45,
+        59
+      ],
+      "control": [
+        46,
+        59
+      ],
+      "docket": [
+        "AB 55 (Sub-No. 495X)"
+      ],
+      "year": 2018,
+      "distance_km": 182.2477485508459,
+      "depth": 24,
+      "bird": -0.02926975518397327,
+      "wind": 0.0031876395618320487,
+      "difference": -0.03245739474580532
+    },
+    {
+      "case": [
+        47,
+        55
+      ],
+      "control": [
+        47,
+        56
+      ],
+      "docket": [
+        "AB 55 (Sub-No. 718X); AB 507 (Sub-No. 1X)"
+      ],
+      "year": 2014,
+      "distance_km": 202.6734689756492,
+      "depth": 0
+    },
+    {
+      "case": [
+        48,
+        57
+      ],
+      "control": [
+        47,
+        57
+      ],
+      "docket": [
+        "AB 312 (Sub-No. 3X)"
+      ],
+      "year": 2015,
+      "distance_km": 191.34874175254697,
+      "depth": 4
+    },
+    {
+      "case": [
+        48,
+        61
+      ],
+      "control": [
+        47,
+        60
+      ],
+      "docket": [
+        "AB 1004X",
+        "AB 290 (Sub-No. 367X)"
+      ],
+      "year": 2016,
+      "distance_km": 288.0758747230672,
+      "depth": 19
+    }
+  ],
+  "eligible": 6,
+  "mean": -0.02857750173333992,
+  "positive": 1,
+  "negative": 5
+}

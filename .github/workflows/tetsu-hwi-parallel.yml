@@ -1,0 +1,40 @@
+name: HWI parallel rail vegetation
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths: ['.github/workflows/tetsu-hwi-parallel.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install numpy pandas pyarrow shapely pyproj requests tifffile
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/world_bird_gps/rail/data
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source/plant_bird_bridge
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/plant_bird_bridge/bird537.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/plant_bird_bridge/bird537.zip' | sha256sum -c -
+          ls -R source/world_bird_gps
+          mkdir -p source/world_bird_gps/rail/flat
+          find source/world_bird_gps/rail/data -type f -name '*.parquet' -exec mv {} source/world_bird_gps/rail/flat/ \;
+          python -u scripts/sample_named_bird_rail_habitat.py source profiles.json.gz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parallel-rail-profiles
+          path: profiles.json.gz
+          if-no-files-found: error

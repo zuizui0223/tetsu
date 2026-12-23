@@ -1,0 +1,32 @@
+name: HWI frequency temporal regression
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths: ['.github/workflows/tetsu-hwi-frequency-temporal-fit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install 'numpy>=1.26,<3' 'pandas>=2.2,<3' 'scipy>=1.12,<2'
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > github-actions-artifact-15469412617.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/17354379657/zip > frequency.zip
+          unzip frequency.zip temporal_frequency.json
+          python scripts/hwi_frequency_temporal.py > frequency_temporal_results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frequency-temporal-fit
+          path: frequency_temporal_results.json
+          if-no-files-found: error

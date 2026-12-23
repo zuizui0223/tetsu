@@ -1,0 +1,94 @@
+{
+  "rectangle_records": {
+    "before": 467,
+    "works": 589,
+    "after": 459
+  },
+  "routes": {
+    "50A": {
+      "windows": {
+        "before": {
+          "checklists": 0,
+          "sites": 0,
+          "observers": 0,
+          "all_species": 0,
+          "unknown_HWI": [],
+          "low_HWI": [],
+          "matched_checklists": 0
+        },
+        "works": {
+          "checklists": 0,
+          "sites": 0,
+          "observers": 0,
+          "all_species": 0,
+          "unknown_HWI": [],
+          "low_HWI": [],
+          "matched_checklists": 0
+        },
+        "after": {
+          "checklists": 2,
+          "sites": 2,
+          "observers": 1,
+          "all_species": 3,
+          "unknown_HWI": [],
+          "low_HWI": [],
+          "matched_checklists": 0
+        }
+      },
+      "same_observer_site_all_windows": 0,
+      "low_HWI_at_same_observer_site_all_windows": {}
+    },
+    "66": {
+      "windows": {
+        "before": {
+          "checklists": 1,
+          "sites": 1,
+          "observers": 1,
+          "all_species": 13,
+          "unknown_HWI": [
+            "Chroicocephalus ridibundus",
+            "Coloeus monedula"
+          ],
+          "low_HWI": [
+            "Erithacus rubecula",
+            "Parus major"
+          ],
+          "matched_checklists": 0
+        },
+        "works": {
+          "checklists": 2,
+          "sites": 2,
+          "observers": 2,
+          "all_species": 20,
+          "unknown_HWI": [
+            "Chroicocephalus ridibundus",
+            "Coloeus monedula"
+          ],
+          "low_HWI": [
+            "Erithacus rubecula",
+            "Garrulus glandarius",
+            "Parus major",
+            "Troglodytes troglodytes"
+          ],
+          "matched_checklists": 0
+        },
+        "after": {
+          "checklists": 3,
+          "sites": 3,
+          "observers": 1,
+          "all_species": 8,
+          "unknown_HWI": [
+            "Chroicocephalus ridibundus",
+            "Coloeus monedula"
+          ],
+          "low_HWI": [
+            "Parus major"
+          ],
+          "matched_checklists": 0
+        }
+      },
+      "same_observer_site_all_windows": 0,
+      "low_HWI_at_same_observer_site_all_windows": {}
+    }
+  }
+}

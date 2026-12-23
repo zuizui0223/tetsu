@@ -1,0 +1,463 @@
+{
+  "version": "tetsu-hwi-private-backup-verification-v1",
+  "date_jst": "2026-12-08",
+  "source_revision": "fdbb353123b52ad1036d7aa6816255e47ee5bdc7",
+  "scope": "Private preservation copy of existing aggregate input/reference archives and author-review materials, not a public data release, DOI deposit, or scientific analysis.",
+  "source_inventory": [
+    {
+      "artifact_id": 14909598796,
+      "run": 45373985228,
+      "sha256": "214b25809e19ee474204982a290d77c16e652d86ba3c9846392a7e3728f12043",
+      "bytes": 117361,
+      "original_expiry_utc": "2027-02-22T10:21:16Z",
+      "roles": [
+        "rail"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 14912667253,
+      "run": 45375453375,
+      "sha256": "717253e5c2fb6e2331f9b9f7c6c03f9872f82edf1668b2017c30769a5cc076e0",
+      "bytes": 617659,
+      "original_expiry_utc": "2027-02-22T10:30:37Z",
+      "roles": [
+        "plant"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 14914622910,
+      "run": 45382671629,
+      "sha256": "4d5ce1c05d0e426f4b0e6142848a9cc9dcb1c91a870b5bc7341b2a2d4df4c443",
+      "bytes": 451934,
+      "original_expiry_utc": "2027-02-22T11:16:31Z",
+      "roles": [
+        "built"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 14918744760,
+      "run": 45394188340,
+      "sha256": "235bca136a64103a9a5069fae16dba9f1e9830261fe8c548109c2c8897d7b9b2",
+      "bytes": 951173,
+      "original_expiry_utc": "2027-02-22T12:30:36Z",
+      "roles": [
+        "tree"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 14921115328,
+      "run": 45394776556,
+      "sha256": "61ddd23a12dcbdb1a4b85c9d9c329605a3c4051e9e1faa24cfa9a563ba6f380a",
+      "bytes": 943796,
+      "original_expiry_utc": "2027-02-22T12:34:13Z",
+      "roles": [
+        "road"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 14936957987,
+      "run": 45425219960,
+      "sha256": "799342c4e94b8a41b0c4867162f62020cdff7eab722c6ff7dfaf48663ea03e19",
+      "bytes": 527509,
+      "original_expiry_utc": "2027-02-22T15:24:52Z",
+      "roles": [
+        "population"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 14995719075,
+      "run": 45556359068,
+      "sha256": "7338892461cac193d17460cdefd905de007c63384d49d16ce832c55f3631c3c0",
+      "bytes": 162568,
+      "original_expiry_utc": "2027-02-23T05:50:38Z",
+      "roles": [
+        "status"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 14998137806,
+      "run": 45560367041,
+      "sha256": "019bacb9ad924106c7453b2b7387473edf669f184dc0eaae9c6406379cf357fa",
+      "bytes": 395928,
+      "original_expiry_utc": "2027-02-23T06:24:29Z",
+      "roles": [
+        "prior"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15000529074,
+      "run": 45568209801,
+      "sha256": "5fda63f30eb3c5e52dc50b7ebe7ba47592c63089fffa92cd943e4c726d95e3cd",
+      "bytes": 88247,
+      "original_expiry_utc": "2027-02-23T07:26:56Z",
+      "roles": [
+        "edges"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15002455539,
+      "run": 45568727573,
+      "sha256": "c6d17580aabe0e32faab1405853cefeaa7f9857ca7c665adbd5b09d6bdc453fc",
+      "bytes": 4008469,
+      "original_expiry_utc": "2027-02-23T07:30:53Z",
+      "roles": [
+        "split"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_RAW_AGGREGATE_RECONSTRUCTION_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15003628756,
+      "run": 45572306696,
+      "sha256": "129513c8a95924d606680d60118c8f547910a05eb7c9d6c3738a9ca46dd5b34a",
+      "bytes": 1367244,
+      "original_expiry_utc": "2027-02-23T07:58:24Z",
+      "roles": [
+        "annual"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_RAW_AGGREGATE_RECONSTRUCTION_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15006167870,
+      "run": 45578805811,
+      "sha256": "27c3547c272415fd1c2837225fbab6f38c501c694dc7ff3ee8eec427821133e2",
+      "bytes": 1955365,
+      "original_expiry_utc": "2027-02-23T08:43:36Z",
+      "roles": [
+        "observer_half_guild_aggregates",
+        "guild"
+      ],
+      "manifests": [
+        "HWI_REPRODUCIBILITY_MANIFEST_20261207.json",
+        "HWI_RAW_AGGREGATE_RECONSTRUCTION_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15006407145,
+      "run": 45578805811,
+      "sha256": "cbf3dadf64c1c7cfdbc4f3264f53a5072d738081809ebe0f1fcf4e60d63448e2",
+      "bytes": 686,
+      "original_expiry_utc": "2027-02-23T08:43:36Z",
+      "roles": [
+        "executed_AVONET_source_audit"
+      ],
+      "manifests": [
+        "HWI_REPRODUCIBILITY_MANIFEST_20261207.json"
+      ]
+    },
+    {
+      "artifact_id": 15009137514,
+      "run": 45584474048,
+      "sha256": "521562915f2ab60f5ea621125ba39bcb58e08b271d772fdd9f5c3e8096756044",
+      "bytes": 1992591,
+      "original_expiry_utc": "2027-02-23T09:20:32Z",
+      "roles": [
+        "conditional"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_RAW_AGGREGATE_RECONSTRUCTION_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15010704848,
+      "run": 45590411848,
+      "sha256": "ac318084f54eb9c03e1ff97d382fb44f3aa18104371f494991938bf490228fde",
+      "bytes": 16454,
+      "original_expiry_utc": "2027-02-23T09:58:02Z",
+      "roles": [
+        "reference"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15011869442,
+      "run": 45590411848,
+      "sha256": "681453283b716226eec4ff0b3bfaeca42b3c57173e16ca6382bb269e96840702",
+      "bytes": 2205023,
+      "original_expiry_utc": "2027-02-23T09:58:02Z",
+      "roles": [
+        "historical"
+      ],
+      "manifests": [
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_RAW_AGGREGATE_RECONSTRUCTION_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15014608778,
+      "run": 45600821930,
+      "sha256": "4bb22b00236eae01332ba322519b4c8bafe0a4e37249d7810c51aa3eb065ea43",
+      "bytes": 1326131,
+      "original_expiry_utc": "2027-02-23T11:03:29Z",
+      "roles": [
+        "coarse_woody_AGB",
+        "agb"
+      ],
+      "manifests": [
+        "HWI_REPRODUCIBILITY_MANIFEST_20261207.json",
+        "HWI_HISTORICAL_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15237673490,
+      "run": 46084409163,
+      "sha256": "362aff2abef30490eca34640762466d8c814f313fc6ca2f0c9ab680d18431eba",
+      "bytes": 1429,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_region_5"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15238019039,
+      "run": 46084409163,
+      "sha256": "d7e75e355a157e552eeecfa391c1b4866cf358bc290534e5f92291c3a472e121",
+      "bytes": 1189,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_region_7"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15238526996,
+      "run": 46084409163,
+      "sha256": "a32ebe335f0d7d6d0378eb496d170655109b5e3a6ba83753bf52cb1b32352778",
+      "bytes": 1211,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_region_3"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15238624000,
+      "run": 46084409163,
+      "sha256": "bfd0bc6d64dab102739b631370210ebf17f2912738b4213e09a96c714c1d17bc",
+      "bytes": 1591,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_region_6"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15238662075,
+      "run": 46084409163,
+      "sha256": "36441df6a68aacab1023403123e33b3ef8de0d23a856ac965727c059de3f91db",
+      "bytes": 2344,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_region_2"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15238673803,
+      "run": 46084409163,
+      "sha256": "95f205faa3d6c4242d00b3c28952e71cd354c088e9255826c4bbbab3d56c8c3b",
+      "bytes": 4320,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_region_1"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15238930917,
+      "run": 46084409163,
+      "sha256": "e195f14ac3fcfd82bcc2e31592e04cab0738e4005389ea56b956ba4da8a97d15",
+      "bytes": 3290,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_region_4"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15239295154,
+      "run": 46084409163,
+      "sha256": "44d560a355c225c16b6a3c75a571df5fd41e06d363bb1bea663bd0874bc42133",
+      "bytes": 9409,
+      "original_expiry_utc": "2027-02-25T23:47:16Z",
+      "roles": [
+        "road_reference"
+      ],
+      "manifests": [
+        "HWI_ROAD_REPLAY_MANIFEST_20261208.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 15250694676,
+      "run": 46113948062,
+      "sha256": "2cfa675e1a5038d369210ff7d12563e09ddfa0f471394e16c73e9e28cc908f98",
+      "bytes": 36059,
+      "original_expiry_utc": "2027-02-26T05:51:04Z",
+      "roles": [
+        "rail_component_reach"
+      ],
+      "manifests": [
+        "HWI_REPRODUCIBILITY_MANIFEST_20261207.json"
+      ]
+    },
+    {
+      "artifact_id": 15469412617,
+      "run": 46613959756,
+      "sha256": "808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f",
+      "bytes": 748184,
+      "original_expiry_utc": "2027-03-01T09:11:11Z",
+      "roles": [
+        "frozen_model_frame",
+        "frame"
+      ],
+      "manifests": [
+        "HWI_REPRODUCIBILITY_MANIFEST_20261207.json",
+        "HWI_ROAD_FRAME_REPLAY_MANIFEST_20261208.json"
+      ]
+    },
+    {
+      "artifact_id": 16022585926,
+      "run": 47730499573,
+      "sha256": "5354bd86bf40e778053a16d1adff883fab7c51ecd5207af618581d4cb0eacb49",
+      "bytes": 140737,
+      "original_expiry_utc": "2027-03-07T01:40:05Z",
+      "roles": [
+        "boundary_vegetation_measurements"
+      ],
+      "manifests": [
+        "HWI_REPRODUCIBILITY_MANIFEST_20261207.json"
+      ]
+    }
+  ],
+  "additional_artifacts": [
+    {
+      "artifact_id": 16148774819,
+      "run": 48021152408,
+      "role": "author_review_package",
+      "bytes": 14195042,
+      "sha256": "f1e785e1f40d693b4fa2d328018692698567076a6ce5307cd844e2a1f958378e",
+      "original_expiry_utc": "2027-03-08T08:36:13Z"
+    },
+    {
+      "artifact_id": 16149901365,
+      "run": 48021301960,
+      "role": "road_frame_receipt",
+      "bytes": 1557,
+      "sha256": "77ab423b678b7bfd903958cb74938f9a302a6dc57a70b4284ef4fa92680ea29d",
+      "original_expiry_utc": "2027-03-08T08:37:10Z"
+    }
+  ],
+  "verified_original_zips": 30,
+  "verified_unique_inputs": 28,
+  "verified_original_bytes": 32274500,
+  "input_bytes": 18077901,
+  "checks": {
+    "all_30_original_ZIP_sizes_SHA256_and_CRC": "pass",
+    "outer_archive_CRC_and_inner_member_SHA256": "pass",
+    "restore_helper_smoke_tests": "pass for baseline/reproducibility, historical and raw aggregate manifests; no model fitting"
+  },
+  "backup": {
+    "filename": "tetsu_HWI_verified_private_backup_2026-12-08.zip",
+    "bytes": 32288282,
+    "sha256": "b859a1352be927a870a87b3648c154d3ebba93d1a6dfab76510d7b85acad80df",
+    "contains": [
+      "README_JA.md",
+      "backup_manifest.json",
+      "SHA256SUMS",
+      "restore_inputs.py",
+      "30 unchanged ZIPs in original_zips/"
+    ]
+  },
+  "private_storage": {
+    "provider": "Google Drive",
+    "upload_status": "success",
+    "metadata_readback": {
+      "bytes": 32288282,
+      "sha256": "b859a1352be927a870a87b3648c154d3ebba93d1a6dfab76510d7b85acad80df",
+      "shared": false,
+      "permission_roles": [
+        "owner"
+      ]
+    },
+    "note": "Private file/folder identifiers omitted from public repository; actual Drive size, SHA256 and sharing metadata matched. Storage remains subject to user's account retention and is not a DOI-backed permanent public archive."
+  },
+  "original_earliest_expiry_utc": "2027-02-22T10:21:16Z",
+  "remaining": [
+    "WorldClim exact original archive unavailable from tried routes; 84 road model specifications not newly replayed.",
+    "Other ancillary raw inputs and original compressed iNaturalist byte identity not fully verified.",
+    "Source-specific permission for any public redistribution, author approval and journal submission remain open."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "canopy_sha256": "0546e18dea647cb9b59cccf5ec7fa897f15bf5bbe0b821159997785d7be995a0",
+  "avonet_sha256": "eb645e83dddb40f1654a3e8d721998dbca76eff540231b7b809267c1e96f8d3e",
+  "queries": {
+    "AU_nsw/0": {
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459"
+      },
+      "fields_sha256": "5533530d44582477b5ac868950b38b84dd8f9e9ad006994e4858f54914636c36",
+      "searched": 1321,
+      "retained_records": 1231
+    },
+    "NZ_stratford/0": {
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "174.69098,174.73830",
+        "decimalLatitude": "-39.15300,-39.12277"
+      },
+      "fields_sha256": "aab6239b8535dbaf6157a58ff06b36bf5bd063b81503f68cf3ac79a239a42c5b",
+      "searched": 9,
+      "retained_records": 1
+    },
+    "ZA_knysna/0": {
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.90555,22.94929",
+        "decimalLatitude": "-34.05028,-34.02279"
+      },
+      "fields_sha256": "c453eda9f20c9f3a1764164c052540293ec34fe5aeeefdac05306f4cac8788e3",
+      "searched": 153,
+      "retained_records": 100
+    },
+    "ZA_knysna/1": {
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.92153,22.96465",
+        "decimalLatitude": "-34.05257,-34.02492"
+      },
+      "fields_sha256": "d3c4c708941f7c8e9e988ed0dcd6fd072f2f4c1a1fe5a5ef848914e3840b5d0e",
+      "searched": 1569,
+      "retained_records": 72
+    },
+    "ZA_knysna/2": {
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.95162,22.99707",
+        "decimalLatitude": "-34.05244,-34.02352"
+      },
+      "fields_sha256": "3a195de0f23a20c4d6f18bdcee73fae65cf925a4a73bf0c3a66562aa65a8f534",
+      "searched": 1507,
+      "retained_records": 7
+    },
+    "ZA_knysna/3": {
+      "query": {
+        "taxonKey": 212,
+        "year": 2025,
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "22.95916,23.00670",
+        "decimalLatitude": "-34.05292,-34.02667"
+      },
+      "fields_sha256": "25bb981ce43dbe88c04b3280427d2e3cb7ee6969f2299314cb1cbf7471a76ccd",
+      "searched": 443,
+      "retained_records": 59
+    },
+    "AU_nsw/0/pre/eBird": {
+      "query": {
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459",
+        "datasetKey": "4fa7b334-ce0d-4e88-aaae-2e0c138d049e"
+      },
+      "fields_sha256": "6edda6d91d3d9fc5151d5b09e9d46a6121053f56d71aa1d0621ca7d23dd7a035",
+      "searched": 221,
+      "retained_records": 211
+    },
+    "AU_nsw/0/pre/Birdata": {
+      "query": {
+        "taxonKey": 212,
+        "year": "2017,2018",
+        "hasCoordinate": "true",
+        "hasGeospatialIssue": "false",
+        "decimalLongitude": "153.42259,153.46848",
+        "decimalLatitude": "-28.76143,-28.73459",
+        "datasetKey": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81"
+      },
+      "fields_sha256": "9aeb06c2675d7201e497daca6a84fdb6abaa44d58a38bcd9e9511d0e95182317",
+      "searched": 316,
+      "retained_records": 315
+    }
+  },
+  "year": 2025,
+  "api": "https://api.gbif.org/v1/occurrence/search",
+  "gbif_event_datasets": {
+    "eBird": "4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+    "Birdata": "4bf1cca8-832c-4891-9e17-7e7a65b7cc81"
+  },
+  "australian_site_overlap": {
+    "eBird": {
+      "before": 5,
+      "after": 7,
+      "overlap": 1,
+      "effort_overlap": [
+        {
+          "site": "7c45e86a04bf",
+          "shared_observers": 2,
+          "shared_observer_months": 0
+        }
+      ]
+    },
+    "Birdata": {
+      "before": 6,
+      "after": 6,
+      "overlap": 0,
+      "mutual_nearest_within_50m": 2
+    }
+  }
+}

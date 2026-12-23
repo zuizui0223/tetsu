@@ -1,0 +1,404 @@
+{
+  "guild": {
+    "eligible_year_edges": {
+      "fruit_seed": 2,
+      "invertebrate": 250
+    },
+    "support": {
+      "edges": 0
+    },
+    "flora_iqr": null,
+    "association": null
+  },
+  "documented_food": {
+    "boundaries": 19,
+    "cells": 22,
+    "blocks": 4,
+    "eligible_plots": 4170,
+    "plot_years": [
+      1972,
+      2012
+    ],
+    "low_hwi_species_detected": 46,
+    "species_with_food": 8,
+    "diet_records": 118,
+    "food_genera": 58,
+    "links": 96,
+    "published_sources": 7,
+    "food_guilds": {
+      "Omnivore": 6,
+      "Invertivore": 1,
+      "Granivore": 1
+    },
+    "association": {
+      "estimate_per_point10": 0.0520666825488044,
+      "block_delete_interval": [
+        -0.06966662268374466,
+        0.17379998778135347
+      ],
+      "food_label_null_median": 0.04243074070531088,
+      "food_label_null95": [
+        -0.16728638416197467,
+        0.22427744438645422
+      ],
+      "one_sided_p": 0.475,
+      "swappable_species": 6
+    },
+    "exposure_quartiles": [
+      0.0003785380571936385,
+      0.005983172777791071,
+      0.025729875222849544
+    ],
+    "larval_lepidoptera": {
+      "recorded_bird_species": 32,
+      "feeding_rows": 119,
+      "species_also_linked_to_plants": [
+        "Aphelocoma californica",
+        "Cardinalis cardinalis",
+        "Cyanocitta stelleri",
+        "Melospiza melodia",
+        "Mimus polyglottos",
+        "Myiarchus cinerascens",
+        "Pipilo maculatus",
+        "Spizella pusilla"
+      ]
+    },
+    "food_by_bird": {
+      "Aphelocoma californica": [
+        "Arctostaphylos",
+        "Malus",
+        "Prunus",
+        "Rhamnus",
+        "Ribes",
+        "Rubus",
+        "Sambucus",
+        "Triticum",
+        "Vitis"
+      ],
+      "Cardinalis cardinalis": [
+        "Ambrosia",
+        "Carex",
+        "Cornus",
+        "Echinochloa",
+        "Euphorbia",
+        "Opuntia",
+        "Polygonatum",
+        "Prunus",
+        "Rhus",
+        "Rosa",
+        "Rubus",
+        "Sambucus",
+        "Smilax",
+        "Toxicodendron",
+        "Vaccinium"
+      ],
+      "Cyanocitta stelleri": [
+        "Fragaria",
+        "Juniperus",
+        "Prunus",
+        "Quercus",
+        "Rubus",
+        "Sambucus",
+        "Triticum",
+        "Vitis"
+      ],
+      "Melospiza melodia": [
+        "Amaranthus",
+        "Ambrosia",
+        "Anthemis",
+        "Brassica",
+        "Carex",
+        "Centaurea",
+        "Chenopodium",
+        "Claytonia",
+        "Erodium",
+        "Geranium",
+        "Helianthus",
+        "Madia",
+        "Phalaris",
+        "Phleum",
+        "Physocarpus",
+        "Polygonum",
+        "Prunus",
+        "Rubus",
+        "Rumex",
+        "Sambucus",
+        "Setaria",
+        "Silene",
+        "Solanum",
+        "Sonchus",
+        "Stellaria",
+        "Toxicodendron",
+        "Tragopogon",
+        "Triticum"
+      ],
+      "Mimus polyglottos": [
+        "Amaranthus",
+        "Solanum",
+        "Zanthoxylum"
+      ],
+      "Myiarchus cinerascens": [
+        "Sambucus"
+      ],
+      "Pipilo maculatus": [
+        "Amaranthus",
+        "Carex",
+        "Centaurea",
+        "Claytonia",
+        "Erodium",
+        "Lonicera",
+        "Madia",
+        "Plantago",
+        "Polygonum",
+        "Prunus",
+        "Rhus",
+        "Rubus",
+        "Rumex",
+        "Sambucus",
+        "Solanum",
+        "Stellaria",
+        "Symphoricarpos",
+        "Toxicodendron",
+        "Trifolium",
+        "Triticum",
+        "Vitis"
+      ],
+      "Spizella pusilla": [
+        "Bromus",
+        "Cirsium",
+        "Danthonia",
+        "Deschampsia",
+        "Euphorbia",
+        "Festuca",
+        "Oxalis",
+        "Panicum",
+        "Poa",
+        "Rumex",
+        "Setaria"
+      ]
+    }
+  },
+  "spain": {
+    "baseline_birds": 13,
+    "food_by_bird": {
+      "Erithacus rubecula": [
+        "olea europaea",
+        "pistacia lentiscus"
+      ],
+      "Parus major": [
+        "daphne gnidium",
+        "pistacia lentiscus"
+      ],
+      "Phylloscopus collybita": [
+        "pistacia lentiscus"
+      ]
+    },
+    "direct_counts": [
+      {
+        "bird": "Erithacus rubecula",
+        "plant": "Olea europaea",
+        "observations": 2
+      },
+      {
+        "bird": "Erithacus rubecula",
+        "plant": "Pistacia lentiscus",
+        "observations": 117
+      },
+      {
+        "bird": "Parus major",
+        "plant": "Daphne gnidium",
+        "observations": 1
+      },
+      {
+        "bird": "Parus major",
+        "plant": "Pistacia lentiscus",
+        "observations": 2
+      },
+      {
+        "bird": "Phylloscopus collybita",
+        "plant": "Pistacia lentiscus",
+        "observations": 2
+      }
+    ],
+    "food_plants": 3,
+    "direct_feeding_observations": 124,
+    "equal_inventory_size": 330,
+    "levels": {
+      "stop": {
+        "pre": {
+          "cells": [
+            {
+              "inventory_species": 784,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea"
+              ],
+              "raw": 0.3333333333333333,
+              "equal_size": 0.14030612244897958
+            },
+            {
+              "inventory_species": 440,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.75
+            }
+          ],
+          "raw": 0.6666666666666666,
+          "equal_size": 0.4451530612244898
+        },
+        "early": {
+          "cells": [
+            {
+              "inventory_species": 1313,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea"
+              ],
+              "raw": 0.3333333333333333,
+              "equal_size": 0.08377760853008377
+            },
+            {
+              "inventory_species": 1076,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.3066914498141264
+            }
+          ],
+          "raw": 0.6666666666666666,
+          "equal_size": 0.19523452917210507
+        },
+        "late": {
+          "cells": [
+            {
+              "inventory_species": 1588,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea"
+              ],
+              "raw": 0.3333333333333333,
+              "equal_size": 0.06926952141057935
+            },
+            {
+              "inventory_species": 1410,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.23404255319148937
+            }
+          ],
+          "raw": 0.6666666666666666,
+          "equal_size": 0.15165603730103436
+        }
+      },
+      "live": {
+        "pre": {
+          "cells": [
+            {
+              "inventory_species": 938,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.35181236673773986
+            },
+            {
+              "inventory_species": 330,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 1.0
+            }
+          ],
+          "raw": 1.0,
+          "equal_size": 0.67590618336887
+        },
+        "early": {
+          "cells": [
+            {
+              "inventory_species": 1176,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.28061224489795916
+            },
+            {
+              "inventory_species": 809,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.4079110012360939
+            }
+          ],
+          "raw": 1.0,
+          "equal_size": 0.34426162306702657
+        },
+        "late": {
+          "cells": [
+            {
+              "inventory_species": 1388,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.2377521613832853
+            },
+            {
+              "inventory_species": 1015,
+              "observed_food_species": [
+                "daphne gnidium",
+                "olea europaea",
+                "pistacia lentiscus"
+              ],
+              "raw": 1.0,
+              "equal_size": 0.3251231527093596
+            }
+          ],
+          "raw": 1.0,
+          "equal_size": 0.28143765704632245
+        }
+      }
+    },
+    "contrast": {
+      "early": {
+        "raw": 0.0,
+        "equal_size": 0.08172602824945871
+      },
+      "late": {
+        "raw": 0.0,
+        "equal_size": 0.10097150239909208
+      }
+    }
+  },
+  "inputs": {
+    "diet_url": "https://raw.githubusercontent.com/hurlbertlab/dietdatabase/48c75a518f069f814274fc13c85245ebe4817453/AvianDietDatabase.txt",
+    "diet_sha256": "7174a442b230e02efbf9aea69a74f8a1956903053dce7b0a31fa622a0e6b0dec",
+    "frugint_record": "https://zenodo.org/records/18016801",
+    "frugint_md5": "c7aa8540b63447d39f7012d5096d207a",
+    "splot_sha256": "9f000fdbd4fd9ab8553f3c7841ffe97859905319b7a4fe90160a6f6ee533203c",
+    "avonet_sha256": "eb645e83dddb40f1654a3e8d721998dbca76eff540231b7b809267c1e96f8d3e"
+  }
+}

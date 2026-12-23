@@ -1,0 +1,303 @@
+{
+  "counts": [
+    {
+      "cell": [
+        48,
+        59
+      ],
+      "visits": 40,
+      "positions": 10,
+      "near": {
+        "2021": {},
+        "2022": {},
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "5min first half of 10min point, 50m",
+          "eligible": 40,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        49,
+        59
+      ],
+      "visits": 252,
+      "positions": 84,
+      "near": {
+        "2020": {},
+        "2021": {},
+        "2022": {},
+        "2023": {
+          "active": 1
+        },
+        "2024": {
+          "unclassified": 1
+        }
+      },
+      "active_years": [
+        2023
+      ],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "5min first half of 10min point, 50m",
+          "eligible": 252,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        49,
+        60
+      ],
+      "visits": 48,
+      "positions": 12,
+      "near": {
+        "2021": {},
+        "2022": {},
+        "2023": {},
+        "2024": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "5min first half of 10min point, 50m",
+          "eligible": 48,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        50,
+        59
+      ],
+      "visits": 13,
+      "positions": 13,
+      "near": {
+        "2023": {}
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "5min first half of 10min point, 50m",
+          "eligible": 13,
+          "unambiguous": 0,
+          "geometry": {},
+          "dated_geometry": {}
+        }
+      ]
+    },
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "visits": 366,
+      "positions": 104,
+      "near": {
+        "2020": {
+          "active": 26,
+          "former": 3
+        },
+        "2021": {
+          "active": 19,
+          "former": 10
+        },
+        "2022": {
+          "active": 34,
+          "former": 10
+        },
+        "2023": {
+          "active": 34,
+          "former": 10
+        },
+        "2024": {
+          "active": 33,
+          "former": 9
+        }
+      },
+      "active_years": [],
+      "designs": [
+        {
+          "name": "same_team",
+          "protocol": "5min first half of 10min point, 50m",
+          "eligible": 366,
+          "unambiguous": 178,
+          "geometry": {
+            "former": 1
+          },
+          "dated_geometry": {
+            "former": 1
+          }
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "same_team/5min first half of 10min point, 50m/geometry_other_former": 1,
+    "same_team/5min first half of 10min point, 50m/vegetation_other_former": 1
+  },
+  "tiles": {
+    "18T_2017": "\"86a4613b8da92881fe3f4d54e419000b-24\"",
+    "18T_2018": "\"67be1e99a465666ed13d0a6548e9bbcc-24\"",
+    "18T_2020": "\"d21eb48d09e6fa66253b34d82eb4d8f8-25\"",
+    "18T_2021": "\"8351b9a34112a2589cb35da0a26f13b5-25\""
+  },
+  "taxa": {
+    "Agelaius phoeniceus": {
+      "detections": 2,
+      "avonet": "Agelaius phoeniceus"
+    },
+    "Contopus virens": {
+      "detections": 1,
+      "avonet": "Contopus virens"
+    },
+    "Dumetella carolinensis": {
+      "detections": 2,
+      "avonet": "Dumetella carolinensis"
+    },
+    "Geothlypis trichas": {
+      "detections": 1,
+      "avonet": "Geothlypis trichas"
+    },
+    "Hylocichla mustelina": {
+      "detections": 1,
+      "avonet": "Hylocichla mustelina"
+    },
+    "Melanerpes carolinus": {
+      "detections": 1,
+      "avonet": "Melanerpes carolinus"
+    },
+    "Melospiza melodia": {
+      "detections": 1,
+      "avonet": "Melospiza melodia"
+    },
+    "Passerina cyanea": {
+      "detections": 1,
+      "avonet": "Passerina cyanea"
+    },
+    "Troglodytes aedon": {
+      "detections": 1,
+      "avonet": "Troglodytes aedon"
+    },
+    "Turdus migratorius": {
+      "detections": 1,
+      "avonet": "Turdus migratorius"
+    },
+    "Vireo olivaceus": {
+      "detections": 1,
+      "avonet": "Vireo olivaceus"
+    }
+  },
+  "rows": [
+    {
+      "status": "other_former",
+      "route": "RAIL TRAIL",
+      "year": 2021,
+      "cell": [
+        50,
+        60
+      ],
+      "dates": [
+        "2021-06-02",
+        "2021-06-02",
+        "2021-05-27"
+      ],
+      "events": [
+        "NPS-14180",
+        "NPS-14178",
+        "NPS-14176"
+      ],
+      "distance_m": [
+        559.0,
+        559.0
+      ],
+      "cover": [
+        [
+          0.3076923076923077,
+          0.0,
+          0.07692307692307693,
+          0.6153846153846154
+        ],
+        [
+          0.9230769230769231,
+          0.0,
+          0.07692307692307693,
+          0.0
+        ],
+        [
+          0.8461538461538461,
+          0.0,
+          0.07692307692307693,
+          0.07692307692307693
+        ]
+      ],
+      "shared_union": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "low": 0.0,
+      "high": -0.5,
+      "difference": 0.5,
+      "design": "same_team",
+      "protocol": "5min first half of 10min point, 50m",
+      "exact_name_shared_union": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    }
+  ]
+}

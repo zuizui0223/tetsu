@@ -1,0 +1,72 @@
+{
+  "summary": [
+    {
+      "cell": [
+        156,
+        14
+      ],
+      "positions": 445,
+      "year": 2024,
+      "screened": 933,
+      "closed": 0
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "positions": 406,
+      "year": 2024,
+      "screened": 1003,
+      "closed": 2
+    }
+  ],
+  "transitions": [
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_305",
+      "center": [
+        146.4024013,
+        -37.9822243
+      ],
+      "bird_distance_m": 37648,
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 5
+    },
+    {
+      "cell": [
+        157,
+        14
+      ],
+      "year": 2024,
+      "route": "unnamed_former_309",
+      "center": [
+        146.4025911,
+        -37.9818014
+      ],
+      "bird_distance_m": 37618,
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 5,
+      "open_to_trees": 4
+    }
+  ],
+  "tiles": {
+    "54H_2024": "\"fbc7172b536145259b34d419e48e742a-12\"",
+    "55H_2024": "\"cf43f0074faf7a76a9a26f533f79be45-15\"",
+    "54H_2017": "\"1e52fbe77311b80c45ac63685c0a9713-15\"",
+    "55H_2017": "\"0c91e4eae845d520778f61c0d2006537-18\"",
+    "54H_2018": "\"214d712fe7a620cad4c0527aa22d08f7-15\"",
+    "55H_2018": "\"d6ce452e71e484bf544c2b5753f17f86-18\"",
+    "54H_2023": "\"e482020629db44054f7e3fe696491421-12\"",
+    "55H_2023": "\"d8ae1e9b071af63f2f6bfa94c57129f5-15\""
+  }
+}

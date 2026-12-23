@@ -1,0 +1,33 @@
+{
+  "ranking_frame": "point",
+  "summary": [
+    {
+      "cell": [
+        50,
+        60
+      ],
+      "positions": 104,
+      "year": 2024,
+      "screened": 270,
+      "closed": 0
+    },
+    {
+      "cell": [
+        49,
+        59
+      ],
+      "positions": 84,
+      "year": 2024,
+      "screened": 17,
+      "closed": 0
+    }
+  ],
+  "transitions": [],
+  "tiles": {
+    "18S_2024": "\"3d20a00b6af4cd2d827014c809a6a765-11\"",
+    "18T_2024": "\"99329c194dbc084a796e5da2343d97e8-22\"",
+    "18S_2017": "\"419c0cafb0c0b1a49881834fdf708561-14\"",
+    "18T_2017": "\"86a4613b8da92881fe3f4d54e419000b-24\"",
+    "17S_2024": "\"10d0efe7a9ff92f545f47887a8b99be2-28\""
+  }
+}

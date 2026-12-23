@@ -1,0 +1,1607 @@
+{
+  "rail": {
+    "monthly_files": {
+      "202110": {
+        "rows": 1923828,
+        "sha256": "4c6a4d78548bce80e1c79c3552c9f28deb080a324c1c3e266d960f96ac3ddae9"
+      },
+      "202111": {
+        "rows": 1848927,
+        "sha256": "70574382db893b6c3bb9e1e07a01b870898a936f09b6ab205eb0b751b221b52a"
+      }
+    },
+    "completed_passenger_trips": {
+      "50A": {
+        "before": {
+          "2021-10-16": 92,
+          "2021-10-17": 92,
+          "2021-10-18": 102,
+          "2021-10-19": 100,
+          "2021-10-20": 101,
+          "2021-10-21": 104,
+          "2021-10-22": 102,
+          "2021-10-23": 91,
+          "2021-10-24": 92
+        },
+        "works": {
+          "2021-10-30": 0,
+          "2021-10-31": 0,
+          "2021-11-01": 0,
+          "2021-11-02": 0,
+          "2021-11-03": 0,
+          "2021-11-04": 0,
+          "2021-11-05": 0,
+          "2021-11-06": 0,
+          "2021-11-07": 0
+        },
+        "after": {
+          "2021-11-13": 92,
+          "2021-11-14": 76,
+          "2021-11-15": 105,
+          "2021-11-16": 98,
+          "2021-11-17": 100,
+          "2021-11-18": 102,
+          "2021-11-19": 102,
+          "2021-11-20": 90,
+          "2021-11-21": 92
+        }
+      },
+      "51": {
+        "before": {
+          "2021-10-16": 0,
+          "2021-10-17": 0,
+          "2021-10-18": 34,
+          "2021-10-19": 33,
+          "2021-10-20": 34,
+          "2021-10-21": 34,
+          "2021-10-22": 32,
+          "2021-10-23": 0,
+          "2021-10-24": 0
+        },
+        "works": {
+          "2021-10-30": 88,
+          "2021-10-31": 90,
+          "2021-11-01": 90,
+          "2021-11-02": 98,
+          "2021-11-03": 98,
+          "2021-11-04": 100,
+          "2021-11-05": 96,
+          "2021-11-06": 89,
+          "2021-11-07": 90
+        },
+        "after": {
+          "2021-11-13": 0,
+          "2021-11-14": 0,
+          "2021-11-15": 34,
+          "2021-11-16": 34,
+          "2021-11-17": 34,
+          "2021-11-18": 34,
+          "2021-11-19": 34,
+          "2021-11-20": 0,
+          "2021-11-21": 0
+        }
+      },
+      "66": {
+        "before": {
+          "2021-10-16": 31,
+          "2021-10-17": 31,
+          "2021-10-18": 72,
+          "2021-10-19": 68,
+          "2021-10-20": 70,
+          "2021-10-21": 70,
+          "2021-10-22": 70,
+          "2021-10-23": 45,
+          "2021-10-24": 44
+        },
+        "works": {
+          "2021-10-30": 46,
+          "2021-10-31": 46,
+          "2021-11-01": 46,
+          "2021-11-02": 70,
+          "2021-11-03": 70,
+          "2021-11-04": 71,
+          "2021-11-05": 69,
+          "2021-11-06": 46,
+          "2021-11-07": 46
+        },
+        "after": {
+          "2021-11-13": 107,
+          "2021-11-14": 75,
+          "2021-11-15": 69,
+          "2021-11-16": 69,
+          "2021-11-17": 70,
+          "2021-11-18": 70,
+          "2021-11-19": 70,
+          "2021-11-20": 46,
+          "2021-11-21": 47
+        }
+      }
+    }
+  },
+  "lengths_km": {
+    "50A": 14.672274831465604,
+    "51": 14.857572665835985,
+    "66": 10.011376129479602,
+    "62": 16.272661404357756
+  },
+  "direct_fixes_by_archive": {
+    "HG_OOSTENDE": {
+      "Larus argentatus": {
+        "50A": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 27,
+              "birds": 1,
+              "bird_days": 3
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 5,
+              "birds": 1,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "51": {
+          "250": {
+            "before": {
+              "fixes": 5,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "works": {
+              "fixes": 2,
+              "birds": 1,
+              "bird_days": 2
+            },
+            "after": {
+              "fixes": 4,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "birds_in_all_three": 1
+          },
+          "5000": {
+            "before": {
+              "fixes": 1044,
+              "birds": 1,
+              "bird_days": 9
+            },
+            "works": {
+              "fixes": 353,
+              "birds": 1,
+              "bird_days": 9
+            },
+            "after": {
+              "fixes": 335,
+              "birds": 1,
+              "bird_days": 9
+            },
+            "birds_in_all_three": 1
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 142,
+              "birds": 1,
+              "crossings": 2,
+              "crossing_birds": 1,
+              "crossing_bird_days": 1,
+              "median_crossing_minutes": 3.1916666666666664,
+              "median_crossing_chord_m": 1174.1342866600103
+            },
+            "works": {
+              "opportunities": 130,
+              "birds": 1,
+              "crossings": 7,
+              "crossing_birds": 1,
+              "crossing_bird_days": 5,
+              "median_crossing_minutes": 19.983333333333334,
+              "median_crossing_chord_m": 4178.052461143992
+            },
+            "after": {
+              "opportunities": 124,
+              "birds": 1,
+              "crossings": 9,
+              "crossing_birds": 1,
+              "crossing_bird_days": 6,
+              "median_crossing_minutes": 20.0,
+              "median_crossing_chord_m": 4016.981641370019
+            },
+            "crossing_birds_all_periods": 1
+          }
+        },
+        "66": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "62": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        }
+      }
+    },
+    "LBBG_ZEEBRUGGE": {
+      "Larus fuscus": {
+        "50A": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "51": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "66": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "62": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        }
+      }
+    },
+    "DELTATRACK": {
+      "Larus argentatus": {
+        "50A": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 41,
+              "birds": 1,
+              "bird_days": 2
+            },
+            "works": {
+              "fixes": 1,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 14,
+              "birds": 1,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "51": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 32,
+              "birds": 1,
+              "bird_days": 4
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 9,
+              "birds": 1,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "66": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 2,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "62": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 55,
+              "birds": 1,
+              "bird_days": 2
+            },
+            "works": {
+              "fixes": 1,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 23,
+              "birds": 1,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        }
+      },
+      "Larus fuscus": {
+        "50A": {
+          "250": {
+            "before": {
+              "fixes": 1,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "works": {
+              "fixes": 1,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "after": {
+              "fixes": 2,
+              "birds": 1,
+              "bird_days": 2
+            },
+            "birds_in_all_three": 1
+          },
+          "5000": {
+            "before": {
+              "fixes": 432,
+              "birds": 1,
+              "bird_days": 9
+            },
+            "works": {
+              "fixes": 362,
+              "birds": 1,
+              "bird_days": 9
+            },
+            "after": {
+              "fixes": 128,
+              "birds": 1,
+              "bird_days": 8
+            },
+            "birds_in_all_three": 1
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 252,
+              "birds": 1,
+              "crossings": 14,
+              "crossing_birds": 1,
+              "crossing_bird_days": 6,
+              "median_crossing_minutes": 20.008333333333333,
+              "median_crossing_chord_m": 2580.3285632470706
+            },
+            "works": {
+              "opportunities": 201,
+              "birds": 1,
+              "crossings": 12,
+              "crossing_birds": 1,
+              "crossing_bird_days": 7,
+              "median_crossing_minutes": 19.933333333333334,
+              "median_crossing_chord_m": 2634.8379382628573
+            },
+            "after": {
+              "opportunities": 54,
+              "birds": 1,
+              "crossings": 2,
+              "crossing_birds": 1,
+              "crossing_bird_days": 1,
+              "median_crossing_minutes": 19.84166666666667,
+              "median_crossing_chord_m": 2362.926976110991
+            },
+            "crossing_birds_all_periods": 1
+          }
+        },
+        "51": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 1,
+              "birds": 1,
+              "bird_days": 1
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "66": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        },
+        "62": {
+          "250": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "after": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "birds_in_all_three": 0
+          },
+          "5000": {
+            "before": {
+              "fixes": 0,
+              "birds": 0,
+              "bird_days": 0
+            },
+            "works": {
+              "fixes": 11,
+              "birds": 1,
+              "bird_days": 2
+            },
+            "after": {
+              "fixes": 33,
+              "birds": 1,
+              "bird_days": 2
+            },
+            "birds_in_all_three": 0
+          },
+          "broad_passage": {
+            "before": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "works": {
+              "opportunities": 0,
+              "birds": 0,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "after": {
+              "opportunities": 27,
+              "birds": 1,
+              "crossings": 0,
+              "crossing_birds": 0,
+              "crossing_bird_days": 0,
+              "median_crossing_minutes": null,
+              "median_crossing_chord_m": null
+            },
+            "crossing_birds_all_periods": 0
+          }
+        }
+      }
+    }
+  },
+  "sources": {
+    "HG_OOSTENDE": {
+      "zenodo": 10054230,
+      "md5": "md5:6363170757aa5f7afbe0f9f3992a9e03",
+      "annual_rows": 134315,
+      "window_pad_rows": 3877
+    },
+    "LBBG_ZEEBRUGGE": {
+      "zenodo": 12336021,
+      "md5": "md5:676cb20d15ca0ab2583e9648c28ff3e5",
+      "annual_rows": 106480,
+      "window_pad_rows": 2786
+    },
+    "DELTATRACK": {
+      "zenodo": 22102508,
+      "md5": "md5:1a3145234cccd1a48b280b0fb485d679",
+      "annual_rows": 3637037,
+      "window_pad_rows": 178675
+    }
+  },
+  "species": {
+    "Larus argentatus": {
+      "effort": {
+        "before": {
+          "regional_eligible_steps": 26,
+          "regional_birds": 1
+        },
+        "works": {
+          "regional_eligible_steps": 0,
+          "regional_birds": 0
+        },
+        "after": {
+          "regional_eligible_steps": 0,
+          "regional_birds": 0
+        }
+      },
+      "metrics": {
+        "sustained": {
+          "encounters": {},
+          "paired": {
+            "50A_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "50A_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            }
+          }
+        },
+        "alignment": {
+          "encounters": {},
+          "paired": {
+            "50A_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "50A_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            }
+          }
+        },
+        "inferred_crossing": {
+          "encounters": {},
+          "paired": {
+            "50A_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "50A_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            }
+          }
+        }
+      }
+    },
+    "Larus fuscus": {
+      "effort": {
+        "before": {
+          "regional_eligible_steps": 0,
+          "regional_birds": 0
+        },
+        "works": {
+          "regional_eligible_steps": 0,
+          "regional_birds": 0
+        },
+        "after": {
+          "regional_eligible_steps": 0,
+          "regional_birds": 0
+        }
+      },
+      "metrics": {
+        "sustained": {
+          "encounters": {},
+          "paired": {
+            "50A_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "50A_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            }
+          }
+        },
+        "alignment": {
+          "encounters": {},
+          "paired": {
+            "50A_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "50A_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            }
+          }
+        },
+        "inferred_crossing": {
+          "encounters": {},
+          "paired": {
+            "50A_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "50A_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "62_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_51_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_before_to_works": {
+              "birds": 0,
+              "mean_change": null
+            },
+            "controlled_66_works_to_after": {
+              "birds": 0,
+              "mean_change": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

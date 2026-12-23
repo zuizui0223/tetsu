@@ -1,0 +1,26 @@
+name: BirdTree source audit
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths: ['.github/workflows/tetsu-birdtree-source.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for stem in Hackett Ericson; do
+            for range in 0001_1000 1_1000 1001_2000; do
+              url="https://data.vertlife.org/birdtree/Stage2/${stem}Stage2_${range}.zip"
+              echo "$url"
+              if curl -fLsS --max-time 120 "$url" -o test.zip && unzip -tq test.zip; then
+                sha256sum test.zip
+                unzip -l test.zip | head -12
+                unzip -p test.zip | head -c 380 || true
+                echo
+                break
+              fi
+            done
+          done
+          curl -LsS https://data.vertlife.org/ | grep -E 'script|api|amazonaws' | head -c 1500

@@ -1,0 +1,912 @@
+{
+  "source": {
+    "url": "https://raw.githubusercontent.com/jpdelong/OSPrey-database/V2/Diet%20diversity%20spectrum%20manuscript/raptor_ds_20.txt",
+    "sha256": "7437bc52aabd1fbe30c10be8d0f28962d72b4e04ab7d53035ab39b10c496d0dc",
+    "samples": 2090,
+    "species": 129,
+    "names": {
+      "bird": [
+        "Accipiter cirrocephalus",
+        "Accipiter cooperii",
+        "Accipiter gentilis",
+        "Accipiter nisus",
+        "Accipiter striatus",
+        "Accipiter trivirgatus",
+        "Accipiter virgatus",
+        "Aquila fasciata",
+        "Aquila heliaca",
+        "Circus cinereus",
+        "Circus cyaneus",
+        "Clanga clanga",
+        "Falco biarmicus",
+        "Falco columbarius",
+        "Falco femoralis",
+        "Falco hypoleucos",
+        "Falco longipennis",
+        "Falco novaeseelandiae",
+        "Falco peregrinus",
+        "Falco rusticolus",
+        "Falco subbuteo",
+        "Falco subniger",
+        "Hieraaetus pennatus",
+        "Spizaetus isidori"
+      ],
+      "mammal": [
+        "Aegolius acadicus",
+        "Aegolius funereus",
+        "Aquila audax",
+        "Aquila chrysaetos",
+        "Asio flammeus",
+        "Asio otus",
+        "Bubo ascalaphus",
+        "Bubo bengalensis",
+        "Bubo bubo",
+        "Bubo magellanicus",
+        "Bubo scandiacus",
+        "Bubo virginianus",
+        "Buteo buteo",
+        "Buteo hemilasius",
+        "Buteo jamaicensis",
+        "Buteo lagopus",
+        "Buteo lineatus",
+        "Buteo regalis",
+        "Buteo swainsoni",
+        "Circus hudsonius",
+        "Elanus axillaris",
+        "Elanus caeruleus",
+        "Elanus leucurus",
+        "Elanus scriptus",
+        "Falco mexicanus",
+        "Geranoaetus melanoleucus",
+        "Geranoaetus polyosoma",
+        "Glaucidium passerinum",
+        "Harpia harpyja",
+        "Ictinaetus malaiensis",
+        "Megascops asio",
+        "Megascops kennicottii",
+        "Nisaetus nipalensis",
+        "Parabuteo unicinctus",
+        "Polemaetus bellicosus",
+        "Pulsatrix perspicillata",
+        "Stephanoaetus coronatus",
+        "Strix aluco",
+        "Strix nebulosa",
+        "Strix occidentalis",
+        "Strix rufipes",
+        "Strix uralensis",
+        "Strix varia",
+        "Tyto alba",
+        "Tyto capensis",
+        "Tyto tenebricosa"
+      ]
+    },
+    "observed_2023_photo_species": {
+      "bird": 17,
+      "mammal": 39
+    },
+    "same_season_months": [
+      5,
+      6,
+      7
+    ]
+  },
+  "common_breeding_window_photo": {
+    "total": {
+      "bird": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      }
+    },
+    "low": {
+      "bird": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      }
+    },
+    "high": {
+      "bird": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      }
+    },
+    "exposure_ranges": {
+      "bird": [
+        0.001984126984126984,
+        0.10384475313459236
+      ],
+      "mammal": [
+        0.0772519771105253,
+        0.48244108006867487
+      ]
+    },
+    "descriptive_only": {
+      "blocks": 15,
+      "active_varying": 7,
+      "estimates": {
+        "bird": -0.426468471867412,
+        "mammal": -0.1281154519074971,
+        "specificity": -0.2983530199599148
+      },
+      "estimable_deletions": 15,
+      "specificity_deletion_range": [
+        -0.40134882373059216,
+        -0.24367151840080176
+      ]
+    }
+  },
+  "common_breeding_window_bbs": {
+    "total": {
+      "bird": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      }
+    },
+    "low": {
+      "bird": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      }
+    },
+    "high": {
+      "bird": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 177,
+        "blocks": 15,
+        "continents": {
+          "North America": 177
+        },
+        "status": "insufficient support"
+      }
+    },
+    "exposure_ranges": {
+      "bird": [
+        0.001984126984126984,
+        0.10384475313459236
+      ],
+      "mammal": [
+        0.0772519771105253,
+        0.48244108006867487
+      ]
+    },
+    "descriptive_only": {
+      "blocks": 15,
+      "active_varying": 7,
+      "estimates": {
+        "bird": 1.0356654493627733,
+        "mammal": 0.2376597997206835,
+        "specificity": 0.7980056496420898
+      },
+      "estimable_deletions": 15,
+      "specificity_deletion_range": [
+        0.6317758433308794,
+        0.9285502258163201
+      ]
+    }
+  },
+  "global_photo": {
+    "total": {
+      "bird": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.02375246869978522,
+        "ci95": [
+          -0.05294927278628826,
+          0.005444335386717819
+        ]
+      },
+      "mammal": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": 0.012229183451862784,
+        "ci95": [
+          -0.0033742616503582134,
+          0.027832628554083784
+        ]
+      },
+      "specificity": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.03598165215164801,
+        "ci95": [
+          -0.07689110350254054,
+          0.00492779919924452
+        ]
+      }
+    },
+    "low": {
+      "bird": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.029809434720307885,
+        "ci95": [
+          -0.059116410754022145,
+          -0.0005024586865936299
+        ]
+      },
+      "mammal": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": 0.012255834921947083,
+        "ci95": [
+          -0.006157674934604665,
+          0.03066934477849883
+        ]
+      },
+      "specificity": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.042065269642254974,
+        "ci95": [
+          -0.08360909315141077,
+          -0.0005214461330991862
+        ]
+      }
+    },
+    "high": {
+      "bird": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.006056966020522668,
+        "ci95": [
+          -0.014505622450422667,
+          0.00239169040937733
+        ]
+      },
+      "mammal": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": 2.665147008428458e-05,
+        "ci95": [
+          -0.009097000762095369,
+          0.009150303702263938
+        ]
+      },
+      "specificity": {
+        "boundaries": 473,
+        "blocks": 62,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.006083617490606953,
+        "ci95": [
+          -0.02109866770358334,
+          0.008931432722369435
+        ]
+      }
+    },
+    "exposure_ranges": {
+      "bird": [
+        0.0,
+        0.43856954804738923
+      ],
+      "mammal": [
+        0.0,
+        0.7132622279681103
+      ]
+    },
+    "omit_continent": {
+      "Africa": {
+        "boundaries": 452,
+        "blocks": 57,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.03926625375964636,
+        "ci95": [
+          -0.0804928195732468,
+          0.001960312053954083
+        ]
+      },
+      "Asia": {
+        "boundaries": 447,
+        "blocks": 51,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 21,
+        "status": "estimated",
+        "estimate": -0.04242783325190145,
+        "ci95": [
+          -0.08288976387443125,
+          -0.0019659026293716436
+        ]
+      },
+      "Europe": {
+        "boundaries": 365,
+        "blocks": 48,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 17,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.07860465341804812,
+        "ci95": [
+          -0.20189945390640324,
+          0.044690147070306996
+        ]
+      },
+      "North America": {
+        "boundaries": 209,
+        "blocks": 43,
+        "continents": {
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 11,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.1166256915358366,
+        "ci95": [
+          -0.16810345690702655,
+          -0.06514792616464665
+        ]
+      },
+      "Oceania": {
+        "boundaries": 446,
+        "blocks": 56,
+        "continents": {
+          "North America": 264,
+          "South America": 27,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26
+        },
+        "active_varying_blocks": 19,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.0356697248508053,
+        "ci95": [
+          -0.07727478505530545,
+          0.005935335353694851
+        ]
+      },
+      "South America": {
+        "boundaries": 446,
+        "blocks": 55,
+        "continents": {
+          "North America": 264,
+          "Europe": 108,
+          "Africa": 21,
+          "Asia": 26,
+          "Oceania": 27
+        },
+        "active_varying_blocks": 18,
+        "status": "exploratory: fewer than 20 active-varying blocks",
+        "estimate": -0.033849562077384016,
+        "ci95": [
+          -0.08225018035695077,
+          0.014551056202182736
+        ]
+      }
+    }
+  },
+  "common_photo": {
+    "total": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "low": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "high": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "exposure_ranges": {
+      "bird": [
+        0.001984126984126984,
+        0.10384475313459236
+      ],
+      "mammal": [
+        0.0772519771105253,
+        0.48244108006867487
+      ]
+    },
+    "descriptive_only": {
+      "blocks": 15,
+      "active_varying": 7,
+      "estimates": {
+        "bird": -0.33001411399447655,
+        "mammal": -0.08743096625266648,
+        "specificity": -0.2425831477418101
+      },
+      "estimable_deletions": 15,
+      "specificity_deletion_range": [
+        -0.3236770529255535,
+        -0.14388417219020633
+      ]
+    }
+  },
+  "common_photo_exposure_bbs_outcome": {
+    "total": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "low": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "high": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "exposure_ranges": {
+      "bird": [
+        0.001984126984126984,
+        0.10384475313459236
+      ],
+      "mammal": [
+        0.0772519771105253,
+        0.48244108006867487
+      ]
+    },
+    "descriptive_only": {
+      "blocks": 15,
+      "active_varying": 7,
+      "estimates": {
+        "bird": 0.9399927053510835,
+        "mammal": 0.19876198611960808,
+        "specificity": 0.741230719231475
+      },
+      "estimable_deletions": 15,
+      "specificity_deletion_range": [
+        0.5587867578990302,
+        0.872432587117054
+      ]
+    }
+  },
+  "common_bbs_both": {
+    "total": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "low": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "high": {
+      "bird": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "mammal": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      },
+      "specificity": {
+        "boundaries": 182,
+        "blocks": 15,
+        "continents": {
+          "North America": 182
+        },
+        "status": "insufficient support"
+      }
+    },
+    "exposure_ranges": {
+      "bird": [
+        0.0,
+        0.25
+      ],
+      "mammal": [
+        0.0,
+        1.525
+      ]
+    },
+    "descriptive_only": {
+      "blocks": 15,
+      "active_varying": 7,
+      "estimates": {
+        "bird": -0.017596174187171743,
+        "mammal": -0.0030704046587175663,
+        "specificity": -0.014525769528454177
+      },
+      "estimable_deletions": 14,
+      "specificity_deletion_range": [
+        -0.050941251050461614,
+        0.08010322688698222
+      ]
+    }
+  }
+}

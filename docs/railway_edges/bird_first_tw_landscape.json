@@ -1,0 +1,5634 @@
+{
+  "tiles": {
+    "51Q_2017": "\"70ffb137dd69bdff3476853a0582144a-11\"",
+    "51R_2017": "\"710956d30bb7d5fc02ee6c9e594acd51-12\"",
+    "51Q_2018": "\"5984e1cd3823a6019d5915e2ad8c6caf-10\"",
+    "51R_2018": "\"0a8bd6032237dc14e314ad4f576c1c97-12\"",
+    "51Q_2019": "\"044619362727f2c832da4a739ca7129d-10\"",
+    "51R_2019": "\"a904c5bbe57ec2fc91fcd77721a717c9-12\"",
+    "51Q_2020": "\"1e82749730d9eae6d295a3f5597c677a-10\"",
+    "51R_2020": "\"be167e67f45097d59f454752355761da-12\"",
+    "51Q_2021": "\"3d0c6e035895e1ecbef9d3b65007fc83-10\"",
+    "51R_2021": "\"5279ae7374e6e0f3f116ed45daaca797-12\"",
+    "51Q_2022": "\"44d385756fe134dc2ad63130e5361185-10\"",
+    "51R_2022": "\"a207074e453d7655f194a7d287f764df-12\""
+  },
+  "windows": [
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2020,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4722416,
+        22.4829327
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2020,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4722454,
+        22.4829364
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2020,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4755616,
+        22.4862338
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "東港線",
+      "center": [
+        120.4800158,
+        22.4580854
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "東港線",
+      "center": [
+        120.484645,
+        22.4567229
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "東港線",
+      "center": [
+        120.4892633,
+        22.4553297
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "東港線",
+      "center": [
+        120.470773,
+        22.4608556
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4722416,
+        22.4829327
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4722454,
+        22.4829364
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4755616,
+        22.4862338
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "東港線",
+      "center": [
+        120.5031325,
+        22.4511901
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "unnamed_former_149",
+      "center": [
+        120.5177003,
+        22.4427025
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2021,
+      "route": "東港線",
+      "center": [
+        120.5078274,
+        22.4508016
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2022,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4722416,
+        22.4829327
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2022,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4722454,
+        22.4829364
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2022,
+      "route": "unnamed_former_128",
+      "center": [
+        120.4755616,
+        22.4862338
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2022,
+      "route": "東港線",
+      "center": [
+        120.5031325,
+        22.4511901
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2022,
+      "route": "unnamed_former_149",
+      "center": [
+        120.5177003,
+        22.4427025
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        50
+      ],
+      "year": 2022,
+      "route": "東港線",
+      "center": [
+        120.5078274,
+        22.4508016
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.297998,
+        22.759854
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "甲樹路",
+      "center": [
+        120.2967537,
+        22.7581359
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠港梓官線",
+      "center": [
+        120.2942225,
+        22.761828
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_19",
+      "center": [
+        120.2933424,
+        22.7614452
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠港口崙線",
+      "center": [
+        120.2983999,
+        22.763612
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2952745,
+        22.7561146
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠港口崙線",
+      "center": [
+        120.293766,
+        22.7626214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2925511,
+        22.7523752
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "甲樹路",
+      "center": [
+        120.2940167,
+        22.7544052
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠港梓官線",
+      "center": [
+        120.2898061,
+        22.7599339
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_19",
+      "center": [
+        120.2900869,
+        22.7600835
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "甲樹路",
+      "center": [
+        120.2917796,
+        22.7504667
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2923705,
+        22.7481448
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2949208,
+        22.744304
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "甲樹路",
+      "center": [
+        120.2935777,
+        22.7463767
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_45",
+      "center": [
+        120.3132577,
+        22.7604815
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "科大路三段",
+      "center": [
+        120.5540765,
+        22.6548991
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "烏樹林糖場竹子門延長線",
+      "center": [
+        120.4633281,
+        23.3818303
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "臺糖鐵路布袋線",
+      "center": [
+        120.2648224,
+        23.3121104
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "臺糖鐵路布袋線",
+      "center": [
+        120.2628281,
+        23.3161816
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠仁武線",
+      "center": [
+        120.3261579,
+        22.7412561
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠滾水線",
+      "center": [
+        120.3259732,
+        22.7603747
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_64",
+      "center": [
+        120.3258931,
+        23.7912833
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "虎尾製糖所麥寮線（五塊厝─沙崙）",
+      "center": [
+        120.349107,
+        23.7671982
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_73",
+      "center": [
+        120.3537323,
+        23.7657028
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "虎尾製糖所麥寮線（五塊厝─沙崙）",
+      "center": [
+        120.3444115,
+        23.768458
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_73",
+      "center": [
+        120.3564865,
+        23.7648384
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3229654,
+        23.5643251
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3199781,
+        23.5666214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3241973,
+        23.5652898
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3239848,
+        23.5640316
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3186829,
+        23.5622072
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3158326,
+        23.568978
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3279321,
+        23.5613632
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_166",
+      "center": [
+        120.598294,
+        22.6505202
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_166",
+      "center": [
+        120.6004485,
+        22.6545664
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "麻豆糖廠隆田線",
+      "center": [
+        120.2676375,
+        23.1830594
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "麻豆糖廠隆田線",
+      "center": [
+        120.2709535,
+        23.1863651
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3759517,
+        23.9007165
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_76",
+      "center": [
+        120.3785049,
+        23.9055598
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3713234,
+        23.8937994
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3748599,
+        23.8963176
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "路口厝外環道(未完工)",
+      "center": [
+        120.4605918,
+        23.8486126
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_102",
+      "center": [
+        120.4482811,
+        23.8503506
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "路口厝外環道(未完工)",
+      "center": [
+        120.4528462,
+        23.8490414
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "烏樹林糖場白河線",
+      "center": [
+        120.4153737,
+        23.3549196
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "烏樹林糖場竹子門線",
+      "center": [
+        120.4230043,
+        23.3556866
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_224",
+      "center": [
+        121.3992836,
+        23.7175885
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3832483,
+        23.668127
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3784088,
+        23.6674712
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3688083,
+        23.6672505
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3640475,
+        23.666186
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3542867,
+        23.6654888
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3493955,
+        23.6652955
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_214",
+      "center": [
+        121.1767646,
+        23.1084152
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_212",
+      "center": [
+        121.1755243,
+        23.1095312
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "橋頭糖廠太爺線",
+      "center": [
+        120.2902683,
+        22.7771206
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "大勇街",
+      "center": [
+        120.2848657,
+        22.7879012
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "岡山改線段",
+      "center": [
+        120.2987567,
+        22.7877326
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3527796,
+        22.6224544
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "小港糖廠鳥松線",
+      "center": [
+        120.3596243,
+        22.6309432
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3537734,
+        22.6268719
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3669547,
+        22.6313115
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3549617,
+        22.6312205
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_119",
+      "center": [
+        120.4534316,
+        23.5912134
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_119",
+      "center": [
+        120.4562428,
+        23.5878536
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "台糖鐵道(路程斷軌無延續遺址)",
+      "center": [
+        120.3378893,
+        23.1852834
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "台糖鐵道(路程斷軌無延續遺址)",
+      "center": [
+        120.336996,
+        23.1897197
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "台糖鐵道(路程斷軌無延續遺址)",
+      "center": [
+        120.3393509,
+        23.1810239
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_102",
+      "center": [
+        120.4307318,
+        23.8578547
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "安通鐵路自行車道",
+      "center": [
+        121.3324953,
+        23.2976812
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "安通鐵路自行車道",
+      "center": [
+        121.3315809,
+        23.2933438
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "屏東總廠林後支線",
+      "center": [
+        120.5919665,
+        22.5403214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5808701,
+        22.5385959
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5878457,
+        22.5399345
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "屏東總廠林後支線",
+      "center": [
+        120.5925747,
+        22.540043
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2020,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5855922,
+        22.5379588
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "科大路三段",
+      "center": [
+        120.5540765,
+        22.6548991
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "烏樹林糖場竹子門延長線",
+      "center": [
+        120.4633281,
+        23.3818303
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "臺糖鐵路布袋線",
+      "center": [
+        120.2648224,
+        23.3121104
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "臺糖鐵路布袋線",
+      "center": [
+        120.2628281,
+        23.3161816
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.297998,
+        22.759854
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "甲樹路",
+      "center": [
+        120.2967537,
+        22.7581359
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠港梓官線",
+      "center": [
+        120.2942225,
+        22.761828
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_19",
+      "center": [
+        120.2933424,
+        22.7614452
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠港口崙線",
+      "center": [
+        120.2983999,
+        22.763612
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2952745,
+        22.7561146
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠港口崙線",
+      "center": [
+        120.293766,
+        22.7626214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2925511,
+        22.7523752
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "甲樹路",
+      "center": [
+        120.2940167,
+        22.7544052
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠港梓官線",
+      "center": [
+        120.2898061,
+        22.7599339
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_19",
+      "center": [
+        120.2900869,
+        22.7600835
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "甲樹路",
+      "center": [
+        120.2917796,
+        22.7504667
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2923705,
+        22.7481448
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2949208,
+        22.744304
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "甲樹路",
+      "center": [
+        120.2935777,
+        22.7463767
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_45",
+      "center": [
+        120.3132577,
+        22.7604815
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠仁武線",
+      "center": [
+        120.3261579,
+        22.7412561
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠滾水線",
+      "center": [
+        120.3259732,
+        22.7603747
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3229654,
+        23.5643251
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3199781,
+        23.5666214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3241973,
+        23.5652898
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3239848,
+        23.5640316
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3186829,
+        23.5622072
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3158326,
+        23.568978
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3279321,
+        23.5613632
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_119",
+      "center": [
+        120.4562428,
+        23.5878536
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_119",
+      "center": [
+        120.4534316,
+        23.5912134
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "屏東總廠林後支線",
+      "center": [
+        120.5919665,
+        22.5403214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5808701,
+        22.5385959
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5878457,
+        22.5399345
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "屏東總廠林後支線",
+      "center": [
+        120.5925747,
+        22.540043
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5855922,
+        22.5379588
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "橋頭糖廠太爺線",
+      "center": [
+        120.2902683,
+        22.7771206
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "大勇街",
+      "center": [
+        120.2848657,
+        22.7879012
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "岡山改線段",
+      "center": [
+        120.2987567,
+        22.7877326
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_212",
+      "center": [
+        121.1755243,
+        23.1095312
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_214",
+      "center": [
+        121.1767646,
+        23.1084152
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_212",
+      "center": [
+        121.1771601,
+        23.1151766
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_218",
+      "center": [
+        121.1859545,
+        23.1204277
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_212",
+      "center": [
+        121.1758919,
+        23.113852
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "糖鐵自行車道",
+      "center": [
+        120.3235197,
+        23.3267715
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_59",
+      "center": [
+        120.321168,
+        23.3353175
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_58",
+      "center": [
+        120.3218933,
+        23.340297
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_59",
+      "center": [
+        120.32312,
+        23.3312493
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "麻豆糖廠隆田線",
+      "center": [
+        120.2676375,
+        23.1830594
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "麻豆糖廠隆田線",
+      "center": [
+        120.2709535,
+        23.1863651
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_166",
+      "center": [
+        120.598294,
+        22.6505202
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_166",
+      "center": [
+        120.6004485,
+        22.6545664
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3542867,
+        23.6654888
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3493955,
+        23.6652955
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3790454,
+        22.6240035
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3826643,
+        22.6210139
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3857093,
+        22.6174973
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3888733,
+        22.6141422
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "路口厝外環道(未完工)",
+      "center": [
+        120.4605918,
+        23.8486126
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_102",
+      "center": [
+        120.4482811,
+        23.8503506
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "路口厝外環道(未完工)",
+      "center": [
+        120.4528462,
+        23.8490414
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3759517,
+        23.9007165
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_76",
+      "center": [
+        120.3785049,
+        23.9055598
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3713234,
+        23.8937994
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3748599,
+        23.8963176
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "unnamed_former_224",
+      "center": [
+        121.3992836,
+        23.7175885
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3527796,
+        22.6224544
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠鳥松線",
+      "center": [
+        120.3596243,
+        22.6309432
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3537734,
+        22.6268719
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3669547,
+        22.6313115
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3549617,
+        22.6312205
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "安通鐵路自行車道",
+      "center": [
+        121.3324953,
+        23.2976812
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 1,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2021,
+      "route": "安通鐵路自行車道",
+      "center": [
+        121.3315809,
+        23.2933438
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "麻豆糖廠隆田線",
+      "center": [
+        120.2676375,
+        23.1830594
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "麻豆糖廠隆田線",
+      "center": [
+        120.2709535,
+        23.1863651
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2925402,
+        22.7332905
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "甲樹路",
+      "center": [
+        120.2953785,
+        22.7385526
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2936252,
+        22.7367207
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3832483,
+        23.668127
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3784088,
+        23.6674712
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3688083,
+        23.6672505
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3640475,
+        23.666186
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3468742,
+        22.5914105
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3527796,
+        22.6224544
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠鳥松線",
+      "center": [
+        120.3596243,
+        22.6309432
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3537734,
+        22.6268719
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3669547,
+        22.6313115
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3549617,
+        22.6312205
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3229654,
+        23.5643251
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3199781,
+        23.5666214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3241973,
+        23.5652898
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3239848,
+        23.5640316
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_53",
+      "center": [
+        120.3186829,
+        23.5622072
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3158326,
+        23.568978
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_38",
+      "center": [
+        120.3279321,
+        23.5613632
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "台糖鐵道(路程斷軌無延續遺址)",
+      "center": [
+        120.3378893,
+        23.1852834
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "台糖鐵道(路程斷軌無延續遺址)",
+      "center": [
+        120.336996,
+        23.1897197
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "台糖鐵道(路程斷軌無延續遺址)",
+      "center": [
+        120.3393509,
+        23.1810239
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.297998,
+        22.759854
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "甲樹路",
+      "center": [
+        120.2967537,
+        22.7581359
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠港梓官線",
+      "center": [
+        120.2942225,
+        22.761828
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_19",
+      "center": [
+        120.2933424,
+        22.7614452
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠港口崙線",
+      "center": [
+        120.2983999,
+        22.763612
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2952745,
+        22.7561146
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠港口崙線",
+      "center": [
+        120.293766,
+        22.7626214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2949208,
+        22.744304
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "甲樹路",
+      "center": [
+        120.2935777,
+        22.7463767
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2925511,
+        22.7523752
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "甲樹路",
+      "center": [
+        120.2940167,
+        22.7544052
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠港梓官線",
+      "center": [
+        120.2898061,
+        22.7599339
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_19",
+      "center": [
+        120.2900869,
+        22.7600835
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "甲樹路",
+      "center": [
+        120.2917796,
+        22.7504667
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠左營線",
+      "center": [
+        120.2923705,
+        22.7481448
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_45",
+      "center": [
+        120.3132577,
+        22.7604815
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠三角子線",
+      "center": [
+        120.3318548,
+        23.4034651
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠施厝寮線",
+      "center": [
+        120.3305264,
+        23.4050796
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠施厝寮線",
+      "center": [
+        120.3350373,
+        23.4059299
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠三角子線",
+      "center": [
+        120.3318539,
+        23.4035224
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠後壁線",
+      "center": [
+        120.327131,
+        23.420693
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠鹿草線",
+      "center": [
+        120.3333814,
+        23.417962
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠施厝寮線",
+      "center": [
+        120.3257466,
+        23.4041311
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "南靖糖廠鹿草線",
+      "center": [
+        120.328535,
+        23.4185591
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠太爺線",
+      "center": [
+        120.2902683,
+        22.7771206
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "大勇街",
+      "center": [
+        120.2848657,
+        22.7879012
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "岡山改線段",
+      "center": [
+        120.2987567,
+        22.7877326
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "科大路三段",
+      "center": [
+        120.5540765,
+        22.6548991
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3790454,
+        22.6240035
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3826643,
+        22.6210139
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3857093,
+        22.6174973
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "小港糖廠林園線",
+      "center": [
+        120.3888733,
+        22.6141422
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠仁武線",
+      "center": [
+        120.3261579,
+        22.7412561
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "橋頭糖廠滾水線",
+      "center": [
+        120.3259732,
+        22.7603747
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_64",
+      "center": [
+        120.3258931,
+        23.7912833
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "虎尾製糖所麥寮線（五塊厝─沙崙）",
+      "center": [
+        120.349107,
+        23.7671982
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_73",
+      "center": [
+        120.3537323,
+        23.7657028
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "虎尾製糖所麥寮線（五塊厝─沙崙）",
+      "center": [
+        120.3444115,
+        23.768458
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_73",
+      "center": [
+        120.3564865,
+        23.7648384
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "安通鐵路自行車道",
+      "center": [
+        121.3324953,
+        23.2976812
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "安通鐵路自行車道",
+      "center": [
+        121.3315809,
+        23.2933438
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_119",
+      "center": [
+        120.4562428,
+        23.5878536
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_119",
+      "center": [
+        120.4534316,
+        23.5912134
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3759517,
+        23.9007165
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_76",
+      "center": [
+        120.3785049,
+        23.9055598
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3713234,
+        23.8937994
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "二林糖業鐵路",
+      "center": [
+        120.3748599,
+        23.8963176
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "路口厝外環道(未完工)",
+      "center": [
+        120.4605918,
+        23.8486126
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_102",
+      "center": [
+        120.4482811,
+        23.8503506
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "路口厝外環道(未完工)",
+      "center": [
+        120.4528462,
+        23.8490414
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖場白河線",
+      "center": [
+        120.4153737,
+        23.3549196
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖場竹子門線",
+      "center": [
+        120.4230043,
+        23.3556866
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_224",
+      "center": [
+        121.3992836,
+        23.7175885
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "屏東總廠林後支線",
+      "center": [
+        120.5919665,
+        22.5403214
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5808701,
+        22.5385959
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5878457,
+        22.5399345
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "屏東總廠林後支線",
+      "center": [
+        120.5925747,
+        22.540043
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_159",
+      "center": [
+        120.5855922,
+        22.5379588
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖廠後壁線",
+      "center": [
+        120.3889022,
+        23.3784691
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖廠後壁線",
+      "center": [
+        120.3936831,
+        23.3794092
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖廠海豐厝線",
+      "center": [
+        120.4025134,
+        23.3833912
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 4,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖廠後壁線",
+      "center": [
+        120.3993378,
+        23.391681
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖廠後壁線",
+      "center": [
+        120.3952206,
+        23.3941144
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "烏樹林糖廠後壁線",
+      "center": [
+        120.3929336,
+        23.3975831
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "糖鐵自行車道",
+      "center": [
+        120.3235197,
+        23.3267715
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_59",
+      "center": [
+        120.321168,
+        23.3353175
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_58",
+      "center": [
+        120.3218933,
+        23.340297
+      ],
+      "status": "open_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 5,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_59",
+      "center": [
+        120.32312,
+        23.3312493
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3542867,
+        23.6654888
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_29",
+      "center": [
+        120.3493955,
+        23.6652955
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_212",
+      "center": [
+        121.1755243,
+        23.1095312
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_214",
+      "center": [
+        121.1767646,
+        23.1084152
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 2,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_212",
+      "center": [
+        121.1771601,
+        23.1151766
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_218",
+      "center": [
+        121.1859545,
+        23.1204277
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_212",
+      "center": [
+        121.1758919,
+        23.113852
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        51
+      ],
+      "year": 2022,
+      "route": "unnamed_former_97",
+      "center": [
+        120.4158739,
+        22.683889
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "unnamed_former_239",
+      "center": [
+        121.7862198,
+        24.4621086
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6987191,
+        24.2262603
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6962443,
+        24.230161
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6935752,
+        24.2339507
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6865544,
+        24.2402852
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6076727,
+        24.6587088
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6039045,
+        24.6560416
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6121426,
+        24.6606118
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6167242,
+        24.6622908
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "林口線",
+      "center": [
+        121.2734509,
+        25.0950782
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "林口線",
+      "center": [
+        121.2743446,
+        25.0906827
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "unnamed_former_242",
+      "center": [
+        121.8520387,
+        24.59002
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2020,
+      "route": "林口線",
+      "center": [
+        121.2894574,
+        25.062522
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "林口線",
+      "center": [
+        121.2894574,
+        25.062522
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6987191,
+        24.2262603
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6962443,
+        24.230161
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6935752,
+        24.2339507
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6865544,
+        24.2402852
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6076727,
+        24.6587088
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6039045,
+        24.6560416
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6121426,
+        24.6606118
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6167242,
+        24.6622908
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "林口線",
+      "center": [
+        121.2734509,
+        25.0950782
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2021,
+      "route": "林口線",
+      "center": [
+        121.2743446,
+        25.0906827
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6076727,
+        24.6587088
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6039045,
+        24.6560416
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 2,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6121426,
+        24.6606118
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 3,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "羅東森林鐵道",
+      "center": [
+        121.6167242,
+        24.6622908
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "林口線",
+      "center": [
+        121.2894574,
+        25.062522
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.637291,
+        24.2437524
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6397043,
+        24.2475728
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "unnamed_former_239",
+      "center": [
+        121.7862198,
+        24.4621086
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 1,
+      "recent_trees": 3,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6987191,
+        24.2262603
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6962443,
+        24.230161
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6935752,
+        24.2339507
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "潭雅神自行車道",
+      "center": [
+        120.6865544,
+        24.2402852
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "unnamed_former_242",
+      "center": [
+        121.8520387,
+        24.59002
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "桃林鐵路活化工程第3階段--2020/5完工",
+      "center": [
+        121.3242333,
+        24.9999514
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "桃林鐵路活化工程第3階段--2020/5完工",
+      "center": [
+        121.3221028,
+        25.003915
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "桃林鐵路活化工程第3階段--2020/5完工",
+      "center": [
+        121.3189126,
+        25.0073639
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "林口線",
+      "center": [
+        121.2734509,
+        25.0950782
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    },
+    {
+      "cell": [
+        145,
+        52
+      ],
+      "year": 2022,
+      "route": "林口線",
+      "center": [
+        121.2743446,
+        25.0906827
+      ],
+      "status": "other_former",
+      "n": 5,
+      "valid": 5,
+      "stable_open": 0,
+      "recent_trees": 0,
+      "open_to_trees": 0
+    }
+  ]
+}

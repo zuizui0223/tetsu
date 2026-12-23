@@ -1,0 +1,27 @@
+name: Check exact iNaturalist historical snapshot availability
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/check_hwi_raw_snapshot.py
+      - .github/workflows/tetsu-hwi-raw-snapshot.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'boto3>=1.35,<2'
+      - name: Probe public object metadata only
+        run: python -u scripts/check_hwi_raw_snapshot.py --out results/hwi_raw_source_preflight.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-raw-source-preflight
+          path: results/hwi_raw_source_preflight.json
+          if-no-files-found: error

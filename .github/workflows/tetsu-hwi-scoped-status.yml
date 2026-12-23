@@ -1,0 +1,66 @@
+name: HWI 537 scoped railway status correction
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - scripts/replay_scoped_hwi_537.py
+      - .github/workflows/tetsu-hwi-scoped-status.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  scope:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f778fd07eff06a3b8fce5690688c3419276f2132
+          path: frozen-helpers
+      - uses: actions/checkout@v4
+        with:
+          ref: b6ea4835b247d4c78a60583e80fb01b975afc440
+          path: scope-helpers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'boto3>=1.35,<2' 'openpyxl>=3.1,<4' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'rasterio>=1.4,<2' 'shapely>=2,<3' 'pyproj>=3.6,<4' 'pyarrow>=18,<25' 'netCDF4>=1.6,<2' 'pyshp==2.3.1'
+      - uses: actions/download-artifact@v4
+        with:
+          name: tetsu-v357-entire-128-parquet-world-rail-completeness-aggregate
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/census
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ github.token }}
+          path: source/rs/rail
+          merge-multiple: true
+      - name: Fetch the exact frozen HWI, crossing, status and scoped-grid artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source/replay
+          for pair in frame:15469412617 guild:15006167870 agb:15014608778 edges:15000529074 status:14995719075 delta:15826617588; do
+            gh api repos/${{ github.repository }}/actions/artifacts/${pair#*:}/zip > "source/replay/${pair%:*}.zip"
+          done
+      - name: Reproduce original and refit on identically supported scoped rail crossings
+        run: |
+          PYTHONPATH=frozen-helpers/scripts python -u scripts/replay_scoped_hwi_537.py \
+            --frame source/replay/frame.zip --guild source/replay/guild.zip --agb source/replay/agb.zip \
+            --edges source/replay/edges.zip --status source/replay/status.zip --delta source/replay/delta.zip \
+            --rail-dir source/rs/rail --census source/rs/census/v357_complete_original_world_rail_source_CENSUS.json \
+            --scope-helpers scope-helpers/scripts --out results/hwi_scoped
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hwi-scoped-status-correction
+          path: results/hwi_scoped/
+          if-no-files-found: warn

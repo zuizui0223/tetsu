@@ -1,0 +1,52 @@
+name: HWI five-point environmental transects
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths: ['.github/workflows/tetsu-hwi-env-transects.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install numpy pandas scipy pyproj requests rasterio pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: hwi-direction-environment
+          run-id: 50615059472
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: hwi-directional-null
+          run-id: 50600702098
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: hwi-directional-geometry
+          run-id: 50600702098
+          github-token: ${{ github.token }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > github-actions-artifact-15469412617.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  github-actions-artifact-15469412617.zip' | sha256sum -c -
+          python -u scripts/hwi_directional_env_transects.py
+          python -u scripts/hwi_directional_environment_fit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-environment-transect-results
+          path: |
+            direction_environment.json
+            direction_env_transects.npz
+            direction_env_tile_receipt.json
+            directional_environment_results.json
+          if-no-files-found: error

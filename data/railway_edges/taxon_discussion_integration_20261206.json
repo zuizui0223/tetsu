@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-06",
+  "activity": "Integrate authenticated existing findings into discussion and supplement; no biological model rerun",
+  "repository": "zuizui0223/tetsu",
+  "branch": "research/tetsu-manuscript-synthesis-20261120",
+  "base_commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+  "source_documents": [
+    {
+      "name": "common_panel_results.md",
+      "commit": "2a7c5120de94828520ae6e33dfff0148806ddcec",
+      "blob_sha": "267f5d10033e37323b4ccb083237e0d1a0a9a456",
+      "url": "https://github.com/zuizui0223/tetsu/blob/2a7c5120de94828520ae6e33dfff0148806ddcec/docs/common_functional_panel_results_20261201.md"
+    },
+    {
+      "name": "common_panel_protocol.md",
+      "commit": "2a7c5120de94828520ae6e33dfff0148806ddcec",
+      "blob_sha": "8b9d07bb4149374ffa8eaf8f3b579288c843a1c6",
+      "url": "https://github.com/zuizui0223/tetsu/blob/2a7c5120de94828520ae6e33dfff0148806ddcec/docs/common_functional_panel_frozen_20261201.md"
+    },
+    {
+      "name": "butterfly_measured_results.md",
+      "commit": "2a7c5120de94828520ae6e33dfff0148806ddcec",
+      "blob_sha": "a3deff9f0a05bdd3404dfe343a4cb6a7d39e94d0",
+      "url": "https://github.com/zuizui0223/tetsu/blob/2a7c5120de94828520ae6e33dfff0148806ddcec/docs/butterfly_measured_habitat_biological_results_20261202.md"
+    },
+    {
+      "name": "butterfly_road_results.md",
+      "commit": "2a7c5120de94828520ae6e33dfff0148806ddcec",
+      "blob_sha": "412ab69a3476b356352f6b4b3e8ec9200244388b",
+      "url": "https://github.com/zuizui0223/tetsu/blob/2a7c5120de94828520ae6e33dfff0148806ddcec/docs/railstatus_butterfly_road_contrast_frozen_20261128.md"
+    },
+    {
+      "name": "manuscript_scope.md",
+      "commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+      "blob_sha": "a094d2d75f80fb2729c275d1193003cfbc736caf",
+      "url": "https://github.com/zuizui0223/tetsu/blob/515d2c3ef5c02992908260166d85d74e3da9c054/docs/railway_edges/MANUSCRIPT_SCOPE_FREEZE_20261202.md"
+    },
+    {
+      "name": "original_manuscript_ja.md",
+      "commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+      "blob_sha": "8e35d5cbec7c7c7e6abff59d61fe9ec4b0bbdfba",
+      "url": "https://github.com/zuizui0223/tetsu/blob/515d2c3ef5c02992908260166d85d74e3da9c054/docs/railway_edges/railway_edges_manuscript_ja.md"
+    },
+    {
+      "name": "original_supplement_en.md",
+      "commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+      "blob_sha": "cf9dbd487c626dc5407ce1e126865fe8ad5b8bec",
+      "url": "https://github.com/zuizui0223/tetsu/blob/515d2c3ef5c02992908260166d85d74e3da9c054/docs/railway_edges/railway_landscape_supplement_en.md"
+    },
+    {
+      "name": "original_manuscript_en.md",
+      "commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+      "blob_sha": "28ea2440eb08312c617a88854ffe6d8ab530f7ef",
+      "url": "https://github.com/zuizui0223/tetsu/blob/515d2c3ef5c02992908260166d85d74e3da9c054/docs/railway_edges/railway_landscape_manuscript_en.md"
+    },
+    {
+      "name": "scoped_status_sensitivity.md",
+      "commit": "b6ea4835b247d4c78a60583e80fb01b975afc440",
+      "blob_sha": "8a02f165d540ae994c6baf0bd86bb95a2ddc5343",
+      "url": "https://github.com/zuizui0223/tetsu/blob/b6ea4835b247d4c78a60583e80fb01b975afc440/docs/railway_edges/scoped_status_ecological_sensitivity_20261204.md"
+    },
+    {
+      "name": "hwi_historical_results.md",
+      "commit": "b6ea4835b247d4c78a60583e80fb01b975afc440",
+      "blob_sha": "21417b2c27b2edd6091f6b5fb952f496f22e99bb",
+      "url": "https://github.com/zuizui0223/tetsu/blob/b6ea4835b247d4c78a60583e80fb01b975afc440/docs/railstatus_bird_hwi_final_historical_decision.md"
+    },
+    {
+      "name": "bird_landscape_allocation.md",
+      "commit": "b6ea4835b247d4c78a60583e80fb01b975afc440",
+      "blob_sha": "3f09cc854086bb14b87c3323c32a8cdb25415c34",
+      "url": "https://github.com/zuizui0223/tetsu/blob/b6ea4835b247d4c78a60583e80fb01b975afc440/docs/railway_edges/bird_landscape_mode_allocation_20261205.md"
+    },
+    {
+      "name": "slovenia_local_results.md",
+      "commit": "b6ea4835b247d4c78a60583e80fb01b975afc440",
+      "blob_sha": "e66c036041006dec71112a2eb69067f5136907a0",
+      "url": "https://github.com/zuizui0223/tetsu/blob/b6ea4835b247d4c78a60583e80fb01b975afc440/docs/Slovenia_real_RAIL_microhabitat_plant_functional_v102_v103.md"
+    },
+    {
+      "name": "butterfly_measured_edge_prediction_197.json",
+      "commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+      "blob_sha": "f1af94086aa97bb3bab23a280a1526f8c1b350c1",
+      "url": "https://github.com/zuizui0223/tetsu/blob/515d2c3ef5c02992908260166d85d74e3da9c054/docs/railway_edges/butterfly_measured_edge_prediction.json"
+    },
+    {
+      "name": "plant_evidence_ja.md",
+      "commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+      "blob_sha": "63ce1ec50d6444f95a1fe732afa07d3de1fe252f",
+      "url": "https://github.com/zuizui0223/tetsu/blob/515d2c3ef5c02992908260166d85d74e3da9c054/docs/railway_edges/plant_evidence_ja.md"
+    },
+    {
+      "name": "butterfly_road_aggregate.json",
+      "commit": "515d2c3ef5c02992908260166d85d74e3da9c054",
+      "blob_sha": "2e8c591837273aac4c40dc7a0d3e097fc584f945",
+      "url": "https://github.com/zuizui0223/tetsu/blob/515d2c3ef5c02992908260166d85d74e3da9c054/docs/railway_edges/railstatus_butterfly_edge_road.json"
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "new_models_fitted": 0,
+    "common_contrasts_verified": 12,
+    "primary_common_report_numbers_verified": 18,
+    "butterfly_versions_distinguished": {
+      "manuscript": [
+        197,
+        37
+      ],
+      "frozen": [
+        192,
+        32
+      ],
+      "common_coverage50": [
+        192,
+        26
+      ]
+    },
+    "turnover_complete_cells": 123,
+    "turnover_blocks": 24,
+    "primary_HWI_scope_preserved": true,
+    "japanese_butterfly_primary_sample_clarified": true,
+    "criteria_retroactive_design_and_interval_bounds_explicit": true
+  },
+  "artifact_sha256": {
+    "common_functional_panel_15435914614.zip": "a09f67ef7128d9ae3677f14ef0769a74b206e22f7b72ff9eeeabbb20de0702c5",
+    "butterfly_measured_habitat_15576726022.zip": "53b84ff953f1f1459a64f084ae9b3604a835d552cdcf4efa70575ef3c7b7dbb5"
+  },
+  "primary_scope": "Existing HWI manuscript title, abstract, methods and principal bird results retained. Japanese butterfly result clarified; discussion and supplement extended.",
+  "revised_files": [
+    {
+      "name": "railway_edges_manuscript_ja.md",
+      "sha256": "e963825a90b6accaeb4383441bdec71c8fc0ab403d573115cae6f6e10643629c"
+    },
+    {
+      "name": "railway_landscape_manuscript_en.md",
+      "sha256": "234d308fd60e58870751182e254807deaefacc11f7a15b6029c380623305031e"
+    },
+    {
+      "name": "railway_landscape_supplement_en.md",
+      "sha256": "64bf946bd6fe30083dfbfa951d51329d37b66efa42a861823356e72f3577d722"
+    },
+    {
+      "name": "taxon_specific_context_20261206.md",
+      "sha256": "640e5b3368a461c908106661d4e0fbb007e3402e7b9e1bced4c253ea5b320f3b"
+    }
+  ]
+}

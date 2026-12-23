@@ -1,0 +1,1816 @@
+{
+  "landscapes": {
+    "ES": {
+      "records": 168717,
+      "draw_per_cell_period": 1130,
+      "record_range": [
+        1130,
+        37601
+      ],
+      "guilds": {
+        "european_bird": {
+          "pool": [
+            "amelanchier ovalis",
+            "arbutus unedo",
+            "berberis vulgaris",
+            "cornus sanguinea",
+            "crataegus monogyna",
+            "daphne gnidium",
+            "daphne laureola",
+            "euonymus europaeus",
+            "ficus carica",
+            "frangula alnus",
+            "hedera helix",
+            "ilex aquifolium",
+            "juniperus communis",
+            "juniperus oxycedrus",
+            "juniperus phoenicea",
+            "juniperus sabina",
+            "ligustrum vulgare",
+            "lonicera etrusca",
+            "lonicera periclymenum",
+            "lonicera xylosteum",
+            "malus sylvestris",
+            "morus alba",
+            "myrtus communis",
+            "olea europaea",
+            "osyris alba",
+            "phillyrea angustifolia",
+            "phillyrea latifolia",
+            "pistacia lentiscus",
+            "pistacia terebinthus",
+            "prunus avium",
+            "prunus domestica",
+            "prunus mahaleb",
+            "prunus padus",
+            "prunus prostrata",
+            "prunus spinosa",
+            "pyrus bourgaeana",
+            "rhamnus alaternus",
+            "rhamnus cathartica",
+            "rhamnus lycioides",
+            "rhamnus saxatilis",
+            "ribes rubrum",
+            "rosa canina",
+            "rosa sempervirens",
+            "rubus idaeus",
+            "rubus ulmifolius",
+            "sambucus nigra",
+            "sorbus aucuparia",
+            "taxus baccata",
+            "viburnum lantana",
+            "viburnum opulus",
+            "viburnum tinus",
+            "vitis vinifera"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                85,
+                60
+              ],
+              "phase": 0,
+              "total_records": 5788,
+              "target_records": 571,
+              "target_species": 37
+            },
+            {
+              "role": "stop",
+              "cell": [
+                85,
+                60
+              ],
+              "phase": 1,
+              "total_records": 22807,
+              "target_records": 1683,
+              "target_species": 42
+            },
+            {
+              "role": "stop",
+              "cell": [
+                85,
+                60
+              ],
+              "phase": 2,
+              "total_records": 37601,
+              "target_records": 1718,
+              "target_species": 43
+            },
+            {
+              "role": "stop",
+              "cell": [
+                86,
+                60
+              ],
+              "phase": 0,
+              "total_records": 1130,
+              "target_records": 145,
+              "target_species": 28
+            },
+            {
+              "role": "stop",
+              "cell": [
+                86,
+                60
+              ],
+              "phase": 1,
+              "total_records": 6052,
+              "target_records": 589,
+              "target_species": 43
+            },
+            {
+              "role": "stop",
+              "cell": [
+                86,
+                60
+              ],
+              "phase": 2,
+              "total_records": 9967,
+              "target_records": 765,
+              "target_species": 42
+            },
+            {
+              "role": "live",
+              "cell": [
+                83,
+                59
+              ],
+              "phase": 0,
+              "total_records": 6665,
+              "target_records": 399,
+              "target_species": 19
+            },
+            {
+              "role": "live",
+              "cell": [
+                83,
+                59
+              ],
+              "phase": 1,
+              "total_records": 21595,
+              "target_records": 1526,
+              "target_species": 24
+            },
+            {
+              "role": "live",
+              "cell": [
+                83,
+                59
+              ],
+              "phase": 2,
+              "total_records": 31500,
+              "target_records": 1484,
+              "target_species": 24
+            },
+            {
+              "role": "live",
+              "cell": [
+                84,
+                59
+              ],
+              "phase": 0,
+              "total_records": 1550,
+              "target_records": 308,
+              "target_species": 18
+            },
+            {
+              "role": "live",
+              "cell": [
+                84,
+                59
+              ],
+              "phase": 1,
+              "total_records": 8953,
+              "target_records": 696,
+              "target_species": 24
+            },
+            {
+              "role": "live",
+              "cell": [
+                84,
+                59
+              ],
+              "phase": 2,
+              "total_records": 15109,
+              "target_records": 868,
+              "target_species": 26
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.11801995469418451,
+              "live": 0.03664728290706702,
+              "difference": 0.08137267178711749
+            },
+            "late": {
+              "stop": 0.0987898949996375,
+              "live": 0.027011958218959305,
+              "difference": 0.0717779367806782
+            },
+            "both_post": {
+              "stop": 0.05450772051486461,
+              "live": 0.0114340697132627,
+              "difference": 0.043073650801601915
+            },
+            "baseline_only": {
+              "stop": 0.06268226432282085,
+              "live": 0.023702506333469903,
+              "difference": 0.03897975798935095
+            }
+          }
+        },
+        "wind": {
+          "pool": [
+            "abies alba",
+            "acer campestre",
+            "acer granatense",
+            "acer monspessulanum",
+            "acer opalus",
+            "acer platanoides",
+            "acer pseudoplatanus",
+            "armeria pungens",
+            "atriplex halimus",
+            "betula celtiberica",
+            "betula pendula",
+            "betula pubescens",
+            "caroxylon vermiculatum",
+            "cynanchum acutum",
+            "dasiphora fruticosa",
+            "fraxinus angustifolia",
+            "fraxinus excelsior",
+            "fraxinus ornus",
+            "helichrysum stoechas",
+            "jacobaea maritima",
+            "larix decidua",
+            "limbarda crithmoides",
+            "nerium oleander",
+            "paliurus spina-christi",
+            "periploca graeca",
+            "pinus halepensis",
+            "pinus nigra",
+            "pinus pinaster",
+            "pinus sylvestris",
+            "pinus uncinata",
+            "populus alba",
+            "populus nigra",
+            "populus tremula",
+            "salix alba",
+            "salix atrocinerea",
+            "salix eleagnos",
+            "salix purpurea",
+            "salix salviifolia",
+            "syringa vulgaris",
+            "tamarix africana",
+            "tamarix canariensis",
+            "tamarix gallica",
+            "tamarix parviflora",
+            "ulmus glabra",
+            "ulmus laevis",
+            "ulmus minor"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                85,
+                60
+              ],
+              "phase": 0,
+              "total_records": 5788,
+              "target_records": 238,
+              "target_species": 22
+            },
+            {
+              "role": "stop",
+              "cell": [
+                85,
+                60
+              ],
+              "phase": 1,
+              "total_records": 22807,
+              "target_records": 720,
+              "target_species": 29
+            },
+            {
+              "role": "stop",
+              "cell": [
+                85,
+                60
+              ],
+              "phase": 2,
+              "total_records": 37601,
+              "target_records": 889,
+              "target_species": 34
+            },
+            {
+              "role": "stop",
+              "cell": [
+                86,
+                60
+              ],
+              "phase": 0,
+              "total_records": 1130,
+              "target_records": 42,
+              "target_species": 12
+            },
+            {
+              "role": "stop",
+              "cell": [
+                86,
+                60
+              ],
+              "phase": 1,
+              "total_records": 6052,
+              "target_records": 170,
+              "target_species": 22
+            },
+            {
+              "role": "stop",
+              "cell": [
+                86,
+                60
+              ],
+              "phase": 2,
+              "total_records": 9967,
+              "target_records": 336,
+              "target_species": 30
+            },
+            {
+              "role": "live",
+              "cell": [
+                83,
+                59
+              ],
+              "phase": 0,
+              "total_records": 6665,
+              "target_records": 131,
+              "target_species": 12
+            },
+            {
+              "role": "live",
+              "cell": [
+                83,
+                59
+              ],
+              "phase": 1,
+              "total_records": 21595,
+              "target_records": 411,
+              "target_species": 19
+            },
+            {
+              "role": "live",
+              "cell": [
+                83,
+                59
+              ],
+              "phase": 2,
+              "total_records": 31500,
+              "target_records": 507,
+              "target_species": 17
+            },
+            {
+              "role": "live",
+              "cell": [
+                84,
+                59
+              ],
+              "phase": 0,
+              "total_records": 1550,
+              "target_records": 47,
+              "target_species": 7
+            },
+            {
+              "role": "live",
+              "cell": [
+                84,
+                59
+              ],
+              "phase": 1,
+              "total_records": 8953,
+              "target_records": 141,
+              "target_species": 13
+            },
+            {
+              "role": "live",
+              "cell": [
+                84,
+                59
+              ],
+              "phase": 2,
+              "total_records": 15109,
+              "target_records": 209,
+              "target_species": 14
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.0795620960042411,
+              "live": 0.06750042959674085,
+              "difference": 0.012061666407500254
+            },
+            "late": {
+              "stop": 0.10950447151243739,
+              "live": 0.04613297551618685,
+              "difference": 0.06337149599625054
+            },
+            "both_post": {
+              "stop": 0.0314506087667214,
+              "live": 0.020651778657477877,
+              "difference": 0.010798830109243523
+            },
+            "baseline_only": {
+              "stop": 0.03977155390724295,
+              "live": 0.03188258181084193,
+              "difference": 0.00788897209640102
+            }
+          }
+        }
+      },
+      "bird_minus_wind": {
+        "european_bird": {
+          "both_post": 0.03227482069235839,
+          "early": 0.06931100537961724,
+          "baseline_only": 0.031090785892949932,
+          "late": 0.008406440784427663
+        }
+      }
+    },
+    "JP": {
+      "records": 1788,
+      "draw_per_cell_period": 7,
+      "record_range": [
+        7,
+        375
+      ],
+      "guilds": {
+        "european_bird": {
+          "pool": [
+            "prunus padus",
+            "sambucus racemosa",
+            "sorbus aucuparia"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 0,
+              "total_records": 34,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 1,
+              "total_records": 230,
+              "target_records": 3,
+              "target_species": 2
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 2,
+              "total_records": 243,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 0,
+              "total_records": 142,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 1,
+              "total_records": 324,
+              "target_records": 2,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 2,
+              "total_records": 375,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 0,
+              "total_records": 10,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 1,
+              "total_records": 7,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 2,
+              "total_records": 43,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 0,
+              "total_records": 39,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 1,
+              "total_records": 34,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 2,
+              "total_records": 307,
+              "target_records": 0,
+              "target_species": 0
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.022219246060276747,
+              "live": 0.0,
+              "difference": 0.022219246060276747
+            },
+            "late": {
+              "stop": 0.004801097393689987,
+              "live": 0.0,
+              "difference": 0.004801097393689987
+            },
+            "both_post": {
+              "stop": 0.0,
+              "live": 0.0,
+              "difference": 0.0
+            },
+            "baseline_only": {
+              "stop": 0.0,
+              "live": 0.0,
+              "difference": 0.0
+            }
+          }
+        },
+        "wind": {
+          "pool": [
+            "betula pendula",
+            "dasiphora fruticosa",
+            "populus alba",
+            "populus nigra",
+            "salix caprea",
+            "syringa vulgaris"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 0,
+              "total_records": 34,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 1,
+              "total_records": 230,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 2,
+              "total_records": 243,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 0,
+              "total_records": 142,
+              "target_records": 2,
+              "target_species": 2
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 1,
+              "total_records": 324,
+              "target_records": 4,
+              "target_species": 2
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 2,
+              "total_records": 375,
+              "target_records": 6,
+              "target_species": 4
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 0,
+              "total_records": 10,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 1,
+              "total_records": 7,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 2,
+              "total_records": 43,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 0,
+              "total_records": 39,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 1,
+              "total_records": 34,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 2,
+              "total_records": 307,
+              "target_records": 0,
+              "target_species": 0
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.0093767270909212,
+              "live": 0.0,
+              "difference": 0.0093767270909212
+            },
+            "late": {
+              "stop": 0.009032428700266668,
+              "live": 0.0,
+              "difference": 0.009032428700266668
+            },
+            "both_post": {
+              "stop": 0.00031134461075655695,
+              "live": 0.0,
+              "difference": 0.00031134461075655695
+            },
+            "baseline_only": {
+              "stop": 0.007742653096708619,
+              "live": 0.0,
+              "difference": 0.007742653096708619
+            }
+          }
+        },
+        "japanese_bird": {
+          "pool": [
+            "celastrus orbiculatus"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 0,
+              "total_records": 34,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 1,
+              "total_records": 230,
+              "target_records": 2,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                61
+              ],
+              "phase": 2,
+              "total_records": 243,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 0,
+              "total_records": 142,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 1,
+              "total_records": 324,
+              "target_records": 3,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                155,
+                62
+              ],
+              "phase": 2,
+              "total_records": 375,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 0,
+              "total_records": 10,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 1,
+              "total_records": 7,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                61
+              ],
+              "phase": 2,
+              "total_records": 43,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 0,
+              "total_records": 39,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 1,
+              "total_records": 34,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                156,
+                62
+              ],
+              "phase": 2,
+              "total_records": 307,
+              "target_records": 1,
+              "target_species": 1
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.06184460180669418,
+              "live": 0.0,
+              "difference": 0.06184460180669418
+            },
+            "late": {
+              "stop": 0.0,
+              "live": 0.011400651465798045,
+              "difference": -0.011400651465798045
+            },
+            "both_post": {
+              "stop": 0.0,
+              "live": 0.0,
+              "difference": 0.0
+            },
+            "baseline_only": {
+              "stop": 0.0,
+              "live": 0.0,
+              "difference": 0.0
+            }
+          }
+        }
+      },
+      "bird_minus_wind": {
+        "european_bird": {
+          "both_post": -0.00031134461075655695,
+          "early": 0.012842518969355546,
+          "baseline_only": -0.007742653096708619,
+          "late": -0.004231331306576681
+        },
+        "japanese_bird": {
+          "both_post": -0.00031134461075655695,
+          "early": 0.05246787471577298,
+          "baseline_only": -0.007742653096708619,
+          "late": -0.020433080166064713
+        }
+      }
+    },
+    "SK": {
+      "records": 8163,
+      "draw_per_cell_period": 11,
+      "record_range": [
+        11,
+        2453
+      ],
+      "guilds": {
+        "european_bird": {
+          "pool": [
+            "ficus carica",
+            "hedera helix",
+            "juniperus communis"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 0,
+              "total_records": 11,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 1,
+              "total_records": 448,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 2,
+              "total_records": 215,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 0,
+              "total_records": 86,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 1,
+              "total_records": 299,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 2,
+              "total_records": 371,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 0,
+              "total_records": 78,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 1,
+              "total_records": 801,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 2,
+              "total_records": 1361,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 0,
+              "total_records": 200,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 1,
+              "total_records": 2453,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 2,
+              "total_records": 1840,
+              "target_records": 1,
+              "target_species": 1
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.0,
+              "live": 0.0030361898150480806,
+              "difference": -0.0030361898150480806
+            },
+            "late": {
+              "stop": 0.0,
+              "live": 0.0009963768115942029,
+              "difference": -0.0009963768115942029
+            },
+            "both_post": {
+              "stop": 0.0,
+              "live": 0.0,
+              "difference": 0.0
+            },
+            "baseline_only": {
+              "stop": 0.0,
+              "live": 0.0,
+              "difference": 0.0
+            }
+          }
+        },
+        "wind": {
+          "pool": [
+            "dasiphora fruticosa",
+            "dryas octopetala",
+            "jacobaea maritima",
+            "nerium oleander",
+            "picea abies"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 0,
+              "total_records": 11,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 1,
+              "total_records": 448,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 2,
+              "total_records": 215,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 0,
+              "total_records": 86,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 1,
+              "total_records": 299,
+              "target_records": 3,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 2,
+              "total_records": 371,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 0,
+              "total_records": 78,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 1,
+              "total_records": 801,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 2,
+              "total_records": 1361,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 0,
+              "total_records": 200,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 1,
+              "total_records": 2453,
+              "target_records": 2,
+              "target_species": 2
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 2,
+              "total_records": 1840,
+              "target_records": 4,
+              "target_species": 2
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.013125525414426057,
+              "live": 0.0008968609865470852,
+              "difference": 0.012228664427878972
+            },
+            "late": {
+              "stop": 0.0029649595687331535,
+              "live": 0.0023815678011722026,
+              "difference": 0.0005833917675609509
+            },
+            "both_post": {
+              "stop": 0.00031636617516781146,
+              "live": 0.0,
+              "difference": 0.00031636617516781146
+            },
+            "baseline_only": {
+              "stop": 0.0,
+              "live": 0.0,
+              "difference": 0.0
+            }
+          }
+        },
+        "japanese_bird": {
+          "pool": [
+            "callicarpa japonica",
+            "celastrus orbiculatus",
+            "eurya japonica",
+            "maesa japonica",
+            "rubus buergeri",
+            "rubus palmatus"
+          ],
+          "cell_periods": [
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 0,
+              "total_records": 11,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 1,
+              "total_records": 448,
+              "target_records": 5,
+              "target_species": 2
+            },
+            {
+              "role": "stop",
+              "cell": [
+                150,
+                57
+              ],
+              "phase": 2,
+              "total_records": 215,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 0,
+              "total_records": 86,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 1,
+              "total_records": 299,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "stop",
+              "cell": [
+                151,
+                57
+              ],
+              "phase": 2,
+              "total_records": 371,
+              "target_records": 3,
+              "target_species": 2
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 0,
+              "total_records": 78,
+              "target_records": 0,
+              "target_species": 0
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 1,
+              "total_records": 801,
+              "target_records": 9,
+              "target_species": 5
+            },
+            {
+              "role": "live",
+              "cell": [
+                152,
+                58
+              ],
+              "phase": 2,
+              "total_records": 1361,
+              "target_records": 8,
+              "target_species": 5
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 0,
+              "total_records": 200,
+              "target_records": 1,
+              "target_species": 1
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 1,
+              "total_records": 2453,
+              "target_records": 8,
+              "target_species": 4
+            },
+            {
+              "role": "live",
+              "cell": [
+                153,
+                58
+              ],
+              "phase": 2,
+              "total_records": 1840,
+              "target_records": 1,
+              "target_species": 1
+            }
+          ],
+          "contrasts": {
+            "early": {
+              "stop": 0.013114254305703262,
+              "live": 0.0131865991406455,
+              "difference": -7.234483494223884e-05
+            },
+            "late": {
+              "stop": 0.007345620553167723,
+              "live": 0.005871526205281334,
+              "difference": 0.0014740943478863894
+            },
+            "both_post": {
+              "stop": 0.0001793412375857003,
+              "live": 0.00010972938070073433,
+              "difference": 6.961185688496596e-05
+            },
+            "baseline_only": {
+              "stop": 0.0,
+              "live": 0.004562780269058296,
+              "difference": -0.004562780269058296
+            }
+          }
+        }
+      },
+      "bird_minus_wind": {
+        "european_bird": {
+          "both_post": -0.00031636617516781146,
+          "early": -0.015264854242927053,
+          "baseline_only": 0.0,
+          "late": -0.0015797685791551538
+        },
+        "japanese_bird": {
+          "both_post": -0.0002467543182828455,
+          "early": -0.012301009262821211,
+          "baseline_only": -0.004562780269058296,
+          "late": 0.0008907025803254385
+        }
+      }
+    }
+  },
+  "ES_pre_service_check": {
+    "draw": 795,
+    "periods": [
+      [
+        2017,
+        2018
+      ],
+      [
+        2019,
+        2020
+      ],
+      [
+        2022,
+        2023
+      ],
+      [
+        2024,
+        2025
+      ]
+    ],
+    "groups": {
+      "european_bird": {
+        "stop": {
+          "gains": [
+            0.13278806935134296,
+            0.12699338195621968,
+            0.09494524467645919
+          ],
+          "losses": [
+            0.12913086070573554,
+            0.11688304972315812,
+            0.1569975557444201
+          ]
+        },
+        "live": {
+          "gains": [
+            0.06126501675247829,
+            0.037773854623520974,
+            0.037894471658376366
+          ],
+          "losses": [
+            0.029877824272513356,
+            0.05468693369621305,
+            0.0787317462825525
+          ]
+        }
+      },
+      "wind": {
+        "stop": {
+          "gains": [
+            0.079893695500353,
+            0.07081591283008325,
+            0.10041062794826332
+          ],
+          "losses": [
+            0.07994390349294717,
+            0.07798837792516222,
+            0.08771122233476698
+          ]
+        },
+        "live": {
+          "gains": [
+            0.022277508904727676,
+            0.05897495990577697,
+            0.039903402090439216
+          ],
+          "losses": [
+            0.08063604021819097,
+            0.04759396663295001,
+            0.06199236495000325
+          ]
+        }
+      }
+    },
+    "gains_bird_minus_wind": [
+      0.013906866003239364,
+      0.07737857440839241,
+      -0.0034564528397412753
+    ],
+    "losses_bird_minus_wind": [
+      0.09994517315846599,
+      0.03180170473473286,
+      0.05254695207710386
+    ],
+    "net_bird_minus_wind": [
+      -0.08603830715522662,
+      0.04557686967365955,
+      -0.056003404916845134
+    ]
+  },
+  "near_rail": {
+    "JP_stop": {
+      "1": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      },
+      "2": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      }
+    },
+    "JP_live": {
+      "1": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      },
+      "2": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      }
+    },
+    "ES_stop": {
+      "1": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      },
+      "2": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      }
+    },
+    "ES_live": {
+      "1": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      },
+      "2": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      }
+    },
+    "SK_stop": {
+      "1": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      },
+      "2": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      }
+    },
+    "SK_live": {
+      "1": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      },
+      "2": {
+        "revisited_tile_seasons": 0,
+        "guilds": {
+          "european_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "wind": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          },
+          "japanese_bird": {
+            "baseline": 0,
+            "post": 0,
+            "newly_recorded": 0
+          }
+        }
+      }
+    }
+  }
+}

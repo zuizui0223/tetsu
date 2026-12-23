@@ -1,0 +1,308 @@
+{
+  "JP_stop": {
+    "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "polygons": 2,
+    "unique_bbox_records": 0,
+    "periods": [
+      {
+        "years": [
+          2017,
+          2018
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2020,
+          2021
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2022,
+          2023
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      }
+    ],
+    "comparisons": {
+      "early": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      },
+      "late": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      }
+    }
+  },
+  "JP_live": {
+    "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "polygons": 2,
+    "unique_bbox_records": 0,
+    "periods": [
+      {
+        "years": [
+          2017,
+          2018
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2020,
+          2021
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2022,
+          2023
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      }
+    ],
+    "comparisons": {
+      "early": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      },
+      "late": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      }
+    }
+  },
+  "ES_stop": {
+    "input_sha256": "95133ecb8b6ed43a3c11c197f54a5374fe6ad5b709e2d24d94b56b97644e8cb9",
+    "polygons": 10,
+    "unique_bbox_records": 35,
+    "periods": [
+      {
+        "years": [
+          2019,
+          2020
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2022,
+          2023
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2024,
+          2025
+        ],
+        "near_records": 3,
+        "background_records": 0,
+        "near_height_species": 1,
+        "background_height_species": 0
+      }
+    ],
+    "comparisons": {
+      "early": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      },
+      "late": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      }
+    }
+  },
+  "ES_live": {
+    "input_sha256": "4bcd56d4519d94b77414d92f16265870b85637d165ae9e74c6ab32655e1e582f",
+    "polygons": 47,
+    "unique_bbox_records": 711,
+    "periods": [
+      {
+        "years": [
+          2019,
+          2020
+        ],
+        "near_records": 1,
+        "background_records": 2,
+        "near_height_species": 1,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2022,
+          2023
+        ],
+        "near_records": 4,
+        "background_records": 3,
+        "near_height_species": 0,
+        "background_height_species": 2
+      },
+      {
+        "years": [
+          2024,
+          2025
+        ],
+        "near_records": 13,
+        "background_records": 30,
+        "near_height_species": 10,
+        "background_height_species": 20
+      }
+    ],
+    "comparisons": {
+      "early": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      },
+      "late": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      }
+    }
+  },
+  "SK_stop": {
+    "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "polygons": 7,
+    "unique_bbox_records": 0,
+    "periods": [
+      {
+        "years": [
+          2016,
+          2017
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2019,
+          2020
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2021,
+          2022
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      }
+    ],
+    "comparisons": {
+      "early": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      },
+      "late": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      }
+    }
+  },
+  "SK_live": {
+    "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "polygons": 4,
+    "unique_bbox_records": 0,
+    "periods": [
+      {
+        "years": [
+          2016,
+          2017
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2019,
+          2020
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      },
+      {
+        "years": [
+          2021,
+          2022
+        ],
+        "near_records": 0,
+        "background_records": 0,
+        "near_height_species": 0,
+        "background_height_species": 0
+      }
+    ],
+    "comparisons": {
+      "early": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      },
+      "late": {
+        "near_before_after": 0,
+        "both_bands_before_after": 0,
+        "height_eligible": 0,
+        "height_and_cover": 0
+      }
+    }
+  }
+}

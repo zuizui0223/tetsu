@@ -1,0 +1,15 @@
+continent,hwi_group,species,near_species,eligible_species,countries
+Africa,high,9,8,3,43
+Africa,low,3,0,0,2
+Africa,unscored,1,1,0,1
+Antarctica,high,1,0,0,1
+Asia,high,24,20,5,38
+Asia,low,1,0,0,1
+Europe,high,33,31,16,38
+North America,high,28,21,10,13
+North America,low,3,1,1,2
+North America,unscored,2,2,1,1
+Oceania,high,1,1,0,2
+Oceania,low,2,0,0,2
+South America,high,11,1,0,9
+South America,low,3,1,0,3

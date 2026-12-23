@@ -1,0 +1,212 @@
+{
+  "source": {
+    "VegBank_observations": 142467,
+    "VegBank_dated_bbox_input_sha256": "e6251782c159e5b4a9bcdcd60d6f2341079433cf5f20a4839e07d5347c8da1b6",
+    "sPlot_observations": 95104,
+    "sPlot_header_sha256": "22ef03ee8975656684ca1acee0244a3238ae80860c80db557f2f272f5e527f3c"
+  },
+  "US": {
+    "VegBank": {
+      "dated_geolocated_bbox_rows": 133115,
+      "abandoned": {
+        "records_by_band": {
+          "near": 2,
+          "background": 10
+        },
+        "two_years": {
+          "near_before": 0,
+          "near_after": 0,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 0,
+          "background_after": 1,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        },
+        "any_year": {
+          "near_before": 0,
+          "near_after": 1,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 2,
+          "background_after": 2,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        }
+      },
+      "railbanked": {
+        "records_by_band": {
+          "near": 17,
+          "background": 17
+        },
+        "two_years": {
+          "near_before": 0,
+          "near_after": 1,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 0,
+          "background_after": 1,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        },
+        "any_year": {
+          "near_before": 0,
+          "near_after": 2,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 0,
+          "background_after": 2,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        }
+      }
+    },
+    "sPlotOpen": {
+      "dated_geolocated_bbox_rows": 18279,
+      "abandoned": {
+        "records_by_band": {
+          "near": 0,
+          "background": 3
+        },
+        "two_years": {
+          "near_before": 0,
+          "near_after": 0,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 0,
+          "background_after": 1,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        },
+        "any_year": {
+          "near_before": 0,
+          "near_after": 0,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 2,
+          "background_after": 1,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        }
+      },
+      "railbanked": {
+        "records_by_band": {
+          "near": 0,
+          "background": 0
+        },
+        "two_years": {
+          "near_before": 0,
+          "near_after": 0,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 0,
+          "background_after": 0,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        },
+        "any_year": {
+          "near_before": 0,
+          "near_after": 0,
+          "near_both": 0,
+          "near_same_plot_both": 0,
+          "background_before": 0,
+          "background_after": 0,
+          "background_both": 0,
+          "both_bands_both_periods": 0
+        }
+      }
+    }
+  },
+  "cross_source_upper_bound": {
+    "abandoned": {
+      "records_by_band": {
+        "near": 2,
+        "background": 13
+      },
+      "two_years": {
+        "near_before": 0,
+        "near_after": 0,
+        "near_both": 0,
+        "near_same_plot_both": 0,
+        "background_before": 0,
+        "background_after": 1,
+        "background_both": 0,
+        "both_bands_both_periods": 0
+      },
+      "any_year": {
+        "near_before": 0,
+        "near_after": 1,
+        "near_both": 0,
+        "near_same_plot_both": 0,
+        "background_before": 2,
+        "background_after": 2,
+        "background_both": 0,
+        "both_bands_both_periods": 0
+      }
+    },
+    "railbanked": {
+      "records_by_band": {
+        "near": 17,
+        "background": 17
+      },
+      "two_years": {
+        "near_before": 0,
+        "near_after": 1,
+        "near_both": 0,
+        "near_same_plot_both": 0,
+        "background_before": 0,
+        "background_after": 1,
+        "background_both": 0,
+        "both_bands_both_periods": 0
+      },
+      "any_year": {
+        "near_before": 0,
+        "near_after": 2,
+        "near_both": 0,
+        "near_same_plot_both": 0,
+        "background_before": 0,
+        "background_after": 2,
+        "background_both": 0,
+        "both_bands_both_periods": 0
+      }
+    }
+  },
+  "actual_event_sPlotOpen": {
+    "JP_stop": {
+      "dated_bbox_rows": 0,
+      "within_530m_axis_points": 0,
+      "before_two_years": 0,
+      "after_two_years": 0
+    },
+    "JP_live": {
+      "dated_bbox_rows": 0,
+      "within_530m_axis_points": 0,
+      "before_two_years": 0,
+      "after_two_years": 0
+    },
+    "ES_stop": {
+      "dated_bbox_rows": 3817,
+      "within_530m_axis_points": 0,
+      "before_two_years": 0,
+      "after_two_years": 0
+    },
+    "ES_live": {
+      "dated_bbox_rows": 3817,
+      "within_530m_axis_points": 0,
+      "before_two_years": 0,
+      "after_two_years": 0
+    },
+    "SK_stop": {
+      "dated_bbox_rows": 0,
+      "within_530m_axis_points": 0,
+      "before_two_years": 0,
+      "after_two_years": 0
+    },
+    "SK_live": {
+      "dated_bbox_rows": 0,
+      "within_530m_axis_points": 0,
+      "before_two_years": 0,
+      "after_two_years": 0
+    }
+  }
+}

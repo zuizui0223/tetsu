@@ -1,0 +1,11 @@
+# 全球200 km格子の鉄道履歴照合
+主解析の固定537ペア・6大陸。鉄道路線沿いの個別地点を標本として追加せず、元のEPSG:6933格子境界を同じ手順で横切る形状を照合した。
+
+OpenHistoricalMapのQLever全世界データでrailway=rail、end_dateが2010～2024年で始まる図形を照会。5,659行からwayに限りIDを重複除去すると5,575形状。直接境界を横切る91形状・77境界のうち、537ペアと重なるのは34形状・29境界（欧州17、北米8、アジア2、南米2）。2018～24年のタグは6境界、2018～22年を前、2025年を後としてイベント年を避けられる2023～24年のタグは4境界（メキシコ3、オーストリア1）。日付タグの対象は図形の時代であり、事業者の運行終了年ではない。代表性のない地図データの収録率で実際の廃線頻度は推定できない。
+
+- メキシコの3境界は同一路線名。会計検査院はPalenque–Escárcega間のTren Maya第1区間の大半が従来の鉄道用地上と記載し、INAHは2024年の利用を案内。交差地点ごとの付け替えを断定せず、独立した3件の運行終了には計上しない。https://www.asf.gob.mx/Trans/Informes/IR2023c/Documentos/Auditorias/2023_0138_a.pdf
+- オーストリアではKoralmbahnのケルンテン側新線が2023年12月に供用。Drautalbahn旧線の特定の地図形状の終了から、同じ200 km境界全体での鉄道撹乱消失は確認できない。https://www.parlament.gv.at/dokument/XXVIII/III/134/imfname_1675870.pdf
+- オランダHoekse Lijnは2017年の鉄道から地下鉄への転換工事と2019年の開業を事業者資料で確認。https://corporate.ret.nl/nieuws/met-de-metro-tot-vlak-aan-zee-station-hoek-van-holland-strand-geopend
+- フランスではSNCF由来の2023年公開地図1,853形状と2026年抽出1,638形状を別に比較。現役路線が横切る既存パネルの境界は両版各22。旧版の現役路線コードが消えた既存パネルの境界は4。工事区分、地図形状差、路線コードの不収録も含む。うちBusseau–Felletinは地域政府が2025年8月31日以降、旅客・観光・貨物すべての運行が不可能と確認。2025年は運休年で、2025年までの既存通年パネルには完全な運休後の年がない。https://participez.nouvelle-aquitaine.fr/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMWVyQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ%3D%3D--4fb9d3cc2810661b173649946804d1297b0398ff/QR_Comit%C3%A9%20de%20lignes_Creuse_2025.pdf
+
+新たに検証されたのは候補境界と運行履歴の対応。林縁状の土地被覆の残存、草刈り、回復速度の効果量はこの照合では未測定。2010～22年のその他候補には追加の年別群集再構築と一次資料照合が必要。既存スペイン比較は別資料で確認された事例。照会スクリプトはwork/get_ohm_qlever.py、フランス全件取得はwork/get_fr_history.py。空間照合と候補全件は同階層のglobal_200km_dated_intake.py/.json。

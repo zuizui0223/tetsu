@@ -1,0 +1,307 @@
+{
+  "fig1": {
+    "panels": [
+      {
+        "title": "A  Group-specific status contrasts",
+        "rows": [
+          [
+            "Low HWI",
+            0.0216,
+            -0.0026,
+            0.0458,
+            "537"
+          ],
+          [
+            "High HWI",
+            -0.0078,
+            -0.0235,
+            0.0079,
+            "537"
+          ],
+          [
+            "Low − high",
+            0.0294,
+            0.0116,
+            0.0471,
+            "537"
+          ]
+        ]
+      },
+      {
+        "title": "B  Relative contrast and its composition",
+        "rows": [
+          [
+            "Biomass adjusted",
+            0.0304,
+            0.0128,
+            0.0479,
+            "537"
+          ],
+          [
+            "Scoped map correction",
+            0.0289,
+            0.0108,
+            0.047,
+            "537"
+          ],
+          [
+            "Corrected + biomass",
+            0.0299,
+            0.0119,
+            0.0478,
+            "537"
+          ],
+          [
+            "Balanced composition",
+            0.0425,
+            0.0166,
+            0.0684,
+            "537"
+          ],
+          [
+            "Richness imbalance",
+            -0.0131,
+            -0.0317,
+            0.0054,
+            "537"
+          ]
+        ]
+      },
+      {
+        "title": "C  Geographic and survey comparisons",
+        "rows": [
+          [
+            "2018–22, block FE",
+            0.0317,
+            0.0048,
+            0.0585,
+            "693"
+          ],
+          [
+            "2018–22, endpoint FE",
+            -0.02,
+            -0.0483,
+            0.0083,
+            "693"
+          ],
+          [
+            "2018–22, habitat/migration standard.",
+            0.0033,
+            -0.0236,
+            0.0303,
+            "396"
+          ],
+          [
+            "BBS, two-route expectation",
+            0.0326,
+            -0.0568,
+            0.1221,
+            "182"
+          ],
+          [
+            "Photo, matched BBS boundaries",
+            0.0275,
+            -0.0483,
+            0.1033,
+            "182"
+          ]
+        ]
+      }
+    ],
+    "range": [
+      -0.08,
+      0.14
+    ],
+    "axis": "Relative or group-specific status contrast (Jaccard)"
+  },
+  "fig2": {
+    "panels": [
+      {
+        "title": "A  Taxonomic conditioning (absolute threshold retained)",
+        "rows": [
+          [
+            "Whole assemblage (jackknife)",
+            0.02936,
+            0.00392,
+            0.0548,
+            "537"
+          ],
+          [
+            "Within family",
+            0.04884,
+            0.0096,
+            0.08809,
+            "537"
+          ],
+          [
+            "Within genus",
+            0.06376,
+            -0.02973,
+            0.15725,
+            "531"
+          ],
+          [
+            "BirdTree matched",
+            0.03343,
+            0.0043,
+            0.06257,
+            "537"
+          ]
+        ]
+      },
+      {
+        "title": "B  Ecological conditioning, same trait-matched pool",
+        "rows": [
+          [
+            "Before adjustment",
+            0.02948,
+            0.00273,
+            0.05623,
+            "537"
+          ],
+          [
+            "Territoriality",
+            0.02914,
+            0.00203,
+            0.05624,
+            "537"
+          ],
+          [
+            "Lifestyle and diet",
+            0.03154,
+            0.0013,
+            0.06178,
+            "537"
+          ],
+          [
+            "Human-modified habitat / urban affinity",
+            0.03073,
+            0.00479,
+            0.05666,
+            "537"
+          ],
+          [
+            "All ecological proxies",
+            0.0337,
+            0.00305,
+            0.06436,
+            "537"
+          ]
+        ]
+      },
+      {
+        "title": "C  Principal habitats (separate denominators)",
+        "rows": [
+          [
+            "Shrubland",
+            0.0322,
+            -0.0295,
+            0.094,
+            "435"
+          ],
+          [
+            "Grassland",
+            0.0031,
+            -0.164,
+            0.1702,
+            "185"
+          ],
+          [
+            "Woodland",
+            0.0036,
+            -0.0843,
+            0.0914,
+            "469"
+          ]
+        ]
+      }
+    ],
+    "range": [
+      -0.18,
+      0.18
+    ],
+    "axis": "Low − high HWI status contrast (Jaccard)"
+  },
+  "fig3": {
+    "panels": [
+      {
+        "title": "A  Occurrence frequency: status coefficient contrast",
+        "rows": [
+          [
+            "Fixed pool, unadjusted",
+            0.02809,
+            0.00507,
+            0.0511,
+            "475"
+          ],
+          [
+            "Past occurrence frequency",
+            0.02923,
+            0.00447,
+            0.05399,
+            "475"
+          ],
+          [
+            "Same-year occurrence frequency",
+            0.02892,
+            0.00494,
+            0.05291,
+            "475"
+          ]
+        ]
+      },
+      {
+        "title": "B  Direction: excess over fixed-frequency null",
+        "rows": [
+          [
+            "Endpoint: baseline",
+            0.0438699,
+            -0.0062109,
+            0.0939506,
+            "372"
+          ],
+          [
+            "Endpoint: terrain",
+            0.040073,
+            -0.0108585,
+            0.0910045,
+            "372"
+          ],
+          [
+            "Endpoint: vegetation",
+            0.0414444,
+            -0.0072878,
+            0.0901766,
+            "372"
+          ],
+          [
+            "Endpoint: all environment",
+            0.0409739,
+            -0.0094374,
+            0.0913851,
+            "372 | p=0.151"
+          ],
+          [
+            "Five-point: baseline",
+            0.0339724,
+            -0.0158237,
+            0.0837686,
+            "365"
+          ],
+          [
+            "Five-point: all environment",
+            0.0554525,
+            -0.0037041,
+            0.1146092,
+            "365 | p=0.057"
+          ]
+        ]
+      }
+    ],
+    "range": [
+      -0.04,
+      0.125
+    ],
+    "axis": "Coefficient or frequency-null excess (different estimands by panel)"
+  }
+}

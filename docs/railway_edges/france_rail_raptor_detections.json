@@ -1,0 +1,80 @@
+{
+  "early": {
+    "counts": {
+      "crop": {
+        "visits": 956,
+        "broad": 169,
+        "hunters": 8
+      },
+      "other": {
+        "visits": 878,
+        "broad": 67,
+        "hunters": 12
+      },
+      "tree": {
+        "visits": 378,
+        "broad": 32,
+        "hunters": 4
+      }
+    },
+    "crop_minus_tree": {
+      "broad": {
+        "cell_years": 37,
+        "cells": 17,
+        "difference": 0.04779627627900522,
+        "ci95": [
+          -0.03934919368808333,
+          0.13494174624609379
+        ]
+      },
+      "hunters": {
+        "cell_years": 37,
+        "cells": 17,
+        "difference": 0.0002960479063420242,
+        "ci95": [
+          -0.0037560545079203963,
+          0.004348150320604444
+        ]
+      }
+    }
+  },
+  "late": {
+    "counts": {
+      "crop": {
+        "visits": 1071,
+        "broad": 192,
+        "hunters": 8
+      },
+      "other": {
+        "visits": 1016,
+        "broad": 94,
+        "hunters": 4
+      },
+      "tree": {
+        "visits": 434,
+        "broad": 33,
+        "hunters": 1
+      }
+    },
+    "crop_minus_tree": {
+      "broad": {
+        "cell_years": 45,
+        "cells": 19,
+        "difference": 0.021604923562880563,
+        "ci95": [
+          -0.11359767609064271,
+          0.15680752321640384
+        ]
+      },
+      "hunters": {
+        "cell_years": 45,
+        "cells": 19,
+        "difference": 0.0036366284499856553,
+        "ci95": [
+          -0.0016986069095012595,
+          0.00897186380947257
+        ]
+      }
+    }
+  }
+}

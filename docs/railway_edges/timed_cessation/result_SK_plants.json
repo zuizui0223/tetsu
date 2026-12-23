@@ -1,0 +1,408 @@
+{
+  "rows": 807,
+  "scores": {
+    "stop": {
+      "pre": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            2,
+            7
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "scaled_height_nonwoody": {
+            "n_known": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "value": null
+          },
+          "woody_fraction": {
+            "n_known": [
+              0,
+              0,
+              7,
+              1
+            ],
+            "value": null
+          }
+        }
+      },
+      "early": {
+        "counts": [
+          [
+            43,
+            4,
+            42
+          ],
+          [
+            8,
+            5,
+            7
+          ],
+          [
+            16,
+            9,
+            13
+          ],
+          [
+            7,
+            5,
+            7
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "scaled_height_nonwoody": {
+            "n_known": [
+              16,
+              2,
+              6,
+              2
+            ],
+            "value": null
+          },
+          "woody_fraction": {
+            "n_known": [
+              36,
+              6,
+              13,
+              7
+            ],
+            "value": null
+          }
+        }
+      },
+      "late": {
+        "counts": [
+          [
+            23,
+            7,
+            23
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            44,
+            5,
+            33
+          ],
+          [
+            5,
+            4,
+            5
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "scaled_height_nonwoody": {
+            "n_known": [
+              6,
+              1,
+              4,
+              1
+            ],
+            "value": null
+          },
+          "woody_fraction": {
+            "n_known": [
+              19,
+              2,
+              24,
+              4
+            ],
+            "value": null
+          }
+        }
+      }
+    },
+    "live": {
+      "pre": {
+        "counts": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            8,
+            3,
+            5
+          ],
+          [
+            10,
+            6,
+            9
+          ],
+          [
+            10,
+            5,
+            10
+          ]
+        ],
+        "jaccard": null,
+        "traits": {
+          "scaled_height_nonwoody": {
+            "n_known": [
+              0,
+              0,
+              0,
+              3
+            ],
+            "value": null
+          },
+          "woody_fraction": {
+            "n_known": [
+              1,
+              4,
+              8,
+              8
+            ],
+            "value": null
+          }
+        }
+      },
+      "early": {
+        "counts": [
+          [
+            20,
+            12,
+            20
+          ],
+          [
+            33,
+            18,
+            32
+          ],
+          [
+            54,
+            14,
+            49
+          ],
+          [
+            190,
+            21,
+            137
+          ]
+        ],
+        "jaccard": 0.015990259740259742,
+        "traits": {
+          "scaled_height_nonwoody": {
+            "n_known": [
+              1,
+              8,
+              8,
+              37
+            ],
+            "value": null
+          },
+          "woody_fraction": {
+            "n_known": [
+              13,
+              26,
+              39,
+              107
+            ],
+            "value": 0.2768991133477115
+          }
+        }
+      },
+      "late": {
+        "counts": [
+          [
+            85,
+            9,
+            68
+          ],
+          [
+            116,
+            14,
+            106
+          ],
+          [
+            47,
+            18,
+            42
+          ],
+          [
+            76,
+            27,
+            71
+          ]
+        ],
+        "jaccard": 0.024918300653594773,
+        "traits": {
+          "scaled_height_nonwoody": {
+            "n_known": [
+              18,
+              18,
+              14,
+              17
+            ],
+            "value": -0.5623693108691658
+          },
+          "woody_fraction": {
+            "n_known": [
+              56,
+              84,
+              36,
+              53
+            ],
+            "value": 0.2815869272237197
+          }
+        }
+      }
+    }
+  },
+  "change_difference": {
+    "pre_early": {
+      "jaccard": null,
+      "scaled_height_nonwoody": null,
+      "woody_fraction": null
+    },
+    "pre_late": {
+      "jaccard": null,
+      "scaled_height_nonwoody": null,
+      "woody_fraction": null
+    },
+    "early_late": {
+      "jaccard": null,
+      "scaled_height_nonwoody": null,
+      "woody_fraction": null
+    }
+  },
+  "equal_record_jaccard": null,
+  "equal_record_traits": {},
+  "annual_pre": {
+    "stop": {
+      "2016": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "2017": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            2,
+            7
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    },
+    "live": {
+      "2016": {
+        "counts": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            7,
+            3,
+            7
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      },
+      "2017": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            3,
+            5
+          ],
+          [
+            8,
+            4,
+            7
+          ],
+          [
+            3,
+            2,
+            3
+          ]
+        ],
+        "jaccard": null,
+        "traits": {}
+      }
+    }
+  }
+}

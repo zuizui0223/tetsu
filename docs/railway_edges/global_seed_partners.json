@@ -1,0 +1,429 @@
+{
+  "all": {
+    "coverage": {
+      "bird": {
+        "species": 970,
+        "records": 724300
+      },
+      "wind": {
+        "species": 2008,
+        "records": 891803
+      }
+    },
+    "pooled": {
+      "n": 443,
+      "blocks": 62,
+      "continents": {
+        "North America": 241,
+        "Europe": 108,
+        "South America": 35,
+        "Asia": 32,
+        "Oceania": 14,
+        "Africa": 13
+      },
+      "active_varying_blocks": 22,
+      "status_counts": {
+        "active0_inactive0": 20,
+        "active0_inactive1": 20,
+        "active1_inactive0": 110,
+        "active1_inactive1": 293
+      },
+      "bird": {
+        "estimate": 0.0045630085563889925,
+        "interval": [
+          -0.02803668505882021,
+          0.03716270217159819
+        ]
+      },
+      "wind": {
+        "estimate": -0.03488543197009652,
+        "interval": [
+          -0.07001552583844795,
+          0.0002446618982549151
+        ]
+      },
+      "bird_minus_wind": {
+        "estimate": 0.03944844052648551,
+        "interval": [
+          -0.007529749207638686,
+          0.0864266302606097
+        ]
+      }
+    },
+    "outside_Europe": {
+      "n": 335,
+      "blocks": 48,
+      "continents": {
+        "North America": 241,
+        "South America": 35,
+        "Asia": 32,
+        "Oceania": 14,
+        "Africa": 13
+      },
+      "active_varying_blocks": 18,
+      "status_counts": {
+        "active0_inactive0": 17,
+        "active0_inactive1": 18,
+        "active1_inactive0": 87,
+        "active1_inactive1": 213
+      },
+      "bird": {
+        "estimate": 0.002341316278048445,
+        "interval": [
+          -0.02976435938836248,
+          0.03444699194445937
+        ]
+      },
+      "wind": {
+        "estimate": -0.041843403407437495,
+        "interval": [
+          -0.08284146590449967,
+          -0.0008453409103753168
+        ]
+      },
+      "bird_minus_wind": {
+        "estimate": 0.04418471968548594,
+        "interval": [
+          -0.011273742126193503,
+          0.09964318149716539
+        ]
+      }
+    },
+    "leave_continent_out": {
+      "Africa": {
+        "estimate": 0.04174320712302003,
+        "interval": [
+          -0.006324692270732943,
+          0.089811106516773
+        ]
+      },
+      "Asia": {
+        "estimate": 0.04146131885636907,
+        "interval": [
+          -0.009398706387905284,
+          0.09232134410064342
+        ]
+      },
+      "Europe": {
+        "estimate": 0.04418471968548594,
+        "interval": [
+          -0.011273742126193503,
+          0.09964318149716539
+        ]
+      },
+      "North America": {
+        "estimate": 0.002890754917928954,
+        "interval": [
+          -0.037331935678617575,
+          0.04311344551447549
+        ]
+      },
+      "Oceania": {
+        "estimate": 0.04392035530430575,
+        "interval": [
+          -0.0027916463702773453,
+          0.09063235697888884
+        ]
+      },
+      "South America": {
+        "estimate": 0.05852362652797454,
+        "interval": [
+          -0.00019445018870061642,
+          0.11724170324464969
+        ]
+      }
+    }
+  },
+  "trees": {
+    "coverage": {
+      "bird": {
+        "species": 705,
+        "records": 346934
+      },
+      "wind": {
+        "species": 590,
+        "records": 207424
+      }
+    },
+    "pooled": {
+      "n": 328,
+      "blocks": 45,
+      "continents": {
+        "North America": 208,
+        "Europe": 84,
+        "South America": 13,
+        "Oceania": 12,
+        "Asia": 11
+      },
+      "active_varying_blocks": 13,
+      "status_counts": {
+        "active0_inactive0": 13,
+        "active0_inactive1": 7,
+        "active1_inactive0": 68,
+        "active1_inactive1": 240
+      },
+      "bird": {
+        "estimate": 0.030272500331764846,
+        "interval": [
+          -0.04473176716086308,
+          0.10527676782439277
+        ]
+      },
+      "wind": {
+        "estimate": -0.07190522373758391,
+        "interval": [
+          -0.13505338702942157,
+          -0.008757060445746256
+        ]
+      },
+      "bird_minus_wind": {
+        "estimate": 0.10217772406934876,
+        "interval": [
+          0.02487976451515156,
+          0.17947568362354596
+        ]
+      }
+    },
+    "outside_Europe": {
+      "n": 244,
+      "blocks": 32,
+      "continents": {
+        "North America": 208,
+        "South America": 13,
+        "Oceania": 12,
+        "Asia": 11
+      },
+      "active_varying_blocks": 10,
+      "status_counts": {
+        "active0_inactive0": 11,
+        "active0_inactive1": 5,
+        "active1_inactive0": 54,
+        "active1_inactive1": 174
+      },
+      "bird": {
+        "estimate": 0.05358985082176884,
+        "interval": [
+          -0.027491885596162474,
+          0.13467158723970016
+        ]
+      },
+      "wind": {
+        "estimate": -0.04244998043293522,
+        "interval": [
+          -0.11709125889541575,
+          0.03219129802954531
+        ]
+      },
+      "bird_minus_wind": {
+        "estimate": 0.09603983125470406,
+        "interval": [
+          0.005652445515028512,
+          0.18642721699437959
+        ]
+      }
+    },
+    "leave_continent_out": {
+      "Asia": {
+        "estimate": 0.1053884599304019,
+        "interval": [
+          0.028004695443652555,
+          0.18277222441715124
+        ]
+      },
+      "Europe": {
+        "estimate": 0.09603983125470406,
+        "interval": [
+          0.005652445515028512,
+          0.18642721699437959
+        ]
+      },
+      "North America": {
+        "estimate": 0.07509367030280192,
+        "interval": [
+          0.008094160318031202,
+          0.14209318028757265
+        ]
+      },
+      "Oceania": {
+        "estimate": 0.10940253591163812,
+        "interval": [
+          0.029401006614518943,
+          0.1894040652087573
+        ]
+      },
+      "South America": {
+        "estimate": 0.1528320728514361,
+        "interval": [
+          0.053764186370710856,
+          0.25189995933216136
+        ]
+      }
+    }
+  },
+  "shared_genera": {
+    "coverage": {
+      "bird": {
+        "species": 17,
+        "records": 3350
+      },
+      "wind": {
+        "species": 25,
+        "records": 2930
+      }
+    },
+    "pooled": {
+      "n": 0
+    },
+    "outside_Europe": {
+      "n": 0
+    }
+  },
+  "partner_test": {
+    "continents": {
+      "Africa": {
+        "boundaries": 18,
+        "plants": 98,
+        "birds": 78,
+        "pairs": 495,
+        "observed": 0.12599888644034532,
+        "null_mean": 0.07056163346419023
+      },
+      "Asia": {
+        "boundaries": 34,
+        "plants": 187,
+        "birds": 157,
+        "pairs": 1211,
+        "observed": 0.13661604715165698,
+        "null_mean": 0.01000057171404489
+      },
+      "Europe": {
+        "boundaries": 108,
+        "plants": 119,
+        "birds": 71,
+        "pairs": 828,
+        "observed": 0.05246482337815771,
+        "null_mean": 0.026535830370085133
+      },
+      "North America": {
+        "boundaries": 263,
+        "plants": 224,
+        "birds": 169,
+        "pairs": 1123,
+        "observed": 0.08423691910187792,
+        "null_mean": 0.018876421994317716
+      },
+      "Oceania": {
+        "boundaries": 30,
+        "plants": 156,
+        "birds": 33,
+        "pairs": 454,
+        "observed": 0.1142302151322409,
+        "null_mean": 0.03418410224379821
+      },
+      "South America": {
+        "boundaries": 45,
+        "plants": 423,
+        "birds": 326,
+        "pairs": 2951,
+        "observed": 0.21674056243869858,
+        "null_mean": 0.010680448193521215
+      }
+    },
+    "equal_continent_observed": 0.12171457560716288,
+    "equal_continent_null": 0.028473167996659568,
+    "permutation_p": 0.002,
+    "rail_contrast": {
+      "boundaries": 498,
+      "blocks": 68,
+      "continents": {
+        "Africa": 18,
+        "Asia": 34,
+        "Europe": 108,
+        "North America": 263,
+        "Oceania": 30,
+        "South America": 45
+      },
+      "active_varying_blocks": 25,
+      "status": "estimated",
+      "estimate": 0.024722204730115428,
+      "ci95": [
+        -0.0001240119906211548,
+        0.04956842145085201
+      ]
+    }
+  },
+  "partner_geography_test": {
+    "continents": {
+      "Africa": {
+        "boundaries": 18,
+        "plants": 98,
+        "birds": 78,
+        "pairs": 495,
+        "observed": 0.12599888644034532,
+        "null_mean": 0.07056163346419023
+      },
+      "Asia": {
+        "boundaries": 34,
+        "plants": 187,
+        "birds": 157,
+        "pairs": 1211,
+        "observed": 0.13661604715165698,
+        "null_mean": 0.0924071664885079
+      },
+      "Europe": {
+        "boundaries": 108,
+        "plants": 119,
+        "birds": 71,
+        "pairs": 828,
+        "observed": 0.05246482337815771,
+        "null_mean": 0.0015446470050388729
+      },
+      "North America": {
+        "boundaries": 263,
+        "plants": 224,
+        "birds": 169,
+        "pairs": 1123,
+        "observed": 0.08423691910187792,
+        "null_mean": 0.0498986289961512
+      },
+      "Oceania": {
+        "boundaries": 30,
+        "plants": 156,
+        "birds": 33,
+        "pairs": 454,
+        "observed": 0.1142302151322409,
+        "null_mean": 0.08703014794427959
+      },
+      "South America": {
+        "boundaries": 45,
+        "plants": 423,
+        "birds": 326,
+        "pairs": 2951,
+        "observed": 0.21674056243869858,
+        "null_mean": 0.12750134149243275
+      }
+    },
+    "equal_continent_observed": 0.12171457560716288,
+    "equal_continent_null": 0.07149059423176676,
+    "permutation_p": 0.002,
+    "rail_contrast": {
+      "boundaries": 498,
+      "blocks": 68,
+      "continents": {
+        "Africa": 18,
+        "Asia": 34,
+        "Europe": 108,
+        "North America": 263,
+        "Oceania": 30,
+        "South America": 45
+      },
+      "active_varying_blocks": 25,
+      "status": "estimated",
+      "estimate": 0.010306996284870749,
+      "ci95": [
+        -0.006298329772075907,
+        0.026912322341817403
+      ]
+    }
+  }
+}

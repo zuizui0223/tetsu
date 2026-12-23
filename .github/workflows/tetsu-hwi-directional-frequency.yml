@@ -1,0 +1,115 @@
+name: HWI fixed-frequency directional continuity
+on:
+  push:
+    branches: [research/tetsu-manuscript-synthesis-20261120]
+    paths:
+      - '.github/workflows/tetsu-hwi-directional-frequency.yml'
+      - 'scripts/hwi_directional_frequency_collect.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 0fe20bdba8863572e526757a5754904805309d2a
+          path: frozen-hwi-raw
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'dendropy>=5,<6' 'pandas>=2.2,<3' 'boto3>=1.35,<2' 'numpy>=1.26,<3' 'scipy>=1.12,<2' 'openpyxl>=3.1,<4' 'pyproj>=3.6,<4' 'rasterio>=1.4,<2' 'shapely>=2,<3'
+      - name: Retrieve exact previously executed trait CSV
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$RUNNER_TEMP/hwi_raw/work"
+          gh api -H 'Accept: application/vnd.github.raw+json' 'repos/BrentPease1/alan/contents/data/traits/avonet.csv?ref=34baf9b9241d3c2d55b92287412294cc128b0f72' > "$RUNNER_TEMP/hwi_raw/work/avonet.csv"
+          echo 'a8f0e0c889a05485f306029433cd45068836324e2bc6cf5b1ed8e34417f3d5fe  '"$RUNNER_TEMP/hwi_raw/work/avonet.csv" | sha256sum -c -
+      - name: Stream dated source once and compare all original scientific aggregates
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          umask 077
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > frame.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  frame.zip' | sha256sum -c -
+          cp frame.zip github-actions-artifact-15469412617.zip
+          trap 'rm -rf "$RUNNER_TEMP/hwi_raw"' EXIT
+          python -u scripts/hwi_directional_frequency_collect.py --fetch \
+            --archives "$RUNNER_TEMP/hwi_raw/archives" \
+            --work "$RUNNER_TEMP/hwi_raw/work" --helpers frozen-hwi-raw \
+            --out results/hwi_raw_aggregate_reconstruction_receipt.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hwi-directional-null
+          path: results/
+          if-no-files-found: warn
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install numpy pandas pyarrow shapely pyproj requests tifffile
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tetsu-v357-rail-geometry-*
+          run-id: 45342573085
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: source/world_bird_gps/rail/data
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p source/plant_bird_bridge
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > source/plant_bird_bridge/bird537.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  source/plant_bird_bridge/bird537.zip' | sha256sum -c -
+          ls -R source/world_bird_gps
+          mkdir -p source/world_bird_gps/rail/flat
+          find source/world_bird_gps/rail/data -type f -name '*.parquet' -exec mv {} source/world_bird_gps/rail/flat/ \;
+          python -u scripts/hwi_directional_frequency_geometry.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-directional-geometry
+          path: geometry_alignment.json
+          if-no-files-found: error
+  fit:
+    needs: [reconstruct, geometry]
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install numpy pandas scipy
+      - uses: actions/download-artifact@v4
+        with:
+          name: hwi-directional-null
+      - uses: actions/download-artifact@v4
+        with:
+          name: hwi-directional-geometry
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15469412617/zip > github-actions-artifact-15469412617.zip
+          echo '808f304ca21276b6c0f76d8ee4ed802d68a7b2088f7e099c8ff72e0f5f5b5f6f  github-actions-artifact-15469412617.zip' | sha256sum -c -
+          python -u scripts/hwi_directional_frequency_fit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hwi-directional-results
+          path: directional_results.json
+          if-no-files-found: error

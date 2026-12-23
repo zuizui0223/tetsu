@@ -1,0 +1,1050 @@
+{
+  "diet": {
+    "rows": 30,
+    "sources": 9,
+    "by_family": {
+      "unknown": 24,
+      "Noctuidae": 2,
+      "Erebidae": 1,
+      "Sphingidae": 1,
+      "Geometridae": 1,
+      "Pyralidae": 1
+    },
+    "by_bird": {
+      "Aphelocoma californica": {
+        "rows": 1,
+        "family_known": 0,
+        "butterfly_rows": 0
+      },
+      "Cardinalis cardinalis": {
+        "rows": 7,
+        "family_known": 5,
+        "butterfly_rows": 0
+      },
+      "Cyanocitta stelleri": {
+        "rows": 4,
+        "family_known": 1,
+        "butterfly_rows": 0
+      },
+      "Melospiza melodia": {
+        "rows": 4,
+        "family_known": 0,
+        "butterfly_rows": 0
+      },
+      "Mimus polyglottos": {
+        "rows": 4,
+        "family_known": 0,
+        "butterfly_rows": 0
+      },
+      "Myiarchus cinerascens": {
+        "rows": 1,
+        "family_known": 0,
+        "butterfly_rows": 0
+      },
+      "Pipilo maculatus": {
+        "rows": 2,
+        "family_known": 0,
+        "butterfly_rows": 0
+      },
+      "Spizella pusilla": {
+        "rows": 7,
+        "family_known": 0,
+        "butterfly_rows": 0
+      }
+    },
+    "family_known": 6,
+    "in_butterfly_families": 0
+  },
+  "bird": "Cardinalis cardinalis",
+  "butterfly": "Papilio polyxenes",
+  "gbif_species_key": 1937816,
+  "edge_affinity": "Edge-avoidant (strong)",
+  "original_boundaries": 19,
+  "complete_butterfly_boundaries": 19,
+  "cells": 22,
+  "years": {
+    "2023": {
+      "cells": 22,
+      "larva_cells": 6,
+      "bird_cells": 3,
+      "same_cells": 3,
+      "same_both_ends": 2
+    },
+    "2024": {
+      "cells": 22,
+      "larva_cells": 6,
+      "bird_cells": 3,
+      "same_cells": 3,
+      "same_both_ends": 2
+    },
+    "2025": {
+      "cells": 22,
+      "larva_cells": 5,
+      "bird_cells": 3,
+      "same_cells": 3,
+      "same_both_ends": 2
+    }
+  },
+  "total_larval_records": 448,
+  "original_counts_differ_from_refresh": 0,
+  "cells_with_bird_and_larva_all_years": 3,
+  "boundaries_with_both_all_years": 2,
+  "repeated_boundaries": [
+    {
+      "edge": [
+        [
+          50,
+          62
+        ],
+        [
+          50,
+          63
+        ]
+      ],
+      "cross_active": 1,
+      "cross_inactive": 1
+    },
+    {
+      "edge": [
+        [
+          50,
+          62
+        ],
+        [
+          51,
+          62
+        ]
+      ],
+      "cross_active": 1,
+      "cross_inactive": 1
+    }
+  ],
+  "field_source": "https://assets.zyrosite.com/AE0Ev23l6espr7y1/1994-04-winter-m5KPrvO1BQfxNLbK.pdf#page=3",
+  "panel": [
+    {
+      "cell": [
+        28,
+        62
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:34.849471+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        62
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:34.865958+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        62
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:34.992848+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        63
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:35.684507+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        63
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:35.712650+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        63
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:35.832499+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        64
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:36.908733+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        64
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:36.900543+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        28,
+        64
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:36.967140+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        29,
+        64
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:38.132754+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        29,
+        64
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:38.253547+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        29,
+        64
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:38.132754+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        31,
+        63
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:39.718162+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        31,
+        63
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:39.741026+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        31,
+        63
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:39.759419+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        31,
+        64
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:40.899523+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        31,
+        64
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:40.933811+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        31,
+        64
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:40.933811+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        32,
+        61
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:41.896679+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        32,
+        61
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:41.890980+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        32,
+        61
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:41.930193+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        60
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:42.961775+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        60
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:42.957630+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        60
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:42.986397+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        61
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:44.217928+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        61
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:44.204346+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        61
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:44.228757+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        62
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:45.269469+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        62
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:45.275661+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        62
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:45.341974+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        63
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:46.395212+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        63
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:46.426328+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        33,
+        63
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:46.416249+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        34,
+        59
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:47.512126+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        34,
+        59
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:47.558131+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        34,
+        59
+      ],
+      "year": 2025,
+      "original_all_stages": 1,
+      "refreshed_all_stages": 1,
+      "larva": 0,
+      "stages": {
+        "Adult": 1
+      },
+      "retrieved": "2026-12-02T09:49:47.554718+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        34,
+        60
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:48.565855+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        34,
+        60
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:48.590927+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        34,
+        60
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:48.665907+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        58
+      ],
+      "year": 2023,
+      "original_all_stages": 40,
+      "refreshed_all_stages": 40,
+      "larva": 14,
+      "stages": {
+        "Adult": 26,
+        "Larva": 14
+      },
+      "retrieved": "2026-12-02T09:49:49.595695+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        58
+      ],
+      "year": 2024,
+      "original_all_stages": 34,
+      "refreshed_all_stages": 34,
+      "larva": 3,
+      "stages": {
+        "Adult": 5,
+        "Larva": 3
+      },
+      "retrieved": "2026-12-02T09:49:49.785719+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        58
+      ],
+      "year": 2025,
+      "original_all_stages": 27,
+      "refreshed_all_stages": 27,
+      "larva": 0,
+      "stages": {
+        "Adult": 1
+      },
+      "retrieved": "2026-12-02T09:49:49.824184+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        59
+      ],
+      "year": 2023,
+      "original_all_stages": 1,
+      "refreshed_all_stages": 1,
+      "larva": 0,
+      "stages": {
+        "Adult": 1
+      },
+      "retrieved": "2026-12-02T09:49:50.642979+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        59
+      ],
+      "year": 2024,
+      "original_all_stages": 1,
+      "refreshed_all_stages": 1,
+      "larva": 0,
+      "stages": {
+        "Adult": 1
+      },
+      "retrieved": "2026-12-02T09:49:51.062659+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        59
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:51.070432+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        60
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:51.750203+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        60
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:51.965808+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        35,
+        60
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:52.009782+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        59
+      ],
+      "year": 2023,
+      "original_all_stages": 16,
+      "refreshed_all_stages": 16,
+      "larva": 6,
+      "stages": {
+        "Adult": 10,
+        "Larva": 6
+      },
+      "retrieved": "2026-12-02T09:49:52.699103+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        59
+      ],
+      "year": 2024,
+      "original_all_stages": 17,
+      "refreshed_all_stages": 17,
+      "larva": 6,
+      "stages": {
+        "Adult": 11,
+        "Larva": 6
+      },
+      "retrieved": "2026-12-02T09:49:53.132443+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        59
+      ],
+      "year": 2025,
+      "original_all_stages": 7,
+      "refreshed_all_stages": 7,
+      "larva": 2,
+      "stages": {
+        "Adult": 5,
+        "Larva": 2
+      },
+      "retrieved": "2026-12-02T09:49:53.123278+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        60
+      ],
+      "year": 2023,
+      "original_all_stages": 33,
+      "refreshed_all_stages": 33,
+      "larva": 17,
+      "stages": {
+        "Larva": 17,
+        "Adult": 15,
+        "Pupa": 1
+      },
+      "retrieved": "2026-12-02T09:49:54.165792+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        60
+      ],
+      "year": 2024,
+      "original_all_stages": 57,
+      "refreshed_all_stages": 57,
+      "larva": 10,
+      "stages": {
+        "Adult": 47,
+        "Larva": 10
+      },
+      "retrieved": "2026-12-02T09:49:54.431621+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        60
+      ],
+      "year": 2025,
+      "original_all_stages": 21,
+      "refreshed_all_stages": 21,
+      "larva": 7,
+      "stages": {
+        "Adult": 13,
+        "Larva": 7,
+        "Egg": 1
+      },
+      "retrieved": "2026-12-02T09:49:54.797426+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        61
+      ],
+      "year": 2023,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:55.307477+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        61
+      ],
+      "year": 2024,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:55.747896+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        36,
+        61
+      ],
+      "year": 2025,
+      "original_all_stages": 0,
+      "refreshed_all_stages": 0,
+      "larva": 0,
+      "stages": {},
+      "retrieved": "2026-12-02T09:49:55.975635+00:00",
+      "bird_routes": 0
+    },
+    {
+      "cell": [
+        50,
+        62
+      ],
+      "year": 2023,
+      "original_all_stages": 78,
+      "refreshed_all_stages": 78,
+      "larva": 28,
+      "stages": {
+        "Adult": 49,
+        "Larva": 28
+      },
+      "retrieved": "2026-12-02T09:49:56.451374+00:00",
+      "bird_routes": 5
+    },
+    {
+      "cell": [
+        50,
+        62
+      ],
+      "year": 2024,
+      "original_all_stages": 69,
+      "refreshed_all_stages": 69,
+      "larva": 21,
+      "stages": {
+        "Larva": 21,
+        "Adult": 18
+      },
+      "retrieved": "2026-12-02T09:49:56.763315+00:00",
+      "bird_routes": 6
+    },
+    {
+      "cell": [
+        50,
+        62
+      ],
+      "year": 2025,
+      "original_all_stages": 63,
+      "refreshed_all_stages": 63,
+      "larva": 25,
+      "stages": {
+        "Larva": 25,
+        "Adult": 11
+      },
+      "retrieved": "2026-12-02T09:49:56.937056+00:00",
+      "bird_routes": 6
+    },
+    {
+      "cell": [
+        50,
+        63
+      ],
+      "year": 2023,
+      "original_all_stages": 116,
+      "refreshed_all_stages": 116,
+      "larva": 54,
+      "stages": {
+        "Adult": 62,
+        "Larva": 54
+      },
+      "retrieved": "2026-12-02T09:49:57.571107+00:00",
+      "bird_routes": 2
+    },
+    {
+      "cell": [
+        50,
+        63
+      ],
+      "year": 2024,
+      "original_all_stages": 124,
+      "refreshed_all_stages": 124,
+      "larva": 48,
+      "stages": {
+        "Larva": 48,
+        "Adult": 26,
+        "Pupa": 1
+      },
+      "retrieved": "2026-12-02T09:49:58.010010+00:00",
+      "bird_routes": 3
+    },
+    {
+      "cell": [
+        50,
+        63
+      ],
+      "year": 2025,
+      "original_all_stages": 175,
+      "refreshed_all_stages": 175,
+      "larva": 59,
+      "stages": {
+        "Larva": 59,
+        "Adult": 36,
+        "Egg": 1,
+        "Pupa": 1
+      },
+      "retrieved": "2026-12-02T09:49:58.101035+00:00",
+      "bird_routes": 3
+    },
+    {
+      "cell": [
+        51,
+        62
+      ],
+      "year": 2023,
+      "original_all_stages": 146,
+      "refreshed_all_stages": 146,
+      "larva": 62,
+      "stages": {
+        "Adult": 82,
+        "Larva": 62,
+        "Pupa": 2
+      },
+      "retrieved": "2026-12-02T09:49:58.785755+00:00",
+      "bird_routes": 5
+    },
+    {
+      "cell": [
+        51,
+        62
+      ],
+      "year": 2024,
+      "original_all_stages": 150,
+      "refreshed_all_stages": 150,
+      "larva": 58,
+      "stages": {
+        "Adult": 86,
+        "Larva": 58,
+        "Pupa": 1
+      },
+      "retrieved": "2026-12-02T09:49:59.105175+00:00",
+      "bird_routes": 7
+    },
+    {
+      "cell": [
+        51,
+        62
+      ],
+      "year": 2025,
+      "original_all_stages": 113,
+      "refreshed_all_stages": 113,
+      "larva": 28,
+      "stages": {
+        "Adult": 34,
+        "Larva": 28,
+        "Pupa": 2
+      },
+      "retrieved": "2026-12-02T09:49:59.592434+00:00",
+      "bird_routes": 6
+    }
+  ]
+}
